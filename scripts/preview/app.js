@@ -356,6 +356,16 @@ function route() {
   render(name, anchor);
 }
 document.addEventListener('click', e => { const a = e.target.closest('a[data-next]'); if (a) next = a.dataset.next; });
+// On-page anchors from the real site (marked data-local by build.py): scroll to the section on this page,
+// as the live site does, rather than routing to a page that shares the id (Home's "#contact" form vs the Contact page).
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-local]');
+  if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const t = main.querySelector('#' + CSS.escape(a.getAttribute('href').slice(1)));
+  if (!t) return;
+  e.preventDefault();
+  t.scrollIntoView({ behavior: RM ? 'auto' : 'smooth' });
+});
 { const pv = $('#pvbar'); if (pv) { try { if (sessionStorage.getItem('anz_pv_hide')) pv.hidden = true; } catch {} $('button', pv)?.addEventListener('click', () => { pv.hidden = true; try { sessionStorage.setItem('anz_pv_hide', '1'); } catch {} }); } }
 addEventListener('hashchange', route);
 current = '';
