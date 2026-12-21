@@ -1,0 +1,56 @@
+import type { Metadata, Viewport } from "next";
+import "@fontsource-variable/bricolage-grotesque/opsz.css";
+import "@fontsource/ibm-plex-sans/400.css";
+import "@fontsource/ibm-plex-sans/500.css";
+import "@fontsource/ibm-plex-sans/600.css";
+import "./globals.css";
+import { Nav } from "@/components/Nav";
+import { Footer } from "@/components/Footer";
+import { Dock } from "@/components/Dock";
+import { Effects } from "@/components/Effects";
+import { JsonLd } from "@/components/Text";
+import { site } from "@/site";
+
+export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
+  title: { default: `${site.name}: AI software for every business problem`, template: `%s | ${site.name}` },
+  description: site.description,
+  applicationName: site.name,
+  alternates: { canonical: "/" },
+  openGraph: { type: "website", siteName: site.name, locale: "en_IN", images: [{ url: "/og.png", width: 1200, height: 630, alt: site.tagline }] },
+  twitter: { card: "summary_large_image" },
+  icons: { icon: "/favicon.svg" },
+  formatDetection: { telephone: false },
+};
+export const viewport: Viewport = { themeColor: "#16132b", width: "device-width", initialScale: 1 };
+
+const org = {
+  "@context": "https://schema.org",
+  "@type": ["EducationalOrganization", "LocalBusiness"],
+  name: site.name, url: site.url, logo: `${site.url}/favicon.svg`, email: site.email, telephone: site.phone,
+  description: site.description,
+  address: { "@type": "PostalAddress", streetAddress: site.address.street, addressLocality: site.address.city, addressRegion: site.address.region, postalCode: site.address.postal, addressCountry: site.address.country },
+  founder: site.founders.map((name) => ({ "@type": "Person", name })),
+  areaServed: "IN",
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en-IN">
+      <head>
+        {/* Marks JS as available so entrance animations run; content stays visible without it. */}
+        <script dangerouslySetInnerHTML={{ __html: 'document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("done")},2600)' }} />
+        {site.gaId && <script async src="/ga.js" data-id={site.gaId} />}
+        <JsonLd data={org} />
+      </head>
+      <body>
+        <a className="skip" href="#main">Skip to content</a>
+        <Nav />
+        <main id="main">{children}</main>
+        <Footer />
+        <Dock />
+        <Effects />
+      </body>
+    </html>
+  );
+}

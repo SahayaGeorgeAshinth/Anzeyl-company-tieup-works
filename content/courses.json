@@ -1,0 +1,204 @@
+{
+  "_note": "SAMPLE CONTENT. Course names, durations, lessons and questions are placeholders until Anzeyl sends the real syllabus. Keep the shape, replace the text.",
+  "courses": [
+    {
+      "slug": "ai-machine-learning",
+      "title": "AI and machine learning",
+      "weeks": 12,
+      "level": "Beginner to intermediate",
+      "summary": "Go from Python basics to building and shipping a working machine learning model that solves a real business problem.",
+      "outcomes": [
+        "Clean and explore a real business dataset",
+        "Train, evaluate and improve a classification model",
+        "Ship a model behind a simple API",
+        "Explain a model's results to a non-technical client"
+      ],
+      "lessons": [
+        { "slug": "what-is-ml", "title": "What machine learning really is", "minutes": 12, "body": [
+          "Machine learning is a way of writing software where the rules are learned from examples instead of typed by hand.",
+          "A spam filter is the classic case. Nobody writes a rule for every spam email. You show the model thousands of emails marked spam or not spam, and it learns the patterns.",
+          "Every ML project starts with a problem, not a model. Ask: what decision will this help someone make, and how will we know it works?"
+        ]},
+        { "slug": "data-first", "title": "Data comes first", "minutes": 18, "body": [
+          "Most of the work in a real project is getting the data right: finding it, cleaning it and checking it actually describes the problem.",
+          "Look for missing values, duplicates, wrong types and values that cannot be true, such as a negative age.",
+          "Split your data into training and test sets before you look too closely. The test set is your honest exam."
+        ]},
+        { "slug": "first-model", "title": "Your first model", "minutes": 20, "body": [
+          "Start with the simplest model that could work, such as logistic regression. It gives you a baseline to beat.",
+          "Measure it on the test set with a metric that matches the problem. For rare events, accuracy can lie, so look at precision and recall.",
+          "Only move to a more complex model when the simple one clearly falls short."
+        ]}
+      ],
+      "practice": [
+        { "id": "ml-p1", "q": "Why do we keep a separate test set?", "options": ["To train the model faster", "To get an honest measure of how the model does on new data", "To store backups of the data", "Because the training set is too small"], "answer": 1, "explain": "The test set is data the model never saw while learning, so its score is the closest thing to real-world performance." },
+        { "id": "ml-p2", "q": "Only 1 in 100 transactions is fraud. A model that always says 'not fraud' is 99% accurate. What does this show?", "options": ["The model is excellent", "Accuracy can mislead on rare events", "We need more fraud", "The data is wrong"], "answer": 1, "explain": "With rare classes, look at precision and recall. This model catches zero fraud despite 99% accuracy." },
+        { "id": "ml-p3", "q": "What should you build first on a new ML problem?", "options": ["The most advanced deep learning model", "A simple baseline model", "A mobile app", "A dashboard"], "answer": 1, "explain": "A simple baseline tells you what good looks like and whether complexity is worth it." },
+        { "id": "ml-p4", "q": "Which of these is a data quality problem?", "options": ["A customer age of -4", "A column of prices", "A date column", "A text column"], "answer": 0, "explain": "Values that cannot be true are a sign of bad data that must be fixed or removed." },
+        { "id": "ml-p5", "q": "What is the first question in any ML project?", "options": ["Which framework to use", "What decision this will help someone make", "How many GPUs we need", "Which cloud to deploy to"], "answer": 1, "explain": "Every project starts with the problem and how success will be measured." }
+      ],
+      "mock": {
+        "slug": "ai-ml-foundations",
+        "title": "AI and ML foundations mock test",
+        "minutes": 15,
+        "questions": [
+          { "id": "ml-m1", "q": "Which metric matters most when missing a positive case is very costly?", "options": ["Precision", "Recall", "Training time", "Number of features"], "answer": 1, "explain": "Recall measures how many real positives the model catches." },
+          { "id": "ml-m2", "q": "What is overfitting?", "options": ["The model does well on training data but poorly on new data", "The model is too small", "The data is too clean", "The model trains too fast"], "answer": 0, "explain": "An overfit model memorises the training data instead of learning general patterns." },
+          { "id": "ml-m3", "q": "Which is a supervised learning task?", "options": ["Grouping customers with no labels", "Predicting house prices from labelled sales", "Compressing images", "Sorting a list"], "answer": 1, "explain": "Supervised learning learns from examples that already have the right answer." },
+          { "id": "ml-m4", "q": "Where should a model's test set come from?", "options": ["The same rows used for training", "Data held back before training", "Random numbers", "The model's own predictions"], "answer": 1, "explain": "The test set must be held back so the score is honest." },
+          { "id": "ml-m5", "q": "A client asks why the model rejected a loan. What helps most?", "options": ["Showing the source code", "Explaining which factors drove the decision", "Retraining the model", "Ignoring the question"], "answer": 1, "explain": "Explaining the main factors builds trust and is often required." },
+          { "id": "ml-m6", "q": "What is a feature?", "options": ["An input variable the model uses", "A bug", "The model's output", "A type of chart"], "answer": 0, "explain": "Features are the inputs, such as age or purchase count." }
+        ]
+      }
+    },
+    {
+      "slug": "full-stack-web-development",
+      "title": "Full stack web development",
+      "weeks": 16,
+      "level": "Beginner",
+      "summary": "Build and deploy complete web apps with a modern front end, an API and a database, the way real client projects are built.",
+      "outcomes": [
+        "Build responsive pages with HTML, CSS and React",
+        "Write a REST API with validation and authentication",
+        "Design a database schema for a real product",
+        "Deploy an app with a CI pipeline"
+      ],
+      "lessons": [
+        { "slug": "how-the-web-works", "title": "How the web works", "minutes": 14, "body": [
+          "When you open a page, your browser asks a server for it over HTTP. The server answers with HTML, CSS and JavaScript.",
+          "The front end is what runs in the browser. The back end is what runs on the server: the API, the database and the business rules.",
+          "Every request has a method such as GET or POST, a path and headers. Every response has a status code such as 200 or 404."
+        ]},
+        { "slug": "never-trust-input", "title": "Never trust user input", "minutes": 16, "body": [
+          "Anything that comes from a browser can be changed by the user. Validate it on the server even if the form already checked it.",
+          "Check type, length and format, and reject anything that does not match. Escape output so text cannot run as code.",
+          "This one habit prevents most of the security bugs found in real projects."
+        ]},
+        { "slug": "shipping", "title": "Shipping to production", "minutes": 15, "body": [
+          "A project is not done until real users can reach it. Use a pipeline so every change is built and tested the same way.",
+          "Keep secrets out of the code. Store them in the hosting provider's secret store or environment settings.",
+          "Watch your app after launch: errors, response times and the actions users take."
+        ]}
+      ],
+      "practice": [
+        { "id": "fs-p1", "q": "Which HTTP status code means 'not found'?", "options": ["200", "301", "404", "500"], "answer": 2, "explain": "404 means the server could not find what was asked for." },
+        { "id": "fs-p2", "q": "The form already checks the phone number. Should the server check it again?", "options": ["No, it is already checked", "Yes, browser checks can be bypassed", "Only on weekends", "Only for admins"], "answer": 1, "explain": "Anyone can send a request without your form, so the server must validate too." },
+        { "id": "fs-p3", "q": "Where should an API key live?", "options": ["In the front-end code", "In a public GitHub repo", "In a secret store or environment variable", "In the page title"], "answer": 2, "explain": "Secrets belong in a secret store, never in code that users or the public can read." },
+        { "id": "fs-p4", "q": "Which runs in the browser?", "options": ["The database", "The front end", "The server's firewall", "The DNS"], "answer": 1, "explain": "The front end is the HTML, CSS and JavaScript that run in the browser." },
+        { "id": "fs-p5", "q": "What does a CI pipeline do?", "options": ["Builds and tests every change the same way", "Designs the logo", "Writes the content", "Buys the domain"], "answer": 0, "explain": "Continuous integration builds and tests each change automatically." }
+      ],
+      "mock": {
+        "slug": "full-stack-basics",
+        "title": "Full stack basics mock test",
+        "minutes": 15,
+        "questions": [
+          { "id": "fs-m1", "q": "Which method is normally used to submit a form that creates something?", "options": ["GET", "POST", "HEAD", "TRACE"], "answer": 1, "explain": "POST is used to send data that creates or changes something." },
+          { "id": "fs-m2", "q": "What does escaping output prevent?", "options": ["Slow pages", "Cross-site scripting", "Large images", "DNS errors"], "answer": 1, "explain": "Escaping stops user text from being run as code in the page." },
+          { "id": "fs-m3", "q": "Which status code means a server error?", "options": ["201", "302", "404", "500"], "answer": 3, "explain": "5xx codes are server errors." },
+          { "id": "fs-m4", "q": "Why hash passwords before storing them?", "options": ["To save space", "So a leaked database does not reveal them", "To make login faster", "Because the law requires blue text"], "answer": 1, "explain": "Hashing with a slow algorithm means stolen data does not expose real passwords." },
+          { "id": "fs-m5", "q": "What is a database schema?", "options": ["The design of tables and their fields", "A CSS file", "A type of server", "A login page"], "answer": 0, "explain": "The schema describes how data is organised." },
+          { "id": "fs-m6", "q": "What makes a layout responsive?", "options": ["It adapts to different screen sizes", "It loads fast", "It uses many colours", "It has animations"], "answer": 0, "explain": "Responsive layouts work on phones, tablets and desktops." }
+        ]
+      }
+    },
+    {
+      "slug": "data-analytics",
+      "title": "Data analytics",
+      "weeks": 10,
+      "level": "Beginner",
+      "summary": "Turn messy spreadsheets into clear answers with Excel, SQL and dashboards that business owners actually use.",
+      "outcomes": [
+        "Clean and combine data in spreadsheets and SQL",
+        "Answer business questions with queries",
+        "Build a dashboard a manager checks every week",
+        "Present findings in plain language"
+      ],
+      "lessons": [
+        { "slug": "ask-the-right-question", "title": "Ask the right question", "minutes": 10, "body": [
+          "Good analysis starts with a clear question, such as 'Which products lost sales last month, and why?'",
+          "A vague question gives a vague answer. Write the question down before you open the data.",
+          "Decide what action the answer will lead to. If nothing changes either way, the question may not be worth answering."
+        ]},
+        { "slug": "sql-basics", "title": "SQL basics", "minutes": 20, "body": [
+          "SQL lets you ask questions of a database. SELECT picks columns, FROM picks the table and WHERE filters rows.",
+          "GROUP BY with SUM or COUNT turns thousands of rows into a short summary, such as sales per month.",
+          "JOIN combines tables, such as orders with customers, using a shared column like customer_id."
+        ]},
+        { "slug": "dashboards", "title": "Dashboards people use", "minutes": 14, "body": [
+          "A good dashboard answers a few questions at a glance. Put the most important number first.",
+          "Use the same scale and colours everywhere so comparisons are honest.",
+          "Show change over time, not just today's number, so people can see if things are getting better."
+        ]}
+      ],
+      "practice": [
+        { "id": "da-p1", "q": "Which SQL keyword filters rows?", "options": ["SELECT", "WHERE", "ORDER", "FROM"], "answer": 1, "explain": "WHERE keeps only the rows that match a condition." },
+        { "id": "da-p2", "q": "Which turns many rows into totals per group?", "options": ["GROUP BY", "LIMIT", "DISTINCT", "AS"], "answer": 0, "explain": "GROUP BY with SUM or COUNT summarises rows per group." },
+        { "id": "da-p3", "q": "What should a dashboard show first?", "options": ["Every column", "The most important number", "A logo", "The raw data"], "answer": 1, "explain": "Lead with the number people check most." },
+        { "id": "da-p4", "q": "How do you combine orders with customer names?", "options": ["JOIN on customer_id", "DELETE the orders", "Use a pie chart", "Sort by name"], "answer": 0, "explain": "JOIN matches rows across tables using a shared key." },
+        { "id": "da-p5", "q": "What makes a good analysis question?", "options": ["It is vague", "It is clear and leads to an action", "It uses big words", "It has no answer"], "answer": 1, "explain": "Clear questions that lead to decisions are worth answering." }
+      ],
+      "mock": {
+        "slug": "data-analytics-basics",
+        "title": "Data analytics basics mock test",
+        "minutes": 12,
+        "questions": [
+          { "id": "da-m1", "q": "Which query counts orders per city?", "options": ["SELECT city, COUNT(*) FROM orders GROUP BY city", "SELECT * FROM orders", "DELETE FROM orders", "SELECT city FROM orders LIMIT 1"], "answer": 0, "explain": "COUNT with GROUP BY gives a count for each city." },
+          { "id": "da-m2", "q": "A chart's y-axis starts at 95 instead of 0. What is the risk?", "options": ["Small changes look huge", "The chart loads slowly", "Colours look wrong", "None"], "answer": 0, "explain": "A cut axis exaggerates small differences." },
+          { "id": "da-m3", "q": "What is a duplicate row?", "options": ["The same record entered twice", "A row with a date", "A header row", "A total row"], "answer": 0, "explain": "Duplicates inflate totals and must be removed." },
+          { "id": "da-m4", "q": "Which is best for showing sales over 12 months?", "options": ["Line chart", "Pie chart", "Single number", "Word cloud"], "answer": 0, "explain": "Line charts show change over time clearly." },
+          { "id": "da-m5", "q": "What does an average hide?", "options": ["The spread of values", "The column name", "The table name", "Nothing"], "answer": 0, "explain": "Two very different sets can share the same average." }
+        ]
+      }
+    },
+    {
+      "slug": "aptitude-placement-prep",
+      "title": "Aptitude and placement prep",
+      "weeks": 6,
+      "level": "All levels",
+      "summary": "Quantitative aptitude, logical reasoning and interview practice with timed tests modelled on campus placement rounds.",
+      "outcomes": [
+        "Solve percentage, ratio and time-work problems quickly",
+        "Crack common logical reasoning patterns",
+        "Answer HR and technical interview questions with structure",
+        "Build speed with timed full-length tests"
+      ],
+      "lessons": [
+        { "slug": "percentages", "title": "Percentages without a calculator", "minutes": 12, "body": [
+          "10% of a number is that number divided by 10. 5% is half of that. Build other percentages from these.",
+          "A rise of 20% followed by a fall of 20% does not return to the start. 100 becomes 120, then 96.",
+          "Write the base clearly every time. Most mistakes come from taking the percentage of the wrong number."
+        ]},
+        { "slug": "time-and-work", "title": "Time and work", "minutes": 15, "body": [
+          "If A finishes a job in 6 days, A does one sixth of it each day.",
+          "Add daily rates when people work together. A at 1/6 and B at 1/3 finish 1/2 a day, so 2 days in total.",
+          "Always convert to work per day first, then combine."
+        ]},
+        { "slug": "interviews", "title": "Answering interview questions", "minutes": 12, "body": [
+          "Use a simple structure: the situation, what you did and what happened.",
+          "Pick examples where you solved a real problem. Numbers make your answer stronger.",
+          "Practise out loud. A good answer is about one minute long."
+        ]}
+      ],
+      "practice": [
+        { "id": "ap-p1", "q": "What is 15% of 240?", "options": ["24", "36", "30", "42"], "answer": 1, "explain": "10% is 24 and 5% is 12, so 15% is 36." },
+        { "id": "ap-p2", "q": "A price rises 20% then falls 20%. From 100 it ends at:", "options": ["100", "96", "104", "80"], "answer": 1, "explain": "100 becomes 120, and 20% of 120 is 24, so it ends at 96." },
+        { "id": "ap-p3", "q": "A does a job in 6 days and B in 3 days. Together they take:", "options": ["2 days", "4.5 days", "9 days", "1 day"], "answer": 0, "explain": "1/6 + 1/3 = 1/2 of the job a day, so 2 days." },
+        { "id": "ap-p4", "q": "Next in the series 2, 6, 12, 20, 30?", "options": ["40", "42", "36", "44"], "answer": 1, "explain": "The gaps are 4, 6, 8, 10, so the next gap is 12: 42." },
+        { "id": "ap-p5", "q": "A good interview answer is about:", "options": ["10 seconds", "One minute", "Ten minutes", "As long as possible"], "answer": 1, "explain": "About a minute is long enough to show structure and short enough to keep attention." }
+      ],
+      "mock": {
+        "slug": "aptitude-speed-test",
+        "title": "Aptitude speed test",
+        "minutes": 10,
+        "questions": [
+          { "id": "ap-m1", "q": "What is 12.5% of 640?", "options": ["64", "80", "72", "96"], "answer": 1, "explain": "12.5% is one eighth, and 640 divided by 8 is 80." },
+          { "id": "ap-m2", "q": "The ratio of boys to girls is 3:2 in a class of 40. How many girls?", "options": ["16", "24", "20", "12"], "answer": 0, "explain": "2 parts out of 5 is 2/5 of 40, which is 16." },
+          { "id": "ap-m3", "q": "A train covers 180 km in 3 hours. Its speed is:", "options": ["50 km/h", "60 km/h", "90 km/h", "45 km/h"], "answer": 1, "explain": "180 divided by 3 is 60." },
+          { "id": "ap-m4", "q": "Next in the series 3, 9, 27, 81?", "options": ["162", "243", "108", "324"], "answer": 1, "explain": "Each term is multiplied by 3." },
+          { "id": "ap-m5", "q": "If all roses are flowers and some flowers fade fast, then:", "options": ["All roses fade fast", "Some roses must fade fast", "Roses may or may not fade fast", "No roses fade"], "answer": 2, "explain": "Nothing tells us whether the fast-fading flowers include roses." },
+          { "id": "ap-m6", "q": "Cost price 400, sold at 500. Profit percentage?", "options": ["20%", "25%", "100%", "50%"], "answer": 1, "explain": "Profit 100 on a cost of 400 is 25%." }
+        ]
+      }
+    }
+  ]
+}

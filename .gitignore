@@ -1,0 +1,12 @@
+node_modules/
+web/.next/
+web/out/
+web/src/generated/
+api/dist/
+api/src/generated/
+infra/.terraform/
+infra/*.tfstate*
+infra/terraform.tfvars
+*.log
+.env*
+!.env.example

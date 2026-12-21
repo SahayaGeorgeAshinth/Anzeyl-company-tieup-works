@@ -1,0 +1,18 @@
+{
+  "name": "anzeyl-site",
+  "private": true,
+  "workspaces": [
+    "web",
+    "api"
+  ],
+  "scripts": {
+    "content": "node scripts/build-content.mjs",
+    "build": "npm run content && npm run build -w api && npm run build -w web",
+    "test": "npm run content && npm test -w api && npm test -w web",
+    "lint": "npm run lint -w web && npm run typecheck -w api",
+    "preview": "npm run build:local -w api && node api/dist/local.mjs web/out"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

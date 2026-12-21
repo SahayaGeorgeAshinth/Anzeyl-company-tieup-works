@@ -1,0 +1,23 @@
+{
+  "name": "api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/handler.ts --bundle --platform=node --target=node22 --format=esm --outfile=dist/index.mjs --external:@aws-sdk/* --minify --sourcemap && cd dist && rm -f api.zip && zip -q api.zip index.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build:local": "esbuild src/local.ts --bundle --platform=node --target=node22 --format=esm --outfile=dist/local.mjs --external:@aws-sdk/*"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.166",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.1194.0",
+    "@aws-sdk/client-sesv2": "^3.1194.0",
+    "@aws-sdk/lib-dynamodb": "^3.1194.0"
+  }
+}

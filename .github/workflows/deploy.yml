@@ -1,0 +1,74 @@
+# Builds once and uploads the same files to Hostinger (primary) and S3 (failover),
+# ships the API to Lambda, then clears the CloudFront cache.
+# Does nothing until the repository variables below are set (see docs/DEPLOY.md).
+name: Deploy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency: { group: deploy, cancel-in-progress: false }
+permissions:
+  contents: read
+  id-token: write # lets GitHub sign in to AWS without stored keys (OIDC)
+jobs:
+  deploy:
+    if: vars.AWS_DEPLOY_ROLE_ARN != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: production
+    env:
+      NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL }}
+      NEXT_PUBLIC_PHONE: ${{ vars.PHONE }}
+      NEXT_PUBLIC_WHATSAPP: ${{ vars.WHATSAPP }}
+      NEXT_PUBLIC_EMAIL: ${{ vars.EMAIL }}
+      NEXT_PUBLIC_GA_ID: ${{ vars.GA_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+
+      - name: Sign in to AWS
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION || 'ap-south-1' }}
+
+      - name: Upload to S3 (failover copy)
+        run: |
+          # Hashed assets never change: cache for a year. Keep old ones so open tabs keep working.
+          aws s3 sync web/out/_next/static "s3://${{ vars.S3_BUCKET }}/_next/static" --cache-control "public,max-age=31536000,immutable"
+          aws s3 sync web/out "s3://${{ vars.S3_BUCKET }}" --exclude "_next/static/*" --exclude ".htaccess" --cache-control "public,max-age=0,must-revalidate" --delete
+
+      - name: Upload to Hostinger over SSH (VPS)
+        if: ${{ vars.HOSTINGER_MODE == 'ssh' }}
+        env:
+          SSH_KEY: ${{ secrets.HOSTINGER_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.HOSTINGER_KNOWN_HOSTS }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/id_ed25519 && chmod 600 ~/.ssh/id_ed25519
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          rsync -az --delete-after -e "ssh -p ${{ vars.HOSTINGER_SSH_PORT || 22 }}" web/out/ "${{ vars.HOSTINGER_SSH_USER }}@${{ vars.HOSTINGER_SSH_HOST }}:${{ vars.HOSTINGER_PATH }}/"
+
+      - name: Upload to Hostinger over FTPS (shared hosting)
+        if: ${{ vars.HOSTINGER_MODE == 'ftp' }}
+        env:
+          FTP_PASSWORD: ${{ secrets.HOSTINGER_FTP_PASSWORD }}
+        run: |
+          sudo apt-get install -y -qq lftp >/dev/null
+          lftp -u "${{ vars.HOSTINGER_FTP_USER }},$FTP_PASSWORD" "ftp://${{ vars.HOSTINGER_FTP_HOST }}" -e "set ftp:ssl-force true; set ssl:verify-certificate yes; mirror -R --delete --parallel=4 web/out ${{ vars.HOSTINGER_PATH || 'public_html' }}; bye"
+
+      - name: Ship the API
+        run: aws lambda update-function-code --function-name "${{ vars.LAMBDA_FUNCTION }}" --zip-file fileb://api/dist/api.zip --publish > /dev/null
+
+      - name: Clear the CloudFront cache
+        run: aws cloudfront create-invalidation --distribution-id "${{ vars.CLOUDFRONT_DISTRIBUTION_ID }}" --paths "/*" > /dev/null
+
+      - name: Smoke test
+        run: |
+          sleep 20
+          curl -fsS "${{ vars.SITE_URL }}/" -o /dev/null
+          curl -fsS "${{ vars.SITE_URL }}/api/health"
