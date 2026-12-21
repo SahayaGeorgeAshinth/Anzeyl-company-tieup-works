@@ -9,7 +9,7 @@ import { Footer } from "@/components/Footer";
 import { Dock } from "@/components/Dock";
 import { Effects } from "@/components/Effects";
 import { JsonLd } from "@/components/Text";
-import { site } from "@/site";
+import { site, ogImage } from "@/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description: site.description,
   applicationName: site.name,
   alternates: { canonical: "/" },
-  openGraph: { type: "website", siteName: site.name, locale: "en_IN", images: [{ url: "/og.png", width: 1200, height: 630, alt: site.tagline }] },
+  openGraph: { type: "website", siteName: site.name, locale: "en_IN", images: [ogImage] },
   twitter: { card: "summary_large_image" },
   icons: { icon: "/favicon.svg" },
   formatDetection: { telephone: false },
@@ -31,12 +31,13 @@ const org = {
   description: site.description,
   address: { "@type": "PostalAddress", streetAddress: site.address.street, addressLocality: site.address.city, addressRegion: site.address.region, postalCode: site.address.postal, addressCountry: site.address.country },
   founder: site.founders.map((name) => ({ "@type": "Person", name })),
-  areaServed: "IN",
+  areaServed: [{ "@type": "City", name: "Bengaluru" }, { "@type": "Country", name: "India" }],
+  knowsAbout: ["Artificial intelligence", "AI chatbots", "WhatsApp automation", "Document AI", "Custom software development", "Website development", "Mobile app development", "AI and machine learning training"],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-IN">
+    <html lang="en-IN" suppressHydrationWarning>
       <head>
         {/* Marks JS as available so entrance animations run; content stays visible without it. */}
         <script dangerouslySetInnerHTML={{ __html: 'document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("done")},2600)' }} />

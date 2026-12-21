@@ -1,5 +1,5 @@
 import { LeadForm } from "./LeadForm";
-import { site, waLink, phoneIsPlaceholder, phoneDisplay } from "@/site";
+import { site, waLink, phoneIsPlaceholder, phoneDisplay, addressLine } from "@/site";
 
 export function Contact({ variant = "business", heading, lead }: { variant?: "business" | "student"; heading: string; lead: string }) {
   return (
@@ -13,7 +13,7 @@ export function Contact({ variant = "business", heading, lead }: { variant?: "bu
               <a href={`tel:${site.phone}`} data-ev="click_call"><b aria-hidden="true">✆</b><span>Call<small>{phoneIsPlaceholder ? "Number to confirm with Anzeyl" : phoneDisplay}</small></span></a>
               <a href={waLink()} data-ev="click_whatsapp" rel="noopener"><b aria-hidden="true" style={{ background: "#1fa855" }}>◍</b><span>WhatsApp<small>Chat with the team</small></span></a>
               <a href={`mailto:${site.email}`}><b aria-hidden="true" style={{ background: "var(--vi)" }}>@</b><span>Email<small>{site.email}</small></span></a>
-              <div><b aria-hidden="true" style={{ background: "var(--or)", color: "var(--ink)" }}>⌖</b><span>Visit<small>HSR Layout, Sector 6, Bengaluru 560102</small></span></div>
+              <div><b aria-hidden="true" style={{ background: "var(--or)", color: "var(--ink)" }}>⌖</b><span>Visit<small>{addressLine}</small></span></div>
             </div>
           </div>
           <LeadForm variant={variant} />
