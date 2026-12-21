@@ -34,9 +34,13 @@ export function AdminLeads() {
   const exportCsv = () => {
     const head = ["Received", "Status", "Name", "Phone", "Email", "Company", "Area", "Problem", "Page", "Source"];
     const rows = shown.map((l) => [l.createdAt, l.status, l.name, l.phone, l.email, l.company, l.area, l.problem, l.page, l.source].map((v) => cell(v ?? "")).join(","));
-    const url = URL.createObjectURL(new Blob([[head.join(","), ...rows].join("\r\n")], { type: "text/csv" }));
-    const a = Object.assign(document.createElement("a"), { href: url, download: `anzeyl-leads-${new Date().toISOString().slice(0, 10)}.csv` });
-    a.click(); URL.revokeObjectURL(url);
+    // BOM so Excel reads names in any script (Tamil, Hindi, Kannada) as UTF-8.
+    const url = URL.createObjectURL(new Blob(["\ufeff" + [head.join(","), ...rows].join("\r\n")], { type: "text/csv;charset=utf-8" }));
+    const d = new Date(), day = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    const a = Object.assign(document.createElement("a"), { href: url, download: `anzeyl-leads-${day}.csv` });
+    document.body.append(a); a.click(); a.remove();
+    // Revoking straight away cancels the download in Safari and Firefox.
+    setTimeout(() => URL.revokeObjectURL(url), 30_000);
   };
 
   if (state === "loading") return <p className="mut">Loading leads.</p>;

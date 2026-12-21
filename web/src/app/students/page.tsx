@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESC,
   alternates: { canonical: "/students/" },
-  openGraph: { type: "website", siteName: site.name, locale: "en_IN", url: "/students/", title: `${TITLE} | ${site.name}`, description: DESC, images: [ogImage] },
+  openGraph: { type: "website", siteName: site.name, locale: "en_IN", url: "/students/", title: `${TITLE} | Anzeyl`, description: DESC, images: [ogImage] },
 };
 
 const list = (a: string[]) => (a.length > 1 ? `${a.slice(0, -1).join(", ")} and ${a.at(-1)}` : a[0] ?? "");

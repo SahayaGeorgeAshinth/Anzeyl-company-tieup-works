@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { PageHead } from "@/components/PageHead";
 import { site } from "@/site";
-export const metadata: Metadata = { title: "Privacy policy", description: "How Anzeyl Solutions collects, uses and protects your personal data.", alternates: { canonical: "/privacy/" } };
+export const metadata: Metadata = { title: "Privacy policy", description: "How Anzeyl Solutions collects, uses and protects the personal data you share through enquiries and student accounts, and how to ask us to see or delete it.", alternates: { canonical: "/privacy/" } };
 export default function Privacy() {
   return (
     <>

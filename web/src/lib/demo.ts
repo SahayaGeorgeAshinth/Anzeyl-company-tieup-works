@@ -28,6 +28,8 @@ export async function demoApi<T>(path: string, init: { method?: string; body?: u
     s.me = u.email; return r(ok({ name: u.name }));
   }
   if (path === "/auth/logout") { delete s.me; return r(ok({ ok: true })); }
+  if (path === "/auth/forgot") return r(ok({ ok: true }));
+  if (path === "/auth/reset") return r(no(400, "Password reset emails aren't sent in this preview."));
   const me = s.me ? s.users[s.me] : undefined;
   if (!me) return r(no(401, "Please log in."));
   if (path === "/me") return r(ok({ name: me.name, email: me.email, admin: true }));

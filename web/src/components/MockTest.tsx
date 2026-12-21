@@ -13,6 +13,7 @@ export function MockTest({ slug, title, minutes, questions }: { slug: string; ti
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [result, setResult] = useState<{ score: number; total: number; review: Review[] } | null>(null);
   const [err, setErr] = useState("");
+  const [confirming, setConfirming] = useState(false);
   const started = useRef(0);
   const answersRef = useRef(answers);
   answersRef.current = answers;
@@ -25,6 +26,14 @@ export function MockTest({ slug, title, minutes, questions }: { slug: string; ti
     if (r.ok) { setResult(r.data); setPhase("done"); window.scrollTo({ top: 0 }); }
     else { setErr(r.error); setPhase("running"); }
   };
+
+  // Warn before leaving mid-test: the attempt only counts once it is submitted.
+  useEffect(() => {
+    if (phase !== "running" && phase !== "sending") return;
+    const warn = (e: BeforeUnloadEvent) => { e.preventDefault(); e.returnValue = ""; };
+    addEventListener("beforeunload", warn);
+    return () => removeEventListener("beforeunload", warn);
+  }, [phase]);
 
   useEffect(() => {
     if (phase !== "running") return;
@@ -68,18 +77,26 @@ export function MockTest({ slug, title, minutes, questions }: { slug: string; ti
         return (
           <div className="qcard" key={q.id}>
             <span className="qn">Question {n + 1}</span><h3>{q.q}</h3>
-            <div className="opts">{q.options.map((o, i) => <div key={i} className={`opt${r && i === r.answer ? " right" : r && i === r.chosen ? " wrong" : ""}`}>{o}</div>)}</div>
+            <div className="opts">{q.options.map((o, i) => {
+              const right = r && i === r.answer, mine = r && i === r.chosen;
+              return <div key={i} className={`opt${right ? " right" : mine ? " wrong" : ""}`}><span style={{ flex: 1 }}>{o}</span>{(right || mine) && <small className="tagx">{right && mine ? "Your answer, correct" : right ? "Correct answer" : "Your answer"}</small>}</div>;
+            })}</div>
             {r && <p className="explain"><b>{r.correct ? "Right." : r.chosen === null ? "Not answered." : "Not quite."}</b>{r.explain}</p>}
           </div>
         );
       })}
-      <p style={{ display: "flex", gap: 12, flexWrap: "wrap" }}><Link className="btn pri" href="/dashboard/">Go to my dashboard</Link><button className="btn gh" type="button" onClick={() => { setAnswers({}); setResult(null); setLeft(minutes * 60); setPhase("ready"); }}>Try again</button></p>
+      <p style={{ display: "flex", gap: 12, flexWrap: "wrap" }}><Link className="btn pri" href="/dashboard/">Go to my dashboard</Link><button className="btn gh" type="button" onClick={() => { setAnswers({}); setResult(null); setConfirming(false); setLeft(minutes * 60); setPhase("ready"); }}>Try again</button></p>
     </div>
   );
 
   const mm = String(Math.floor(left / 60)).padStart(2, "0"), ss = String(left % 60).padStart(2, "0");
   return (
-    <form className="quiz" onSubmit={(e) => { e.preventDefault(); void submit(); }}>
+    <form className="quiz" onSubmit={(e) => {
+      e.preventDefault();
+      // Unanswered questions get one check before submitting.
+      if (Object.keys(answers).length < questions.length && !confirming) { setConfirming(true); return; }
+      setConfirming(false); void submit();
+    }}>
       <div className={`timer${left < 60 ? " low" : ""}`} role="timer" aria-live={left < 60 ? "polite" : "off"}>
         <span>{mm}:{ss} left</span><span className="bar" aria-hidden="true"><i style={{ width: `${(left / (minutes * 60)) * 100}%` }} /></span>
         <span>{Object.keys(answers).length}/{questions.length} answered</span>
@@ -94,7 +111,11 @@ export function MockTest({ slug, title, minutes, questions }: { slug: string; ti
         </div>
       ))}
       {err && <p className="formerr" role="alert">{err}</p>}
-      <button className="btn pri" type="submit" disabled={phase === "sending"} style={{ justifySelf: "start" }}>{phase === "sending" ? "Submitting" : "Submit test"}</button>
+      {confirming && <p className="formerr" role="alert" style={{ background: "#fff4ec", color: "#a43c0c" }}>You have {questions.length - Object.keys(answers).length} unanswered {questions.length - Object.keys(answers).length === 1 ? "question" : "questions"}. Submit anyway, or keep going?</p>}
+      <p style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
+        <button className="btn or" type="submit" disabled={phase === "sending"}>{phase === "sending" ? "Submitting" : confirming ? "Submit anyway" : "Submit test"}</button>
+        {confirming && <button className="btn gh" type="button" onClick={() => setConfirming(false)}>Keep going</button>}
+      </p>
     </form>
   );
 }

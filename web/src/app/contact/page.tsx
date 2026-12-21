@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { PageHead } from "@/components/PageHead";
 import { Contact } from "@/components/Contact";
-export const metadata: Metadata = { title: "Contact", description: "Call, WhatsApp or send an enquiry to Anzeyl Solutions, HSR Layout, Bengaluru. We reply the same working day.", alternates: { canonical: "/contact/" } };
+export const metadata: Metadata = { title: "Contact", description: "Call or WhatsApp +91 90955 58355, or send an enquiry to Anzeyl Solutions in HSR Layout, Bengaluru, about AI software, websites, courses or internships. We reply the same working day.", alternates: { canonical: "/contact/" } };
 export default function ContactPage() {
   return (
     <>

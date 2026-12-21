@@ -7,11 +7,12 @@ it before you stop. The rules are in CLAUDE.md.
 ## Last handoff
 
 - **Who stopped:** Claude Code on George's Mac
-- **When:** 21 Dec 2026, 08:42 UTC (14:12 IST)
-- **Branch and commit:** `claude-code`, the commit "Preview: on-page contact buttons scroll to the form", merged to `main`
-  by George's instruction through a pull request. Nothing unfinished.
-- **Exact next step:** swap in Anzeyl's real course, service and product text when it arrives, and have Anzeyl
-  confirm the new FAQ answers (marked on the pages). The preview artifact
+- **When:** 21 Dec 2026, 09:01 UTC (14:31 IST)
+- **Branch and commit:** `claude-code`, the commit "Password reset, end-to-end bug fixes, SEO and layout sweep",
+  merged to `main` by George's instruction through a pull request. Nothing unfinished.
+- **Exact next step:** swap in Anzeyl's real content once George sends it (services, projects, courses with fees and
+  dates, internship terms, contact hours, social links, old site URLs for redirects, launch emails and GA4 ID), and
+  have Anzeyl confirm the FAQ answers. Not built, if wanted: email verification, Google sign-in. The preview artifact
   (https://claude.ai/artifact/3dJNxVUZm9gqrrburkcswp) is up to date with `main`.
 
 ## Done (do not redo)
@@ -35,6 +36,14 @@ it before you stop. The rules are in CLAUDE.md.
   the call dock), seamless marquee loop, hydration warning on `<html>` fixed, tighter section spacing, compact hero orb
   on phones, hero-text failsafe, orange primary buttons, proof rows, end-of-section CTAs, FAQ sections with FAQPage
   data (`web/src/components/Faq.tsx`), keyword titles and descriptions, per-page Open Graph, course ItemList.
+- Backend and QA pass (Claude Code, 21 Dec): self-service password reset (`/api/auth/forgot`, `/api/auth/reset`,
+  pages `/forgot-password/` and `/reset-password/#t=`, one-time 30-minute tokens stored hashed, older sessions end on
+  reset); lead email links to the full `/admin/` address; unknown API paths return 404; garbage lead cursors no longer
+  throw; local server keeps the session cookie on http, survives API errors and redirects folder URLs. Mock test asks
+  before submitting with unanswered questions, warns before leaving mid-test, and labels answers in text. CSV export
+  works in Excel/Safari/Firefox. SEO: no site-wide canonical (private pages no longer point at home), titles under
+  60 characters, fuller descriptions, one h1 on every page. Layout: course lists no longer overflow 360px phones; all
+  tap targets 44px. Verified with a 32-check API script, browser runs of every flow, a link crawl and a 3-width scan.
 - Preview: on-page anchors (Home's and Students' "#contact" buttons) are marked `data-local` by
   `scripts/preview/build.py` and scroll to the form on the same page; the nav's Contact link still opens the Contact page.
 

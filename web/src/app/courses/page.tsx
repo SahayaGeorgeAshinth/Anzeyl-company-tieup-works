@@ -4,7 +4,7 @@ import { PageHead } from "@/components/PageHead";
 import { courses } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "Course catalogue",
+  title: "AI, Web Development and Data Courses in Bengaluru",
   description: "AI and machine learning, full stack web development, data analytics and aptitude courses with study materials, practice questions and mock tests. Anzeyl Solutions, Bengaluru.",
   alternates: { canonical: "/courses/" },
 };

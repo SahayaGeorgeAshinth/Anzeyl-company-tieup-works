@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { PageHead } from "@/components/PageHead";
 import { site } from "@/site";
-export const metadata: Metadata = { title: "Terms of use", description: "Terms for using the Anzeyl Solutions website and learning portal.", alternates: { canonical: "/terms/" } };
+export const metadata: Metadata = { title: "Terms of use", description: "The terms for using the Anzeyl Solutions website and learning portal: student accounts, study materials, practice questions, mock tests and enquiries.", alternates: { canonical: "/terms/" } };
 export default function Terms() {
   return (
     <>

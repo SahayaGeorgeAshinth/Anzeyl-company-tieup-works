@@ -44,7 +44,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
       <label>Email<input {...a("email")} type="email" autoComplete="email" maxLength={254} required /><Err n="email" /></label>
       {mode === "signup" && <label>Mobile (optional)<input {...a("phone")} type="tel" inputMode="tel" autoComplete="tel" maxLength={16} /><Err n="phone" /></label>}
       <label>Password
-        <span className="pw"><input {...a("password")} type={show ? "text" : "password"} autoComplete={mode === "login" ? "current-password" : "new-password"} maxLength={128} required minLength={mode === "signup" ? 10 : undefined} />
+        <span className="pw"><input {...a("password")} aria-label="Password" type={show ? "text" : "password"} autoComplete={mode === "login" ? "current-password" : "new-password"} maxLength={128} required minLength={mode === "signup" ? 10 : undefined} />
           <button type="button" onClick={() => setShow((s) => !s)} aria-pressed={show}>{show ? "Hide" : "Show"}</button></span>
         {mode === "signup" && !errors.password && <span className="mut" style={{ fontWeight: 500 }}>At least 10 characters. A short sentence works well.</span>}
         <Err n="password" />
@@ -54,7 +54,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
       {msg && <p className="formerr" role="alert">{msg}</p>}
       <button className="btn pri" type="submit" disabled={busy}>{busy ? "Please wait" : mode === "login" ? "Log in" : "Create account"}</button>
       <p className="mut" style={{ fontSize: 14 }}>
-        {mode === "login" ? <>New here? <Link href="/signup/">Create a free account</Link>. Forgot your password? <Link href="/contact/">Ask the team</Link> to reset it.</> : <>Already have an account? <Link href="/login/">Log in</Link>.</>}
+        {mode === "login" ? <>New here? <Link href="/signup/">Create a free account</Link>. <Link href="/forgot-password/">Forgot your password?</Link></> : <>Already have an account? <Link href="/login/">Log in</Link>.</>}
       </p>
     </form>
   );

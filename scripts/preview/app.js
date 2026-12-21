@@ -329,6 +329,9 @@ function render(name, anchor) {
   $$('form.askbox', main).forEach(ask);
   $$('form#lead', main).forEach(lead);
   if (name === 'login' || name === 'signup') auth($('form.formcard', main), name);
+  // Password reset needs email, which the preview can't send: explain instead of a dead form.
+  if (name === 'forgot-password') { const f = $('form.formcard', main); f?.addEventListener('submit', e => { e.preventDefault(); const em = $('[name=email]', f); if (!check(em)) return em.focus(); f.outerHTML = `<div class="formcard" role="status"><h1>Check your email.</h1><p class="mut">On the live site, a link to choose a new password goes to <b style="color:var(--ink)">${esc(em.value.trim())}</b> and works for 30 minutes. This preview doesn't send email.</p><a class="btn gh" href="#login">Back to log in</a></div>`; }); }
+  if (name === 'reset-password') { const c = $('.formcard', main); if (c) c.innerHTML = '<h1>Choose a new password.</h1><p class="mut">On the live site, this page opens from the link in the reset email. This preview doesn\'t send email, so there is no link to follow.</p><a class="btn or" href="#forgot-password">Back to reset</a>'; }
   let m;
   if ((m = name.match(/^practice-(.+)$/)) && course(m[1])) practice($('.two-col > div, .two-col > .quiz', main) || $('.two-col', main).firstElementChild, course(m[1]));
   if ((m = name.match(/^mock-tests-(.+)$/)) && mockOf(m[1])) { const box = $('.page .w', main); box.innerHTML = '<div></div>'; mock(box.firstElementChild, mockOf(m[1])); }

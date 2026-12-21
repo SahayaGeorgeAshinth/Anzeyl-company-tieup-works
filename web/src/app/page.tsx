@@ -12,7 +12,7 @@ import { Icon } from "@/components/Icon";
 import { Faq, type QA } from "@/components/Faq";
 import { site, waLink, ogImage } from "@/site";
 
-const TITLE = "AI Software Development Company in Bengaluru | Anzeyl Solutions";
+const TITLE = "AI Software Development in Bengaluru | Anzeyl Solutions";
 const DESC = "Anzeyl Solutions builds AI chatbots, WhatsApp automation, document AI and custom software for businesses in Bengaluru and across India. Describe your problem and get a plan the same working day.";
 export const metadata: Metadata = {
   title: { absolute: TITLE },

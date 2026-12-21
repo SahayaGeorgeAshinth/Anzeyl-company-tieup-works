@@ -18,7 +18,9 @@ const find = async (params: P["params"]) => {
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const f = await find(params);
   if (!f) return {};
-  return { title: `${f.l.title} | ${f.c.title}`, description: f.l.body[0], alternates: { canonical: `/study-materials/${f.c.slug}/${f.l.slug}/` } };
+  const both = `${f.l.title}: ${f.c.title} lesson`;
+  const desc = `${f.l.body[0]} A free ${f.l.minutes}-minute lesson from the ${f.c.title.toLowerCase()} course, with practice questions after.`;
+  return { title: both.length <= 51 ? both : f.l.title, description: [desc, `${f.l.body[0]} Free lesson from Anzeyl, Bengaluru.`, f.l.body[0]].find((d) => d.length <= 170) ?? f.l.body[0], alternates: { canonical: `/study-materials/${f.c.slug}/${f.l.slug}/` } };
 }
 
 export default async function Lesson({ params }: P) {

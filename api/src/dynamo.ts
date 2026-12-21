@@ -9,6 +9,7 @@ import type { Store, Lead, User, Attempt } from "./store.js";
 //   SESSION#<sha256> / SESSION          session (TTL)
 //   LEAD#<id>        / LEAD             lead, also on GSI1 (gsi1pk=LEADS, gsi1sk=<iso>#<id>)
 //   RATE#<key>       / <window>         rate-limit counter (TTL)
+//   RESET#<sha256>   / RESET            one-time password reset token (TTL)
 export function dynamoStore(table: string, client = DynamoDBDocumentClient.from(new DynamoDBClient({}), { marshallOptions: { removeUndefinedValues: true } })): Store {
   const now = () => Math.floor(Date.now() / 1000);
   return {
@@ -47,10 +48,13 @@ export function dynamoStore(table: string, client = DynamoDBDocumentClient.from(
       await client.send(new PutCommand({ TableName: table, Item: { pk: `LEAD#${l.id}`, sk: "LEAD", gsi1pk: "LEADS", gsi1sk: `${l.createdAt}#${l.id}`, ...l } }));
     },
     async listLeads(limit, cursor) {
+      let start: Record<string, unknown> | undefined;
+      try { start = cursor ? JSON.parse(Buffer.from(cursor, "base64url").toString()) : undefined; } catch { start = undefined; }
+      if (start && (typeof start !== "object" || Array.isArray(start))) start = undefined;
       const r = await client.send(new QueryCommand({
         TableName: table, IndexName: "gsi1", KeyConditionExpression: "gsi1pk = :p",
         ExpressionAttributeValues: { ":p": "LEADS" }, ScanIndexForward: false, Limit: limit,
-        ExclusiveStartKey: cursor ? JSON.parse(Buffer.from(cursor, "base64url").toString()) : undefined,
+        ExclusiveStartKey: start,
       }));
       const items = (r.Items ?? []).map(({ pk, sk, gsi1pk, gsi1sk, ...l }) => l as Lead);
       return { items, cursor: r.LastEvaluatedKey ? Buffer.from(JSON.stringify(r.LastEvaluatedKey)).toString("base64url") : undefined };
@@ -76,6 +80,19 @@ export function dynamoStore(table: string, client = DynamoDBDocumentClient.from(
         practice: Object.fromEntries((p.Items ?? []).map((i) => [String(i.sk).slice(9), { answered: Number(i.answered ?? 0), correct: Number(i.correct ?? 0) }])),
         attempts: (a.Items ?? []).map(({ slug, course, at, score, total, seconds }) => ({ slug, course, at, score, total, seconds }) as Attempt),
       };
+    },
+    async putReset(hash, email, expiresAt) {
+      await client.send(new PutCommand({ TableName: table, Item: { pk: `RESET#${hash}`, sk: "RESET", email, expiresAt, ttl: Math.ceil(expiresAt / 1000) } }));
+    },
+    async takeReset(hash) {
+      const r = await client.send(new DeleteCommand({ TableName: table, Key: { pk: `RESET#${hash}`, sk: "RESET" }, ReturnValues: "ALL_OLD" }));
+      return r.Attributes ? { email: r.Attributes.email as string, expiresAt: r.Attributes.expiresAt as number } : null;
+    },
+    async setPassword(email, hash, pwAt) {
+      try {
+        await client.send(new UpdateCommand({ TableName: table, Key: { pk: `USER#${email}`, sk: "PROFILE" }, UpdateExpression: "SET #h = :h, pwAt = :t", ConditionExpression: "attribute_exists(pk)", ExpressionAttributeNames: { "#h": "hash" }, ExpressionAttributeValues: { ":h": hash, ":t": pwAt } }));
+        return true;
+      } catch (e) { if (e instanceof ConditionalCheckFailedException) return false; throw e; }
     },
   };
 }
