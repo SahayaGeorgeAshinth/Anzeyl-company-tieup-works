@@ -3,12 +3,14 @@ import { useEffect, useRef } from "react";
 import { canvasLoop } from "./canvasLoop";
 
 // The dark section's sign-off: a rolling field of dots ("scattered data") that gathers into the Anzeyl mark,
-// a white "A" with the orange swoosh, as the section scrolls into view, then breathes gently.
+// a white "A" with the orange swoosh, as the section scrolls into view, then breathes gently. Once formed it's
+// interactive: dots scatter away from the cursor or finger and spring back, a tap or click sends a ripple
+// through the mark, and a soft light sweeps across it every few seconds.
 // Same outline as components/Logo.tsx (100 x 100 units).
 const A_PATH = "M50.6 17.5 L89 80.5 L75.6 80.5 L50.2 37.5 L24.8 80.5 L11.4 80.5 Z";
 const SWOOSH = "M10.6 84.4 C21 72 35.5 58.5 50.5 51.2 C63.5 45 78 39.5 93.8 34.6 C89.5 37.5 87 42.5 85.2 47 C75.5 51.5 62 58.5 48.4 69 C40.5 75 34.5 80.5 29.8 84.4 Z";
 
-export function DotWave({ caption = "Scattered data in. One working system out." }: { caption?: string }) {
+export function DotWave() {
   const ref = useRef<HTMLCanvasElement>(null);
   const box = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -34,7 +36,26 @@ export function DotWave({ caption = "Scattered data in. One working system out."
 
     let prog = RM ? 1 : 0;
     const ease = (v: number) => 1 - Math.pow(1 - v, 3);
-    return canvasLoop(cv, (c, w, h, t) => {
+
+    // Interaction: each dot has a spring offset (ox, oy) pushed by the pointer and by tap ripples.
+    const ox = new Float32Array(N), oy = new Float32Array(N), vx = new Float32Array(N), vy = new Float32Array(N);
+    let mx = -1e4, my = -1e4, mOn = false;
+    const ripples: { x: number; y: number; t0: number }[] = [];
+    const at = (e: PointerEvent) => { const r = cv.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top; };
+    const move = (e: PointerEvent) => { at(e); mOn = true; };
+    const leave = () => { mOn = false; };
+    const down = (e: PointerEvent) => { at(e); mOn = e.pointerType === "mouse"; ripples.push({ x: mx, y: my, t0: performance.now() / 1000 }); if (ripples.length > 4) ripples.shift(); };
+    const up = (e: PointerEvent) => { if (e.pointerType !== "mouse") mOn = false; };
+    if (!RM) {
+      cv.addEventListener("pointermove", move); cv.addEventListener("pointerdown", down); cv.addEventListener("pointerup", up);
+      cv.addEventListener("pointerleave", leave); cv.addEventListener("pointercancel", leave);
+    }
+    const R = 95;
+
+    const stop = canvasLoop(cv, (c, w, h, t) => {
+      const now = performance.now() / 1000;
+      while (ripples.length && now - ripples[0]!.t0 > 1.4) ripples.shift();
+      const sweep = ((t % 6) / 6) * 1.8 - 0.4; // a light band crossing the mark left to right every 6 s
       if (!RM) {
         const r = cv.getBoundingClientRect();
         const want = Math.min(1, Math.max(0, (innerHeight * 0.92 - r.top) / (r.height * 1.15)));
@@ -64,17 +85,39 @@ export function DotWave({ caption = "Scattered data in. One working system out."
           const breathe = Math.sin(t * 1.6 + delay[k]! * 12) * 0.6 * local;
           const tx = cx + (tg.x - 50) / 100 * size + breathe, ty = cy + (tg.y - 50) / 100 * size;
           const px = wx + (tx - wx) * local, py = wy + (ty - wy) * local;
-          const sz = s0 + (2.3 - s0) * local, a = a0 + (0.97 - a0) * local;
-          c.fillStyle = local > 0.5 ? (tg.sw ? `rgba(255,${Math.round(116 + 30 * Math.sin(tg.x / 14))},43,${a})` : `rgba(255,255,255,${a})`) : (y > 0.55 && z > 0.5 ? `rgba(255,106,43,${a})` : `rgba(255,255,255,${a * 0.85})`);
-          c.fillRect(px - sz / 2, py - sz / 2, sz, sz);
+          // Forces: away from the pointer, and outward from each ripple's ring as it passes.
+          let fx = 0, fy = 0;
+          if (local > 0.3) {
+            const qx = px + ox[k]!, qy = py + oy[k]!;
+            if (mOn) {
+              const dx = qx - mx, dy = qy - my, d = Math.hypot(dx, dy) || 1;
+              if (d < R) { const f = (1 - d / R) ** 2 * 2.4; fx += (dx / d) * f; fy += (dy / d) * f; }
+            }
+            for (const rp of ripples) {
+              const age = now - rp.t0, ring = age * 380, dx = px - rp.x, dy = py - rp.y, d = Math.hypot(dx, dy) || 1, off = Math.abs(d - ring);
+              if (off < 36) { const f = (1 - off / 36) * 3.2 * (1 - age / 1.4); fx += (dx / d) * f; fy += (dy / d) * f; }
+            }
+          }
+          vx[k] = (vx[k]! + fx - ox[k]! * 0.07) * 0.84; vy[k] = (vy[k]! + fy - oy[k]! * 0.07) * 0.84;
+          ox[k] = ox[k]! + vx[k]!; oy[k] = oy[k]! + vy[k]!;
+          const push = Math.min(1, Math.hypot(ox[k]!, oy[k]!) / 14);
+          const glow = Math.max(0, 1 - Math.abs((tg.x + (100 - tg.y) * 0.45) / 145 - sweep) / 0.09) * local;
+          const sz = (s0 + (2.3 - s0) * local) * (1 + push * 0.7 + glow * 0.45), a = Math.min(1, a0 + (0.97 - a0) * local);
+          const g = Math.round(116 + 30 * Math.sin(tg.x / 14) + 60 * Math.max(push, glow));
+          c.fillStyle = local > 0.5 ? (tg.sw ? `rgba(255,${Math.min(220, g)},${Math.round(43 + 90 * glow)},${a})` : `rgba(255,255,255,${a})`) : (y > 0.55 && z > 0.5 ? `rgba(255,106,43,${a})` : `rgba(255,255,255,${a * 0.85})`);
+          c.fillRect(px + ox[k]! - sz / 2, py + oy[k]! - sz / 2, sz, sz);
         }
       }
     });
+    return () => {
+      stop();
+      cv.removeEventListener("pointermove", move); cv.removeEventListener("pointerdown", down); cv.removeEventListener("pointerup", up);
+      cv.removeEventListener("pointerleave", leave); cv.removeEventListener("pointercancel", leave);
+    };
   }, []);
   return (
     <div className="wave" ref={box} aria-hidden="true">
       <canvas ref={ref} className="dw" />
-      <p className="wavecap">{caption}</p>
     </div>
   );
 }

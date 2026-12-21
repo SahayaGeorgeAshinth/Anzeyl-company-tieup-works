@@ -101,7 +101,19 @@ function wave(cv) {
   const order = marks.map((_, i) => i).sort(() => rnd() - .5), step = Math.max(1, marks.length / N);
   const target = Array.from({ length: N }, (_, i) => (i * step < marks.length ? marks[order[Math.floor(i * step)]] : null)), delay = Array.from({ length: N }, () => rnd());
   let prog = RM ? 1 : 0; const ease = v => 1 - Math.pow(1 - v, 3);
+  // Interactive once formed (matches DotWave.tsx): dots scatter from the pointer and spring back, taps ripple.
+  const ox = new Float32Array(N), oy = new Float32Array(N), vx = new Float32Array(N), vy = new Float32Array(N);
+  let mx = -1e4, my = -1e4, mOn = false; const ripples = [], R = 95;
+  const at = e => { const r = cv.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top; };
+  if (!RM) {
+    cv.addEventListener('pointermove', e => { at(e); mOn = true; });
+    cv.addEventListener('pointerdown', e => { at(e); mOn = e.pointerType === 'mouse'; ripples.push({ x: mx, y: my, t0: performance.now() / 1000 }); if (ripples.length > 4) ripples.shift(); });
+    cv.addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') mOn = false; });
+    cv.addEventListener('pointerleave', () => { mOn = false; }); cv.addEventListener('pointercancel', () => { mOn = false; });
+  }
   loop(cv, (c, w, h, t) => {
+    const now = performance.now() / 1000; while (ripples.length && now - ripples[0].t0 > 1.4) ripples.shift();
+    const sweep = ((t % 6) / 6) * 1.8 - .4;
     if (!RM) { const r = cv.getBoundingClientRect(); const want = Math.min(1, Math.max(0, (innerHeight * .92 - r.top) / (r.height * 1.15))); prog += (want - prog) * .06; }
     wrap.style.setProperty('--p', prog.toFixed(3)); c.clearRect(0, 0, w, h);
     const size = Math.min(h * .96, w * .62), cx = w / 2, cy = h / 2;
@@ -113,9 +125,21 @@ function wave(cv) {
       if (!tg) { const a = a0 * (1 - local); if (a < .01) continue; c.fillStyle = (y > .55 && z > .5) ? `rgba(255,106,43,${a})` : `rgba(255,255,255,${a * .85})`; c.fillRect(wx, wy, s0, s0); continue; }
       const br = Math.sin(t * 1.6 + delay[k] * 12) * .6 * local;
       const tx = cx + (tg.x - 50) / 100 * size + br, ty = cy + (tg.y - 50) / 100 * size;
-      const px = wx + (tx - wx) * local, py = wy + (ty - wy) * local, sz = s0 + (2.3 - s0) * local, a = a0 + (.97 - a0) * local;
-      c.fillStyle = local > .5 ? (tg.sw ? `rgba(255,${Math.round(116 + 30 * Math.sin(tg.x / 14))},43,${a})` : `rgba(255,255,255,${a})`) : ((y > .55 && z > .5) ? `rgba(255,106,43,${a})` : `rgba(255,255,255,${a * .85})`);
-      c.fillRect(px - sz / 2, py - sz / 2, sz, sz); } }
+      const px = wx + (tx - wx) * local, py = wy + (ty - wy) * local;
+      let fx = 0, fy = 0;
+      if (local > .3) {
+        const qx = px + ox[k], qy = py + oy[k];
+        if (mOn) { const dx = qx - mx, dy = qy - my, d = Math.hypot(dx, dy) || 1; if (d < R) { const f = (1 - d / R) ** 2 * 2.4; fx += dx / d * f; fy += dy / d * f; } }
+        for (const rp of ripples) { const age = now - rp.t0, ring = age * 380, dx = px - rp.x, dy = py - rp.y, d = Math.hypot(dx, dy) || 1, off = Math.abs(d - ring);
+          if (off < 36) { const f = (1 - off / 36) * 3.2 * (1 - age / 1.4); fx += dx / d * f; fy += dy / d * f; } }
+      }
+      vx[k] = (vx[k] + fx - ox[k] * .07) * .84; vy[k] = (vy[k] + fy - oy[k] * .07) * .84; ox[k] += vx[k]; oy[k] += vy[k];
+      const push = Math.min(1, Math.hypot(ox[k], oy[k]) / 14);
+      const glow = Math.max(0, 1 - Math.abs((tg.x + (100 - tg.y) * .45) / 145 - sweep) / .09) * local;
+      const sz = (s0 + (2.3 - s0) * local) * (1 + push * .7 + glow * .45), a = Math.min(1, a0 + (.97 - a0) * local);
+      const g = Math.round(116 + 30 * Math.sin(tg.x / 14) + 60 * Math.max(push, glow));
+      c.fillStyle = local > .5 ? (tg.sw ? `rgba(255,${Math.min(220, g)},${Math.round(43 + 90 * glow)},${a})` : `rgba(255,255,255,${a})`) : ((y > .55 && z > .5) ? `rgba(255,106,43,${a})` : `rgba(255,255,255,${a * .85})`);
+      c.fillRect(px + ox[k] - sz / 2, py + oy[k] - sz / 2, sz, sz); } }
   });
 }
 /* ---------- solver (matches web/src/components/Solver.tsx) ---------- */
@@ -224,7 +248,7 @@ function check(el, loginMode) {
   err.textContent = msg || ''; err.style.display = msg ? 'block' : 'none';
   return !msg;
 }
-const fields = f => $$('input[name]:not([type=checkbox]):not([name=website]),select', f);
+const fields = f => $$('input[name]:not([type=checkbox]):not([type=radio]):not([name=website]),select', f);
 
 /* ---------- enquiry form ---------- */
 function lead(f) {

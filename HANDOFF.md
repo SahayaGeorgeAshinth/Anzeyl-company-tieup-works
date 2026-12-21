@@ -7,10 +7,10 @@ it before you stop. The rules are in CLAUDE.md.
 ## Last handoff
 
 - **Who stopped:** Claude Code on George's Mac
-- **When:** 21 Dec 2026, 16:15 UTC (21:45 IST)
-- **Branch and commit:** `claude-code`, the commit "Design rules, even solver arrows, restore preview solver/chat/pass",
+- **When:** 21 Dec 2026, 17:33 UTC (23:03 IST)
+- **Branch and commit:** `claude-code`, the commit "Study guides blog, one-tap form options, contact icons, interactive dot logo",
   merged to `main` by George's instruction through a pull request. Nothing unfinished. Preview artifact is up to date.
-- **Exact next step:** Anzeyl to approve the logo colours and confirm the FAQ answers; real content still to come.
+- **Exact next step:** Anzeyl to review the 8 study guides, approve the logo colours and confirm the FAQ answers; real content still to come.
   Not live: Deploy skips until Anzeyl sets up AWS per `docs/DEPLOY.md` (waits for George's yes).
 
 ## Done (do not redo)
@@ -73,6 +73,13 @@ it before you stop. The rules are in CLAUDE.md.
   below, with white space before the dark Result panel.
 - Preview fix: `scripts/preview/app.js` had lost `solver`, `chat` and `pass` (cut by the dot-wave edit in d30f50e),
   which froze those parts and stopped wiring after them. Restored to match the site, reading examples from `.vs`.
+- Study guides blog at `/guides/` (`web/src/lib/guides.ts`, `app/guides/`): 8 guides mapped to courses, each with
+  takeaways, contents, FAQs, Article + FAQPage JSON-LD, canonical and sitemap entries. Linked from the footer, course
+  pages and the Students page. Tests check title/description lengths and that every inline link resolves.
+- Lead form: the Area dropdown is now one-tap radio chips (`.pick`) and is the first question. Contact cards use SVG
+  line icons. Header is solid white.
+- Dot logo (`DotWave.tsx`, preview `wave()`): caption removed; dots scatter from the pointer/finger and spring back,
+  taps ripple, a light sweep runs every 6 s; `touch-action: pan-y` keeps phone scrolling.
 
 ## Next
 
