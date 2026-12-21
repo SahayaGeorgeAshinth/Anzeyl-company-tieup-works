@@ -55,7 +55,7 @@ a{color:inherit}
 nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.8);backdrop-filter:saturate(1.6) blur(16px);-webkit-backdrop-filter:saturate(1.6) blur(16px);border-bottom:1px solid rgba(22,19,43,.06)}
 nav .w{display:flex;align-items:center;gap:28px;height:68px}
 .logo{display:flex;align-items:center;gap:10px;font:700 20px/1 "Bricolage Grotesque Variable","Bricolage Grotesque",sans-serif;letter-spacing:-.03em;text-decoration:none}
-.logo svg{width:26px;height:26px}
+.logo svg{width:30px;height:30px;flex:none}
 nav ul{display:flex;gap:26px;list-style:none;margin:0 auto;padding:0}
 nav ul a{text-decoration:none;font-size:14px;font-weight:500;color:var(--ink2)}
 nav .btn{min-height:44px;font-size:14px;padding:0 20px}
@@ -524,3 +524,5 @@ a.mut{min-height:44px;display:inline-flex;align-items:center}
 nav ul a{display:inline-flex;align-items:center;min-height:44px}
 .fgrid a{padding:10px 0}
 @media(max-width:900px){nav ul a{display:flex}}
+/* Footer logo: keep the mark and name side by side (the footer link rule made it a block) */
+.fgrid a.logo{display:flex;padding:0;color:#fff}

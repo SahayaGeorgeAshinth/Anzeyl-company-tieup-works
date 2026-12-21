@@ -7,12 +7,12 @@ it before you stop. The rules are in CLAUDE.md.
 ## Last handoff
 
 - **Who stopped:** Claude Code on George's Mac
-- **When:** 21 Dec 2026, 09:01 UTC (14:31 IST)
-- **Branch and commit:** `claude-code`, the commit "Password reset, end-to-end bug fixes, SEO and layout sweep",
+- **When:** 21 Dec 2026, 09:07 UTC (14:37 IST)
+- **Branch and commit:** `claude-code`, the commit "Anzeyl logo: vector mark in menu, footer, icons, schema and share image",
   merged to `main` by George's instruction through a pull request. Nothing unfinished.
-- **Exact next step:** swap in Anzeyl's real content once George sends it (services, projects, courses with fees and
-  dates, internship terms, contact hours, social links, old site URLs for redirects, launch emails and GA4 ID), and
-  have Anzeyl confirm the FAQ answers. Not built, if wanted: email verification, Google sign-in. The preview artifact
+- **Exact next step:** George to confirm the redrawn logo against Anzeyl's original artwork (or send the source file),
+  then swap in Anzeyl's real content once it arrives. Not live yet: Deploy skips until Anzeyl sets up AWS per
+  `docs/DEPLOY.md` and adds the repository variables (waits for George's yes). The preview artifact
   (https://claude.ai/artifact/3dJNxVUZm9gqrrburkcswp) is up to date with `main`.
 
 ## Done (do not redo)
@@ -44,6 +44,9 @@ it before you stop. The rules are in CLAUDE.md.
   works in Excel/Safari/Firefox. SEO: no site-wide canonical (private pages no longer point at home), titles under
   60 characters, fuller descriptions, one h1 on every page. Layout: course lists no longer overflow 360px phones; all
   tap targets 44px. Verified with a 32-check API script, browser runs of every flow, a link crawl and a 3-width scan.
+- Logo (21 Dec): Anzeyl's mark (white "A", blue swoosh, navy rounded square) redrawn as a vector from the JPEG they
+  sent; `web/public/logo.svg` (also favicon.svg), `logo.png` 256px for schema, `apple-touch-icon.png` full-square 180px,
+  inline in `components/Logo.tsx`; `scripts/make-og.py` puts it on og.png (needs fonttools + brotli). Orange buttons kept.
 - Preview: on-page anchors (Home's and Students' "#contact" buttons) are marked `data-local` by
   `scripts/preview/build.py` and scroll to the form on the same page; the nav's Contact link still opens the Contact page.
 

@@ -38,9 +38,9 @@ for i in range(1400):
     d.ellipse((px - sz / 2, py - sz / 2, px + sz / 2, py + sz / 2), fill=col)
 bric = font(nm / "@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2", 74, 600)
 plex = font(nm / "@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff2", 26)
-for i, (x, y, c) in enumerate([(80, 80, "#16132b"), (104, 80, "#ff6a2b"), (80, 104, "#ff6a2b"), (104, 104, "#16132b")]):
-    d.ellipse((x - 10, y - 10, x + 10, y + 10), fill=c)
-d.text((128, 72), "anzeyl", font=font(nm / "@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2", 34, 700), fill="#16132b")
+logo = Image.open(root / "web/public/logo.png").convert("RGBA").resize((48, 48), Image.LANCZOS)
+img.paste(logo, (80, 70), logo)
+d.text((140, 72), "anzeyl", font=font(nm / "@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2", 34, 700), fill="#16132b")
 d.text((80, 230), "Tell us the problem.", font=bric, fill="#16132b")
 d.text((80, 315), "We'll build the AI.", font=bric, fill="#16132b")
 d.text((80, 440), "AI software, websites and apps for every business.", font=plex, fill="#2b2b3a")
