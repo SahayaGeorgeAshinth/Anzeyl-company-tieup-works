@@ -6,12 +6,12 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
-- **Who stopped:** cloud Claude
-- **When:** 21 Dec 2026, 07:42 UTC (13:12 IST)
-- **Branch and commit:** `main` at bc8210a (preview fix), plus this handoff commit
-- **Exact next step:** open the working preview (https://claude.ai/artifact/3dJNxVUZm9gqrrburkcswp) and check
-  every page in a real browser. It was only tested in jsdom (37 pages, no errors). If a page fails, fix it in
-  `scripts/preview/app.js`, run `npm run build && python3 scripts/preview/build.py`, and update the preview.
+- **Who stopped:** cloud Claude (project thread)
+- **When:** 21 Dec 2026, 07:50 UTC (13:20 IST)
+- **Branch and commit:** `claude-cloud`, this commit on top of `main` 620937e. Nothing unfinished.
+- **Exact next step:** small fix in the preview: on phones the "Preview" label (`.pvbar`) covers the internship
+  pass card on the Students page. Move it to the top on narrow screens or make it closable, rebuild with
+  `python3 scripts/preview/build.py`, update the preview artifact.
 
 ## Done (do not redo)
 
@@ -30,7 +30,8 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Next
 
-1. Check the working preview in a real browser (see "Exact next step").
+1. Done 13:20 IST: preview checked in real headless Chrome. All 37 routes load with no console errors; sign-up,
+   mock test, dashboard, enquiry and leads dashboard work end to end. Only issue: the `.pvbar` overlap above.
 2. Swap sample text for real content once Anzeyl sends it (see Open items). Business details come from
    `NEXT_PUBLIC_*` variables (`web/.env.example`); courses and questions from `content/courses.json`.
 3. Not built yet, if wanted: password reset by email, email verification, Google one-tap sign-in.
