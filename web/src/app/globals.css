@@ -91,7 +91,7 @@ nav .btn i{width:34px;height:34px}
 .solver .k{font:600 13px/1 "IBM Plex Sans",sans-serif;color:var(--grey);margin-bottom:16px;display:flex;align-items:center;gap:8px}
 .solver .v{font-weight:600;font-size:16px;line-height:1.35;min-height:44px}
 .solver .ask .v{font-family:"Bricolage Grotesque Variable","Bricolage Grotesque",sans-serif;font-size:19px;letter-spacing:-.01em}
-.solver .ask .v:after{content:"";display:inline-block;width:2px;height:1.05em;background:var(--or);margin-left:3px;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+.solver .ask .vt:after{content:"";display:inline-block;width:2px;height:1.05em;background:var(--or);margin-left:3px;vertical-align:-3px;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 .solver .arr{display:grid;place-items:center;padding:0 4px;color:var(--grey)}
 .solver .arr span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--paper);font-size:15px}
@@ -807,3 +807,91 @@ nav ul .mcta{display:none}
  .empty{padding:40px 22px;border-radius:22px}
 }
 @media(max-width:640px){.hgrid h1{line-height:1.13}h1{line-height:1.1}}
+/* Example switcher, stacked (tablets and phones): the arrows straddled the seam between steps (centered on
+   tablets, right-hand on phones). Each arrow now has its own short row, lined up under the step labels, so the
+   flow reads problem -> AI -> result without anything sitting on top of a step. */
+@media(max-width:980px){
+ .solver>div:not(.arr){padding:24px 28px}
+ .solver .arr{height:auto;padding:4px 28px;justify-items:start;position:static;z-index:auto}
+ .solver .arr span{transform:rotate(90deg);width:30px;height:30px;box-shadow:none;font-size:14px}
+ .solver .res{border-radius:0 0 22px 22px}
+}
+@media(max-width:640px){
+ .solver>div:not(.arr){padding:20px 22px}
+ .solver .arr{padding:2px 22px}
+}
+
+/* ===== Design rules (21 Dec 2026). One scale for each property; every component maps onto it. =====
+   Radius:  --r-l containers (28, phones 24) | --r-m rows and items inside containers (16) | --r-s inputs,
+            icons, chips inside cards (12) | pills (999) for buttons, tags and chips.
+   Padding: --pad-l large containers (40, phones 24) | --pad-m medium containers (32, phones 24) | --pad-s (24).
+   Gutter:  48px desktop, 24px phones.  Buttons: 52px, 44px small (menu bar).
+   Phone type scale: 12 13 14 15 16 18 20 22 24 30 36. */
+:root{--r-l:28px;--r-m:16px;--r-s:12px;--pad-l:40px;--pad-m:32px;--pad-s:24px}
+@media(max-width:640px){:root{--r-l:24px;--pad-l:24px;--pad-m:24px}}
+
+/* Radius */
+.card,.ccard,.qcard,.side,.formcard,#lead,.chat,.cell.cta,.solver,.pass,.score,.empty,.stat,.band-card{border-radius:var(--r-l)!important}
+.solver .res{border-radius:0 var(--r-l) var(--r-l) 0}
+@media(max-width:980px){.solver .res{border-radius:0 0 var(--r-l) var(--r-l)}}
+.rows div,.courses a,.list a,.list>li>div,.ways a,.ways div,.opt,.explain,.faq details,.mini,.formerr,.ok,.timer,.gb{border-radius:var(--r-m)}
+.gb{border-top-left-radius:6px}
+input,select,.ic,.cell .ic,.pass li,.ways b,.chip b{border-radius:var(--r-s)}
+.table td:first-child{border-radius:var(--r-s) 0 0 var(--r-s)}.table td:last-child{border-radius:0 var(--r-s) var(--r-s) 0}
+
+/* Padding */
+.card,.ccard,.side,.formcard,#lead,.qcard,.score,.empty,.cell.cta{padding:var(--pad-l)!important}
+.chat,.stat,.solver>div:not(.arr){padding:var(--pad-m)}
+.pass{padding:var(--pad-s)}
+.side #lead,.side .formcard{padding:0!important}
+@media(max-width:980px){.solver>div:not(.arr){padding:var(--pad-s) var(--pad-m)}.solver .arr{padding:4px var(--pad-m)}}
+@media(max-width:640px){.solver>div:not(.arr){padding:20px var(--pad-s)}.solver .arr{padding:2px var(--pad-s)}}
+
+/* Buttons: two heights */
+.btn{min-height:52px}
+nav .btn{min-height:44px}
+.askbox .btn{min-height:52px!important}
+
+/* Phones: 24px page edge and the type scale */
+@media(max-width:640px){
+ .w,.stage>*{padding-inline:24px}
+ .band,.connect{padding-left:24px!important;padding-right:24px!important}
+ #contact .note{padding-left:24px;padding-right:24px}
+ .mq-pp{right:24px}
+ h1,.hgrid h1{font-size:36px}
+ h2,.connect h2{font-size:30px}
+ h3,.card h3,.qcard h3,.faq summary{font-size:20px}
+ .faq summary{font-size:16px}
+ .hgrid .sub,.phead .sub{font-size:16px}
+ .step .n{font-size:24px}
+ .statement{font-size:22px}
+ .cell.cta h3{font-size:22px!important}
+ .phead h1{font-size:36px}
+}
+/* Stragglers onto the scales */
+.bub{border-radius:var(--r-m)}.bub.u{border-bottom-right-radius:6px}.bub.a{border-bottom-left-radius:6px}
+@media(max-width:640px){
+ .askbox input{border-radius:var(--r-s)}
+ .solver .ask .v{font-size:18px}
+ .pass .nm{font-size:24px}
+ .prose h2{font-size:24px}
+ .auth h1{font-size:30px}
+}
+
+/* Example switcher: boxes fit their text, and each arrow has the same space above and below.
+   Each value is a one-cell grid holding the live text plus every example (hidden), so its height is the longest
+   example's at this width instead of a fixed 2.8em that left a blank line under short ones. */
+.solver .v{display:grid;min-height:0}
+.solver .v>span{grid-area:1/1}
+.solver .vs{visibility:hidden}
+@media(max-width:980px){
+ /* text -> 16px -> arrow -> 16px -> next label; before the dark Result panel the 16px is white space, so the
+    arrow sits midway between the AI text and the panel's top edge instead of resting on it. */
+ .solver>.ask{padding-bottom:16px!important}
+ .solver>.ai{padding-top:16px!important;padding-bottom:16px!important}
+ .solver>.res{margin-top:16px}
+ .solver .arr{padding-block:0!important}
+}
+/* Phones: the step labels were inline-flex (left over from the old right-hand arrows), which added line spacing above
+   each label and pushed it 9px further from the arrow than the text above it. */
+@media(max-width:640px){.solver .k{display:flex}}

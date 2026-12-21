@@ -118,6 +118,56 @@ function wave(cv) {
       c.fillRect(px - sz / 2, py - sz / 2, sz, sz); } }
   });
 }
+/* ---------- solver (matches web/src/components/Solver.tsx) ---------- */
+// The examples are read from the page's hidden sizer spans, so the preview never drifts from the site's copy.
+function solver(sv) {
+  const col = c => $$(`.${c} .vs`, sv).map(x => x.textContent);
+  const P = col('ask'), A = col('ai'), R = col('res'), N = P.length;
+  const dots = $('.dots', sv.parentElement), askT = $('.ask .vt', sv), fA = $('.ai .vt', sv), fR = $('.res .vt', sv);
+  const pp = $('.pp-btn', dots), pick = $$('button:not(.pp-btn)', dots);
+  let si = 0, auto = 0, typer = 0, t1 = 0, t2 = 0, playing = !RM, held = false;
+  const show = i => { si = i; pick.forEach((b, j) => j === i ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'));
+    sv.classList.remove('s1', 's2'); clearInterval(typer); clearTimeout(t1); clearTimeout(t2);
+    if (RM) askT.textContent = P[i]; else { let n = 0; askT.textContent = ''; typer = setInterval(() => { askT.textContent = P[i].slice(0, ++n); if (n >= P[i].length) clearInterval(typer); }, 26); }
+    const d = RM ? 0 : P[i].length * 26 + 250;
+    t1 = setTimeout(() => { fA.textContent = A[i]; fR.textContent = R[i]; sv.classList.add('s1'); }, d);
+    t2 = setTimeout(() => sv.classList.add('s2'), RM ? 0 : d + 900); };
+  const paint = () => { if (!pp) return; pp.textContent = playing ? '\u275A\u275A' : '\u25B6'; pp.setAttribute('aria-label', playing ? 'Pause examples' : 'Play examples'); pp.setAttribute('aria-pressed', String(!playing)); sv.setAttribute('aria-live', playing ? 'off' : 'polite'); };
+  const start = () => { clearInterval(auto); paint(); if (playing) auto = setInterval(() => { if (!held && !document.hidden) show((si + 1) % N); }, 7000); };
+  pick.forEach((b, i) => b.addEventListener('click', () => { playing = false; show(i); start(); }));
+  pp?.addEventListener('click', () => { playing = !playing; start(); });
+  const hold = v => () => { held = v; };
+  sv.addEventListener('pointerenter', hold(true)); sv.addEventListener('pointerleave', hold(false));
+  sv.addEventListener('focusin', hold(true)); sv.addEventListener('focusout', hold(false));
+  show(0); start();
+  onDispose(() => { clearInterval(auto); clearInterval(typer); clearTimeout(t1); clearTimeout(t2); });
+}
+
+/* ---------- chat demo (matches ChatDemo.tsx): starts in view, loops, Pause/Play ---------- */
+function chat(el) {
+  const b = $$('.bub', el), btn = $('.replay', el); let k = 0, tm = 0, paused = false, seen = false;
+  const set = n => b.forEach((x, i) => x.classList.toggle('in', i < n));
+  const step = () => { if (k < b.length) { set(++k); tm = setTimeout(step, k === 1 ? 600 : 1300); } else tm = setTimeout(() => { k = 0; set(0); tm = setTimeout(step, 700); }, 4200); };
+  const paint = () => { if (btn) { btn.textContent = paused ? 'Play' : 'Pause'; btn.setAttribute('aria-pressed', String(paused)); } };
+  if (RM) { set(b.length); paused = true; paint(); return; }
+  const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { seen = true; io.disconnect(); if (!paused) tm = setTimeout(step, 300); } }); io.observe(el);
+  btn?.addEventListener('click', () => { paused = !paused; paint(); clearTimeout(tm); if (!paused && seen) tm = setTimeout(step, 300); });
+  onDispose(() => { clearTimeout(tm); io.disconnect(); });
+}
+
+/* ---------- internship pass (matches Pass.tsx): fills, holds on hover, stops after three rounds ---------- */
+function pass(el) {
+  const li = $$('li', el), bar = $('.pm i', el), pc = $$('.pp span', el)[1];
+  const fill = n => { li.forEach((l, i) => l.classList.toggle('dn', i < n)); const p = Math.round(n / li.length * 100); bar.style.width = p + '%'; pc.textContent = p + '%'; };
+  if (RM) return fill(li.length);
+  let k = 0, rounds = 0, tm = 0, held = false;
+  el.addEventListener('pointerenter', () => { held = true; }); el.addEventListener('pointerleave', () => { held = false; });
+  const run = () => { if (held) { tm = setTimeout(run, 500); return; }
+    if (k < li.length) { fill(++k); tm = setTimeout(run, k < li.length ? 900 : 3500); return; }
+    if (++rounds >= 3) return; k = 0; fill(0); tm = setTimeout(run, 600); };
+  fill(0); tm = setTimeout(run, 900); onDispose(() => clearTimeout(tm));
+}
+
 function greet(el) {
   // The orb "talks": typing dots, a time-of-day greeting, then the line from data-line.
   const box = el.querySelector('.gmsgs'), line = el.dataset.line || ''; const ts = [];
