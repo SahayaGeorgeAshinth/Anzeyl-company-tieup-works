@@ -42,6 +42,7 @@ export function Nav() {
               <Link href={l.href} aria-current={path === l.href ? "page" : undefined} onClick={() => setOpen(false)}>{l.label}</Link>
             </li>
           ))}
+          <li className="mcta"><Link href={cta.href} onClick={() => setOpen(false)}>{cta.label}</Link></li>
         </ul>
         <Link className="btn pri" href={cta.href}>{cta.label}</Link>
         <button className="menu" type="button" aria-expanded={open} aria-controls="navlist" aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpen((o) => !o)}><span /></button>
