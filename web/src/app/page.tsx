@@ -39,7 +39,7 @@ export default function Home() {
           <h1><Words lines={["Tell us the problem.", "We'll build the AI."]} /></h1>
           <p className="sub">Anzeyl Solutions builds AI chatbots, WhatsApp automation, document AI and custom software for businesses in Bengaluru and across India.</p>
           <HeroAsk />
-          <p className="hint">Free, no obligation. Or <a className="wa" href={waLink("Hi Anzeyl, I have a business problem I'd like solved.")} data-ev="click_whatsapp" rel="noopener">message us on WhatsApp</a>.</p>
+          <p className="hint">Free, no obligation. Or <a className="wa" href={waLink("Hi Anzeyl, I have a business problem I'd like solved.")} data-ev="click_whatsapp" rel="noopener">WhatsApp us</a>.</p>
           <ul className="trust" aria-label="Why businesses choose Anzeyl"><li>Reply the same working day</li><li>One team from idea to launch</li><li>Udyam-registered, Bengaluru</li></ul>
         </div>
         <div className="orbcol"><Greeting line="What problem is slowing your business down?" /><Orb caption k={1.25} /></div>

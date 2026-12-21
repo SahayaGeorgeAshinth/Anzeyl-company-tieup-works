@@ -7,8 +7,8 @@ it before you stop. The rules are in CLAUDE.md.
 ## Last handoff
 
 - **Who stopped:** Claude Code on George's Mac
-- **When:** 21 Dec 2026, 14:36 UTC (20:06 IST)
-- **Branch and commit:** `claude-code`, the commit "Chat and orb polish: aligned white bubbles, Students orb no longer cut off",
+- **When:** 21 Dec 2026, 15:00 UTC (20:30 IST)
+- **Branch and commit:** `claude-code`, the commit "Phone layout redesign for Home, full-site layout sweep fixes",
   merged to `main` by George's instruction through a pull request. Nothing unfinished. Preview artifact is up to date.
 - **Exact next step:** Anzeyl to approve the logo colours and confirm the FAQ answers; real content still to come.
   Not live: Deploy skips until Anzeyl sets up AWS per `docs/DEPLOY.md` (waits for George's yes).
@@ -55,6 +55,10 @@ it before you stop. The rules are in CLAUDE.md.
 - Chat and orb polish (21 Dec, night): solid white chat bubbles sharing one left edge and width with the Students pass;
   Students orb drawn at scale 1.35 on a 180% canvas (`.orb.st canvas`) so the sphere is never sliced off
   (the orb needs scale <= 1.5 to fit its canvas).
+- Phone layout pass (21 Dec, night): under 640px the header is logo + menu (the CTA moves into the menu, `.mcta`),
+  calmer type scale, separate input and button in the hero, compact "How we work" steps, roomier cards, footer fixes;
+  four-card grids lay out 2 x 2. Full-site sweep (about 40 pages x 320/375/768/1280px: overlap, overflow, clipping,
+  tap size, font size) is clean.
 - Preview: on-page anchors (Home's and Students' "#contact" buttons) are marked `data-local` by
   `scripts/preview/build.py` and scroll to the form on the same page; the nav's Contact link still opens the Contact page.
 

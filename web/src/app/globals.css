@@ -663,3 +663,98 @@ nav{background:rgba(255,255,255,.95);backdrop-filter:saturate(1.6) blur(20px);-w
 /* Students orb: the sphere (scale 2.2) drew wider than its canvas and was sliced off by a straight edge (it needs scale <= 1.5 to fit).
    A larger canvas and a smaller scale (1.35) keep the same size on screen with the whole sphere inside. */
 .orb.st canvas{inset:-40%;width:180%;height:180%}
+/* Full-site layout sweep (21 Dec 2026, night) */
+/* Four course cards laid out 3 + 1, stranding the last card on its own row: use 2 x 2 instead. */
+.grid3:has(> :nth-child(4):last-child){grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr))}
+/* Sweep fixes: nothing under 12px */
+.ghead small{font-size:12px}
+.pass .ex{font-size:12px}
+/* Header call-to-action inside the phone menu (hidden elsewhere) */
+nav ul .mcta{display:none}
+
+/* ===== Phone layout redesign (21 Dec 2026): calmer type scale, consistent spacing rhythm, roomier cards ===== */
+@media(max-width:640px){
+ .w{padding:0 22px}
+ h1{font-size:clamp(34px,9.4vw,42px);line-height:1.06}
+ h2{font-size:clamp(28px,8vw,34px);line-height:1.1}
+ h3{font-size:20px}
+ .sec{padding:80px 0}
+ .shead{margin-bottom:40px}
+ .shead .r p{font-size:16px;line-height:1.65;margin-top:16px}
+ /* Header: logo and menu only; the button lives in the menu and the bottom bar */
+ nav .w{height:64px;gap:12px}
+ nav .btn{display:none}
+ nav ul{top:64px}
+ nav ul .mcta{display:block;padding-top:16px;border:0}
+ nav ul .mcta a{display:flex;justify-content:center;align-items:center;min-height:52px;border:0;border-radius:999px;background:var(--ink);color:#fff;font-weight:600}
+ /* Hero */
+ .stage{padding:40px 0 64px}
+ .hgrid .sub{font-size:17px;line-height:1.6;margin-top:18px}
+ .asklbl{margin-top:28px;font-size:14px}
+ .askbox{flex-direction:column;gap:10px;padding:0;background:none;box-shadow:none;border-radius:0}
+ .askbox input{min-height:56px;padding:0 18px;background:#fff;border:1.5px solid var(--line);border-radius:16px;box-shadow:0 10px 24px -18px rgba(26,20,16,.35)}
+ .askbox input:focus{border-color:var(--ink);background:#fff}
+ .askbox:focus-within{box-shadow:none}
+ .askbox .btn{width:100%;min-height:54px}
+ .hint{margin-top:14px;font-size:14px}
+ .trust{flex-direction:column;gap:10px;margin-top:22px}
+ .hgrid .ctas{flex-direction:column;align-items:stretch;gap:12px;margin-top:32px}
+ .hgrid .ctas .btn{width:100%}
+ /* Example switcher: arrows sit to the right, clear of the labels */
+ .solver>div{padding:22px}
+ .solver .arr{justify-items:end;padding-right:22px}
+ .solver .arr span{position:relative;z-index:2;width:30px;height:30px;box-shadow:0 0 0 4px #fff}
+ .sfoot{margin-top:16px}
+ /* Strip */
+ .strip{padding:48px 0}
+ /* Dark problems section */
+ .statement{font-size:22px;line-height:1.45;margin-top:0}
+ .gridx{gap:36px;margin-top:56px}
+ .cell .ic{margin-bottom:16px}
+ .cell .pb{margin-bottom:8px}
+ .cell.cta{padding:28px 24px!important;border-radius:24px!important;gap:16px}
+ .cell.cta h3{font-size:22px!important}
+ .chat{min-height:0;padding:22px}
+ /* Service cards */
+ .bento{gap:16px}
+ .card{padding:26px 22px;border-radius:24px;gap:14px}
+ .card h3{font-size:21px}
+ .rows div{padding:14px 16px;flex-wrap:wrap;row-gap:2px;font-size:14px}
+ .rows small{margin-left:auto}
+ .meter{height:96px}
+ .pills span{padding:8px 12px}
+ /* How we work: compact steps (number beside the title instead of a 56px number on its own row) */
+ .steps{row-gap:0;border-top:0}
+ .step{display:grid;grid-template-columns:48px 1fr;column-gap:12px;padding:22px 0;border-top:1px solid var(--line)}
+ .step:before{display:none}
+ .step .n{grid-row:span 2;font-size:28px;margin:2px 0 0;color:var(--or)}
+ .step h3{margin-bottom:6px}
+ .step p{font-size:15px;line-height:1.6;max-width:none}
+ .dark .step{border-color:var(--dline)}
+ .secta{margin-top:36px;gap:12px}
+ /* Students band */
+ .band{padding:72px 22px;gap:28px}
+ .band p{font-size:16px;margin-top:16px}
+ .band .ctas{flex-direction:column;align-items:stretch;gap:12px;margin-top:8px}
+ .band .ctas .btn{width:100%}
+ /* FAQ */
+ .faq summary{min-height:58px;padding:16px 18px;font-size:16px}
+ .faq details p{padding:0 18px 18px;font-size:15px}
+ /* Contact */
+ .connect{padding:72px 22px 56px;gap:36px}
+ .connect h2{font-size:clamp(30px,8.4vw,36px)}
+ .connect .lead{font-size:16px;margin:16px 0 28px}
+ .ways{gap:10px}
+ .ways a,.ways div{padding:14px 16px;gap:14px}
+ #lead{padding:24px 20px;gap:18px;border-radius:24px}
+ /* Footer: brand line full width, nothing runs off the edge */
+ footer{padding:72px 0 32px}
+ .fgrid{gap:32px 20px;padding-bottom:40px}
+ .fgrid>:first-child{grid-column:1/-1}
+ .fgrid a{overflow-wrap:anywhere}
+ .word{margin:40px 0 28px}
+}
+@media(max-width:640px){nav .menu{margin-left:auto}}
+@media(max-width:640px){.strip .w{position:relative}.strip p{padding-right:56px}.mq-pp{position:absolute;right:22px;top:-6px}}
+@media(max-width:640px){.strip p{max-width:none}.fgrid>:last-child{grid-column:1/-1}.fgrid a{overflow-wrap:normal}}
+@media(max-width:640px){.solver .k{display:inline-flex}.strip p{padding-right:0;margin-right:56px}}
