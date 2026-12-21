@@ -9,7 +9,8 @@ it before you stop. The rules are in CLAUDE.md.
 - **Who stopped:** Claude Code on George's Mac
 - **When:** 21 Dec 2026, 14:19 UTC (19:49 IST)
 - **Branch and commit:** `claude-code`, the commit "Warm palette, usability and animation pass, chat greeting, dots-into-logo"
-  and any width-check fix after it. Pull request open into `main`; George asked not to merge yet.
+  and the width-check fix after it (no overlaps at 320–1920px on Home and Students). Pull request #7 open into
+  `main`; George asked not to merge yet.
 - **Exact next step:** George reviews the pull request. Anzeyl to approve the logo colours and confirm the FAQ answers;
   real content (services, projects, courses, internships, contact hours, links, old URLs) still to come.
   Not live: Deploy skips until Anzeyl sets up AWS per `docs/DEPLOY.md` (waits for George's yes).

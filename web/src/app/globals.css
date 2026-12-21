@@ -637,3 +637,8 @@ nav{background:rgba(255,255,255,.95);backdrop-filter:saturate(1.6) blur(20px);-w
 .gtyping{padding:13px 16px}
 .gtyping i{background:linear-gradient(135deg,#8f7dff,#ff6a2b)}
 @media(max-width:640px){.gmsgs{padding-left:0}.gb{font-size:14px;padding:11px 14px}}
+/* Students: the internship pass (about 405px tall) is taller than the square orb box at most widths, so it
+   poked out of the top into the chat. The box now grows to fit the pass with room around it. */
+.orb.st{aspect-ratio:auto;min-height:0;padding-block:36px}
+/* Students, desktop: chat in normal flow above the (now taller) box, so it never rises out of the hero */
+.orbcol:has(.orb.st) .gchat{position:relative;top:auto;left:auto;transform:none;margin:0 0 18px}
