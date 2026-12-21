@@ -9,6 +9,7 @@ import { Contact } from "@/components/Contact";
 import { Icon } from "@/components/Icon";
 import { Words, Statement, Marquee } from "@/components/Text";
 import { courses } from "@/lib/content";
+import { guides } from "@/lib/guides";
 import { Faq, type QA } from "@/components/Faq";
 import { JsonLd } from "@/components/Text";
 import { site, ogImage, addressLine } from "@/site";
@@ -79,6 +80,20 @@ export default function Students() {
             <Link className="go" href="/mock-tests/">Try a free test</Link></div>
         </div>
         <p className="note">Sample course names and durations.</p>
+      </div></section>
+
+      <section className="sec" id="guides" style={{ paddingTop: 0 }}><div className="w">
+        <div className="shead"><div className="r"><h2>Free study guides.</h2><p>Step-by-step plans for machine learning, coding, SQL, data analytics, aptitude and placements. No sign-up needed.</p></div></div>
+        <div className="grid3 gcards">
+          {guides.slice(0, 3).map((g) => (
+            <Link key={g.slug} href={`/guides/${g.slug}/`} className="ccard">
+              <span className="t">{g.minutes} min read</span>
+              <h3 className="gt">{g.title}</h3>
+              <p>{g.description}</p>
+            </Link>
+          ))}
+        </div>
+        <p style={{ marginTop: 32 }}><Link className="btn gh" href="/guides/">All {guides.length} study guides</Link></p>
       </div></section>
 
       <section className="sec dark" id="internships"><div className="w">

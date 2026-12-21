@@ -895,3 +895,44 @@ nav .btn{min-height:44px}
 /* Phones: the step labels were inline-flex (left over from the old right-hand arrows), which added line spacing above
    each label and pushed it 9px further from the arrow than the text above it. */
 @media(max-width:640px){.solver .k{display:flex}}
+
+/* Contact cards: line icons, centred in the tile */
+.ways b svg{display:block}
+/* Lead form: "What do you need?" as one-tap chips instead of a dropdown */
+.pick{border:0;padding:0;margin:0;min-width:0;display:grid;gap:10px}
+.pick legend{padding:0;margin-bottom:10px;font-size:13px;font-weight:600;color:var(--ink2)}
+.pick .opts{display:flex;flex-wrap:wrap;gap:8px}
+.pick label{display:inline-flex;position:relative;gap:0;font-size:14px}
+.pick input{position:absolute;inset:0;opacity:0;width:100%;height:100%;min-height:0;margin:0;padding:0;cursor:pointer}
+.pick span{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);font-weight:600;transition:background-color .15s ease-out,color .15s ease-out,border-color .15s ease-out}
+.pick label:hover span{border-color:var(--ink)}
+.pick input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.pick input:focus-visible+span{outline:3px solid var(--ink);outline-offset:3px}
+@media(max-width:640px){.pick span{padding:0 14px}}
+/* Header: fully opaque. At 95% white, headings scrolling underneath still showed through faintly. */
+nav{background:#fff}
+
+/* Study guides */
+.gcards .ccard{min-height:0}
+.gcards .gt{font-size:22px;line-height:1.25;margin:0}
+.guide .lede{font-size:1.12em;color:var(--ink)}
+.guide .tldr,.guide .toc{margin:32px 0;padding:24px 28px;border-radius:var(--r-m);background:var(--paper)}
+.guide .tldr{background:#fff;box-shadow:inset 0 0 0 1.5px var(--line);border-left:4px solid var(--or)}
+.guide .tl{font:600 13px/1 "IBM Plex Sans",sans-serif;color:var(--grey);text-transform:uppercase;letter-spacing:.06em;margin:0 0 14px}
+.guide .tldr ul,.guide .toc ol{margin:0;padding-left:20px}
+.guide .toc a{text-decoration:none;color:var(--ink)}
+.guide .toc a:hover{text-decoration:underline;text-decoration-color:var(--or)}
+.guide h2{scroll-margin-top:96px}
+.guide ol.steps-l{padding-left:22px;margin:20px 0}
+.guide ol.steps-l li+li{margin-top:10px}
+.guide .faq{margin-top:8px}
+.guide .faq summary{font-size:17px}
+.side .t{font:600 13px/1 "IBM Plex Sans",sans-serif;color:var(--grey)}
+.related h2{margin-bottom:32px}
+@media(max-width:640px){.guide .tldr,.guide .toc{padding:20px var(--pad-s)}.gcards .gt{font-size:20px}.guide .faq summary{font-size:16px}}
+/* Guide contents: full-height rows so each link is an easy 44px tap target on phones */
+.guide .toc li+li{margin-top:0}
+.guide .toc a{display:block;padding:11px 0;line-height:1.45}
+
+/* Dot logo: no caption, canvas fills the box, and it takes pointer/touch input (vertical swipes still scroll) */
+.wave canvas{height:100%!important;touch-action:pan-y;cursor:pointer}

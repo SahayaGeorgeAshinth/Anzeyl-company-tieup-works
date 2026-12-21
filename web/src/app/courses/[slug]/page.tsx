@@ -5,6 +5,7 @@ import { PageHead } from "@/components/PageHead";
 import { JsonLd } from "@/components/Text";
 import { LeadForm } from "@/components/LeadForm";
 import { courses, getCourse } from "@/lib/content";
+import { guidesFor } from "@/lib/guides";
 import { site } from "@/site";
 
 type P = { params: Promise<{ slug: string }> };
@@ -33,6 +34,10 @@ export default async function CoursePage({ params }: P) {
             <li><Link href={`/practice/${c.slug}/`}>Practice questions<small>{c.practice.length} questions, instant answers</small></Link></li>
             <li><Link href={`/mock-tests/${c.mock.slug}/`}>{c.mock.title}<small>{c.mock.minutes} minutes, scored</small></Link></li>
           </ul>
+          {guidesFor(c.slug).length > 0 && <>
+            <h2>Free study guides</h2>
+            <ul className="list">{guidesFor(c.slug).map((g) => <li key={g.slug}><Link href={`/guides/${g.slug}/`}>{g.title}<small>{g.minutes} min read</small></Link></li>)}</ul>
+          </>}
         </div>
         <aside className="side" aria-label="Enrol">
           <span className="tag" style={{ justifySelf: "start" }}>{c.weeks} weeks · {c.level}</span>

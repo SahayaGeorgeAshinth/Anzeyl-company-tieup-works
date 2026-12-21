@@ -35,7 +35,7 @@ export function LeadForm({ variant = "business", title }: { variant?: Variant; t
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const f = e.currentTarget;
-    const fields = [...f.querySelectorAll<HTMLInputElement | HTMLSelectElement>("input[name]:not([type=checkbox]):not([name=website]),select")];
+    const fields = [...f.querySelectorAll<HTMLInputElement | HTMLSelectElement>("input[name]:not([type=checkbox]):not([type=radio]):not([name=website]),select")];
     const bad = fields.filter((el) => !validate(el));
     if (bad.length) { bad[0]!.focus(); return; }
     const d = new FormData(f);
@@ -78,16 +78,20 @@ export function LeadForm({ variant = "business", title }: { variant?: Variant; t
   return (
     <form id="lead" ref={form} noValidate onSubmit={submit} aria-describedby="formnote">
       <h3>{title ?? (variant === "business" ? "Start a project" : "Send an enquiry")}</h3>
+      {/* Few options, so they're all visible and one tap to pick (a dropdown hid four of five). Asking what they
+          need first is also the easiest question, which gets people started on the form. */}
+      <fieldset className="pick">
+        <legend>{variant === "business" ? "What do you need?" : "I'm interested in"}</legend>
+        <div className="opts">{AREAS[variant].map((a, i) => <label key={a}><input type="radio" name="area" value={a} defaultChecked={i === 0} /><span>{a}</span></label>)}</div>
+        <Err n="area" />
+      </fieldset>
       <div className="two">
         <label>Name<input {...field("name")} autoComplete="name" maxLength={80} required /><Err n="name" /></label>
         <label>Phone<input {...field("phone")} type="tel" inputMode="tel" autoComplete="tel" maxLength={16} placeholder="98765 43210" required /><Err n="phone" /></label>
       </div>
-      <div className="two">
-        {variant === "business"
-          ? <label><span>Company <span className="opt-l">(optional)</span></span><input {...field("company")} autoComplete="organization" maxLength={120} /><Err n="company" /></label>
-            : <label><span>Email <span className="opt-l">(optional)</span></span><input {...field("email")} type="email" autoComplete="email" maxLength={254} /><Err n="email" /></label>}
-        <label>{variant === "business" ? "Area" : "I'm interested in"}<select name="area">{AREAS[variant].map((a) => <option key={a}>{a}</option>)}</select></label>
-      </div>
+      {variant === "business"
+        ? <label><span>Company <span className="opt-l">(optional)</span></span><input {...field("company")} autoComplete="organization" maxLength={120} /><Err n="company" /></label>
+        : <label><span>Email <span className="opt-l">(optional)</span></span><input {...field("email")} type="email" autoComplete="email" maxLength={254} /><Err n="email" /></label>}
       <label><span>{variant === "business" ? "The problem, in a line" : "Anything we should know?"} <span className="opt-l">(optional)</span></span><input {...field("problem")} maxLength={300} placeholder={variant === "business" ? "e.g. We type every invoice in by hand" : "e.g. Final-year CSE student"} /><Err n="problem" /></label>
       <label className="remember"><input type="checkbox" name="remember" /> Remember my first name on this device so the site can greet me</label>
       <label className="hp" aria-hidden="true">Leave this empty<input name="website" tabIndex={-1} autoComplete="off" /></label>
