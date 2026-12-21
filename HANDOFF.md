@@ -7,12 +7,10 @@ it before you stop. The rules are in CLAUDE.md.
 ## Last handoff
 
 - **Who stopped:** Claude Code on George's Mac
-- **When:** 21 Dec 2026, 14:19 UTC (19:49 IST)
-- **Branch and commit:** `claude-code`, the commit "Warm palette, usability and animation pass, chat greeting, dots-into-logo"
-  and the width-check fix after it (no overlaps at 320–1920px on Home and Students). Pull request #7 open into
-  `main`; George asked not to merge yet.
-- **Exact next step:** George reviews the pull request. Anzeyl to approve the logo colours and confirm the FAQ answers;
-  real content (services, projects, courses, internships, contact hours, links, old URLs) still to come.
+- **When:** 21 Dec 2026, 14:36 UTC (20:06 IST)
+- **Branch and commit:** `claude-code`, the commit "Chat and orb polish: aligned white bubbles, Students orb no longer cut off",
+  merged to `main` by George's instruction through a pull request. Nothing unfinished. Preview artifact is up to date.
+- **Exact next step:** Anzeyl to approve the logo colours and confirm the FAQ answers; real content still to come.
   Not live: Deploy skips until Anzeyl sets up AWS per `docs/DEPLOY.md` (waits for George's yes).
 
 ## Done (do not redo)
@@ -54,6 +52,9 @@ it before you stop. The rules are in CLAUDE.md.
   IntersectionObserver fallback (`html.io`) for browsers without `animation-timeline`; meter bars no longer pop early.
   Greeting is now an "Anzeyl AI" chat in its own slot above the orb (`.orbcol`, `components/Greeting.tsx`); the dark
   section's dot field gathers into the Anzeyl mark (`components/DotWave.tsx`); FAQ rises in and slides open.
+- Chat and orb polish (21 Dec, night): solid white chat bubbles sharing one left edge and width with the Students pass;
+  Students orb drawn at scale 1.35 on a 180% canvas (`.orb.st canvas`) so the sphere is never sliced off
+  (the orb needs scale <= 1.5 to fit its canvas).
 - Preview: on-page anchors (Home's and Students' "#contact" buttons) are marked `data-local` by
   `scripts/preview/build.py` and scroll to the form on the same page; the nav's Contact link still opens the Contact page.
 
