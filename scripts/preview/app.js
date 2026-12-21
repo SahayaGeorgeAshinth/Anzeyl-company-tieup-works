@@ -90,59 +90,51 @@ function orb(cv, k, cap) {
   });
 }
 
-/* ---------- dot wave ---------- */
+/* ---------- dot wave: gathers into the Anzeyl mark as it scrolls into view ---------- */
+const MARK_A = 'M50.6 17.5 L89 80.5 L75.6 80.5 L50.2 37.5 L24.8 80.5 L11.4 80.5 Z';
+const MARK_S = 'M10.6 84.4 C21 72 35.5 58.5 50.5 51.2 C63.5 45 78 39.5 93.8 34.6 C89.5 37.5 87 42.5 85.2 47 C75.5 51.5 62 58.5 48.4 69 C40.5 75 34.5 80.5 29.8 84.4 Z';
 function wave(cv) {
-  loop(cv, (c, w, h, t) => { c.clearRect(0, 0, w, h); const cols = 90, rows = 26;
-    for (let j = 0; j < rows; j++) { const z = j / (rows - 1); for (let i = 0; i < cols; i++) { const x = i / (cols - 1);
+  const wrap = cv.parentElement, cols = 90, rows = 26, N = cols * rows;
+  const probe = document.createElement('canvas').getContext('2d'), A = new Path2D(MARK_A), S = new Path2D(MARK_S), marks = [];
+  for (let y = 14; y <= 88; y += 1.55) for (let x = 8; x <= 96; x += 1.55) { const sw = probe.isPointInPath(S, x, y); if (sw || probe.isPointInPath(A, x, y)) marks.push({ x, y, sw }); }
+  let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const order = marks.map((_, i) => i).sort(() => rnd() - .5), step = Math.max(1, marks.length / N);
+  const target = Array.from({ length: N }, (_, i) => (i * step < marks.length ? marks[order[Math.floor(i * step)]] : null)), delay = Array.from({ length: N }, () => rnd());
+  let prog = RM ? 1 : 0; const ease = v => 1 - Math.pow(1 - v, 3);
+  loop(cv, (c, w, h, t) => {
+    if (!RM) { const r = cv.getBoundingClientRect(); const want = Math.min(1, Math.max(0, (innerHeight * .92 - r.top) / (r.height * 1.15))); prog += (want - prog) * .06; }
+    wrap.style.setProperty('--p', prog.toFixed(3)); c.clearRect(0, 0, w, h);
+    const size = Math.min(h * .96, w * .62), cx = w / 2, cy = h / 2;
+    for (let j = 0; j < rows; j++) { const z = j / (rows - 1); for (let i = 0; i < cols; i++) {
+      const k = j * cols + i, x = i / (cols - 1);
       const y = Math.sin(x * 6 + t * .9 + z * 2) * .5 + Math.sin(x * 11 - t * .6 + z * 5) * .25 + Math.cos(z * 4 + t * .5) * .3;
-      const p = .45 + z * .55, X = w / 2 + (x - .5) * w * 1.25 * p, Y = h * .18 + z * h * .62 - y * h * .16 * p, a = .08 + z * .75, sz = .6 + z * 1.6;
-      c.fillStyle = (y > .55 && z > .5) ? `rgba(255,106,43,${a})` : `rgba(255,255,255,${a * .85})`; c.fillRect(X, Y, sz, sz); } } });
+      const pp = .45 + z * .55, wx = w / 2 + (x - .5) * w * 1.25 * pp, wy = h * .18 + z * h * .62 - y * h * .16 * pp, a0 = .08 + z * .75, s0 = .6 + z * 1.6;
+      const tg = target[k], local = ease(Math.min(1, Math.max(0, prog * 1.35 - delay[k] * .35)));
+      if (!tg) { const a = a0 * (1 - local); if (a < .01) continue; c.fillStyle = (y > .55 && z > .5) ? `rgba(255,106,43,${a})` : `rgba(255,255,255,${a * .85})`; c.fillRect(wx, wy, s0, s0); continue; }
+      const br = Math.sin(t * 1.6 + delay[k] * 12) * .6 * local;
+      const tx = cx + (tg.x - 50) / 100 * size + br, ty = cy + (tg.y - 50) / 100 * size;
+      const px = wx + (tx - wx) * local, py = wy + (ty - wy) * local, sz = s0 + (2.3 - s0) * local, a = a0 + (.97 - a0) * local;
+      c.fillStyle = local > .5 ? (tg.sw ? `rgba(255,${Math.round(116 + 30 * Math.sin(tg.x / 14))},43,${a})` : `rgba(255,255,255,${a})`) : ((y > .55 && z > .5) ? `rgba(255,106,43,${a})` : `rgba(255,255,255,${a * .85})`);
+      c.fillRect(px - sz / 2, py - sz / 2, sz, sz); } }
+  });
 }
-
-/* ---------- solver ---------- */
-const SC = [["Our team answers the same customer questions all day.", "A WhatsApp and website AI agent", "Customers get answers in seconds, day and night"],
-["We type every supplier invoice in by hand.", "Document AI that reads and files them", "Books stay up to date on their own"],
-["Our best sellers keep running out of stock.", "A demand forecasting model", "Reorder alerts before stock runs out"],
-["We get hundreds of resumes for every opening.", "An AI resume screener", "A ranked shortlist in minutes"],
-["Our weekly reports take a whole day to make.", "An automated reporting workflow", "Reports ready every Monday morning"]];
-function solver(sv) {
-  const dots = $('.dots', sv.parentElement), askT = $('.ask .v', sv), fA = $('.ai .v', sv), fR = $('.res .v', sv);
-  let si = 0, auto = 0, typer = 0, t1 = 0, t2 = 0;
-  const show = i => { si = i; $$('button', dots).forEach((b, j) => b.setAttribute('aria-selected', j === i)); sv.classList.remove('s1', 's2');
-    clearInterval(typer); clearTimeout(t1); clearTimeout(t2);
-    if (RM) askT.textContent = SC[i][0]; else { let n = 0; askT.textContent = ''; typer = setInterval(() => { askT.textContent = SC[i][0].slice(0, ++n); if (n >= SC[i][0].length) clearInterval(typer); }, 26); }
-    const d = RM ? 0 : SC[i][0].length * 26 + 250;
-    t1 = setTimeout(() => { fA.textContent = SC[i][1]; fR.textContent = SC[i][2]; sv.classList.add('s1'); }, d);
-    t2 = setTimeout(() => sv.classList.add('s2'), RM ? 0 : d + 900); };
-  const start = () => { clearInterval(auto); if (!RM) auto = setInterval(() => show((si + 1) % SC.length), 6500); };
-  $$('button', dots).forEach((b, i) => b.addEventListener('click', () => { show(i); start(); }));
-  show(0); start();
-  onDispose(() => { clearInterval(auto); clearInterval(typer); clearTimeout(t1); clearTimeout(t2); });
-}
-
-/* ---------- chat demo ---------- */
-function chat(el) {
-  const b = $$('.bub', el); let k = 0, tm = 0;
-  const step = () => { if (k < b.length) { b[k++].classList.add('in'); tm = setTimeout(step, k === 1 ? 600 : 1300); } else tm = setTimeout(() => { b.forEach(x => x.classList.remove('in')); k = 0; tm = setTimeout(step, 700); }, 4200); };
-  if (RM) b.forEach(x => x.classList.add('in')); else { const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { step(); io.disconnect(); } }); io.observe(el); onDispose(() => io.disconnect()); }
-  onDispose(() => clearTimeout(tm));
-}
-
-/* ---------- internship pass ---------- */
-function pass(el) {
-  const li = $$('li', el), bar = $('.pm i', el), pc = $$('.pp span', el)[1];
-  const fill = n => { li.forEach((l, i) => l.classList.toggle('dn', i < n)); const p = Math.round(n / li.length * 100); bar.style.width = p + '%'; pc.textContent = p + '%'; };
-  if (RM) return fill(li.length);
-  let n = 0, tm = 0; const run = () => { fill(n); n++; tm = n <= li.length ? setTimeout(run, 900) : setTimeout(() => { n = 0; run(); }, 3500); };
-  tm = setTimeout(run, 600); onDispose(() => clearTimeout(tm));
-}
-
-/* ---------- greeting ---------- */
 function greet(el) {
-  const paint = () => { const h = new Date().getHours(), part = h < 5 ? 'Good evening' : h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening', n = getName();
-    el.textContent = n ? `Hi ${n}, ${part.toLowerCase()}.` : `${part}.`;
-    if (n) { const b = document.createElement('button'); b.type = 'button'; b.textContent = 'Not you?'; b.addEventListener('click', forgetName); el.append(b); } };
-  paint(); nameListeners.add(paint); onDispose(() => nameListeners.delete(paint));
+  // The orb "talks": typing dots, a time-of-day greeting, then the line from data-line.
+  const box = el.querySelector('.gmsgs'), line = el.dataset.line || ''; const ts = [];
+  const bubble = (html, cls = 'gb') => { const b = document.createElement('p'); b.className = cls; b.innerHTML = html; box.append(b); return b; };
+  const typing = () => bubble('<i></i><i></i><i></i>', 'gb gtyping');
+  const hello = () => { const h = new Date().getHours(), part = h < 5 ? 'Good evening' : h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening', n = getName();
+    const b = document.createElement('p'); b.className = 'gb'; b.textContent = n ? `${part}, ${n}.` : `${part}.`;
+    if (n) { const x = document.createElement('button'); x.type = 'button'; x.textContent = 'Not you?'; x.addEventListener('click', forgetName); b.append(x); } return b; };
+  const lineB = () => { const b = document.createElement('p'); b.className = 'gb'; b.textContent = line; return b; };
+  const full = () => { box.replaceChildren(hello(), lineB()); };
+  if (RM) full(); else {
+    let t1 = typing(); ts.push(setTimeout(() => { t1.replaceWith(hello()); }, 1100));
+    ts.push(setTimeout(() => { t1 = typing(); }, 1700));
+    ts.push(setTimeout(() => { t1.replaceWith(lineB()); }, 2900));
+  }
+  const repaint = () => { const first = box.querySelector('.gb:not(.gtyping)'); if (first) first.replaceWith(hello()); };
+  nameListeners.add(repaint); onDispose(() => { nameListeners.delete(repaint); ts.forEach(clearTimeout); });
 }
 
 /* ---------- hero ask box ---------- */
@@ -320,7 +312,7 @@ function render(name, anchor) {
   disposers.forEach(f => { try { f(); } catch {} }); disposers = [];
   current = name; main.innerHTML = tpl(name).innerHTML; document.title = ROUTES[name];
   paintNav();
-  $$('.greet', main).forEach(greet);
+  $$('.gchat', main).forEach(greet);
   $$('.orb canvas', main).forEach(cv => orb(cv, cv.parentElement.classList.contains('st') ? 2.2 : 1.25, $('.orbcap', cv.parentElement)));
   $$('canvas.dw', main).forEach(wave);
   $$('.solver', main).forEach(solver);
@@ -328,6 +320,13 @@ function render(name, anchor) {
   $$('.pass', main).forEach(pass);
   $$('form.askbox', main).forEach(ask);
   $$('form#lead', main).forEach(lead);
+  $$('.mq-pp', main).forEach(bt => bt.addEventListener('click', () => { const mq = bt.parentElement.querySelector('.mq'); const p = mq.classList.toggle('paused'); bt.textContent = p ? '\u25B6' : '\u275A\u275A'; bt.setAttribute('aria-pressed', String(p)); bt.setAttribute('aria-label', p ? 'Play the scrolling list' : 'Pause the scrolling list'); }));
+  if (!RM && !CSS.supports('animation-timeline: view()')) {
+    document.documentElement.classList.add('io');
+    const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('seen'); ro.unobserve(e.target); } }), { threshold: .15, rootMargin: '0px 0px -8% 0px' });
+    $$('.shead h2,.shead p,.band h2,.connect h2,.statement,.gridx>*,.bento .card,.rows div,.courses a,.step,.steps,.wave', main).forEach(x => ro.observe(x));
+    onDispose(() => ro.disconnect());
+  }
   if (name === 'login' || name === 'signup') auth($('form.formcard', main), name);
   // Password reset needs email, which the preview can't send: explain instead of a dead form.
   if (name === 'forgot-password') { const f = $('form.formcard', main); f?.addEventListener('submit', e => { e.preventDefault(); const em = $('[name=email]', f); if (!check(em)) return em.focus(); f.outerHTML = `<div class="formcard" role="status"><h1>Check your email.</h1><p class="mut">On the live site, a link to choose a new password goes to <b style="color:var(--ink)">${esc(em.value.trim())}</b> and works for 30 minutes. This preview doesn't send email.</p><a class="btn gh" href="#login">Back to log in</a></div>`; }); }

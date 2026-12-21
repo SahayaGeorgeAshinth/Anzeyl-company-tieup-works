@@ -21,7 +21,10 @@ export function HeroAsk() {
     tm = window.setTimeout(tick, 1600);
     return () => clearTimeout(tm);
   }, []);
+  // The cycling examples stay, but with a visible label above the box (a placeholder alone is not a label).
   return (
+    <>
+    <label htmlFor="askIn" className="asklbl">What problem should AI solve for you?</label>
     <form className="askbox" action="/contact/" onSubmit={(e) => {
       e.preventDefault();
       const q = input.current?.value.trim() ?? "";
@@ -32,9 +35,9 @@ export function HeroAsk() {
       document.getElementById("contact")?.scrollIntoView({ behavior: RM ? "auto" : "smooth" });
       setTimeout(() => document.querySelector<HTMLInputElement>("#lead [name=name]")?.focus({ preventScroll: true }), RM ? 0 : 600);
     }}>
-      <label htmlFor="askIn" className="vh">Your business problem</label>
       <input ref={input} id="askIn" name="q" maxLength={300} autoComplete="off" placeholder="e.g. Invoices typed in by hand" onInput={() => window.dispatchEvent(new Event("anzeyl:stir"))} />
       <button className="btn or" type="submit">Get my free plan</button>
     </form>
+    </>
   );
 }

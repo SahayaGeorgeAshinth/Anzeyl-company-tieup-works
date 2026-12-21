@@ -10,6 +10,7 @@ export function Footer() {
           <div>
             <Link className="logo" href="/" style={{ color: "#fff" }}><Logo light />anzeyl</Link>
             <p>AI software for every business problem. Tell us the problem, we&apos;ll build the AI.</p>
+            <p>Founded by {site.founders.join(" and ")}. Udyam-registered, HSR Layout, Bengaluru.</p>
           </div>
           <div><h4>Company</h4><Link href="/#ai">AI solutions</Link><Link href="/#services">Services</Link><Link href="/#how">How we work</Link><Link href="/contact/">Contact</Link></div>
           <div><h4>Students</h4><Link href="/courses/">Courses</Link><Link href="/study-materials/">Study materials</Link><Link href="/practice/">Practice questions</Link><Link href="/mock-tests/">Mock tests</Link><Link href="/students/#internships">Internships</Link><Link href="/login/">Student login</Link></div>

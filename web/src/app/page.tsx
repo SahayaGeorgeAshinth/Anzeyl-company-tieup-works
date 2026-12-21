@@ -36,14 +36,13 @@ export default function Home() {
     <>
       <section className="hero" id="top"><div className="w"><div className="stage"><div className="hgrid">
         <div>
-          <Greeting />
           <h1><Words lines={["Tell us the problem.", "We'll build the AI."]} /></h1>
-          <p className="sub">Anzeyl Solutions is an AI software company in Bengaluru. We build AI chatbots, WhatsApp automation, document AI and custom software for businesses of every size. You bring the problem. We build the AI that solves it.</p>
+          <p className="sub">Anzeyl Solutions builds AI chatbots, WhatsApp automation, document AI and custom software for businesses in Bengaluru and across India.</p>
           <HeroAsk />
-          <p className="hint">Free, with no obligation. Prefer WhatsApp? <a className="wa" href={waLink("Hi Anzeyl, I have a business problem I'd like solved.")} data-ev="click_whatsapp" rel="noopener">Message us</a> or <a href="#solve">see example problems</a>.</p>
+          <p className="hint">Free, no obligation. Or <a className="wa" href={waLink("Hi Anzeyl, I have a business problem I'd like solved.")} data-ev="click_whatsapp" rel="noopener">message us on WhatsApp</a>.</p>
           <ul className="trust" aria-label="Why businesses choose Anzeyl"><li>Reply the same working day</li><li>One team from idea to launch</li><li>Udyam-registered, Bengaluru</li></ul>
         </div>
-        <Orb caption k={1.25} />
+        <div className="orbcol"><Greeting line="What problem is slowing your business down?" /><Orb caption k={1.25} /></div>
       </div></div></div></section>
 
       <section className="sec" id="solve" style={{ paddingBottom: 40 }}><div className="w">

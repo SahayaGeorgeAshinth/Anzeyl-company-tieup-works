@@ -74,7 +74,7 @@ export function Orb({ k = 1.25, caption = false, id, className = "orb", children
         q.vx += -q.ox * 12 * dt; q.vy += -q.oy * 12 * dt; q.vx *= 0.86; q.vy *= 0.86; q.ox += q.vx; q.oy += q.vy;
         px += q.ox; py += q.oy;
         const dep = (z2 + 1.2) / 2.4, mix = Math.min(1, (x1 + 1) / 2 + chaos * 0.6 + pulse * 0.4);
-        c.fillStyle = `rgba(${Math.round(80 + 175 * mix)},${Math.round(64 + 42 * mix)},${Math.round(240 - 197 * mix)},${0.28 + dep * 0.72})`;
+        c.fillStyle = `rgba(${Math.round(80 + 175 * mix)},${Math.round(64 + 42 * mix)},${Math.round(240 - 197 * mix)},${0.28 + dep * 0.72})`; // violet to orange (original hero look)
         const sz = 0.8 + dep * 2;
         c.fillRect(px - sz / 2, py - sz / 2, sz, sz);
       }

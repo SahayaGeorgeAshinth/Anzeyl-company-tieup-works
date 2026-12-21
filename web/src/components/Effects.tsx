@@ -25,6 +25,17 @@ export function Effects() {
     document.querySelectorAll(".rv").forEach((el) => io.observe(el));
     offs.push(() => io.disconnect());
 
+    // Scroll animations: CSS scroll-driven animations (animation-timeline: view()) only run in recent
+    // Chrome, Edge and Safari. Elsewhere (Firefox, older Safari) none of the section animations played.
+    // Fallback: reveal the same elements with transitions when they scroll into view.
+    if (!RM && !CSS.supports("animation-timeline: view()")) {
+      document.documentElement.classList.add("io");
+      const sel = ".shead h2,.shead p,.band h2,.connect h2,.statement,.gridx>*,.bento .card,.rows div,.courses a,.step,.steps,.wave,.faq details";
+      const ro = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("seen"); ro.unobserve(e.target); } }), { threshold: 0.15, rootMargin: "0px 0px -8% 0px" });
+      document.querySelectorAll(sel).forEach((el) => ro.observe(el));
+      offs.push(() => ro.disconnect());
+    }
+
     // Count-up numbers.
     document.querySelectorAll<HTMLElement>("[data-count]").forEach((el) => {
       const to = Number(el.dataset.count);

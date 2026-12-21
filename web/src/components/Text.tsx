@@ -1,4 +1,5 @@
 import { Fragment } from "react";
+import { MarqueeTrack } from "./MarqueeTrack";
 // Server-side word splitting (the preview did this in the browser). Same markup, no layout shift.
 export function Words({ lines }: { lines: string[] }) {
   let i = 0;
@@ -15,8 +16,8 @@ export function Statement({ text }: { text: string }) {
 }
 export function Marquee({ label, items }: { label: string; items: string[] }) {
   return (
-    <section className="strip"><div className="w"><p>{label}</p>
-      <div className="mq" aria-hidden="true"><div>{[...items, ...items].map((t, i) => <span key={i}>{t}</span>)}</div></div>
+    <section className="strip" aria-label={label}><div className="w"><p>{label}</p>
+      <MarqueeTrack items={items} />
     </div></section>
   );
 }

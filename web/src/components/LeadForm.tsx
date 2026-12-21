@@ -84,16 +84,16 @@ export function LeadForm({ variant = "business", title }: { variant?: Variant; t
       </div>
       <div className="two">
         {variant === "business"
-          ? <label>Company<input {...field("company")} autoComplete="organization" maxLength={120} /><Err n="company" /></label>
-          : <label>Email (optional)<input {...field("email")} type="email" autoComplete="email" maxLength={254} /><Err n="email" /></label>}
+          ? <label><span>Company <span className="opt-l">(optional)</span></span><input {...field("company")} autoComplete="organization" maxLength={120} /><Err n="company" /></label>
+            : <label><span>Email <span className="opt-l">(optional)</span></span><input {...field("email")} type="email" autoComplete="email" maxLength={254} /><Err n="email" /></label>}
         <label>{variant === "business" ? "Area" : "I'm interested in"}<select name="area">{AREAS[variant].map((a) => <option key={a}>{a}</option>)}</select></label>
       </div>
-      <label>{variant === "business" ? "The problem, in a line" : "Anything we should know? (optional)"}<input {...field("problem")} maxLength={300} placeholder={variant === "business" ? "e.g. We type every invoice in by hand" : "e.g. Final-year CSE, interested in AI"} /><Err n="problem" /></label>
+      <label><span>{variant === "business" ? "The problem, in a line" : "Anything we should know?"} <span className="opt-l">(optional)</span></span><input {...field("problem")} maxLength={300} placeholder={variant === "business" ? "e.g. We type every invoice in by hand" : "e.g. Final-year CSE, interested in AI"} /><Err n="problem" /></label>
       <label className="remember"><input type="checkbox" name="remember" /> Remember my first name on this device so the site can greet me</label>
       <label className="hp" aria-hidden="true">Leave this empty<input name="website" tabIndex={-1} autoComplete="off" /></label>
       <p id="formnote" className="mut" style={{ fontSize: 13 }}>We only use your details to reply to this enquiry. See our <a href="/privacy/">privacy policy</a>.</p>
       {status === "failed" && <p className="formerr" role="alert">{failMsg}</p>}
-      <button className="btn pri" type="submit" disabled={status === "sending"}>{status === "sending" ? "Sending" : "Send enquiry"}</button>
+      <button className="btn or" type="submit" disabled={status === "sending"}>{status === "sending" ? "Sending" : variant === "business" ? "Get my free plan" : "Send my enquiry"}</button>
     </form>
   );
 }

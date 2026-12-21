@@ -37,13 +37,12 @@ export default function Students() {
     <>
       <section className="hero" id="top"><div className="w"><div className="stage"><div className="hgrid">
         <div>
-          <Greeting />
           <h1><Words lines={["Learn to solve real problems with AI."]} /></h1>
           <p className="sub">AI, full stack and data analytics courses in Bengaluru, with study materials, practice questions and timed mock tests in one portal. Then intern on the problems real businesses bring us.</p>
           <div className="ctas"><a className="btn or" href="#contact">Apply for an internship</a><Link className="btn gh" href="/mock-tests/">Try a free mock test</Link></div>
           <ul className="trust" aria-label="What you get"><li>Practice with instant explanations</li><li>Weekly mentor code reviews</li><li>Certificate and reference</li></ul>
         </div>
-        <Orb k={2.2} className="orb st"><Pass /></Orb>
+        <div className="orbcol"><Greeting line="Ready to build something real with AI?" /><Orb k={2.2} className="orb st"><Pass /></Orb></div>
       </div></div></div></section>
 
       <Marquee label="Tracks you can learn" items={["AI and machine learning", "Full stack web development", "Data analytics", "Aptitude and placement prep", "Python", "Prompt engineering"]} />
@@ -51,7 +50,7 @@ export default function Students() {
       <section className="sec dark" id="why" style={{ marginTop: 72, paddingBottom: 0 }}><div className="w">
         <div className="split">
           <div><Statement text="Every business has a problem. Be the one who solves it. Businesses bring us their problems. Our teams build the AI that solves them. As an intern, you build it with them." /></div>
-          <ChatDemo status="Built with interns, sample" />
+          <ChatDemo status="Demo: built with interns" />
         </div>
         <div className="gridx">
           <div className="cell"><Icon k="flow" /><p className="pb">Real client projects</p><h3>Work on problems businesses actually have</h3></div>
@@ -75,7 +74,7 @@ export default function Students() {
             <div className="courses">{courses.map((c) => <Link key={c.slug} href={`/courses/${c.slug}/`}>{c.title}<small>{c.weeks} weeks</small></Link>)}</div>
             <Link className="go" href="/courses/">See all courses</Link></div>
           <div className="card dk s5"><span className="t">Mock tests</span><h3>Timed. Scored. Reviewed, question by question.</h3>
-            <svg className="ring" style={{ top: "auto", bottom: 40, right: 40 }} viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="40" fill="none" stroke="#26262f" strokeWidth="8" /><circle cx="48" cy="48" r="40" fill="none" stroke="#ff6a2b" strokeWidth="8" strokeLinecap="round" strokeDasharray="251" strokeDashoffset="43" transform="rotate(-90 48 48)" /></svg>
+            <svg className="ring" style={{ top: "auto", bottom: 40, right: 40 }} viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="40" fill="none" stroke="#2d241e" strokeWidth="8" /><circle cx="48" cy="48" r="40" fill="none" stroke="#ff6a2b" strokeWidth="8" strokeLinecap="round" strokeDasharray="251" strokeDashoffset="43" transform="rotate(-90 48 48)" /></svg>
             <div className="big" style={{ marginTop: "auto" }} data-count="83">83%</div><p>Sample score on a full-length test</p>
             <Link className="go" href="/mock-tests/">Try a free test</Link></div>
         </div>
