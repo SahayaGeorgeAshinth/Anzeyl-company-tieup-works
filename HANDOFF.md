@@ -1,7 +1,7 @@
 # Handoff: Anzeyl Solutions website
 
 Two Claude sessions share this repo: the cloud Claude (branch `claude-cloud`) and Claude Code on George's Mac
-(branch `claude-code`). `main` is the shared, working branch. Read this file before you start, and update
+(branch `claude-code`). `main` is the shared branch; only George merges into it, through pull requests. Read this file before you start, and update
 it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
