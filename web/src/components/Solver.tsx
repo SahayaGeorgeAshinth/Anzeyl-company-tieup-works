@@ -17,6 +17,10 @@ export function Solver() {
   const [shown, setShown] = useState(0);
   const auto = useRef(0);
   const RM = useRef(false);
+  // WCAG 2.2.2 and Baymard: auto-rotation gets a pause control, pauses while the pointer or focus is on it,
+  // and stops once the visitor picks an example themselves (Play starts it again).
+  const [playing, setPlaying] = useState(true);
+  const held = useRef(false);
 
   useEffect(() => {
     RM.current = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -32,23 +36,19 @@ export function Solver() {
   }, [i]);
 
   useEffect(() => {
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const start = () => { clearInterval(auto.current); auto.current = window.setInterval(() => setI((x) => (x + 1) % SC.length), 6500); };
-    const vis = () => (document.hidden ? clearInterval(auto.current) : start());
-    start();
-    document.addEventListener("visibilitychange", vis);
-    return () => { clearInterval(auto.current); document.removeEventListener("visibilitychange", vis); };
-  }, []);
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { setPlaying(false); return; }
+    if (!playing) return;
+    const tick = () => { if (!held.current && !document.hidden) setI((x) => (x + 1) % SC.length); };
+    auto.current = window.setInterval(tick, 7000);
+    return () => clearInterval(auto.current);
+  }, [playing]);
 
-  const pick = (j: number) => {
-    setI(j);
-    clearInterval(auto.current);
-    if (!RM.current) auto.current = window.setInterval(() => setI((x) => (x + 1) % SC.length), 6500);
-  };
+  const pick = (j: number) => { setPlaying(false); setI(j); };
+  const hold = (v: boolean) => () => { held.current = v; };
   const cur = SC[shown]!;
   return (
     <>
-      <div className={`solver${stage >= 1 ? " s1" : ""}${stage >= 2 ? " s2" : ""}`} aria-live="polite">
+      <div className={`solver${stage >= 1 ? " s1" : ""}${stage >= 2 ? " s2" : ""}`} aria-live={playing ? "off" : "polite"} onPointerEnter={hold(true)} onPointerLeave={hold(false)} onFocus={hold(true)} onBlur={hold(false)}>
         <div className="ask"><div className="k">Your problem</div><div className="v">{typed}</div></div>
         <div className="arr" aria-hidden="true"><span>→</span></div>
         <div className="ai"><div className="k">AI we build</div><div className="v">{cur[1]}</div></div>
@@ -57,8 +57,9 @@ export function Solver() {
       </div>
       <div className="sfoot">
         <span>Sample problems and solutions</span>
-        <div className="dots" role="tablist" aria-label="Examples">
-          {SC.map((_, j) => <button key={j} type="button" role="tab" aria-selected={j === i} aria-label={`Example ${j + 1}`} onClick={() => pick(j)}><i /></button>)}
+        <div className="dots" role="group" aria-label="Examples">
+          <button type="button" className="pp-btn" aria-label={playing ? "Pause examples" : "Play examples"} aria-pressed={!playing} onClick={() => setPlaying((p) => !p)}>{playing ? "❚❚" : "▶"}</button>
+          {SC.map((_, j) => <button key={j} type="button" aria-current={j === i ? "true" : undefined} aria-label={`Example ${j + 1}: ${SC[j]![0]}`} onClick={() => pick(j)}><i /></button>)}
         </div>
       </div>
     </>

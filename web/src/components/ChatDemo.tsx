@@ -8,26 +8,37 @@ const MSGS: [string, string][] = [
   ["u", "Yes please"],
   ["a", "Done. Your link is on its way."],
 ];
-export function ChatDemo({ status = "Online" }: { status?: string }) {
+// Starts when scrolled into view and loops, with a Pause/Play control (WCAG 2.2.2). Labelled as a demo, not "Online".
+export function ChatDemo({ status = "Demo conversation" }: { status?: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const [n, setN] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const [seen, setSeen] = useState(false);
+  const k = useRef(0);
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { setN(MSGS.length); return; }
-    let tm = 0, k = 0;
-    const step = () => {
-      if (k < MSGS.length) { k++; setN(k); tm = window.setTimeout(step, k === 1 ? 600 : 1300); }
-      else tm = window.setTimeout(() => { k = 0; setN(0); tm = window.setTimeout(step, 700); }, 4200);
-    };
-    const io = new IntersectionObserver((es) => { if (es[0]?.isIntersecting) { step(); io.disconnect(); } });
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { setN(MSGS.length); setPaused(true); return; }
+    const io = new IntersectionObserver((es) => { if (es[0]?.isIntersecting) { setSeen(true); io.disconnect(); } });
     io.observe(el);
-    return () => { io.disconnect(); clearTimeout(tm); };
+    return () => io.disconnect();
   }, []);
+  useEffect(() => {
+    if (!seen || paused) return;
+    let tm = 0;
+    const step = () => {
+      if (k.current < MSGS.length) { k.current++; setN(k.current); tm = window.setTimeout(step, k.current === 1 ? 600 : 1300); }
+      else tm = window.setTimeout(() => { k.current = 0; setN(0); tm = window.setTimeout(step, 700); }, 4200);
+    };
+    tm = window.setTimeout(step, 300);
+    return () => clearTimeout(tm);
+  }, [seen, paused]);
   return (
-    <div className="chat" ref={ref} aria-label="Sample AI agent conversation">
-      <div className="hd"><b aria-hidden="true" /><span>Store assistant<small>{status}</small></span></div>
-      {MSGS.map(([k, t], i) => <p key={i} className={`bub ${k}${i < n ? " in" : ""}`}>{t}</p>)}
+    <div className="chat" ref={ref} aria-label="Example AI agent conversation">
+      <div className="hd"><b aria-hidden="true" /><span>Store assistant<small>{status}</small></span>
+        <button type="button" className="replay" aria-pressed={paused} onClick={() => setPaused((p) => !p)}>{paused ? "Play" : "Pause"}</button>
+      </div>
+      {MSGS.map(([kk, t], i) => <p key={i} className={`bub ${kk}${i < n ? " in" : ""}`}>{t}</p>)}
     </div>
   );
 }

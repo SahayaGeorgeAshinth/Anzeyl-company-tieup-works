@@ -7,14 +7,12 @@ it before you stop. The rules are in CLAUDE.md.
 ## Last handoff
 
 - **Who stopped:** Claude Code on George's Mac
-- **When:** 21 Dec 2026, 09:21 UTC (14:51 IST)
-- **Branch and commit:** `claude-code`, the commit "Logo in the site colours: button-orange swoosh on ink navy",
-  merged to `main` by George's instruction through a pull request. Nothing unfinished.
-- **Exact next step:** Anzeyl to approve the logo recoloured to the site palette (the blue original is in git history,
-  commit ffbc72c) and confirm the redraw against their source artwork,
-  then swap in Anzeyl's real content once it arrives. Not live yet: Deploy skips until Anzeyl sets up AWS per
-  `docs/DEPLOY.md` and adds the repository variables (waits for George's yes). The preview artifact
-  (https://claude.ai/artifact/3dJNxVUZm9gqrrburkcswp) is up to date with `main`.
+- **When:** 21 Dec 2026, 14:19 UTC (19:49 IST)
+- **Branch and commit:** `claude-code`, the commit "Warm palette, usability and animation pass, chat greeting, dots-into-logo"
+  and any width-check fix after it. Pull request open into `main`; George asked not to merge yet.
+- **Exact next step:** George reviews the pull request. Anzeyl to approve the logo colours and confirm the FAQ answers;
+  real content (services, projects, courses, internships, contact hours, links, old URLs) still to come.
+  Not live: Deploy skips until Anzeyl sets up AWS per `docs/DEPLOY.md` (waits for George's yes).
 
 ## Done (do not redo)
 
@@ -48,6 +46,13 @@ it before you stop. The rules are in CLAUDE.md.
 - Logo (21 Dec): Anzeyl's mark (white "A", swoosh, rounded square; recoloured to the site navy and button orange at George's request) redrawn as a vector from the JPEG they
   sent; `web/public/logo.svg` (also favicon.svg), `logo.png` 256px for schema, `apple-touch-icon.png` full-square 180px,
   inline in `components/Logo.tsx`; `scripts/make-og.py` puts it on og.png (needs fonttools + brotli). Orange buttons kept.
+- Design pass (21 Dec, evening): warm palette (espresso ink, ivory, gold `--vi`, copper-orange `--or`) with the hero
+  kept in its original lavender/peach with a violet-to-orange orb (George's choice). Research-based usability fixes
+  (pause controls on moving content per WCAG 2.2.2, visible label on the hero input, optional fields marked, orange
+  first-person submit, demo chat and example pass labelled as such, founders in the footer). Scroll animations get an
+  IntersectionObserver fallback (`html.io`) for browsers without `animation-timeline`; meter bars no longer pop early.
+  Greeting is now an "Anzeyl AI" chat in its own slot above the orb (`.orbcol`, `components/Greeting.tsx`); the dark
+  section's dot field gathers into the Anzeyl mark (`components/DotWave.tsx`); FAQ rises in and slides open.
 - Preview: on-page anchors (Home's and Students' "#contact" buttons) are marked `data-local` by
   `scripts/preview/build.py` and scroll to the form on the same page; the nav's Contact link still opens the Contact page.
 

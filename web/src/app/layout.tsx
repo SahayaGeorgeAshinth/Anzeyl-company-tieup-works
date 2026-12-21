@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   icons: { icon: [{ url: "/favicon.svg", type: "image/svg+xml" }, { url: "/logo.png", type: "image/png", sizes: "256x256" }], apple: "/apple-touch-icon.png" },
   formatDetection: { telephone: false },
 };
-export const viewport: Viewport = { themeColor: "#16132b", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#1a1410", width: "device-width", initialScale: 1 };
 
 const org = {
   "@context": "https://schema.org",
