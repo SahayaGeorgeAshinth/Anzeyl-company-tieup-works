@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   // No site-wide canonical: each indexable page sets its own, so private pages never point search engines at the home page.
   openGraph: { type: "website", siteName: site.name, locale: "en_IN", images: [ogImage] },
   twitter: { card: "summary_large_image" },
-  icons: { icon: "/favicon.svg" },
+  icons: { icon: [{ url: "/favicon.svg", type: "image/svg+xml" }, { url: "/logo.png", type: "image/png", sizes: "256x256" }], apple: "/apple-touch-icon.png" },
   formatDetection: { telephone: false },
 };
 export const viewport: Viewport = { themeColor: "#16132b", width: "device-width", initialScale: 1 };
@@ -27,7 +27,7 @@ export const viewport: Viewport = { themeColor: "#16132b", width: "device-width"
 const org = {
   "@context": "https://schema.org",
   "@type": ["EducationalOrganization", "LocalBusiness"],
-  name: site.name, url: site.url, logo: `${site.url}/favicon.svg`, email: site.email, telephone: site.phone,
+  name: site.name, url: site.url, logo: `${site.url}/logo.png`, image: `${site.url}/logo.png`, email: site.email, telephone: site.phone,
   description: site.description,
   address: { "@type": "PostalAddress", streetAddress: site.address.street, addressLocality: site.address.city, addressRegion: site.address.region, postalCode: site.address.postal, addressCountry: site.address.country },
   founder: site.founders.map((name) => ({ "@type": "Person", name })),
