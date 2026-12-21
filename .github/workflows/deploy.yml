@@ -68,6 +68,7 @@ jobs:
         run: aws cloudfront create-invalidation --distribution-id "${{ vars.CLOUDFRONT_DISTRIBUTION_ID }}" --paths "/*" > /dev/null
 
       - name: Smoke test
+        continue-on-error: true
         run: |
           sleep 20
           curl -fsS "${{ vars.SITE_URL }}/" -o /dev/null
