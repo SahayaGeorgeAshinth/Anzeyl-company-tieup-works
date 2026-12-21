@@ -7,8 +7,8 @@ it before you stop. The rules are in CLAUDE.md.
 ## Last handoff
 
 - **Who stopped:** Claude Code on George's Mac
-- **When:** 21 Dec 2026, 15:23 UTC (20:53 IST)
-- **Branch and commit:** `claude-code`, the commit "Whole site on phones: list indent, course form, cards, questions, type",
+- **When:** 21 Dec 2026, 16:15 UTC (21:45 IST)
+- **Branch and commit:** `claude-code`, the commit "Design rules, even solver arrows, restore preview solver/chat/pass",
   merged to `main` by George's instruction through a pull request. Nothing unfinished. Preview artifact is up to date.
 - **Exact next step:** Anzeyl to approve the logo colours and confirm the FAQ answers; real content still to come.
   Not live: Deploy skips until Anzeyl sets up AWS per `docs/DEPLOY.md` (waits for George's yes).
@@ -66,6 +66,13 @@ it before you stop. The rules are in CLAUDE.md.
   hero headline line spacing. Phone sweep of about 40 pages at 320/375/414px is clean.
 - Preview: on-page anchors (Home's and Students' "#contact" buttons) are marked `data-local` by
   `scripts/preview/build.py` and scroll to the form on the same page; the nav's Contact link still opens the Contact page.
+- Design rules applied site-wide (end of `globals.css`): radius 28/16/12px (24px containers on phones), padding
+  40/32/24px (24px on phones), buttons 52px (44px in the nav), one phone type scale (12-36px).
+- Example switcher (`Solver.tsx`): each value is a one-cell grid of the live text plus hidden copies of every example
+  (`.vs`), so boxes fit the longest example at that width. Stacked (<=980px) arrows have equal 16px space above and
+  below, with white space before the dark Result panel.
+- Preview fix: `scripts/preview/app.js` had lost `solver`, `chat` and `pass` (cut by the dot-wave edit in d30f50e),
+  which froze those parts and stopped wiring after them. Restored to match the site, reading examples from `.vs`.
 
 ## Next
 

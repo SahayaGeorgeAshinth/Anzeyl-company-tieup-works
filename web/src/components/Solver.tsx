@@ -3,11 +3,15 @@ import { useEffect, useRef, useState } from "react";
 
 const SC: [string, string, string][] = [
   ["Our team answers the same customer questions all day.", "A WhatsApp and website AI agent", "Customers get answers in seconds, day and night"],
-  ["We type every supplier invoice in by hand.", "Document AI that reads and files them", "Books stay up to date on their own"],
+  ["We type every supplier invoice in by hand.", "Document AI that files invoices", "Books stay up to date on their own"],
   ["Our best sellers keep running out of stock.", "A demand forecasting model", "Reorder alerts before stock runs out"],
   ["We get hundreds of resumes for every opening.", "An AI resume screener", "A ranked shortlist in minutes"],
   ["Our weekly reports take a whole day to make.", "An automated reporting workflow", "Reports ready every Monday morning"],
 ];
+
+// Every example sits invisibly in the same grid cell as the live text, so each box is exactly as tall as its
+// longest example at the current width: no page jump between examples and no fixed blank space under short ones.
+const sizer = (c: 0 | 1 | 2) => SC.map((s, j) => <span key={j} className="vs" aria-hidden="true">{s[c]}</span>);
 
 // "Your problem in. Working AI out." The problem types itself, then the AI and the result light up.
 export function Solver() {
@@ -49,11 +53,11 @@ export function Solver() {
   return (
     <>
       <div className={`solver${stage >= 1 ? " s1" : ""}${stage >= 2 ? " s2" : ""}`} aria-live={playing ? "off" : "polite"} onPointerEnter={hold(true)} onPointerLeave={hold(false)} onFocus={hold(true)} onBlur={hold(false)}>
-        <div className="ask"><div className="k">Your problem</div><div className="v">{typed}</div></div>
+        <div className="ask"><div className="k">Your problem</div><div className="v"><span className="vt">{typed}</span>{sizer(0)}</div></div>
         <div className="arr" aria-hidden="true"><span>→</span></div>
-        <div className="ai"><div className="k">AI we build</div><div className="v">{cur[1]}</div></div>
+        <div className="ai"><div className="k">AI we build</div><div className="v"><span className="vt">{cur[1]}</span>{sizer(1)}</div></div>
         <div className="arr" aria-hidden="true"><span>→</span></div>
-        <div className="res"><div className="k">Result</div><div className="v">{cur[2]}</div></div>
+        <div className="res"><div className="k">Result</div><div className="v"><span className="vt">{cur[2]}</span>{sizer(2)}</div></div>
       </div>
       <div className="sfoot">
         <span>Sample problems and solutions</span>
