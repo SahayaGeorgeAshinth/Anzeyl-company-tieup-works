@@ -1,4 +1,5 @@
-// Anzeyl's mark: a white "A" crossed by a blue swoosh on a navy rounded square.
+// Anzeyl's mark: a white "A" crossed by a swoosh on a navy rounded square, in the site's colours
+// (ink navy square, button-orange swoosh; George's choice, 21 Dec 2026).
 // Redrawn as a vector from the logo Anzeyl supplied (21 Dec 2026); the same artwork is public/logo.svg.
 // `light` (footer, on navy) adds a faint ring so the square's edge stays visible.
 export function Logo({ light = false }: { light?: boolean }) {
@@ -6,8 +7,8 @@ export function Logo({ light = false }: { light?: boolean }) {
   return (
     <svg viewBox="0 0 100 100" aria-hidden="true">
       <defs>
-        <linearGradient id={`${id}b`} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#0d3f80" /><stop offset=".45" stopColor="#061f4a" /><stop offset="1" stopColor="#020c24" /></linearGradient>
-        <linearGradient id={`${id}s`} x1="0" y1="1" x2="1" y2="0"><stop offset="0" stopColor="#1b74f0" /><stop offset=".5" stopColor="#25c4ff" /><stop offset=".78" stopColor="#1a8cff" /><stop offset="1" stopColor="#3aa6ff" /></linearGradient>
+        <linearGradient id={`${id}b`} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#2e2860" /><stop offset=".45" stopColor="#16132b" /><stop offset="1" stopColor="#0c0a1c" /></linearGradient>
+        <linearGradient id={`${id}s`} x1="0" y1="1" x2="1" y2="0"><stop offset="0" stopColor="#f0541a" /><stop offset=".5" stopColor="#ffa064" /><stop offset=".78" stopColor="#ff6a2b" /><stop offset="1" stopColor="#ff8a4c" /></linearGradient>
       </defs>
       <rect width="100" height="100" rx="20" fill={`url(#${id}b)`} stroke={light ? "rgba(255,255,255,.22)" : "none"} strokeWidth="3" />
       <path d="M50.6 17.5 L89 80.5 L75.6 80.5 L50.2 37.5 L24.8 80.5 L11.4 80.5 Z" fill="#fff" stroke="#fff" strokeWidth="3.6" strokeLinejoin="round" />
