@@ -9,9 +9,8 @@ it before you stop. The rules are in CLAUDE.md.
 - **Who stopped:** cloud Claude (project thread)
 - **When:** 21 Dec 2026, 07:50 UTC (13:20 IST)
 - **Branch and commit:** `claude-cloud`, this commit on top of `main` 620937e. Nothing unfinished.
-- **Exact next step:** small fix in the preview: on phones the "Preview" label (`.pvbar`) covers the internship
-  pass card on the Students page. Move it to the top on narrow screens or make it closable, rebuild with
-  `python3 scripts/preview/build.py`, update the preview artifact.
+- **Exact next step:** none open on the preview. The mobile "Preview" label now has a close button
+  (fixed on `claude-cloud`, preview artifact updated). Next is swapping in Anzeyl's real content when it arrives.
 
 ## Done (do not redo)
 
@@ -31,7 +30,7 @@ it before you stop. The rules are in CLAUDE.md.
 ## Next
 
 1. Done 13:20 IST: preview checked in real headless Chrome. All 37 routes load with no console errors; sign-up,
-   mock test, dashboard, enquiry and leads dashboard work end to end. Only issue: the `.pvbar` overlap above.
+   mock test, dashboard, enquiry and leads dashboard work end to end. The mobile `.pvbar` overlap is fixed: it now has a close button.
 2. Swap sample text for real content once Anzeyl sends it (see Open items). Business details come from
    `NEXT_PUBLIC_*` variables (`web/.env.example`); courses and questions from `content/courses.json`.
 3. Not built yet, if wanted: password reset by email, email verification, Google one-tap sign-in.
