@@ -42,7 +42,7 @@ export default function Students() {
           <div className="ctas"><a className="btn or" href="#contact">Apply for an internship</a><Link className="btn gh" href="/mock-tests/">Try a free mock test</Link></div>
           <ul className="trust" aria-label="What you get"><li>Practice with instant explanations</li><li>Weekly mentor code reviews</li><li>Certificate and reference</li></ul>
         </div>
-        <div className="orbcol"><Greeting line="Ready to build something real with AI?" /><Orb k={2.2} className="orb st"><Pass /></Orb></div>
+        <div className="orbcol"><Greeting line="Ready to build something real?" /><Orb k={1.35} className="orb st"><Pass /></Orb></div>
       </div></div></div></section>
 
       <Marquee label="Tracks you can learn" items={["AI and machine learning", "Full stack web development", "Data analytics", "Aptitude and placement prep", "Python", "Prompt engineering"]} />

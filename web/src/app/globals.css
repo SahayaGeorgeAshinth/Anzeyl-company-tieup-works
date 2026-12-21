@@ -642,3 +642,24 @@ nav{background:rgba(255,255,255,.95);backdrop-filter:saturate(1.6) blur(20px);-w
 .orb.st{aspect-ratio:auto;min-height:0;padding-block:36px}
 /* Students, desktop: chat in normal flow above the (now taller) box, so it never rises out of the hero */
 .orbcol:has(.orb.st) .gchat{position:relative;top:auto;left:auto;transform:none;margin:0 0 18px}
+/* Chat v3 (21 Dec 2026): calmer and aligned. Solid white bubbles with a hairline edge (the gradient outline read
+   as uneven), one shared left edge for avatar row and bubbles, no orphaned last words, and on Students the chat
+   lines up with the pass card with a tight gap. */
+.gchat{gap:10px}
+.gmsgs{padding-left:0;gap:6px}
+.gb{background:#fff;border:1px solid rgba(26,20,16,.08);border-radius:6px 18px 18px 18px;box-shadow:0 12px 28px -18px rgba(60,40,150,.4),0 1px 2px rgba(26,20,16,.06);text-wrap:pretty}
+.gb+.gb{border-radius:6px 18px 18px 18px}
+.gtyping i{background:#9b93bd}
+.ghead{padding-left:2px}
+.ghead .gav{width:24px;height:24px}
+.orbcol:has(.orb.st) .gchat{width:min(330px,80%);max-width:none;margin-inline:auto;margin-bottom:14px}
+.orb.st{padding-block:16px}
+/* Same width for the Students chat and the pass at every screen size (they were sized against different boxes,
+   so the chat sat up to 29px left of the card between 414 and 640px). Home chat gets room for one-line messages. */
+.pass{width:min(330px,100%)}
+.orbcol:has(.orb.st) .gchat{width:min(330px,100%)}
+.gchat{max-width:min(400px,100%)}
+@media(max-width:640px){.orb.st{max-width:none;width:100%}}
+/* Students orb: the sphere (scale 2.2) drew wider than its canvas and was sliced off by a straight edge (it needs scale <= 1.5 to fit).
+   A larger canvas and a smaller scale (1.35) keep the same size on screen with the whole sphere inside. */
+.orb.st canvas{inset:-40%;width:180%;height:180%}

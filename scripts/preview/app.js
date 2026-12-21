@@ -313,7 +313,7 @@ function render(name, anchor) {
   current = name; main.innerHTML = tpl(name).innerHTML; document.title = ROUTES[name];
   paintNav();
   $$('.gchat', main).forEach(greet);
-  $$('.orb canvas', main).forEach(cv => orb(cv, cv.parentElement.classList.contains('st') ? 2.2 : 1.25, $('.orbcap', cv.parentElement)));
+  $$('.orb canvas', main).forEach(cv => orb(cv, cv.parentElement.classList.contains('st') ? 1.35 : 1.25, $('.orbcap', cv.parentElement)));
   $$('canvas.dw', main).forEach(wave);
   $$('.solver', main).forEach(solver);
   $$('.chat', main).forEach(chat);
