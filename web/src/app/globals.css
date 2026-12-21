@@ -758,3 +758,16 @@ nav ul .mcta{display:none}
 @media(max-width:640px){.strip .w{position:relative}.strip p{padding-right:56px}.mq-pp{position:absolute;right:22px;top:-6px}}
 @media(max-width:640px){.strip p{max-width:none}.fgrid>:last-child{grid-column:1/-1}.fgrid a{overflow-wrap:normal}}
 @media(max-width:640px){.solver .k{display:inline-flex}.strip p{padding-right:0;margin-right:56px}}
+/* Students on phones (21 Dec 2026) */
+@media(max-width:640px){
+ /* Mock-test card: the score ring sat on top of the caption; move it to the top-right corner */
+ .card .ring{top:22px!important;right:22px!important;bottom:auto!important;width:64px;height:64px}
+ .card .big{margin-top:12px!important}
+ /* Step numbers orange on dark too, like Home */
+ .dark .step .n{color:var(--or)}
+ /* Course rows: course names fit on one line */
+ .courses a{padding:15px 16px;font-size:15px;gap:10px}
+ .courses small{font-size:13px}
+}
+@media(max-width:640px){.card:has(.ring) h3{padding-right:78px}.card .t{align-self:flex-start}}
+@media(max-width:640px){.courses a{grid-template-columns:minmax(0,1fr);row-gap:2px}.courses a>small{margin-left:0}}
