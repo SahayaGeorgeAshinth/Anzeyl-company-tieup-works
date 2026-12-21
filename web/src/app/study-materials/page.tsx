@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { PageHead } from "@/components/PageHead";
 import { courses } from "@/lib/content";
 
-export const metadata: Metadata = { title: "Study materials", description: "Free study materials from Anzeyl Solutions: short, practical lessons on AI, web development, data analytics and aptitude.", alternates: { canonical: "/study-materials/" } };
+export const metadata: Metadata = { title: "Free Study Materials: AI, Web, Data and Aptitude", description: "Free study materials from Anzeyl Solutions: short, practical lessons on AI, web development, data analytics and aptitude.", alternates: { canonical: "/study-materials/" } };
 
 export default function Materials() {
   return (

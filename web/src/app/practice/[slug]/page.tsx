@@ -10,7 +10,7 @@ export const dynamicParams = false;
 export const generateStaticParams = () => courses.map((c) => ({ slug: c.slug }));
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const c = getCourse((await params).slug);
-  return c ? { title: `${c.title} practice questions`, description: `${c.practice.length} practice questions on ${c.title.toLowerCase()} with instant answers and explanations.`, alternates: { canonical: `/practice/${c.slug}/` } } : {};
+  return c ? { title: `${c.title} practice questions`, description: `Free ${c.title.toLowerCase()} practice questions with instant answers and explanations. Practise topic by topic, then take the timed mock test. Anzeyl, Bengaluru.`, alternates: { canonical: `/practice/${c.slug}/` } } : {};
 }
 export default async function PracticePage({ params }: P) {
   const c = getCourse((await params).slug);

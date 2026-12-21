@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { PageHead } from "@/components/PageHead";
 import { courses } from "@/lib/content";
 
-export const metadata: Metadata = { title: "Mock tests", description: "Timed, scored mock tests with question-by-question review for AI, web development, data analytics and placement aptitude.", alternates: { canonical: "/mock-tests/" } };
+export const metadata: Metadata = { title: "Free Timed Mock Tests with Answer Review", description: "Timed, scored mock tests with question-by-question review for AI, web development, data analytics and placement aptitude.", alternates: { canonical: "/mock-tests/" } };
 export default function MockIndex() {
   return (
     <>

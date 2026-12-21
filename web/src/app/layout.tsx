@@ -13,10 +13,10 @@ import { site, ogImage } from "@/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `${site.name}: AI software for every business problem`, template: `%s | ${site.name}` },
+  title: { default: `${site.name}: AI software for every business problem`, template: `%s | ${site.short.charAt(0).toUpperCase()}${site.short.slice(1)}` },
   description: site.description,
   applicationName: site.name,
-  alternates: { canonical: "/" },
+  // No site-wide canonical: each indexable page sets its own, so private pages never point search engines at the home page.
   openGraph: { type: "website", siteName: site.name, locale: "en_IN", images: [ogImage] },
   twitter: { card: "summary_large_image" },
   icons: { icon: "/favicon.svg" },

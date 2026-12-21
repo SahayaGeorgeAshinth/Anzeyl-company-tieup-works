@@ -1,4 +1,4 @@
-export interface User { email: string; name: string; phone: string; hash: string; createdAt: string }
+export interface User { email: string; name: string; phone: string; hash: string; createdAt: string; /** ms epoch of the last password change; older sessions stop working */ pwAt?: number }
 export type LeadStatus = "new" | "contacted" | "won" | "lost";
 export interface Lead {
   id: string; createdAt: string; status: LeadStatus;
@@ -22,10 +22,16 @@ export interface Store {
   addPractice(email: string, course: string, correct: boolean): Promise<void>;
   putAttempt(email: string, a: Attempt): Promise<void>;
   getProgress(email: string): Promise<Progress>;
+  /** One-time password reset tokens, stored hashed. */
+  putReset(hash: string, email: string, expiresAt: number): Promise<void>;
+  /** Returns and deletes the reset in one step, so a link works once. */
+  takeReset(hash: string): Promise<{ email: string; expiresAt: number } | null>;
+  setPassword(email: string, hash: string, pwAt: number): Promise<boolean>;
 }
 
 export function memoryStore(): Store & { _dump(): unknown } {
   const rate = new Map<string, number>(), users = new Map<string, User>(), sessions = new Map<string, { email: string; expiresAt: number }>();
+  const resets = new Map<string, { email: string; expiresAt: number }>();
   const leads = new Map<string, Lead>(), practice = new Map<string, Map<string, { answered: number; correct: number }>>(), attempts = new Map<string, Attempt[]>();
   return {
     async rateHit(key, windowSec) { const w = `${key}#${Math.floor(Date.now() / 1000 / windowSec)}`; const n = (rate.get(w) ?? 0) + 1; rate.set(w, n); return n; },
@@ -50,6 +56,9 @@ export function memoryStore(): Store & { _dump(): unknown } {
     async getProgress(email) {
       return { practice: Object.fromEntries(practice.get(email) ?? []), attempts: (attempts.get(email) ?? []).slice(0, 20) };
     },
+    async putReset(h, email, expiresAt) { resets.set(h, { email, expiresAt }); },
+    async takeReset(h) { const r = resets.get(h) ?? null; resets.delete(h); return r; },
+    async setPassword(email, hash, pwAt) { const u = users.get(email); if (!u) return false; u.hash = hash; u.pwAt = pwAt; return true; },
     _dump: () => ({ leads: [...leads.values()], users: [...users.keys()] }),
   };
 }

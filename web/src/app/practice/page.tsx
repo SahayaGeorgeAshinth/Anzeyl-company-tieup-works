@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { PageHead } from "@/components/PageHead";
 import { courses } from "@/lib/content";
 
-export const metadata: Metadata = { title: "Practice questions", description: "Free topic-wise practice questions with instant answers and explanations: AI, web development, data analytics and aptitude.", alternates: { canonical: "/practice/" } };
+export const metadata: Metadata = { title: "Free Practice Questions: AI, Web, Data and Aptitude", description: "Free topic-wise practice questions with instant answers and explanations: AI, web development, data analytics and aptitude.", alternates: { canonical: "/practice/" } };
 export default function PracticeIndex() {
   return (
     <>

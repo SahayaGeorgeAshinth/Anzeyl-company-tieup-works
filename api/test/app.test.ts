@@ -153,3 +153,64 @@ describe("owner dashboard", () => {
     expect((await handle(req("PATCH", `/api/admin/leads/${id}`, { status: "deleted" }, { cookie: owner }), deps)).status).toBe(422);
   });
 });
+
+describe("password reset", () => {
+  const signup = { name: "Meera Iyer", email: "meera@example.com", password: "first long passphrase", consent: true };
+  const mails: { to: string; text: string }[] = [];
+  const setup = async () => {
+    mails.length = 0;
+    deps.mailer = { async send(to, _s, text) { mails.push({ to, text }); } };
+    return cookieOf(await handle(req("POST", "/api/auth/signup", signup), deps));
+  };
+  const tokenOf = (text: string) => text.match(/reset-password\/#t=([\w-]+)/)?.[1] ?? "";
+
+  it("emails a one-time link with the site address, and answers the same for unknown emails", async () => {
+    await setup();
+    const known = await handle(req("POST", "/api/auth/forgot", { email: "MEERA@example.com" }), deps);
+    const unknown = await handle(req("POST", "/api/auth/forgot", { email: "nobody@example.com" }), deps);
+    expect(known.status).toBe(200);
+    expect(unknown.status).toBe(200);
+    expect(unknown.body).toBe(known.body);
+    expect(mails).toHaveLength(1);
+    expect(mails[0]!.to).toBe("meera@example.com");
+    expect(mails[0]!.text).toContain(`${ORIGIN}/reset-password/#t=`);
+  });
+
+  it("sets the new password, logs in, works once, and ends older sessions", async () => {
+    const old = await setup();
+    await handle(req("POST", "/api/auth/forgot", { email: signup.email }), deps);
+    const token = tokenOf(mails[0]!.text);
+    expect((await handle(req("POST", "/api/auth/reset", { token, password: "short" }), deps)).status).toBe(422);
+    const r = await handle(req("POST", "/api/auth/reset", { token, password: "second long passphrase" }), deps);
+    expect(r.status).toBe(200);
+    const fresh = cookieOf(r);
+    expect((await handle(req("GET", "/api/me", undefined, { cookie: fresh }), deps)).status).toBe(200);
+    expect((await handle(req("GET", "/api/me", undefined, { cookie: old }), deps)).status).toBe(401);
+    expect((await handle(req("POST", "/api/auth/reset", { token, password: "third long passphrase" }), deps)).status).toBe(400);
+    expect((await handle(req("POST", "/api/auth/login", { email: signup.email, password: signup.password }), deps)).status).toBe(401);
+    expect((await handle(req("POST", "/api/auth/login", { email: signup.email, password: "second long passphrase" }), deps)).status).toBe(200);
+  });
+
+  it("refuses unknown and expired links", async () => {
+    await setup();
+    expect((await handle(req("POST", "/api/auth/reset", { token: "not-a-real-token", password: "second long passphrase" }), deps)).status).toBe(400);
+    await deps.store.putReset("x", signup.email, Date.now() - 1);
+    expect((await deps.store.takeReset("x"))?.email).toBe(signup.email);
+    expect(await deps.store.takeReset("x")).toBeNull();
+  });
+
+  it("limits reset emails per address", async () => {
+    await setup();
+    for (let i = 0; i < 5; i++) await handle(req("POST", "/api/auth/forgot", { email: signup.email }), deps);
+    expect(mails).toHaveLength(3);
+  });
+});
+
+describe("lead email", () => {
+  it("links to the leads dashboard on the live site", async () => {
+    const texts: string[] = [];
+    deps.mailer = { async send(_to, _s, text) { texts.push(text); } };
+    await handle(req("POST", "/api/leads", goodLead), deps);
+    expect(texts[0]).toContain(`${ORIGIN}/admin/`);
+  });
+});

@@ -55,7 +55,7 @@ export function Dashboard() {
               <div key={c.slug} className="ccard" style={{ minHeight: 0 }}>
                 <span className="t">{c.weeks} weeks</span><h3>{c.title}</h3>
                 <p>{p ? `${p.correct} of ${p.answered} practice answers right` : "Not started yet"}</p>
-                <div className="meterbar" aria-label={`${pct}% of practice done`}><i style={{ width: `${pct}%` }} /></div>
+                <div className="meterbar" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct} aria-label={`${c.title}: ${pct}% of practice done`}><i style={{ width: `${pct}%` }} /></div>
                 <div className="meta"><Link className="tag" href={`/study-materials/${c.slug}/${c.lessons[0]!.slug}/`}>Study</Link><Link className="tag" href={`/practice/${c.slug}/`}>Practise</Link><Link className="tag" href={`/mock-tests/${c.mock.slug}/`}>Mock test</Link></div>
               </div>
             );
@@ -68,7 +68,7 @@ export function Dashboard() {
           <div className="scrollx"><table className="table"><thead><tr><th>Test</th><th>Score</th><th>Time</th><th>Date</th></tr></thead><tbody>
             {prog.attempts.map((a) => <tr key={a.at + a.slug}><td>{titleOf(a.slug)}</td><td>{a.score}/{a.total} ({Math.round((a.score / a.total) * 100)}%)</td><td>{Math.round(a.seconds / 60)} min</td><td>{new Date(a.at).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })}</td></tr>)}
           </tbody></table></div>
-        ) : <div className="empty">No tests yet. <Link href="/mock-tests/">Take your first mock test</Link>.</div>}
+        ) : <div className="empty"><p>No tests yet.</p><Link className="btn or" href="/mock-tests/" style={{ marginTop: 20 }}>Take your first mock test</Link></div>}
       </div>
     </div>
   );

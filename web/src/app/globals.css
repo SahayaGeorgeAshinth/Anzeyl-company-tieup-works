@@ -505,3 +505,22 @@ nav ul a[aria-current=page]{color:var(--ink);text-decoration:underline;text-deco
    screenshot and link-preview bots), the "done" class at 2.6s shows the text anyway. */
 .done .hgrid>div:first-child>*,.done .hgrid h1 .wd,.done .orb canvas{animation:none}
 .hgrid .sub,.shead .r p,.band p{text-wrap:pretty}
+.linkbtn{font:inherit;color:var(--ink);background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.opt .tagx{flex:none;font-size:12px;font-weight:600;color:var(--grey)}.opt.right .tagx{color:#0d6b3a}.opt.wrong .tagx{color:#b42318}
+/* Layout sweep (21 Dec 2026): narrow phones and tap targets */
+/* Course/lesson lists: "12 min read" labels never wrap, so rows pushed course pages 20px past a 360px screen. */
+.list a,.list>li>div{flex-wrap:wrap;row-gap:4px}
+.list a>small,.list>li>div>small{margin-left:auto}
+/* 44px tap targets */
+.logo{min-height:44px}
+.remember,.check{min-height:44px}
+a.tag{min-height:44px;display:inline-flex;align-items:center}
+a.mut{min-height:44px;display:inline-flex;align-items:center}
+.dots button{flex:none}
+.sfoot{flex-wrap:wrap;gap:8px 16px}
+.rows small{font-size:13px}
+@media(max-width:400px){.dots{gap:0}}
+/* Bigger hit areas for text links in the menu and footer, same look */
+nav ul a{display:inline-flex;align-items:center;min-height:44px}
+.fgrid a{padding:10px 0}
+@media(max-width:900px){nav ul a{display:flex}}

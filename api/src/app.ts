@@ -1,6 +1,6 @@
 import { randomUUID, createHash } from "node:crypto";
 import answersJson from "./generated/answers.json" with { type: "json" };
-import { validateLead, validateSignup, normEmail, clean } from "./validate.js";
+import { validateLead, validateSignup, validatePassword, normEmail, clean } from "./validate.js";
 import { hashPassword, verifyPassword, newToken, sha256, SESSION_COOKIE, SESSION_DAYS } from "./auth.js";
 import type { Store, LeadStatus, Lead } from "./store.js";
 
@@ -11,7 +11,7 @@ const COURSES = new Set(Object.values(ANSWERS).map((m) => m.course));
 export interface Req { method: string; path: string; headers: Record<string, string | undefined>; body: string | undefined; ip: string; query: Record<string, string | undefined> }
 export interface Res { status: number; headers: Record<string, string>; cookies?: string[]; body: string }
 export interface Mailer { send(to: string, subject: string, text: string, replyTo?: string): Promise<void> }
-export interface Config { allowedOrigins: string[]; adminEmails: string[]; leadTo: string; siteName: string; ipSalt: string }
+export interface Config { allowedOrigins: string[]; adminEmails: string[]; leadTo: string; siteName: string; ipSalt: string; /** Public site address for links in emails; defaults to the first allowed origin. */ siteUrl?: string }
 export interface Deps { store: Store; mailer: Mailer; config: Config; log?: (msg: string, extra?: object) => void }
 
 const json = (status: number, data: unknown, cookies?: string[]): Res => ({
@@ -32,6 +32,8 @@ function parseBody(req: Req): Record<string, unknown> | null {
 export async function handle(req: Req, deps: Deps): Promise<Res> {
   const { store, config } = deps;
   const log = deps.log ?? (() => {});
+  const siteUrl = (config.siteUrl || config.allowedOrigins[0] || "").replace(/\/$/, "");
+  const RESET_MIN = 30;
   const ipKey = createHash("sha256").update(config.ipSalt + req.ip).digest("base64url").slice(0, 22);
   const method = req.method.toUpperCase();
   const path = req.path.replace(/\/+$/, "") || "/";
@@ -50,7 +52,10 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
     if (!token || token.length > 100) return null;
     const s = await store.getSession(sha256(token));
     if (!s || s.expiresAt < Date.now()) return null;
-    return { email: s.email, hash: sha256(token) };
+    // Sessions from before a password reset stop working (createdAt = expiresAt - session length).
+    const u = await store.getUser(s.email);
+    if (!u || (u.pwAt && s.expiresAt - SESSION_DAYS * 864e5 <= u.pwAt)) return null;
+    return { email: s.email, hash: sha256(token), user: u };
   };
   const isAdmin = (email: string) => config.adminEmails.includes(email);
 
@@ -71,7 +76,7 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
       await deps.mailer.send(
         config.leadTo,
         `New enquiry: ${lead.name} (${lead.area})`,
-        [`Name: ${lead.name}`, `Phone: ${lead.phone}`, lead.email && `Email: ${lead.email}`, lead.company && `Company: ${lead.company}`, `Interested in: ${lead.area}`, lead.problem && `Problem: ${lead.problem}`, `Page: ${lead.page}`, lead.source && `Source: ${lead.source}`, `Received: ${lead.createdAt}`, "", `Open the leads dashboard: /admin/`].filter(Boolean).join("\n"),
+        [`Name: ${lead.name}`, `Phone: ${lead.phone}`, lead.email && `Email: ${lead.email}`, lead.company && `Company: ${lead.company}`, `Interested in: ${lead.area}`, lead.problem && `Problem: ${lead.problem}`, `Page: ${lead.page}`, lead.source && `Source: ${lead.source}`, `Received: ${lead.createdAt}`, "", `Open the leads dashboard: ${siteUrl}/admin/`].filter(Boolean).join("\n"),
         lead.email || undefined,
       );
     } catch (e) { log("lead.mail_failed", { id: lead.id, err: String(e) }); } // the lead is already saved
@@ -107,6 +112,49 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
     return json(200, { name: user.name }, [sessionCookie(token, SESSION_DAYS * 86400)]);
   }
 
+  // Forgot password: always the same answer, so it can't be used to find out who has an account.
+  if (method === "POST" && path === "/api/auth/forgot") {
+    const body = parseBody(req);
+    if (!body) return json(400, { error: "Bad request." });
+    if ((await store.rateHit(`forgot-ip#${ipKey}`, 3600)) > 10) return tooMany();
+    const email = normEmail(clean(body.email, 254));
+    if (!email) return json(422, { errors: { email: "Please enter a valid email address." } });
+    const sent = json(200, { ok: true });
+    if ((await store.rateHit(`forgot-em#${sha256(email)}`, 3600)) > 3) return sent;
+    const user = await store.getUser(email);
+    if (!user) return sent;
+    const token = newToken();
+    await store.putReset(sha256(token), email, Date.now() + RESET_MIN * 60_000);
+    try {
+      await deps.mailer.send(email, `Reset your ${config.siteName} password`, [
+        `Hi ${user.name.split(" ")[0]},`, "",
+        `Someone asked to reset the password for your ${config.siteName} account. To choose a new one, open this link within ${RESET_MIN} minutes:`, "",
+        `${siteUrl}/reset-password/#t=${token}`, "",
+        "If this wasn't you, ignore this email. Your password stays the same.",
+      ].join("\n"));
+    } catch (e) { log("reset.mail_failed", { err: String(e) }); }
+    log("reset.requested", {});
+    return sent;
+  }
+
+  if (method === "POST" && path === "/api/auth/reset") {
+    if ((await store.rateHit(`reset-ip#${ipKey}`, 900)) > 20) return tooMany();
+    const body = parseBody(req);
+    const token = typeof body?.token === "string" ? body.token : "";
+    if (!body || !token || token.length > 100) return json(400, { error: "This reset link isn't valid. Ask for a new one." });
+    const pe = validatePassword(body.password);
+    if (pe) return json(422, { errors: { password: pe } });
+    const r = await store.takeReset(sha256(token));
+    if (!r || r.expiresAt < Date.now()) return json(400, { error: "This reset link has expired or was already used. Ask for a new one." });
+    const now = Date.now();
+    if (!(await store.setPassword(r.email, await hashPassword(body.password as string), now))) return json(400, { error: "This reset link isn't valid. Ask for a new one." });
+    const user = await store.getUser(r.email);
+    const t = newToken();
+    await store.putSession(sha256(t), r.email, now + 1 + SESSION_DAYS * 864e5); // created just after pwAt
+    log("reset.done", {});
+    return json(200, { name: user?.name ?? "" }, [sessionCookie(t, SESSION_DAYS * 86400)]);
+  }
+
   if (method === "POST" && path === "/api/auth/logout") {
     const s = await session();
     if (s) await store.deleteSession(s.hash);
@@ -114,14 +162,12 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
   }
 
   // ---- Everything below needs a session ----
+  // Unknown addresses are "not found" whether or not you're logged in.
+  if (!/^\/api\/(me|progress|practice|mock\/[a-z0-9-]{1,60}\/submit|admin\/leads(\/[0-9a-f-]{36})?)$/.test(path)) return json(404, { error: "Not found." });
   const s = await session();
   if (!s) return json(401, { error: "Please log in." });
 
-  if (method === "GET" && path === "/api/me") {
-    const u = await store.getUser(s.email);
-    if (!u) return json(401, { error: "Please log in." });
-    return json(200, { name: u.name, email: u.email, admin: isAdmin(u.email) });
-  }
+  if (method === "GET" && path === "/api/me") return json(200, { name: s.user.name, email: s.user.email, admin: isAdmin(s.user.email) });
 
   if (method === "GET" && path === "/api/progress") return json(200, await store.getProgress(s.email));
 

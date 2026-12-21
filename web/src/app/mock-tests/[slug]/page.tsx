@@ -9,7 +9,7 @@ export const dynamicParams = false;
 export const generateStaticParams = () => courses.map((c) => ({ slug: c.mock.slug }));
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const c = getMock((await params).slug);
-  return c ? { title: c.mock.title, description: `${c.mock.questions.length}-question timed mock test for ${c.title.toLowerCase()}, scored with a full review.`, alternates: { canonical: `/mock-tests/${c.mock.slug}/` } } : {};
+  return c ? { title: c.mock.title, description: `Free ${c.mock.minutes}-minute, ${c.mock.questions.length}-question ${c.title.toLowerCase()} mock test. Scored on submit with a question-by-question review, saved to your dashboard.`, alternates: { canonical: `/mock-tests/${c.mock.slug}/` } } : {};
 }
 export default async function MockPage({ params }: P) {
   const c = getMock((await params).slug);

@@ -23,9 +23,19 @@ createServer(async (req, res) => {
   if (url.pathname.startsWith("/api/")) {
     const chunks: Buffer[] = [];
     for await (const c of req) chunks.push(c as Buffer);
-    const r = await handle({ method: req.method ?? "GET", path: url.pathname, headers: Object.fromEntries(Object.entries(req.headers).map(([k, v]) => [k, Array.isArray(v) ? v.join(",") : v])), body: Buffer.concat(chunks).toString() || undefined, ip: req.socket.remoteAddress ?? "", query: Object.fromEntries(url.searchParams) }, deps);
-    // Local http can't keep a Secure cookie on some browsers; drop the flag and __Host- rules here only.
-    res.writeHead(r.status, { ...r.headers, ...(r.cookies ? { "set-cookie": r.cookies.map((c) => c.replace("; Secure", "")) } : {}) });
+    const headers = Object.fromEntries(Object.entries(req.headers).map(([k, v]) => [k, Array.isArray(v) ? v.join(",") : v]));
+    // Plain http can't hold a Secure cookie, and a "__Host-" cookie must be Secure, so browsers drop it and
+    // nobody stays logged in. Here only: send it as a plain "anz_sess" cookie and map it back on the way in.
+    if (headers.cookie) headers.cookie = headers.cookie.replace(/(^|;\s*)anz_sess=/, "$1__Host-anz_sess=");
+    let r;
+    try {
+      r = await handle({ method: req.method ?? "GET", path: url.pathname, headers, body: Buffer.concat(chunks).toString() || undefined, ip: req.socket.remoteAddress ?? "", query: Object.fromEntries(url.searchParams) }, deps);
+    } catch (e) {
+      console.error("api error", e);
+      r = { status: 500, headers: { "content-type": "application/json" }, body: JSON.stringify({ error: "Something went wrong." }) };
+    }
+    const cookies = "cookies" in r && r.cookies ? r.cookies.map((c) => c.replace("; Secure", "").replace(/^__Host-anz_sess=/, "anz_sess=")) : null;
+    res.writeHead(r.status, { ...r.headers, ...(cookies ? { "set-cookie": cookies } : {}) });
     return res.end(r.body);
   }
   let p = decodeURIComponent(url.pathname);
@@ -33,7 +43,8 @@ createServer(async (req, res) => {
   const file = normalize(join(root, p));
   if (!file.startsWith(root)) { res.writeHead(400); return res.end(); }
   try {
-    await stat(file);
+    // Folders without a trailing slash (/courses) redirect like the live hosts do.
+    if ((await stat(file)).isDirectory()) { res.writeHead(301, { location: `${url.pathname}/${url.search}` }); return res.end(); }
     res.writeHead(200, { "content-type": types[extname(file)] ?? "application/octet-stream" });
     res.end(await readFile(file));
   } catch {
