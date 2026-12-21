@@ -35,6 +35,9 @@ for f in sorted(out.rglob("index.html")):
     body = mm.group(1)
     body = re.sub(r"<script[\s\S]*?</script>", "", body)
     body = re.sub(r"<!--\$-->|<!--/\$-->|<!-- -->", "", body)
+    # Links that were on-page anchors in the real site ("#contact" on Home) keep that meaning:
+    # app.js scrolls to the section on the current page instead of routing to a page of the same name.
+    body = re.sub(r'href="#([^"]+)"', r'href="#\1" data-local=""', body)
     body = re.sub(r'href="(/[^"]*)"', fix_href, body)
     name = route_name(rel)
     pages[name] = body

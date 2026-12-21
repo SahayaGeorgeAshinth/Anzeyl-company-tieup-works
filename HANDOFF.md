@@ -7,11 +7,12 @@ it before you stop. The rules are in CLAUDE.md.
 ## Last handoff
 
 - **Who stopped:** Claude Code on George's Mac
-- **When:** 21 Dec 2026, 08:33 UTC (14:03 IST)
-- **Branch and commit:** `claude-code`, the commit "Home and Students: layout fixes, conversion copy, SEO, real contact details"
-  on top of `main` 9a99e6e. Nothing unfinished. Pull request open from `claude-code` to `main` for George.
-- **Exact next step:** George reviews and merges the pull request. Then swap in Anzeyl's real course, service and
-  product text when it arrives, and have Anzeyl confirm the new FAQ answers (marked on the pages).
+- **When:** 21 Dec 2026, 08:42 UTC (14:12 IST)
+- **Branch and commit:** `claude-code`, the commit "Preview: on-page contact buttons scroll to the form", merged to `main`
+  by George's instruction through a pull request. Nothing unfinished.
+- **Exact next step:** swap in Anzeyl's real course, service and product text when it arrives, and have Anzeyl
+  confirm the new FAQ answers (marked on the pages). The preview artifact
+  (https://claude.ai/artifact/3dJNxVUZm9gqrrburkcswp) is up to date with `main`.
 
 ## Done (do not redo)
 
@@ -34,6 +35,8 @@ it before you stop. The rules are in CLAUDE.md.
   the call dock), seamless marquee loop, hydration warning on `<html>` fixed, tighter section spacing, compact hero orb
   on phones, hero-text failsafe, orange primary buttons, proof rows, end-of-section CTAs, FAQ sections with FAQPage
   data (`web/src/components/Faq.tsx`), keyword titles and descriptions, per-page Open Graph, course ItemList.
+- Preview: on-page anchors (Home's and Students' "#contact" buttons) are marked `data-local` by
+  `scripts/preview/build.py` and scroll to the form on the same page; the nav's Contact link still opens the Contact page.
 
 ## Next
 
