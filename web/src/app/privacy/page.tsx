@@ -22,7 +22,7 @@ export default function Privacy() {
         <h2>Your rights</h2>
         <p>You can ask to see, correct or delete your data, or withdraw consent, by writing to <a href={`mailto:${site.email}`}>{site.email}</a>. We reply within 30 days.</p>
         <h2>Contact</h2>
-        <p>{site.name}, {site.address.street}, {site.address.city} {site.address.postal}. Email <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
+        <p>{site.name}, {site.address.street}, {site.address.city}, {site.address.region} {site.address.postal}. Email <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
       </article></div></section>
     </>
   );

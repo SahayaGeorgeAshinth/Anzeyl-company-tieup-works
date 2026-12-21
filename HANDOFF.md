@@ -6,11 +6,12 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
-- **Who stopped:** cloud Claude (project thread)
-- **When:** 21 Dec 2026, 07:50 UTC (13:20 IST)
-- **Branch and commit:** `claude-cloud`, this commit on top of `main` 620937e. Nothing unfinished.
-- **Exact next step:** none open on the preview. The mobile "Preview" label now has a close button
-  (fixed on `claude-cloud`, preview artifact updated). Next is swapping in Anzeyl's real content when it arrives.
+- **Who stopped:** Claude Code on George's Mac
+- **When:** 21 Dec 2026, 08:33 UTC (14:03 IST)
+- **Branch and commit:** `claude-code`, the commit "Home and Students: layout fixes, conversion copy, SEO, real contact details"
+  on top of `main` 9a99e6e. Nothing unfinished. Pull request open from `claude-code` to `main` for George.
+- **Exact next step:** George reviews and merges the pull request. Then swap in Anzeyl's real course, service and
+  product text when it arrives, and have Anzeyl confirm the new FAQ answers (marked on the pages).
 
 ## Done (do not redo)
 
@@ -27,6 +28,13 @@ it before you stop. The rules are in CLAUDE.md.
 - Working preview: `scripts/preview/build.py` + `scripts/preview/app.js` build one-page `preview/index.html`
   (the preview host can't run the Next.js export: it reserves `_` paths and has no folder index pages).
 
+- Real contact details (from the 20 Dec 2026 agreement): phone and WhatsApp +91 90955 58355 (Nagoor Meeran),
+  full address L-194, Venkatapura, Santhosapuram, Sector 6, HSR Layout, Bengaluru 560102 (`web/src/site.ts`).
+- Home and Students pass (Claude Code, 21 Dec): phone-width overflow from the marquee fixed (it widened the page and
+  the call dock), seamless marquee loop, hydration warning on `<html>` fixed, tighter section spacing, compact hero orb
+  on phones, hero-text failsafe, orange primary buttons, proof rows, end-of-section CTAs, FAQ sections with FAQPage
+  data (`web/src/components/Faq.tsx`), keyword titles and descriptions, per-page Open Graph, course ItemList.
+
 ## Next
 
 1. Done 13:20 IST: preview checked in real headless Chrome. All 37 routes load with no console errors; sign-up,
@@ -37,7 +45,8 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Open items
 
-- Waiting on Anzeyl: real phone and WhatsApp numbers, the old site's text (the old site and its archive could
+- Waiting on Anzeyl: confirmation of the FAQ answers on Home and Students, whether to keep Nagoor's personal
+  number on the site or use a business number, the old site's text (the old site and its archive could
   not be reached), course syllabus, real product list, legal review of privacy policy and terms.
 - Deploying to any live host or domain, or touching Anzeyl's Hostinger, AWS or DNS, waits for George's yes.
   Under the plan, Anzeyl deploys into its own accounts using `docs/DEPLOY.md`.

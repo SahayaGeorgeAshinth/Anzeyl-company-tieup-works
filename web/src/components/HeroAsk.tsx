@@ -34,7 +34,7 @@ export function HeroAsk() {
     }}>
       <label htmlFor="askIn" className="vh">Your business problem</label>
       <input ref={input} id="askIn" name="q" maxLength={300} autoComplete="off" placeholder="e.g. Invoices typed in by hand" onInput={() => window.dispatchEvent(new Event("anzeyl:stir"))} />
-      <button className="btn pri" type="submit">Get a plan</button>
+      <button className="btn or" type="submit">Get my free plan</button>
     </form>
   );
 }
