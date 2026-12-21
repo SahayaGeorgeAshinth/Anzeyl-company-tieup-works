@@ -356,6 +356,7 @@ function route() {
   render(name, anchor);
 }
 document.addEventListener('click', e => { const a = e.target.closest('a[data-next]'); if (a) next = a.dataset.next; });
+{ const pv = $('#pvbar'); if (pv) { try { if (sessionStorage.getItem('anz_pv_hide')) pv.hidden = true; } catch {} $('button', pv)?.addEventListener('click', () => { pv.hidden = true; try { sessionStorage.setItem('anz_pv_hide', '1'); } catch {} }); } }
 addEventListener('hashchange', route);
 current = '';
 route();

@@ -64,7 +64,8 @@ doc = f"""<!DOCTYPE html>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>{css}
 .pvbar{{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:70;padding:10px 16px;border-radius:999px;background:var(--ink);color:#fff;font:500 13px/1.3 "IBM Plex Sans",sans-serif;box-shadow:0 12px 30px -12px rgba(22,19,43,.5);max-width:calc(100% - 24px);text-align:center}}
-@media(max-width:640px){{.pvbar{{bottom:92px}}}}
+.pvbar{{display:flex;align-items:center;gap:6px;padding-right:6px}}.pvbar button{{flex:none;width:32px;height:32px;border:0;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font:600 16px/1 sans-serif;cursor:pointer}}.pvbar[hidden]{{display:none}}
+@media(max-width:640px){{.pvbar{{bottom:92px;font-size:12px}}}}
 </style>
 </head>
 <body>
@@ -72,7 +73,7 @@ doc = f"""<!DOCTYPE html>
 {chrome.split('<footer>')[0]}
 <main id="main"></main>
 <footer>{chrome.split('<footer>')[1]}
-<p class="pvbar">Preview: accounts, scores and enquiries stay in this browser.</p>
+<p class="pvbar" id="pvbar"><span>Preview: accounts, scores and enquiries stay in this browser.</span><button type="button" aria-label="Hide this note">&times;</button></p>
 {templates}
 <script type="application/json" id="data">{json.dumps(data).replace("</", "<\\/")}</script>
 <script type="application/json" id="routes">{json.dumps(titles)}</script>
