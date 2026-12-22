@@ -106,7 +106,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const dir = i > 0 ? process.argv[i + 1] : "content/articles";
   const only = process.argv.slice(2).filter((x, k, l) => x !== "--dir" && l[k - 1] !== "--dir");
   const drafts = loadArticles(dir), have = loadArticles();
-  const map = existsSync(join(root, "content/topics.json")) ? read("content/topics.json") : [];
+  const map = existsSync(join(root, "content/topics.json")) ? read("content/topics.json").filter((t) => !t.later) : [];
   const routes = knownRoutes([...have, ...drafts, ...map]);
   const courses = new Set(read("content/courses.json").courses.map((c) => c.slug));
   let bad = 0;

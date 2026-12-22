@@ -132,7 +132,8 @@
   "title": "Building a Kannada WhatsApp chatbot: what works, what fails",
   "query": "kannada whatsapp chatbot for business",
   "mustInclude": "30 real test messages in Kannada script, Kanglish and mixed text, with the bot's actual replies, failures and fixes, scored by a native reader. Do not publish until that test has been done.",
-  "wave": 4
+  "wave": 4,
+  "later": "needs a test scored by a native reader"
  },
  {
   "slug": "how-to-use-ai-in-small-business-india",
@@ -384,7 +385,8 @@
   "title": "How we built our own learning portal: decisions and trade-offs",
   "query": "learning portal development case study",
   "mustInclude": "Write-up of Anzeyl's own product, labelled as such: screenshots, architecture diagram, login and scoring decisions, what was hard, what is still missing and what a similar build must plan for. No invented user numbers.",
-  "wave": 2
+  "wave": 2,
+  "later": "covered by /work/learning-portal/"
  },
  {
   "slug": "whatsapp-ai-bot-build-log",
@@ -393,7 +395,8 @@
   "title": "Build log: a WhatsApp enquiry bot, tested with 50 questions",
   "query": "how to build a whatsapp ai chatbot for business",
   "mustInclude": "Real build with flow diagram, prompt and handover rules, the 50 test questions, pass and fail results, cost log and fixes. Publish only after the test has been run on a demo bot.",
-  "wave": 3
+  "wave": 3,
+  "later": "needs the bot to be built and tested"
  },
  {
   "slug": "ai-document-extraction-test",
@@ -402,7 +405,8 @@
   "title": "We tested AI on messy business documents: the error log",
   "query": "ai document data extraction accuracy",
   "mustInclude": "Own experiment on self-made or permitted documents (clean PDF, scan, phone photo, handwriting) with field-level accuracy, error categories, method and downloadable test sheet. Publish measured results only.",
-  "wave": 4
+  "wave": 4,
+  "later": "needs a real test on documents"
  },
  {
   "slug": "website-speed-static-export-case",
@@ -411,7 +415,8 @@
   "title": "How we made this website fast, and how to check yours",
   "query": "how to make a business website load faster",
   "mustInclude": "Measured Core Web Vitals of the live Anzeyl site with method and date, the specific changes made, a short code or config example, and a five-step check an owner can run on any site.",
-  "wave": 4
+  "wave": 4,
+  "later": "needs the live site"
  },
  {
   "slug": "fake-internship-offer-letter-check",
@@ -528,7 +533,8 @@
   "title": "ChatGPT, Gemini or Claude? 8 student tasks compared",
   "query": "chatgpt vs gemini vs claude for students",
   "mustInclude": "Eight identical student prompts run on each free plan, with outputs, scoring rubric, winner per task, limits hit and the test date. Publish only tests actually run.",
-  "wave": 3
+  "wave": 3,
+  "later": "needs the same tasks run in all three apps"
  },
  {
   "slug": "use-ai-without-plagiarism",
