@@ -1,0 +1,472 @@
+{
+  "slug": "indiamart-leads-to-crm-and-whatsapp",
+  "audience": "business",
+  "cluster": "Leads, enquiries and quotes",
+  "title": "Send IndiaMART leads to your CRM and WhatsApp automatically",
+  "seo": "IndiaMART Leads to CRM and WhatsApp: Full Setup",
+  "description": "Push or Pull API, a field map, duplicate rules, an alarm before IndiaMART's 48-hour cut-off, and three first messages that respect WhatsApp's consent rule.",
+  "query": "indiamart leads to crm and whatsapp",
+  "course": null,
+  "service": "workflow-automation",
+  "topic": "sending IndiaMART leads to a CRM and WhatsApp",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "Use IndiaMART's Push API to send each new lead to your CRM as it arrives. Run the Pull API every hour as a safety check, because IndiaMART switches Push off if your system doesn't accept leads for more than 48 hours. For WhatsApp, reply automatically when the buyer has messaged you there or agreed to it. Don't send an automatic message to every phone number.",
+    "Both APIs are for paid sellers, and IndiaMART sells them as [an add-on service](https://help.indiamart.com/knowledge-base/im-lms-leads-api). Its help pages don't show a price, so ask your account manager before you plan anything else."
+  ],
+  "takeaways": [
+    "Push for speed, Pull for checking and for old leads. Use both.",
+    "Remove duplicates by UNIQUE_QUERY_ID only. The same buyer with a new ID is a new enquiry, so link it instead of deleting it.",
+    "No new leads in the CRM can mean a quiet day or a broken link. Comparing with Pull every hour tells you which.",
+    "A phone number in a lead isn't a clear yes to WhatsApp messages. Get the yes, then send.",
+    "If you use Zoho CRM, IndiaMART's official plugin may be all you need. Check it before you pay for custom work."
+  ],
+  "sections": [
+    {
+      "h": "First, check if a ready-made option is enough",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Your situation",
+            "Start with",
+            "Watch out for"
+          ],
+          "rows": [
+            [
+              "You only want WhatsApp chats beside your leads",
+              "IM Insta, IndiaMART's own WhatsApp link inside Lead Manager",
+              "It uses your IndiaMART call number (PNS). Chats on that number then show only in Lead Manager, not in a phone app"
+            ],
+            [
+              "You use Zoho CRM",
+              "IndiaMART's official real-time plugin",
+              "There are two plugins. The older Pull plugin is [being phased out](https://help.indiamart.com/knowledge-base/lms-zoho-crm-integration/)"
+            ],
+            [
+              "Your CRM is in IndiaMART's Push API list",
+              "The CRM's own connector",
+              "Ask how it handles duplicates and who is told when it fails"
+            ],
+            [
+              "Your CRM isn't listed, but a no-code tool connects to it",
+              "A no-code webhook",
+              "You must add the duplicate check and the alarm yourself"
+            ],
+            [
+              "You have an in-house CRM, or rules no connector follows",
+              "A small custom receiver",
+              "Someone must own it. IndiaMART says its team won't help with the integration"
+            ]
+          ],
+          "caption": "Try the rows from top to bottom. Stop at the first one that does the job."
+        },
+        {
+          "t": "p",
+          "x": "If you get a few leads a day and one person answers them all from the Lead Manager app, you may not need any of this yet."
+        }
+      ]
+    },
+    {
+      "h": "Push or Pull: what IndiaMART's own pages say",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Point",
+            "Push API",
+            "Pull API"
+          ],
+          "rows": [
+            [
+              "How it works",
+              "IndiaMART sends each lead to your web address",
+              "Your system asks IndiaMART for leads"
+            ],
+            [
+              "Speed",
+              "Real time",
+              "Every 5 minutes at the fastest"
+            ],
+            [
+              "Old leads",
+              "None from before you switched it on",
+              "Last 365 days, up to 7 days in one request"
+            ],
+            [
+              "If your system is down",
+              "It retries at regular intervals, then switches off after more than 48 hours of failure",
+              "Nothing is lost. Ask again for the missed time"
+            ],
+            [
+              "What can stop it",
+              "Any reply other than HTTP code 200 counts as a failure",
+              "The key expires after 7 days without use. More than 5 requests in a minute blocks it for 15 minutes"
+            ],
+            [
+              "Set-up",
+              "A public https address, plus an OTP to your primary mobile",
+              "A secret key made in Lead Manager"
+            ],
+            [
+              "Best use",
+              "Every new lead",
+              "Hourly check, recovery and history"
+            ]
+          ],
+          "caption": "From IndiaMART's Push API page (updated 1 June 2026) and Pull API page (updated 11 December 2025)."
+        },
+        {
+          "t": "p",
+          "x": "Both are under Lead Manager, in the three-dot menu, then Import/Export Leads. The [Push API page](https://help.indiamart.com/knowledge-base/integration-of-indiamarts-lead-manager-crm-push-api-with-third-party-crms-real-time-push-of-leads) also has a test screen that sends a sample lead to your address."
+        },
+        {
+          "t": "p",
+          "x": "Neither API sends everything. Text replies, call-backs and calls that didn't connect stay in Lead Manager. So if your staff keep chatting there, the CRM won't show that part of the story. Decide which of the two is the place to work."
+        }
+      ]
+    },
+    {
+      "h": "Field map: where each detail goes",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "IndiaMART field",
+            "CRM field",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "UNIQUE_QUERY_ID",
+              "IndiaMART ID (unique)",
+              "Never edit it. This is your duplicate check"
+            ],
+            [
+              "QUERY_TYPE",
+              "Lead source detail",
+              "W direct enquiry, B BuyLead, P phone call, BIZ catalogue view, WA WhatsApp enquiry"
+            ],
+            [
+              "QUERY_TIME",
+              "Enquiry time",
+              "Keep this separate from the time your CRM created the record"
+            ],
+            [
+              "SENDER_NAME",
+              "Contact name",
+              "\"IndiaMART Buyer\" means the name is missing. Don't greet anyone with it"
+            ],
+            [
+              "SENDER_MOBILE",
+              "Phone",
+              "Arrives like +91-9999999999. Save as 919999999999"
+            ],
+            [
+              "SENDER_EMAIL",
+              "Email",
+              "A lead always has a mobile or an email, but maybe not both"
+            ],
+            [
+              "SENDER_COMPANY, SENDER_CITY, SENDER_STATE",
+              "Company, city, state",
+              "Can be empty. Don't make them compulsory, or the CRM may reject the lead"
+            ],
+            [
+              "QUERY_PRODUCT_NAME",
+              "Product asked for",
+              "Match it to your own product list for routing"
+            ],
+            [
+              "QUERY_MESSAGE",
+              "Description",
+              "Allow long text, line breaks, and Hindi, Kannada or other scripts"
+            ],
+            [
+              "CALL_DURATION, RECEIVER_MOBILE",
+              "Call notes",
+              "Filled for phone leads only"
+            ],
+            [
+              "Not sent by IndiaMART",
+              "WhatsApp permission: yes or no, date, how",
+              "Add this field yourself. Start every lead at no"
+            ]
+          ],
+          "caption": "Field names from IndiaMART's documentation. The rules are our suggestions."
+        },
+        {
+          "t": "p",
+          "x": "For Zoho CRM, IndiaMART publishes [its exact Zoho field mapping](https://help.indiamart.com/knowledge-base/integrating-indiamarts-lead-manager-with-zoho-crm-in-real-time). It puts the whole buyer name in Last_Name and the message in Description."
+        }
+      ]
+    },
+    {
+      "h": "Duplicate rules that don't lose orders",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "IndiaMART says one buyer who sends two enquiries and makes a call gives three leads with three IDs. If you delete \"duplicates\" by phone number, you may throw away a second order."
+        },
+        {
+          "t": "table",
+          "head": [
+            "What arrives",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Same UNIQUE_QUERY_ID again (a retry, or Push and Pull both sent it)",
+              "Ignore it and answer 200"
+            ],
+            [
+              "New ID, same phone or email, within 7 days",
+              "Keep it. Link it to the open deal, give it to the same salesperson, and send no second first message"
+            ],
+            [
+              "New ID, same phone or email, after 7 days",
+              "Keep it as a new enquiry under the same contact"
+            ],
+            [
+              "Same name, but different phone and email",
+              "Treat as different people"
+            ]
+          ],
+          "caption": "The 7-day limit is our starting point. Use 30 days if your deals take longer."
+        }
+      ]
+    },
+    {
+      "h": "An alarm well before the 48 hours run out",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example: your server stops accepting leads at 9 am on Saturday. The 48 hours end at 9 am on Monday, before most offices have noticed. An alarm that says \"no leads today\" doesn't help, because some Sundays really are quiet."
+        },
+        {
+          "t": "p",
+          "x": "A better check: every hour, ask the Pull API for the last 24 hours and compare its IDs with your CRM. If Pull has a lead that your CRM doesn't, Push is broken, and you can save the missed lead at once. The hourly call also stops the Pull key from expiring."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Time since the first missed lead",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Within about 1 hour",
+              "Message the person who looks after the system and the sales head. Missed leads are recovered through Pull"
+            ],
+            [
+              "4 hours",
+              "If it isn't fixed, phone the owner"
+            ],
+            [
+              "24 hours",
+              "Point Push to a simple backup address that stores the lead and answers 200"
+            ],
+            [
+              "After 48 hours",
+              "Push may be off. Fix the fault, switch Push on again in Lead Manager, and fetch the gap through Pull"
+            ]
+          ],
+          "caption": "The 48-hour limit is IndiaMART's. The earlier steps are our suggestion."
+        },
+        {
+          "t": "p",
+          "x": "Two more things to set up. Use an outside uptime monitor, because a dead server can't report its own failure. And send IndiaMART's test lead once a week."
+        }
+      ]
+    },
+    {
+      "h": "WhatsApp: who you may message, and three messages to copy",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Meta says a business must get [opt-in permission](https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in) before it messages someone on WhatsApp. The permission can be general, but it must name your business. We read IndiaMART's terms of use. Users agree that their details can be shared with other users. We found no line that gives each seller permission to send WhatsApp messages, though we didn't check the wording on every enquiry form. So our cautious reading is that an enquiry alone isn't a clear opt-in. This isn't legal advice."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Lead type",
+            "First contact",
+            "Automatic WhatsApp?"
+          ],
+          "rows": [
+            [
+              "WA, WhatsApp enquiry",
+              "Reply in the same chat",
+              "Yes, within 24 hours of the buyer's last message"
+            ],
+            [
+              "W, direct enquiry",
+              "Call, and send message 1 through Lead Manager or email",
+              "Only after the buyer writes to you or says yes"
+            ],
+            [
+              "B, BuyLead",
+              "Call, and send message 1",
+              "Only after a yes. This buyer hasn't chosen you yet"
+            ],
+            [
+              "P, phone call",
+              "Ask on the call: \"May I send the details on WhatsApp?\"",
+              "Yes, after you record the yes"
+            ],
+            [
+              "BIZ, catalogue view",
+              "None, or a call if the product is high value",
+              "No"
+            ]
+          ],
+          "caption": "Our cautious plan. Many tools send a template to every lead instead."
+        },
+        {
+          "t": "copy",
+          "label": "Message 1: Lead Manager or email reply that lets the buyer start the chat",
+          "x": "Hello, this is [your name] from [company]. Thank you for your enquiry about [product].\n\nTo send a correct price I need three things: size or grade, quantity, and delivery city.\n\nReply here, or message us on WhatsApp if that is easier:\nhttps://wa.me/91XXXXXXXXXX?text=My%20enquiry%20about%20[product]"
+        },
+        {
+          "t": "copy",
+          "label": "Message 2: WhatsApp template, sent after the buyer said yes",
+          "x": "Hello {{1}}, this is {{2}} from {{3}}. You agreed to get details on WhatsApp for your enquiry about {{4}}.\n\nPlease reply with the size or grade, quantity and delivery city, and we will prepare your quotation.\n\nReply STOP if you do not want messages from us."
+        },
+        {
+          "t": "copy",
+          "label": "Message 3: reply when the buyer has messaged you on WhatsApp first",
+          "x": "Thank you for messaging [company] about [product]. [Name] will send your quotation by [time you can keep].\n\nPlease share the size or grade, quantity and delivery city.\n\nMay we also send you price updates for this product on WhatsApp? Reply YES or NO. You can stop them at any time."
+        },
+        {
+          "t": "p",
+          "x": "In message 1, write any space in the link as %20. Message 2 must be a template that Meta has approved, because the buyer hasn't written to you in the last 24 hours. Keep offers and discounts out of it. Meta counts any template with promotion in it as marketing, which has its own rate. A delivered template is charged, so check [WhatsApp API charges in India](/business-guides/whatsapp-business-api-charges-india/). Automatic sending from a CRM needs the API, not only [the free WhatsApp Business app](/business-guides/whatsapp-business-app-vs-api/)."
+        },
+        {
+          "t": "p",
+          "x": "If a buyer replies STOP or NO, set the permission field to no. After that, no automatic message should go to that number."
+        }
+      ]
+    },
+    {
+      "h": "For your developer: a small receiver and the hourly check",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Owners can skip this part. We ran this code on our own computer with five made-up leads and a stand-in for IndiaMART's Pull API. We haven't run it against a live IndiaMART account. It uses only Python's standard library and saves to SQLite, so replace that part with your CRM's API."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import json, os, re, sqlite3\nfrom http.server import BaseHTTPRequestHandler, HTTPServer\n\ndb = sqlite3.connect(\"leads.db\")\ndb.execute(\"\"\"CREATE TABLE IF NOT EXISTS leads(id TEXT PRIMARY KEY, type TEXT,\n  asked_at TEXT, phone TEXT, email TEXT, linked_to TEXT, raw TEXT)\"\"\")\n\ndef clean_phone(raw):\n    raw = (raw or \"\").strip()\n    d = re.sub(r\"\\D\", \"\", raw)\n    if raw.startswith(\"+\"):\n        return d                              # country code already there\n    d = d.lstrip(\"0\")\n    return \"91\" + d if len(d) == 10 else d\n\ndef save(r):\n    qid = str(r[\"UNIQUE_QUERY_ID\"])\n    if db.execute(\"SELECT 1 FROM leads WHERE id=?\", (qid,)).fetchone():\n        return \"duplicate, ignored\"\n    phone = clean_phone(r.get(\"SENDER_MOBILE\"))\n    email = (r.get(\"SENDER_EMAIL\") or \"\").strip().lower()\n    # Same buyer in the last 7 days? Link the leads. Never drop the new one.\n    old = db.execute(\"\"\"SELECT COALESCE(linked_to, id) FROM leads\n        WHERE ((phone<>'' AND phone=?) OR (email<>'' AND email=?))\n        AND asked_at >= datetime(?, '-7 days') ORDER BY asked_at LIMIT 1\"\"\",\n        (phone, email, r[\"QUERY_TIME\"])).fetchone()\n    link = old[0] if old else None\n    with db:                                  # saved to disk before we answer 200\n        db.execute(\"INSERT INTO leads VALUES(?,?,?,?,?,?,?)\", (qid, r[\"QUERY_TYPE\"],\n            r[\"QUERY_TIME\"], phone, email, link, json.dumps(r, ensure_ascii=False)))\n    return f\"saved, same buyer as {link}\" if link else \"saved, new buyer\"\n\nclass Hook(BaseHTTPRequestHandler):\n    def do_POST(self):\n        if self.path != \"/indiamart/\" + os.environ[\"IM_SECRET\"]:\n            return self.answer(404, \"wrong address\")\n        try:\n            size = int(self.headers[\"Content-Length\"])\n            body = json.loads(self.rfile.read(size))\n            note = save(body[\"RESPONSE\"])\n        except Exception as e:                # not saved, so never say 200\n            return self.answer(500, \"not saved: \" + type(e).__name__)\n        self.answer(200, note)\n    def answer(self, code, note):\n        self.send_response(code); self.end_headers(); self.wfile.write(note.encode())\n\nif __name__ == \"__main__\":\n    HTTPServer((\"127.0.0.1\", 8080), Hook).serve_forever()",
+          "caption": "receiver.py: checks the secret address, saves the lead, and only then answers 200."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import json, os, urllib.parse, urllib.request\nfrom datetime import datetime, timedelta\nfrom zoneinfo import ZoneInfo\nfrom receiver import db, save\n\nURL = os.environ.get(\"IM_PULL_URL\", \"https://mapi.indiamart.com/wservce/crm/crmListing/v2/\")\nnow = datetime.now(ZoneInfo(\"Asia/Kolkata\")).replace(tzinfo=None)\n\ndef alert(text):\n    print(\"ALERT:\", text)                     # swap for an email or SMS to two people\n\nfmt = \"%d-%b-%Y%H:%M:%S\"\nquery = urllib.parse.urlencode({\"glusr_crm_key\": os.environ[\"IM_PULL_KEY\"],\n    \"start_time\": (now - timedelta(hours=24)).strftime(fmt), \"end_time\": now.strftime(fmt)})\ntry:\n    data = json.load(urllib.request.urlopen(URL + \"?\" + query, timeout=30))\nexcept Exception as e:\n    data = {\"CODE\": type(e).__name__}\n\nif data[\"CODE\"] == 204:\n    print(\"OK: IndiaMART has no leads for the last 24 hours. A quiet day.\")\nelif data[\"CODE\"] != 200:\n    alert(f\"the check itself failed ({data['CODE']}). Look at the Pull API key.\")\nelse:\n    have = {row[0] for row in db.execute(\"SELECT id FROM leads\")}\n    cutoff = str(now - timedelta(minutes=15))  # give Push 15 minutes to arrive\n    missed = [r for r in data[\"RESPONSE\"]\n              if str(r[\"UNIQUE_QUERY_ID\"]) not in have and r[\"QUERY_TIME\"] < cutoff]\n    for r in missed:\n        save(r)\n    if missed:\n        oldest = min(r[\"QUERY_TIME\"] for r in missed)\n        alert(f\"Push missed {len(missed)} of {len(data['RESPONSE'])} leads. \"\n              f\"Oldest: {oldest}. Now recovered through Pull.\")\n    else:\n        print(f\"OK: all {len(data['RESPONSE'])} leads arrived.\")",
+          "caption": "watch.py: run it every hour with cron."
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "E1001 enquiry               200  saved, new buyer\nE1001 sent again            200  duplicate, ignored\nE1002 call, same phone      200  saved, same buyer as E1001\nE1003 email only            200  saved, new buyer\nE1004 Singapore phone       200  saved, new buyer\nBroken message              500  not saved: KeyError\nWrong secret in the URL     404  wrong address\nwatch.py, E1005 never pushed\n  ALERT: Push missed 1 of 5 leads. Oldest: 2026-12-22 14:50:00. Now recovered through Pull.\nwatch.py, run again\n  OK: all 5 leads arrived.\nwatch.py, no leads at all\n  OK: IndiaMART has no leads for the last 24 hours. A quiet day.\nwatch.py, expired key\n  ALERT: the check itself failed (401). Look at the Pull API key.",
+          "caption": "The output of our test script, which posted sample leads to both files. The code 200 is what IndiaMART would see."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Save first, answer 200 second, message third.** If you answer 200 before saving and then crash, IndiaMART thinks the lead is safe. Send WhatsApp messages from a separate job, so a slow WhatsApp call can't make Push fail.",
+            "**Keep the address secret.** IndiaMART's page describes no signature or password on the push, so anyone who knows the address could post fake leads. Put a long random text in it.",
+            "**Put it behind https.** IndiaMART asks for an https address. Run a web server with a certificate in front of this script.",
+            "**Protect the Pull key.** IndiaMART warns that anyone who has it can read your leads."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Test it before you trust it",
+      "blocks": [
+        {
+          "t": "copy",
+          "label": "Go-live checklist",
+          "x": "[ ] Test lead from IndiaMART's Push screen appears in the CRM\n[ ] The same test lead sent twice creates one record\n[ ] Two enquiries from one phone create two linked records\n[ ] A lead with an email and no phone is saved\n[ ] A message in Hindi or Kannada is readable in the CRM\n[ ] Receiver switched off for one hour: the alert reaches two people\n[ ] The missed lead is recovered through Pull\n[ ] A lead marked WhatsApp permission = no gets no automatic message\n[ ] STOP changes the permission field to no\n[ ] One named person looks at IndiaMART's failure log every Monday"
+        },
+        {
+          "t": "p",
+          "x": "Do you also get leads from property portals? The approach is similar, but the way in is different: see [99acres and MagicBricks leads to a CRM](/business-guides/99acres-magicbricks-leads-to-crm/). If you'd like someone to build this for you, see our [workflow automation](/services/workflow-automation/) service."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is the IndiaMART API free?",
+      "No. IndiaMART calls it a paid add-on for paid sellers, and it can't be bought alone. We found no price on its help pages, so ask your account manager."
+    ],
+    [
+      "Can I bring old IndiaMART leads into my CRM?",
+      "Yes, through the Pull API. It covers the last 365 days, with up to 7 days in each request. Leads from before you created the key become available 24 hours after you create it."
+    ],
+    [
+      "Why did my IndiaMART leads stop coming to the CRM?",
+      "Open the Push API failure log in Lead Manager. Any status other than 200 means your address didn't accept the lead. If Push has been switched off after 48 hours of failures, fix the address first, then switch it on again. For Pull, check that the key hasn't expired."
+    ],
+    [
+      "Can I send a normal WhatsApp message to a new IndiaMART lead?",
+      "Through the API, not first. Until the buyer writes to you, only an approved template can be sent. After the buyer writes, you can send normal messages for 24 hours, and each new message from the buyer restarts that time."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Push API integration guide, IndiaMART Help (checked 22 Dec 2026)",
+      "url": "https://help.indiamart.com/knowledge-base/integration-of-indiamarts-lead-manager-crm-push-api-with-third-party-crms-real-time-push-of-leads"
+    },
+    {
+      "title": "Pull API integration guide, IndiaMART Help (checked 22 Dec 2026)",
+      "url": "https://help.indiamart.com/knowledge-base/lms-crm-integration-v2"
+    },
+    {
+      "title": "IndiaMART Leads API overview, IndiaMART Help (checked 22 Dec 2026)",
+      "url": "https://help.indiamart.com/knowledge-base/im-lms-leads-api"
+    },
+    {
+      "title": "Real-time Zoho CRM plugin and field mapping, IndiaMART Help (checked 22 Dec 2026)",
+      "url": "https://help.indiamart.com/knowledge-base/integrating-indiamarts-lead-manager-with-zoho-crm-in-real-time"
+    },
+    {
+      "title": "Older Zoho CRM Pull plugin, with phase-out notice, IndiaMART Help (checked 22 Dec 2026)",
+      "url": "https://help.indiamart.com/knowledge-base/lms-zoho-crm-integration/"
+    },
+    {
+      "title": "IM Insta: WhatsApp in Lead Manager, IndiaMART Help (checked 22 Dec 2026)",
+      "url": "https://help.indiamart.com/knowledge-base/im-insta"
+    },
+    {
+      "title": "Terms of use, IndiaMART (checked 22 Dec 2026)",
+      "url": "https://www.indiamart.com/terms-of-use.html"
+    },
+    {
+      "title": "Get opt-in for WhatsApp, Meta for Developers (checked 22 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in"
+    },
+    {
+      "title": "WhatsApp Business Messaging Policy, WhatsApp (checked 22 Dec 2026)",
+      "url": "https://whatsappbusiness.com/policy/"
+    },
+    {
+      "title": "Template categorization, Meta for Developers (checked 22 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization"
+    },
+    {
+      "title": "Pricing on the WhatsApp Business Platform, Meta for Developers (checked 22 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
+    }
+  ],
+  "related": [
+    "whatsapp-business-api-charges-india",
+    "whatsapp-business-app-vs-api",
+    "99acres-magicbricks-leads-to-crm",
+    "custom-crm-vs-zoho-crm"
+  ]
+}

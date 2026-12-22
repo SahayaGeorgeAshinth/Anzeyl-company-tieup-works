@@ -1,0 +1,481 @@
+{
+  "slug": "erpnext-vs-odoo-vs-custom-erp",
+  "audience": "business",
+  "cluster": "Build or buy",
+  "title": "ERPNext, Odoo or custom ERP for a small manufacturer",
+  "seo": "ERPNext vs Odoo vs Custom ERP for Manufacturers",
+  "description": "Compare ERPNext, Odoo and custom ERP on BOM, job work, GST, shop floor and quality, with a first-year cost sheet and a demo script to test them.",
+  "query": "erpnext vs odoo vs custom erp for small manufacturer",
+  "course": null,
+  "service": "custom-software",
+  "topic": "ERP for a small factory",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "If you send material out for job work and want no fee per user, try ERPNext first. If you care most about a ready-made screen for shop floor workers, and can pay per user, try Odoo Enterprise. Don't start with a custom ERP. Build only the part that neither of them handles, and connect it.",
+    "In our example factory with 12 office users and 8 shop floor workers, the first year costs about Rs 2.9 lakh on ERPNext, Rs 4.4 lakh on Odoo and Rs 19.4 lakh for a custom system, before GST. That includes your own staff's time, which many quotes leave out."
+  ],
+  "takeaways": [
+    "ERPNext has no per-user fee and no paid edition. You pay for hosting and setup.",
+    "Free Odoo Community includes manufacturing, but not the Quality app, the shop floor screen or full accounting.",
+    "For GST job work, ERPNext's India app makes the ITC-04 file. Odoo's India guide doesn't mention ITC-04, so ask to see it.",
+    "Entering items, BOMs and stock, plus training, takes about 422 staff hours in our example, whichever system you choose.",
+    "Judge each system with your own product, including a short return and rejected pieces."
+  ],
+  "sections": [
+    {
+      "h": "Process by process",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This table is based on each product's own documentation, not on tests by us. \"Odoo\" here means the paid Enterprise edition unless it says Community."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Process",
+            "ERPNext",
+            "Odoo",
+            "Custom ERP"
+          ],
+          "rows": [
+            [
+              "BOM",
+              "[Multi-level BOMs](https://docs.frappe.io/erpnext/bill-of-materials) with operations and scrap. A submitted BOM can't be edited, so you make a new one",
+              "[BOMs](https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/basic_setup/bill_configuration.html) with operations, work centres and product variants. In Community too",
+              "Built to your rules. You pay for every rule"
+            ],
+            [
+              "Planning",
+              "[Production Plan](https://docs.frappe.io/erpnext/production-plan) groups sales orders and works out the material to buy",
+              "Manufacturing orders in both editions. The scheduling screen is Enterprise only",
+              "Often the costliest part to get right"
+            ],
+            [
+              "Sending job work out",
+              "[Subcontracting](https://docs.frappe.io/erpnext/subcontracting) tracks material lying with the job worker",
+              "[Subcontracting](https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/subcontracting.html) can send components when you confirm the purchase order",
+              "Possible, but stock and GST rules must be specified"
+            ],
+            [
+              "Doing job work for others",
+              "[Subcontracting Inward](https://docs.frappe.io/erpnext/subcontracting-inward) handles material the customer gives you",
+              "Ask for a demo. The subcontracting guide covers only work you send out",
+              "A fair reason to build, if neither one fits"
+            ],
+            [
+              "GST",
+              "The free [India Compliance app](https://docs.indiacompliance.app/) covers e-invoice, e-way bill, GSTR-1 and GSTR-2B matching",
+              "[India module](https://www.odoo.com/documentation/20.0/applications/finance/fiscal_localizations/india.html) covers e-invoice, e-way bill, GSTR-1 and GSTR-2B matching",
+              "Don't build this. Connect to a GST service or your accounts software"
+            ],
+            [
+              "Shop floor",
+              "[Job Cards](https://docs.frappe.io/erpnext/job-card) record start, stop, worker, quantity and pending quantity",
+              "[Shop Floor app](https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/shop_floor/shop_floor_overview.html) with a view for each work centre. Enterprise only",
+              "Can be one large button in Kannada or Hindi"
+            ],
+            [
+              "Quality",
+              "[Quality Inspection](https://docs.frappe.io/erpnext/quality-inspection) on incoming, in-process and outgoing goods. A failed check can stop the entry",
+              "[Quality control points](https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/quality/quality_management/quality_control_points.html) by operation, random or periodic. Enterprise only",
+              "Only if a customer needs a special report"
+            ]
+          ],
+          "caption": "Read on 22 December 2026. Odoo pages are for version 20."
+        }
+      ]
+    },
+    {
+      "h": "Job work and ITC-04: ask about this first",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Many small factories send parts out for plating, coating, dyeing or machining. GST law asks you to report those goods in Form ITC-04. The [GST portal's manual](https://tutorial.gst.gov.in/userguide/inputtaxcredit/Manual_itc04.htm) says to file every half-year if your turnover is above Rs 5 crore, and once a year if it isn't."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**ERPNext:** the India Compliance app [links goods that come back to the challan that sent them](https://docs.indiacompliance.app/docs/configuration/job_work), and exports the ITC-04 file for the GST portal.",
+            "**Odoo:** the India guide shows how to print a delivery challan from a delivery order. We searched that page on 22 December 2026 and found no mention of ITC-04. It may still be possible, so ask the vendor to show it and say whether it is standard or an extra module."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If you do it in Excel today with ten challans a month, this may not matter. With a hundred, it probably decides the choice."
+        }
+      ]
+    },
+    {
+      "h": "What they charge",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Cost",
+            "ERPNext",
+            "Odoo"
+          ],
+          "rows": [
+            [
+              "Software",
+              "Free, with [no per-user fee](https://frappe.io/erpnext/pricing)",
+              "[Standard Rs 725, Custom Rs 1,350](https://www.odoo.com/pricing) per user per month, paid yearly. New customers pay Rs 580 or Rs 1,080 for the first 12 months"
+            ],
+            [
+              "Shop floor workers",
+              "No extra fee",
+              "Light user, Rs 195 a month. Odoo quotes this after a meeting"
+            ],
+            [
+              "Hosting",
+              "New Frappe Cloud from Rs 2,500 a month. The 4 GB size is Rs 5,000. Free on your own server",
+              "Included on Odoo Online"
+            ],
+            [
+              "Setup help",
+              "[Manufacturing starter pack](https://frappe.io/starter-pack): Rs 1,00,000 for 50 hours, under 50 users, no custom development",
+              "[Success pack](https://www.odoo.com/pricing-packs): Rs 1,86,150 for 50 hours, or Rs 1,58,227.50 as a new customer's first pack"
+            ],
+            [
+              "Your own custom code",
+              "Allowed",
+              "Not on Odoo Online. You need the Custom plan, with Odoo.sh or your own server"
+            ]
+          ],
+          "caption": "Published prices before GST, read on 22 December 2026."
+        },
+        {
+          "t": "p",
+          "x": "Frappe's starter pack page describes its packs in two different ways, including how long support lasts after you go live. Get the hours, data import and support period in writing before you pay. Payment is in advance and isn't refunded once work starts."
+        }
+      ]
+    },
+    {
+      "h": "First-year cost worksheet",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example, with an invented factory: 12 office users, 8 shop floor workers, 400 items, 120 BOMs, and 150 customers and suppliers. Staff time costs Rs 200 an hour. The custom build is assumed at 1,800 hours at Rs 1,000. That isn't a market rate or an Anzeyl price."
+        },
+        {
+          "t": "table",
+          "head": [
+            "First-year cost",
+            "ERPNext",
+            "Odoo Standard",
+            "Custom ERP"
+          ],
+          "rows": [
+            [
+              "Software and hosting",
+              "Rs 60,000",
+              "Rs 1,02,240",
+              "Rs 60,000"
+            ],
+            [
+              "Setup pack or build",
+              "Rs 1,00,000",
+              "Rs 1,58,228",
+              "Rs 18,00,000"
+            ],
+            [
+              "25 more partner hours",
+              "Rs 50,000",
+              "Rs 95,500",
+              "In the build"
+            ],
+            [
+              "Your staff's time, 422 hours",
+              "Rs 84,400",
+              "Rs 84,400",
+              "Rs 84,400"
+            ],
+            [
+              "Total",
+              "Rs 2,94,400",
+              "Rs 4,40,368",
+              "Rs 19,44,400"
+            ]
+          ],
+          "caption": "Before GST. ERPNext's 25 extra hours use the pack's rate of Rs 2,000 an hour. Odoo's use its Basic pack at the full price."
+        },
+        {
+          "t": "p",
+          "x": "Your staff's time is made up of:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Work",
+            "How we counted",
+            "Hours"
+          ],
+          "rows": [
+            [
+              "Enter items",
+              "400 at 6 minutes",
+              "40"
+            ],
+            [
+              "Enter BOMs",
+              "120 at 25 minutes",
+              "50"
+            ],
+            [
+              "Enter customers and suppliers",
+              "150 at 4 minutes",
+              "10"
+            ],
+            [
+              "Count stock, enter opening balances, check",
+              "Fixed guess",
+              "50"
+            ],
+            [
+              "Train office users",
+              "12 people, 12 hours each",
+              "144"
+            ],
+            [
+              "Train shop floor workers",
+              "8 people, 4 hours each",
+              "32"
+            ],
+            [
+              "Enter everything twice during changeover",
+              "2 people, 2 hours a day, 24 days",
+              "96"
+            ],
+            [
+              "Total",
+              "",
+              "422"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "That is about ten weeks of full-time work for one person. If nobody has that time, the project will stall on any software."
+        },
+        {
+          "t": "p",
+          "x": "In year 2 the setup cost goes, but support remains. Odoo's subscription rises to Rs 1,23,120 when the first-year discount ends. ERPNext hosting stays at Rs 60,000 at today's price, plus any support contract. A custom ERP needs upkeep; at 20% of the build a year, that is Rs 3,60,000."
+        },
+        {
+          "t": "copy",
+          "label": "First-year ERP cost sheet",
+          "x": "First-year ERP cost in rupees before GST\tERPNext\tOdoo Standard\tCustom\nOffice users\t12\t12\t12\nShop floor workers\t8\t8\t8\nPrice per office user per month\t0\t580\t0\nPrice per shop floor worker per month\t0\t195\t0\nHosting per month\t5000\t0\t5000\nSetup pack from vendor or partner\t100000\t158227.5\t0\nExtra partner hours (cost)\t50000\t95500\t0\nBuild hours\t0\t0\t1800\nBuild rate per hour\t0\t0\t1000\nItems to enter\t400\t400\t400\nMinutes per item\t6\t6\t6\nBOMs to enter\t120\t120\t120\nMinutes per BOM\t25\t25\t25\nCustomers and suppliers\t150\t150\t150\nMinutes per customer or supplier\t4\t4\t4\nStock count and opening balances (hours)\t50\t50\t50\nTraining hours per office user\t12\t12\t12\nTraining hours per shop floor worker\t4\t4\t4\nDouble entry during changeover (hours)\t96\t96\t96\nStaff cost per hour\t200\t200\t200\nSoftware and hosting\t=(B2*B4+B3*B5+B6)*12\t=(C2*C4+C3*C5+C6)*12\t=(D2*D4+D3*D5+D6)*12\nSetup and build\t=B7+B8+B9*B10\t=C7+C8+C9*C10\t=D7+D8+D9*D10\nOwn staff hours\t=(B11*B12+B13*B14+B15*B16)/60+B17+B2*B18+B3*B19+B20\t=(C11*C12+C13*C14+C15*C16)/60+C17+C2*C18+C3*C19+C20\t=(D11*D12+D13*D14+D15*D16)/60+D17+D2*D18+D3*D19+D20\nOwn staff cost\t=B24*B21\t=C24*C21\t=D24*D21\nFIRST-YEAR TOTAL\t=B22+B23+B25\t=C22+C23+C25\t=D22+D23+D25"
+        },
+        {
+          "t": "p",
+          "x": "Paste it into cell A1 of an empty Google Sheet or Excel sheet and change rows 2 to 21. If you need Odoo's Custom plan, change 580 to 1080 and add Odoo.sh hosting."
+        }
+      ]
+    },
+    {
+      "h": "Demo script using your own product",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Vendor demos use clean data where nothing goes wrong. Send this script first and ask them to run it with your product."
+        },
+        {
+          "t": "copy",
+          "label": "ERP demo script",
+          "x": "ERP DEMO SCRIPT. Send this to each vendor 3 days before the demo.\nUse our product, not your sample data. We will check every number.\n\nOUR PRODUCT\nProduct: ____________   Order quantity: ____\nRaw material per piece (with scrap): ____   Rate: Rs ____\nWork done in-house (in order): ____________________\nWork sent to a job worker: ____________   Rate: Rs ____ per piece\n\nSTEPS                                        RESULT (A/B/C/D)\n 1. Create the items and the BOM                        [ ]\n 2. Enter opening stock and a sales order               [ ]\n 3. Show the material shortage, if any                  [ ]\n 4. Issue material and start production                 [ ]\n 5. Worker marks a stage done, on a phone or tablet     [ ]\n 6. Send ____ pieces to the job worker with a challan   [ ]\n 7. Receive only ____ pieces back                       [ ]\n 8. Reject ____ pieces and stop them being dispatched   [ ]\n 9. Show pieces still with the job worker               [ ]\n10. Dispatch the good pieces. Make the GST invoice,\n    e-invoice and e-way bill in test mode               [ ]\n11. Cancel that invoice and correct it                  [ ]\n12. Show the actual cost per good piece                 [ ]\n13. Show the ITC-04 data for these challans             [ ]\n14. Change the BOM. Show the old order is unchanged     [ ]\n15. Export all items, BOMs and stock to Excel           [ ]\n\nA = standard screen   B = a setting\nC = needs custom code (ask for price and who maintains it)\nD = cannot be done\nWho gave the demo: ____________   Version shown: ________"
+        },
+        {
+          "t": "p",
+          "x": "Here is how it looks for an example product, a powder-coated steel bracket. You know the answers in advance, so you can spot a wrong one."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Step",
+            "What happens",
+            "The system should show"
+          ],
+          "rows": [
+            [
+              "Order",
+              "100 brackets. Each needs 0.8 kg of sheet, scrap included. 100 kg is in stock at Rs 70 a kg",
+              "Enough material"
+            ],
+            [
+              "Production",
+              "104 made, to allow for rejects",
+              "83.2 kg used, 16.8 kg left"
+            ],
+            [
+              "Job work",
+              "104 sent for coating at Rs 12 each. 102 come back",
+              "2 pieces, worth Rs 112, still with the coater"
+            ],
+            [
+              "Quality",
+              "98 pass and 4 fail",
+              "98 ready to send. 4 blocked"
+            ],
+            [
+              "Dispatch",
+              "98 sent",
+              "2 still due on the order"
+            ],
+            [
+              "Cost",
+              "102 x Rs 56 of steel, plus 102 x Rs 12 of coating",
+              "Rs 6,936. That is Rs 68 a piece, or Rs 70.78 for each good piece"
+            ]
+          ],
+          "caption": "Invented figures. Labour and power are left out to keep the sum easy to check."
+        },
+        {
+          "t": "p",
+          "x": "Count the Cs and Ds. Every C is a cost that comes back at each upgrade. A D on something you do daily rules the system out."
+        }
+      ]
+    },
+    {
+      "h": "When a custom ERP makes sense",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Rarely as a full replacement. Accounts, GST, stock and purchase already work in both products, and rules change often. Building them again means paying to keep up."
+        },
+        {
+          "t": "p",
+          "x": "A small custom part beside a ready ERP makes sense when:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "your price depends on size, weight or drawing, and takes an expert an hour to work out. See [quotation automation](/business-guides/quotation-automation-for-manufacturers/).",
+            "workers need one very simple screen in their own language",
+            "a machine or weighing scale must send readings straight in",
+            "a customer wants a quality report in a fixed format"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "For these, get a quote for that part only. [Custom software](/services/custom-software/) should connect to the ERP, not copy it."
+        }
+      ]
+    },
+    {
+      "h": "When you don't need an ERP yet",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Stay with your accounts software and one good sheet if you make a few products, one person knows the stock, and dispatches are rarely late because of missing material. If the sheet is the problem, [turning it into a small web application](/business-guides/convert-excel-to-web-application/) may be enough."
+        },
+        {
+          "t": "p",
+          "x": "Also wait if you have no written BOMs. Write them for your top 20 products first. You'll need them for any system, and it costs nothing but time."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is ERPNext really free?",
+      "The software is free and open source, with no paid edition. Hosting, setup, training and support cost money. If you run it on your own server, someone must also handle backups and upgrades."
+    ],
+    [
+      "Can I run a factory on the free Odoo Community edition?",
+      "Partly. Odoo's own comparison shows manufacturing, purchase, inventory and maintenance in Community. Quality, barcode, the shop floor screen and full accounting are Enterprise only. Community also comes without Odoo's support, hosting or version upgrades."
+    ],
+    [
+      "Can I keep Tally and use an ERP only for production?",
+      "Yes, and it lowers the risk in the first year. Decide which system makes the GST invoice, and never enter the same invoice in both by hand. See [ways to connect Tally](/business-guides/tally-integration-with-other-software/)."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "ERPNext pricing, Frappe (checked 22 Dec 2026)",
+      "url": "https://frappe.io/erpnext/pricing"
+    },
+    {
+      "title": "ERPNext Starter Pack, Frappe (checked 22 Dec 2026)",
+      "url": "https://frappe.io/starter-pack"
+    },
+    {
+      "title": "ERPNext manual, Bill of Materials (checked 22 Dec 2026)",
+      "url": "https://docs.frappe.io/erpnext/bill-of-materials"
+    },
+    {
+      "title": "ERPNext manual, Production Plan (checked 22 Dec 2026)",
+      "url": "https://docs.frappe.io/erpnext/production-plan"
+    },
+    {
+      "title": "ERPNext manual, Subcontracting (checked 22 Dec 2026)",
+      "url": "https://docs.frappe.io/erpnext/subcontracting"
+    },
+    {
+      "title": "ERPNext manual, Subcontracting Inward (checked 22 Dec 2026)",
+      "url": "https://docs.frappe.io/erpnext/subcontracting-inward"
+    },
+    {
+      "title": "ERPNext manual, Job Card (checked 22 Dec 2026)",
+      "url": "https://docs.frappe.io/erpnext/job-card"
+    },
+    {
+      "title": "ERPNext manual, Quality Inspection (checked 22 Dec 2026)",
+      "url": "https://docs.frappe.io/erpnext/quality-inspection"
+    },
+    {
+      "title": "India Compliance documentation, Resilient Tech (checked 22 Dec 2026)",
+      "url": "https://docs.indiacompliance.app/"
+    },
+    {
+      "title": "India Compliance documentation, Resilient Tech: job work and ITC-04 (checked 22 Dec 2026)",
+      "url": "https://docs.indiacompliance.app/docs/configuration/job_work"
+    },
+    {
+      "title": "Odoo pricing, shown in rupees (checked 22 Dec 2026)",
+      "url": "https://www.odoo.com/pricing"
+    },
+    {
+      "title": "Odoo Success Packs, shown in rupees (checked 22 Dec 2026)",
+      "url": "https://www.odoo.com/pricing-packs"
+    },
+    {
+      "title": "Compare Odoo editions, Odoo (checked 22 Dec 2026)",
+      "url": "https://www.odoo.com/page/editions"
+    },
+    {
+      "title": "Odoo 20 documentation, India localisation (checked 22 Dec 2026)",
+      "url": "https://www.odoo.com/documentation/20.0/applications/finance/fiscal_localizations/india.html"
+    },
+    {
+      "title": "Odoo 20 documentation, bill of materials (checked 22 Dec 2026)",
+      "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/basic_setup/bill_configuration.html"
+    },
+    {
+      "title": "Odoo 20 documentation, Shop Floor (checked 22 Dec 2026)",
+      "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/shop_floor/shop_floor_overview.html"
+    },
+    {
+      "title": "Odoo 20 documentation, quality control points (checked 22 Dec 2026)",
+      "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/quality/quality_management/quality_control_points.html"
+    },
+    {
+      "title": "Odoo 20 documentation, subcontracting (checked 22 Dec 2026)",
+      "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/subcontracting.html"
+    },
+    {
+      "title": "Odoo 20 documentation, Odoo Online and custom modules (checked 22 Dec 2026)",
+      "url": "https://www.odoo.com/documentation/20.0/administration/odoo_online.html"
+    },
+    {
+      "title": "Form GST ITC-04 manual, GST portal (checked 22 Dec 2026)",
+      "url": "https://tutorial.gst.gov.in/userguide/inputtaxcredit/Manual_itc04.htm"
+    }
+  ],
+  "related": [
+    "quotation-automation-for-manufacturers",
+    "convert-excel-to-web-application",
+    "tally-integration-with-other-software",
+    "purchase-order-delivery-challan-data-entry"
+  ]
+}

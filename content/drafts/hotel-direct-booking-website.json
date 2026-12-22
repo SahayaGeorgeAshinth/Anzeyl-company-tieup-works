@@ -1,0 +1,443 @@
+{
+  "slug": "hotel-direct-booking-website",
+  "audience": "business",
+  "cluster": "Software by industry",
+  "title": "Hotel booking website or OTA commission? Do the maths",
+  "seo": "Hotel booking website cost vs OTA commission",
+  "description": "Work out if a hotel booking website pays for itself: a break-even sheet for your commission, ads and build cost, a worked example and double-booking tests.",
+  "query": "hotel booking website cost and ota commission",
+  "course": null,
+  "service": "website-development",
+  "topic": "Hotel booking website",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "A hotel booking website pays for itself only if it moves enough room nights away from the OTAs (online travel agencies such as MakeMyTrip and Booking.com) to cover its monthly costs. In our 20-room example, the first 26 nights moved each month only pay for ads, software and upkeep. Savings start after that.",
+    "So the question is not \"18% commission or zero?\" It is \"how many guests will really book direct?\" Put your own numbers in the sheet below before you ask anyone for a website quote."
+  ],
+  "takeaways": [
+    "Direct bookings are not free. Count the gateway fee, the discount, ads, software and upkeep.",
+    "For rooms up to ₹7,500, the GST on OTA commission is usually a real cost to you. An 18% commission becomes 21.24%.",
+    "In our example, moving 10% of OTA nights loses money. Moving 25% recovers a ₹1,00,000 build in about 6.5 months.",
+    "Do not count guests who already book by phone. They save you no commission.",
+    "Test the room sync for double bookings before you announce the website."
+  ],
+  "sections": [
+    {
+      "h": "What each booking really costs you",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Cost",
+            "OTA booking",
+            "Direct booking"
+          ],
+          "rows": [
+            [
+              "Commission",
+              "Your contract rate",
+              "None"
+            ],
+            [
+              "GST on commission",
+              "18%, often not claimable",
+              "None"
+            ],
+            [
+              "Payment fee",
+              "Often inside the commission. Check your statement",
+              "About 2% plus GST"
+            ],
+            [
+              "Discount or perk",
+              "OTA offers you agreed to join",
+              "What you give for booking direct"
+            ],
+            [
+              "Finding the guest",
+              "Done by the OTA",
+              "Ads, Google listing, repeat guests"
+            ],
+            [
+              "Software",
+              "Channel manager, if you use one",
+              "Booking engine and channel manager"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**Commission.** Use your own statement, not a figure from an article. For a sense of scale, [MakeMyTrip reported](https://www.sec.gov/Archives/edgar/data/0001495153/000119312526430976/mmyt-ex99_1.htm) an adjusted margin of 18.2% of gross bookings in hotels and packages for July to September 2026. That is an average for the whole business, before customer discounts, and not a rate card. [Cloudbeds](https://www.cloudbeds.com/online-travel-agencies/commissions/), a hotel software company, puts OTA commissions at 15% to 30% or more."
+        },
+        {
+          "t": "p",
+          "x": "**GST.** Since 22 September 2025, rooms up to ₹7,500 a night carry [5% GST and the hotel cannot claim input tax credit](https://www.caclubindia.com/news/finance-ministry-clarifies-hotels-up-to-rs-7500-tariff-to-pay-5-percent-gst-without-itc-25462.asp). Some guides still show the old 12%. The OTA adds [18% GST to its commission](https://www.taxaj.com/learn/gst-on-hotel-room-tariff-after-gst-2-0/), and for these rooms that GST normally stays with you: 18% x 1.18 = 21.24%. Above ₹7,500 credit may be available. Ask your accountant which case you are in."
+        },
+        {
+          "t": "p",
+          "x": "**Gateway.** [Razorpay's listed fee](https://razorpay.com/pricing/) is 2% plus GST for most domestic payments, which is 2.36%. It also shows a 90-day free offer for new accounts. Do not build your plan on an offer. Our guide to [payment gateway and UPI charges](/business-guides/upi-payment-gateway-charges-website/) covers the rest."
+        }
+      ]
+    },
+    {
+      "h": "The break-even sheet",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Copy this into cell A1 of Excel or Google Sheets. Change the first 11 numbers. The last six rows work themselves out."
+        },
+        {
+          "t": "copy",
+          "label": "Hotel break-even sheet",
+          "x": "Room nights sold through OTAs in a month\t252\nAverage room price before GST (Rs)\t3000\nOTA commission\t18%\nGST on that commission you cannot claim back\t18%\nShare of OTA nights that move to your site\t15%\nDiscount for booking direct\t5%\nPayment gateway fee, GST included\t2.36%\nAd spend a month (Rs)\t6000\nBooking software a month (Rs)\t4000\nWebsite upkeep a month (Rs)\t1000\nOne-time build cost (Rs)\t100000\nRoom sales moved in a month\t=B1*B5*B2\nCommission and GST no longer paid\t=B12*B3*(1+B4)\nDiscount plus gateway fee\t=B12*B6+B12*(1-B6)*B7\nLeft after monthly costs\t=B13-B14-B8-B9-B10\nMonths to recover the build cost\t=IF(B15>0,B11/B15,\"Not at these numbers\")\nNights a month to cover running costs\t=(B8+B9+B10)/(B2*(B3*(1+B4)-B6-(1-B6)*B7))"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**OTA nights:** count nights where the guest really stayed. Leave out cancellations.",
+            "**Commission:** take one month's OTA statement. Divide everything the OTA kept, before GST, by the room sales. Leave out TDS and TCS, since those are tax credits and not commission.",
+            "**Share that moves:** start at 10%. Raise it only when your own bookings prove it.",
+            "**Rooms above ₹7,500:** set the GST line to 0% if your accountant confirms you can claim it."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Worked example: a 20-room hotel",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example: an invented 20-room hotel sells each room at ₹3,000 and is 60% full. That is 360 nights a month, and 252 of them come through OTAs. Every figure below is an assumption."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line",
+            "Assumption"
+          ],
+          "rows": [
+            [
+              "Commission",
+              "18%, plus 18% GST that cannot be claimed"
+            ],
+            [
+              "Direct booking discount",
+              "5%"
+            ],
+            [
+              "Gateway",
+              "2.36% with GST"
+            ],
+            [
+              "Ads",
+              "₹6,000 a month"
+            ],
+            [
+              "Booking software",
+              "₹4,000 a month"
+            ],
+            [
+              "Website upkeep",
+              "₹1,000 a month"
+            ],
+            [
+              "One-time build",
+              "₹1,00,000"
+            ]
+          ]
+        },
+        {
+          "t": "table",
+          "head": [
+            "OTA nights that move",
+            "Nights a month",
+            "Commission and GST saved",
+            "Discount and gateway",
+            "Left after ₹11,000 monthly costs",
+            "Build cost recovered in"
+          ],
+          "rows": [
+            [
+              "10%",
+              "25",
+              "₹16,057",
+              "₹5,475",
+              "minus ₹418",
+              "Never"
+            ],
+            [
+              "15%",
+              "38",
+              "₹24,086",
+              "₹8,212",
+              "₹4,874",
+              "20.5 months"
+            ],
+            [
+              "25%",
+              "63",
+              "₹40,144",
+              "₹13,687",
+              "₹15,456",
+              "6.5 months"
+            ],
+            [
+              "35%",
+              "88",
+              "₹56,201",
+              "₹19,162",
+              "₹26,039",
+              "3.8 months"
+            ]
+          ],
+          "caption": "Nights are rounded in the table, not in the sums."
+        },
+        {
+          "t": "p",
+          "x": "Each night that moves leaves about ₹420, not the full ₹637 of commission and GST. With ₹11,000 of monthly costs, you need 26 moved nights just to stand still."
+        },
+        {
+          "t": "p",
+          "x": "Now drop the ads. At 15% moved, the ₹4,874 becomes ₹10,874, and the build is paid back in about 9 months. This is why repeat guests matter most. They already know you, so they cost nothing to reach."
+        },
+        {
+          "t": "note",
+          "x": "Do not add phone and walk-in guests to the \"moved\" nights. If they start using the website, that saves staff time, but it saves no commission."
+        }
+      ]
+    },
+    {
+      "h": "What a hotel booking website costs",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Few sellers publish prices. These are the ones we could open. They are single sellers' figures, not market averages."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Part",
+            "Published figure",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Hotel website with booking engine, one-time",
+              "₹60,000 to ₹1,20,000",
+              "[A Mumbai web agency](https://prateeksha.com/blog/hotel-guesthouse-website-design-mumbai)"
+            ],
+            [
+              "Hotel software, booking engine and channel manager together",
+              "₹2,660 a month for its 10-room example, plus ₹600 for a payment gateway link",
+              "[MyHotelLine](https://www.myhotelline.com/blog/how-much-does-hotel-management-software-cost-in-india)"
+            ],
+            [
+              "Channel manager only",
+              "₹2,000 to ₹7,000 a month for tools aimed at small and mid-size hotels",
+              "[A Lucknow software firm](https://codingclave.com/blog/hotel-channel-manager-software-india-2026)"
+            ]
+          ],
+          "caption": "Checked 22 December 2026. Taxes are extra."
+        },
+        {
+          "t": "p",
+          "x": "For one hotel, rent the booking engine and put your money into photos, room pages and a fast site. A custom engine means writing your own payment, refund and room-sync code. That makes sense for a group of properties or a rule no product supports. See [website development cost](/business-guides/website-development-cost-small-business-india/) for what goes into the website part, or our [website development service](/services/website-development/) if you want one built."
+        }
+      ]
+    },
+    {
+      "h": "Double-booking tests before you go live",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Your website and the OTAs must share one count of rooms. There are two ways to connect them. A calendar link (iCal) is free, but one [channel software company](https://www.hostfully.com/blog/sync-booking-com-airbnb-calendars/) says it refreshes only every one to four hours. A channel manager sends changes within seconds or minutes. For a hotel with several rooms of each type on two or more OTAs, use a channel manager."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Test",
+            "Do this",
+            "It passes if"
+          ],
+          "rows": [
+            [
+              "Last room",
+              "Leave one room open. Book it on your website",
+              "Every OTA shows no room within the time your vendor promised"
+            ],
+            [
+              "Other direction",
+              "Leave one room open. Book it on an OTA",
+              "Your website stops selling it in the same time"
+            ],
+            [
+              "Two at once",
+              "Two people pay for the last room on your website together",
+              "One booking. The other is told before paying, or refunded"
+            ],
+            [
+              "Unpaid booking",
+              "Start a booking and close the payment page",
+              "The room comes back after the hold time, for example 10 minutes"
+            ],
+            [
+              "Cancellation",
+              "Cancel on each channel",
+              "One room returns everywhere, not two"
+            ],
+            [
+              "Closed date",
+              "Close a date, then cancel a booking for that date",
+              "The date stays closed on every OTA"
+            ],
+            [
+              "Every room type",
+              "Book each room type and rate once",
+              "The right room drops by one. No rate is left unlinked"
+            ],
+            [
+              "Date change",
+              "Move a booking by one night",
+              "Old night opens, new night closes"
+            ],
+            [
+              "Sync failure",
+              "Ask the vendor to pause the link for an hour",
+              "Someone at the hotel gets an alert"
+            ],
+            [
+              "Walk-in",
+              "Front desk sells a room",
+              "It drops online without a second entry"
+            ]
+          ],
+          "caption": "Do these on a quiet weekday, with dates two months away. Cancel the test bookings the same day."
+        },
+        {
+          "t": "p",
+          "x": "The closed-date test catches a real trap. [Booking.com's technical guide](https://developers.booking.com/connectivity/docs/con-faq-reservations-troubleshooting-overbookings) says a cancelled room goes back on sale automatically, even if you had closed that date, unless the hotel has asked for that setting to be turned off. The same guide lists late updates and unlinked rates as causes of overbooking."
+        },
+        {
+          "t": "p",
+          "x": "If you must open before all ten pass, keep one room of each type off your website. You may lose a sale. That is better than turning away a guest at midnight."
+        }
+      ]
+    },
+    {
+      "h": "How to move guests without hurting your OTA sales",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "**Ask guests who are already with you.** Put a card with a QR code at checkout: \"Book direct next time and get [your offer].\" Get permission before you message them later.",
+            "**Fix your Google listing.** Google shows [free booking links](https://support.google.com/hotelprices/answer/10472393?hl=en) to hotels and takes no fee for clicks. Your booking engine company may already be connected, so ask.",
+            "**Offer a perk before a price cut.** Late checkout, or a better room when one is empty, can cost you less than a 5% discount.",
+            "**Read your OTA contract before you show a lower price.** In 2022 the competition regulator [told MakeMyTrip-Goibibo](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1869330) to drop rules that stopped hotels giving other OTAs better prices or rooms. MakeMyTrip [appealed](https://inc42.com/buzz/cci-penalty-delhi-hc-dismisses-makemytrip-petition-nclat-order/), and we have not confirmed the final result. The order speaks of other OTAs, not your own website.",
+            "**Record the source of every booking.** Compare moved nights with the sheet each month."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Keep the OTAs. They bring people who have never heard of you, and no small website can replace that."
+        }
+      ]
+    },
+    {
+      "h": "When you should not build one yet",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "The sheet says \"Not at these numbers\" even with 15% moved.",
+            "Nearly all your guests are first-time, one-night visitors who search only inside OTA apps.",
+            "You have a few rooms and use one OTA. A Google listing, a phone number and a payment link may be enough.",
+            "Nobody will update rates, photos and closed dates every week."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "In these cases, spend three months collecting repeat guests through your front desk and WhatsApp. Then run the sheet again with real numbers."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "How much commission do OTAs charge hotels in India?",
+      "It depends on your contract, city, offers and paid visibility. Published figures mostly fall between 15% and 30%. Your own monthly statement is the only number to use for a decision. Add GST on the commission if you cannot claim it."
+    ],
+    [
+      "Do I need a channel manager if I have a booking engine?",
+      "If you also sell on OTAs, yes, unless the engine includes one. The booking engine sells rooms on your website. The channel manager keeps the room count the same everywhere."
+    ],
+    [
+      "Can I offer a lower price on my own website?",
+      "Check the price rules in each OTA contract first. Many hotels give a perk, or a price only for past guests, and avoid a lower public price. If a clause is unclear, ask the OTA in writing."
+    ],
+    [
+      "Will a website bring new guests by itself?",
+      "Rarely at first. In the early months most direct bookings come from past guests, referrals and people who saw you on an OTA or on Google Maps and then looked for your site."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "MakeMyTrip fiscal 2027 second quarter results, 26 October 2026, SEC filing (checked 22 Dec 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001495153/000119312526430976/mmyt-ex99_1.htm"
+    },
+    {
+      "title": "A guide to OTA commission rates, Cloudbeds (checked 22 Dec 2026)",
+      "url": "https://www.cloudbeds.com/online-travel-agencies/commissions/"
+    },
+    {
+      "title": "Hotels up to Rs 7,500 to pay 5% GST without ITC, CAclubindia (checked 22 Dec 2026)",
+      "url": "https://www.caclubindia.com/news/finance-ministry-clarifies-hotels-up-to-rs-7500-tariff-to-pay-5-percent-gst-without-itc-25462.asp"
+    },
+    {
+      "title": "GST on hotel room tariff after GST 2.0, TaxAJ (checked 22 Dec 2026)",
+      "url": "https://www.taxaj.com/learn/gst-on-hotel-room-tariff-after-gst-2-0/"
+    },
+    {
+      "title": "Pricing, Razorpay (checked 22 Dec 2026)",
+      "url": "https://razorpay.com/pricing/"
+    },
+    {
+      "title": "Hotel and guesthouse website design, Prateeksha Web Design (checked 22 Dec 2026)",
+      "url": "https://prateeksha.com/blog/hotel-guesthouse-website-design-mumbai"
+    },
+    {
+      "title": "Hotel management software cost in India, MyHotelLine (checked 22 Dec 2026)",
+      "url": "https://www.myhotelline.com/blog/how-much-does-hotel-management-software-cost-in-india"
+    },
+    {
+      "title": "Hotel channel manager software in India, Codingclave (checked 22 Dec 2026)",
+      "url": "https://codingclave.com/blog/hotel-channel-manager-software-india-2026"
+    },
+    {
+      "title": "Troubleshooting overbookings, Booking.com Connectivity (checked 22 Dec 2026)",
+      "url": "https://developers.booking.com/connectivity/docs/con-faq-reservations-troubleshooting-overbookings"
+    },
+    {
+      "title": "How to sync Booking.com and Airbnb calendars, Hostfully (checked 22 Dec 2026)",
+      "url": "https://www.hostfully.com/blog/sync-booking-com-airbnb-calendars/"
+    },
+    {
+      "title": "About hotel free booking links, Google (checked 22 Dec 2026)",
+      "url": "https://support.google.com/hotelprices/answer/10472393?hl=en"
+    },
+    {
+      "title": "CCI order on MakeMyTrip, Goibibo and OYO, Press Information Bureau (checked 22 Dec 2026)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1869330"
+    },
+    {
+      "title": "Delhi High Court on MakeMyTrip and the NCLAT order, Inc42 (checked 22 Dec 2026)",
+      "url": "https://inc42.com/buzz/cci-penalty-delhi-hc-dismisses-makemytrip-petition-nclat-order/"
+    }
+  ],
+  "related": [
+    "website-development-cost-small-business-india",
+    "upi-payment-gateway-charges-website",
+    "why-website-not-getting-leads",
+    "app-or-website-for-business"
+  ]
+}

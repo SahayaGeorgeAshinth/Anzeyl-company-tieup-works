@@ -1,0 +1,542 @@
+{
+  "slug": "order-management-for-distributors",
+  "audience": "business",
+  "cluster": "Software by industry",
+  "title": "Order management for distributors: beyond WhatsApp and Excel",
+  "seo": "Order management software for distributors in India",
+  "description": "Follow one WhatsApp order through stock, scheme, credit, dispatch and dues with real sums. Includes 8 test orders for vendors and a 3-phase rollout plan.",
+  "query": "order management software for distributors",
+  "course": null,
+  "service": "custom-software",
+  "topic": "Distributor order software",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "Order management software for a distributor should turn each WhatsApp message, call or salesman visit into one numbered order. It should then check stock, scheme and credit before anything leaves the godown, and update the shop's dues after delivery.",
+    "Your customers can keep using WhatsApp. What changes is the step after the message arrives. Below, one order goes through six screens with every sum shown. You also get eight test orders to try on any product before you pay."
+  ],
+  "takeaways": [
+    "Stock you can promise is stock in the godown minus stock already reserved for other orders.",
+    "Credit used is unpaid bills plus approved orders not yet billed plus this order. The middle one is easy to miss in Excel.",
+    "A 10+1 scheme on 25 boxes gives 2 free boxes. That is 7.4% off, not 9.1%.",
+    "An order taken offline is a request. Stock, price and credit must be checked again when the phone reconnects.",
+    "Start with one order list for everyone. Add the salesman app last."
+  ],
+  "sections": [
+    {
+      "h": "One order, screen by screen",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example: everything here is invented. The distributor sells to small shops. At 7:40 pm, Example Stores sends this on WhatsApp:"
+        },
+        {
+          "t": "note",
+          "x": "\"25 box biscuit 10 rs wala, 12 case blue soap, 5 coffee jar. Kal bhej do.\""
+        },
+        {
+          "t": "h3",
+          "x": "Screen 1: Order entry"
+        },
+        {
+          "t": "p",
+          "x": "Office staff open the shop's page and type the order. The software gives it a number, SO-1042, and saves the original message with it. \"10 rs wala\" becomes item code BIS10. If two items could match, staff ask the shop. They do not guess."
+        },
+        {
+          "t": "h3",
+          "x": "Screen 2: Stock check"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Item",
+            "Ordered",
+            "In godown",
+            "Reserved for others",
+            "Can promise",
+            "Decision"
+          ],
+          "rows": [
+            [
+              "Biscuit box",
+              "25 + 2 free",
+              "40",
+              "0",
+              "40",
+              "Send 27"
+            ],
+            [
+              "Soap case",
+              "12",
+              "14",
+              "6",
+              "8",
+              "Send 8, keep 4 pending"
+            ],
+            [
+              "Coffee jar",
+              "5",
+              "20",
+              "0",
+              "20",
+              "Send 5"
+            ]
+          ],
+          "caption": "The godown has 14 cases of soap, but only 8 are free to promise."
+        },
+        {
+          "t": "p",
+          "x": "When staff accept the split, the software reserves these quantities. The next person who opens soap sees 0 available."
+        },
+        {
+          "t": "h3",
+          "x": "Screen 3: Price and scheme"
+        },
+        {
+          "t": "p",
+          "x": "Two schemes are running. Biscuits are 10+1. Soap and coffee get 2% off when the bill is ₹20,000 or more before discount and GST. Both count the quantity sent."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line",
+            "Working",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "Biscuit",
+              "25 × ₹480 (2 more boxes free)",
+              "₹12,000"
+            ],
+            [
+              "Soap",
+              "8 × ₹1,150",
+              "₹9,200"
+            ],
+            [
+              "Coffee",
+              "5 × ₹620",
+              "₹3,100"
+            ],
+            [
+              "Total before discount",
+              "",
+              "₹24,300"
+            ],
+            [
+              "Bill scheme",
+              "2% of ₹12,300 (soap and coffee only)",
+              "minus ₹246"
+            ],
+            [
+              "Taxable value",
+              "",
+              "₹24,054"
+            ],
+            [
+              "GST",
+              "5% assumed on all items for this example",
+              "₹1,202.70"
+            ],
+            [
+              "Bill",
+              "Rounded",
+              "₹25,257"
+            ]
+          ],
+          "caption": "Use the GST rate for your own items."
+        },
+        {
+          "t": "h3",
+          "x": "Screen 4: Credit check"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Credit for Example Stores",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "Limit",
+              "₹1,00,000"
+            ],
+            [
+              "Unpaid bills",
+              "₹62,400"
+            ],
+            [
+              "Approved orders not yet billed",
+              "₹9,500"
+            ],
+            [
+              "This order",
+              "₹25,257"
+            ],
+            [
+              "Total used",
+              "₹97,157"
+            ],
+            [
+              "Room left",
+              "₹2,843"
+            ],
+            [
+              "Oldest unpaid bill",
+              "₹18,000, 26 days old. Allowed: 21 days"
+            ]
+          ],
+          "caption": "The amount is within the limit, but one bill is late."
+        },
+        {
+          "t": "p",
+          "x": "The order goes on hold because of the late bill. The owner sees the reason and releases it on one condition: collect ₹18,000 at delivery. The software saves who released it and when."
+        },
+        {
+          "t": "p",
+          "x": "Now see why the ₹9,500 line matters. Suppose all 12 soap cases were in stock. The bill would be ₹29,990. A sheet that adds only unpaid bills shows ₹92,390, which looks safe. The true figure is ₹1,01,890, which is over the limit."
+        },
+        {
+          "t": "h3",
+          "x": "Screen 5: Dispatch"
+        },
+        {
+          "t": "p",
+          "x": "The godown gets a picking list with 27 biscuit boxes, 8 soap cases and 5 coffee jars. It shows quantities and batch numbers, not prices. The dispatch entry holds the bill number, vehicle, driver and time, and the e-way bill number if one is needed."
+        },
+        {
+          "t": "h3",
+          "x": "Screen 6: Delivery and dues"
+        },
+        {
+          "t": "p",
+          "x": "One biscuit box arrives damaged, so the shop accepts 24 paid boxes and 2 free. The driver records the return with a photo and collects ₹18,000."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Dues after delivery",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "Earlier unpaid bills",
+              "₹62,400"
+            ],
+            [
+              "Add new bill",
+              "₹25,257"
+            ],
+            [
+              "Less credit note for 1 box (₹480 + 5% GST)",
+              "₹504"
+            ],
+            [
+              "Less payment, set against the oldest bill",
+              "₹18,000"
+            ],
+            [
+              "New dues",
+              "₹69,153"
+            ]
+          ],
+          "caption": "The 4 pending soap cases stay open and go through the credit check again when stock arrives."
+        }
+      ]
+    },
+    {
+      "h": "Write scheme rules before you buy software",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Most scheme arguments come from rules nobody wrote down. The same 10+1 offer is worth a different discount at each quantity:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Paid boxes",
+            "Free boxes",
+            "Real price per box",
+            "Real discount"
+          ],
+          "rows": [
+            [
+              "9",
+              "0",
+              "₹480.00",
+              "0%"
+            ],
+            [
+              "10",
+              "1",
+              "₹436.36",
+              "9.1%"
+            ],
+            [
+              "19",
+              "1",
+              "₹456.00",
+              "5.0%"
+            ],
+            [
+              "25",
+              "2",
+              "₹444.44",
+              "7.4%"
+            ],
+            [
+              "30",
+              "3",
+              "₹436.36",
+              "9.1%"
+            ]
+          ],
+          "caption": "10+1 on a ₹480 box, before GST."
+        },
+        {
+          "t": "p",
+          "x": "Settle these five points for every scheme, in writing:"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Does it count the quantity ordered or the quantity sent? Example: the shop orders 30 and you can send 25.",
+            "Can the shop combine it with another scheme?",
+            "Do several small orders in a month add up?",
+            "What happens to free goods when paid goods come back?",
+            "Who pays for it, you or the brand? If the brand pays, keep a claim report by scheme."
+          ]
+        },
+        {
+          "t": "h3",
+          "x": "Two GST points to raise with your accountant"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Free goods.** A [2019 GST circular](https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-92.pdf) says a buy one, get one offer is \"not an individual supply of free goods\". It treats it as two or more goods sold for one price. Free samples are treated differently, so do not record both the same way.",
+            "**Discounts after the sale.** The rule changed on 1 November 2026. [A law firm's summary](https://www.lkslaw.com/insights/updates/indirect-tax-update/cgst-act-2017-amendments-by-sections-153-to-155-of-the-finance-act-2026-effective-from-1-november-2026) says a prior agreement is no longer needed to reduce the taxable value. You must issue a credit note, and the buyer must reverse the related tax credit. Check that the software can link year-end discounts to credit notes."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "When the salesman has no signal",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example: a salesman visits a shop in a basement market. His phone last updated at 8:55 am."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Time",
+            "What happens",
+            "What the software must do"
+          ],
+          "rows": [
+            [
+              "8:55",
+              "Phone updates. Soap shows 14 cases available",
+              "Show \"stock as of 8:55\" on every screen"
+            ],
+            [
+              "11:10",
+              "No signal. He takes an order for 10 cases",
+              "Save it on the phone with its own number, P3-0147. Show \"Waiting to send\""
+            ],
+            [
+              "11:40",
+              "The office sells 8 cases to another shop",
+              "Real stock to promise is now 6"
+            ],
+            [
+              "12:25",
+              "Signal returns and the phone sends the order. The reply is lost, so it sends again",
+              "See the same number twice and keep one order"
+            ],
+            [
+              "12:26",
+              "The office system checks the order",
+              "Check stock, scheme and credit again. Reserve 6, keep 4 pending"
+            ],
+            [
+              "12:27",
+              "The shop and the salesman get a message",
+              "Say \"6 cases tomorrow, 4 pending\", not \"order confirmed\" for 10"
+            ]
+          ],
+          "caption": "An offline order from start to finish."
+        },
+        {
+          "t": "p",
+          "x": "Train the salesman to say \"I have sent your request\" when he is offline. Also decide how old the phone's data may be. For example, block new credit orders if the phone has not updated since yesterday."
+        },
+        {
+          "t": "p",
+          "x": "Ask the vendor what happens to unsent orders if the phone is lost."
+        }
+      ]
+    },
+    {
+      "h": "Eight test orders for any vendor",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Ask the vendor to enter these while you watch. The expected answers use the prices in the example above."
+        },
+        {
+          "t": "copy",
+          "label": "Test orders with expected answers",
+          "x": "8 TEST ORDERS FOR ANY ORDER SOFTWARE\nEnter this first. All names and prices are invented.\nShop: Example Stores. Limit Rs 1,00,000. Credit 21 days.\nDues Rs 62,400, of which Rs 18,000 is 26 days old.\nOrder approved but not billed: Rs 9,500.\nBiscuit box Rs 480, scheme 10+1. Soap case Rs 1,150. Coffee jar Rs 620.\nBill scheme: 2% off soap and coffee if the bill is Rs 20,000 or more\nbefore discount and GST. Free boxes earn no other discount. GST 5%.\nStock: 40 biscuit, 14 soap (6 reserved for others), 20 coffee.\nCancel each order before the next test. Keep order 4 for test 5.\n\n1. 19 biscuit boxes.\n   EXPECT: 1 free box, not 1.9 and not 2.\n2. Set soap stock to 50. Order 17 cases of soap only.\n   EXPECT: no 2% discount. Bill Rs 20,528.\n3. Same stock. Order 18 cases of soap only.\n   EXPECT: discount Rs 414. Bill Rs 21,300.\n4. Soap back to 14, with 6 reserved. Order 25 biscuit, 12 soap, 5 coffee.\n   EXPECT: 8 soap now, 4 pending, 2 free biscuit. Bill Rs 25,257.\n5. Same order: read the credit screen.\n   EXPECT: room left Rs 2,843, and a hold for the 26-day-old bill.\n6. Two people order the last 8 soap cases at the same moment.\n   EXPECT: one gets them. The other sees 0 available.\n7. Phone in flight mode. Take an order. Reconnect and press Send twice.\n   EXPECT: one order, not two.\n8. Bill 25 biscuit boxes, then return 6 of the paid boxes.\n   EXPECT: a warning that 19 boxes earn 1 free box, not 2.\n\nScore: ___ / 8     Failed tests the vendor will fix, with dates: ______"
+        },
+        {
+          "t": "p",
+          "x": "If your own rules differ, change the expected answers before the demo."
+        }
+      ]
+    },
+    {
+      "h": "A three-phase rollout",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This is an example plan for a team of about eight. Move to the next phase only when the exit check passes."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Phase",
+            "What changes",
+            "What stays the same",
+            "Exit check"
+          ],
+          "rows": [
+            [
+              "1. One order list (weeks 1 to 3)",
+              "Clean item codes, prices and shop names. Office staff enter every order and give it a number",
+              "Shops use WhatsApp. Billing stays where it is",
+              "For 5 working days, every bill has an order number"
+            ],
+            [
+              "2. Checks and dues (weeks 4 to 7)",
+              "Stock reserve, schemes, credit hold, picking list, returns and collections",
+              "Salesmen still send orders to the office",
+              "Stock count of 20 fast items matches, and 10 shops agree with their dues"
+            ],
+            [
+              "3. Field and shops (weeks 8 to 12)",
+              "Salesman app with offline orders, starting with one route. Then WhatsApp order updates",
+              "Office staff can still enter orders by hand",
+              "One route runs for 2 weeks with no duplicate or lost order"
+            ]
+          ],
+          "caption": "Example timings. Messy item lists take longer."
+        },
+        {
+          "t": "p",
+          "x": "Choose one person who can say no to orders outside the system. In phase 1, if the owner still approves orders from a private chat, the list will never be complete."
+        },
+        {
+          "t": "p",
+          "x": "Leave automatic reading of WhatsApp messages for later. \"Last time jaisa\" and \"10 rs wala\" confuse software until your item names are clean. When you are ready, check [WhatsApp Business API charges](/business-guides/whatsapp-business-api-charges-india/) first."
+        }
+      ]
+    },
+    {
+      "h": "Buy a ready product or build your own?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Try ready products first. Order taking, billing and collection are common needs. For 5 salesmen and 3 office staff, SalesOn Enterprise works out to 8 × ₹4,000, or ₹32,000 a year before GST."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Product",
+            "Published price",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "[SalesOn](https://saleson.co.in/pricing.html)",
+              "₹2,500 per user a year (Pro) or ₹4,000 (Enterprise), minimum 2 users, GST extra",
+              "Godown stock is in Enterprise only. Automatic Tally sync costs extra. The price page does not mention schemes, credit limits or offline use"
+            ],
+            [
+              "[Distributo](https://www.techjockey.com/detail/distributo)",
+              "₹9,000 a year (1 full user, 1 app user) or ₹18,000 (1 full user, 2 app users), GST extra",
+              "Schemes are listed under the higher plan. Ask about offline use"
+            ],
+            [
+              "[Gofrugal](https://www.gofrugal.com/distribution/)",
+              "Not shown on its distribution page",
+              "It lists schemes and credit limits. Ask for a full quote"
+            ],
+            [
+              "TallyPrime, if you already use it",
+              "Your present licence",
+              "[For a sales order over the credit limit](https://help.tallysolutions.com/sales-order-tally/), it shows a warning and staff can press Enter to save. Decide if a warning is enough"
+            ]
+          ],
+          "caption": "Checked 22 December 2026. This is not a ranking, and we have not tested these products."
+        },
+        {
+          "t": "p",
+          "x": "Stay with a shared sheet and Tally if one person handles all orders, you rarely run schemes and dues are under control. Fix item codes and order numbers first. That costs nothing."
+        },
+        {
+          "t": "p",
+          "x": "[Custom software](/services/custom-software/) is worth pricing when ready products fail the test orders that matter to you. Common reasons are unusual scheme rules, several companies sharing one godown, or a brand's claim format. If accounts stay in Tally, read [how Tally connects with other software](/business-guides/tally-integration-with-other-software/). To compare quotes fairly, write your rules in a [project brief](/tools/project-brief/) and attach the eight tests."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can shops keep ordering on WhatsApp?",
+      "Yes. In the first phase, staff read the message and enter the order. Shops need not install anything. The software matters after the message arrives."
+    ],
+    [
+      "Should the software block an order over the credit limit?",
+      "Use a hold with a named person who can release it, not a full block. Good customers sometimes need an exception. The software should record who allowed it and why."
+    ],
+    [
+      "Do I have to replace Tally?",
+      "No. Many distributors can keep Tally for accounts and use order software for stock, schemes and dispatch. Decide which system creates the bill, so the same sale is not entered twice."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Circular No. 92/11/2019-GST on sales promotion schemes, CBIC (checked 22 Dec 2026)",
+      "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-92.pdf"
+    },
+    {
+      "title": "CGST amendments effective 1 November 2026, Lakshmikumaran and Sridharan (checked 22 Dec 2026)",
+      "url": "https://www.lkslaw.com/insights/updates/indirect-tax-update/cgst-act-2017-amendments-by-sections-153-to-155-of-the-finance-act-2026-effective-from-1-november-2026"
+    },
+    {
+      "title": "How to record a sales order in TallyPrime, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/sales-order-tally/"
+    },
+    {
+      "title": "Pricing, SalesOn (checked 22 Dec 2026)",
+      "url": "https://saleson.co.in/pricing.html"
+    },
+    {
+      "title": "Distributo price and features, Techjockey (checked 22 Dec 2026)",
+      "url": "https://www.techjockey.com/detail/distributo"
+    },
+    {
+      "title": "Distribution management software, Gofrugal (checked 22 Dec 2026)",
+      "url": "https://www.gofrugal.com/distribution/"
+    }
+  ],
+  "related": [
+    "tally-integration-with-other-software",
+    "convert-excel-to-web-application",
+    "whatsapp-business-api-charges-india",
+    "erpnext-vs-odoo-vs-custom-erp"
+  ]
+}

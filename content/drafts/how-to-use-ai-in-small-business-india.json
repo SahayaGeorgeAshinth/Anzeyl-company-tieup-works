@@ -1,0 +1,385 @@
+{
+  "slug": "how-to-use-ai-in-small-business-india",
+  "audience": "business",
+  "cluster": "Starting with AI in a business",
+  "title": "How to use AI in a small business: pick your first task",
+  "seo": "How to Use AI in a Small Business in India",
+  "description": "Ten everyday business tasks scored on hours saved, data readiness and the cost of a mistake, plus a worksheet to choose your first AI task.",
+  "query": "how to use ai in small business india",
+  "course": null,
+  "service": "workflow-automation",
+  "topic": "Choosing a first AI task",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "Start with one task that takes hours every week, where the information is already written down and a person can check the result before a customer sees it. For many small businesses that is drafting replies to common enquiries. You can try it this week with a free chat tool.",
+    "Below are ten common tasks scored the same way, a rule for choosing between a free tool, a paid tool and custom work, and a one-page worksheet with a filled example."
+  ],
+  "takeaways": [
+    "Score a task on hours saved, data readiness and the cost of a mistake. Do the highest score first.",
+    "Bank reconciliation, GSTR-2B matching and moving leads mostly need ordinary software, not AI.",
+    "Use a free tool to prove the task is worth it. Pay when several people need it or customer data is involved.",
+    "Work out the rupee value of the hours before paying. In our example, a paid seat uses up most of the gain."
+  ],
+  "sections": [
+    {
+      "h": "Ten tasks, scored",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Give each task 1 to 5 on three things:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Hours:** 1 is under an hour a week for the whole team, 3 is three to five hours, 5 is ten or more.",
+            "**Data ready:** 1 means it is in someone's head, 3 means it is in files but scattered, 5 means one clean digital list.",
+            "**Error cost:** 1 means nobody outside notices, 3 means an apology and an hour of fixing, 5 means lost money or a wrong tax return."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**Score = hours + data ready - error cost.** Five or more is a good first task. Three or four can come next, with a person checking every result. Two or less should wait."
+        },
+        {
+          "t": "table",
+          "caption": "Example scores for an invented eight-person trading firm. These are our judgement, not survey results. Put in your own numbers.",
+          "head": [
+            "Task",
+            "Hours",
+            "Data ready",
+            "Error cost",
+            "Score",
+            "Where to start"
+          ],
+          "rows": [
+            [
+              "Draft replies to common enquiries",
+              "4",
+              "4",
+              "2",
+              "6",
+              "**Free tool.** AI writes, a person sends"
+            ],
+            [
+              "Product descriptions, posts and translation",
+              "2",
+              "5",
+              "2",
+              "5",
+              "**Free tool.** Ask a speaker of the language to check"
+            ],
+            [
+              "Bank reconciliation",
+              "3",
+              "5",
+              "3",
+              "5",
+              "**Paid tool,** perhaps one you own. Matching rules do most of it"
+            ],
+            [
+              "Copy portal and website leads into one sheet or CRM",
+              "3",
+              "4",
+              "2",
+              "5",
+              "**Paid tool.** A connector does this. No AI needed"
+            ],
+            [
+              "Match GSTR-2B with purchase entries",
+              "3",
+              "4",
+              "4",
+              "3",
+              "**Paid tool,** perhaps one you own. No AI needed"
+            ],
+            [
+              "Enter purchase bills in accounts",
+              "4",
+              "3",
+              "4",
+              "3",
+              "**Paid tool.** AI reads the bill, a person approves the entry"
+            ],
+            [
+              "Payment reminders",
+              "3",
+              "3",
+              "3",
+              "3",
+              "**Free tool** for wording. Take amounts from your accounts"
+            ],
+            [
+              "Answer WhatsApp questions without staff",
+              "4",
+              "3",
+              "4",
+              "3",
+              "**Free tool** first: quick replies and away messages"
+            ],
+            [
+              "Prepare quotations from enquiries",
+              "4",
+              "2",
+              "5",
+              "1",
+              "**Custom,** after your price rules are written down"
+            ],
+            [
+              "Forecast stock to reorder",
+              "2",
+              "1",
+              "4",
+              "-1",
+              "**Custom,** later. Clean the stock records first"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Your scores will differ. If every quotation comes from one fixed price list, its data score may be 5 and it moves up the table."
+        }
+      ]
+    },
+    {
+      "h": "Check what you already own",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Some tasks sold as AI are already in software you may be paying for."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**GSTR-2B:** TallyPrime can [download or import the data and compare it with your books](https://help.tallysolutions.com/gstr-2b-reconciliation/), including mismatches in value, period and document number.",
+            "**Bank statements:** TallyPrime can [import statements in Excel or CSV and reconcile them](https://help.tallysolutions.com/bank-reconciliation-tally/).",
+            "**Purchase bills:** Tally's [Docs by Ira](https://help.tallysolutions.com/docs-by-ira/) uses AI to turn PDF or image bills into vouchers. It needs registration and has an import quota, so check the current terms. Our guide to [purchase invoice automation](/business-guides/purchase-invoice-to-tally-automation/) compares the choices.",
+            "**WhatsApp:** the [WhatsApp Business app](https://whatsappbusiness.com/products/business-app-features/) has greeting messages, away messages and saved replies. In May 2026 Meta also announced [Business AI inside the app](https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/) for eligible Indian businesses. The announcement gives no price, so check before you turn it on."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Free tool, paid tool or custom?",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Choose",
+            "When",
+            "Watch for"
+          ],
+          "rows": [
+            [
+              "Free tool",
+              "One or two people, no customer details, and copy-paste is fine",
+              "Limits can change, and chats may be used for training unless you switch that off"
+            ],
+            [
+              "Paid tool",
+              "Several people do it weekly, you need admin control, or the task is standard, such as bill entry",
+              "Price per user, tax, and what happens to your data if you leave"
+            ],
+            [
+              "Custom",
+              "The task depends on your own rules, or must connect systems that no ready tool connects",
+              "Upkeep. Someone must fix it when a price list, form or connected system changes"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "For a sense of cost, Google lists [Workspace Starter at Rs 270 per user a month](https://workspace.google.com/pricing?hl=en_in) before tax on a one-year commitment, with the Gemini chat app and AI in Gmail. OpenAI lists a standard [ChatGPT Business seat at Rs 2,250 a month](https://openai.com/business/pricing/), or Rs 1,800 a month if you pay for a year. Both prices were checked on 22 December 2026."
+        },
+        {
+          "t": "p",
+          "x": "You do not need a developer for the first two. Consider [custom automation](/services/workflow-automation/) only after the task has worked by hand for a few weeks and copying data between systems is the part that still wastes time."
+        }
+      ]
+    },
+    {
+      "h": "One-page worksheet, with a filled example",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "**Example.** The firm and all its figures are invented. The staff cost is Rs 22,000 a month for 26 days of 8 hours, or about Rs 106 an hour."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "Filled example"
+          ],
+          "rows": [
+            [
+              "Task",
+              "Draft replies to email and portal enquiries"
+            ],
+            [
+              "Who does it now?",
+              "One sales coordinator"
+            ],
+            [
+              "Volume",
+              "25 enquiries a day, 26 days a month"
+            ],
+            [
+              "Time now",
+              "4 minutes each, about 43 hours a month"
+            ],
+            [
+              "Expected time with AI",
+              "1.5 minutes each, including checking, about 16 hours a month"
+            ],
+            [
+              "Hours saved",
+              "About 27 a month"
+            ],
+            [
+              "Value of those hours",
+              "27.1 x Rs 106 = about Rs 2,865 a month"
+            ],
+            [
+              "Tool cost",
+              "Free tool: Rs 0. ChatGPT Business seat: Rs 2,250 before any tax"
+            ],
+            [
+              "Left after tool cost",
+              "Free tool: Rs 2,865. Business seat: about Rs 615"
+            ],
+            [
+              "Where are the facts?",
+              "Price list, delivery areas, return rules, 20 common questions"
+            ],
+            [
+              "Worst likely mistake",
+              "Wrong price or delivery date promised"
+            ],
+            [
+              "Who checks?",
+              "The coordinator reads every reply before sending"
+            ],
+            [
+              "Keep it if",
+              "By Friday it takes 2 minutes or less each, with no wrong price sent"
+            ],
+            [
+              "Stop it if",
+              "Checking and fixing takes as long as writing"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "The value is only real if the saved hours go to something useful, such as calling back old leads. The example also shows why to test on a free tool first: a paid seat for one person nearly cancels the gain."
+        },
+        {
+          "t": "copy",
+          "label": "Blank worksheet",
+          "x": "MY FIRST AI TASK\n\nTask:\nWho does it now:\nTimes per month:\nMinutes each time now:\nMinutes each time with AI, including checking:\nHours saved per month = times x (minutes now - minutes with AI) / 60:\nStaff cost per hour = monthly pay / (working days x hours per day):\nValue per month = hours saved x cost per hour:\nTool cost per month, with tax:\nLeft after tool cost:\n\nScore (1 to 5 each)\nHours:\nData ready:\nError cost:\nTotal = hours + data ready - error cost:\n\nWhere the facts are kept:\nWorst likely mistake:\nWho checks before it goes out:\nKeep it if:\nStop it if:\nReview date:"
+        }
+      ]
+    },
+    {
+      "h": "Try it for one week",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "**Monday:** time the task ten times without AI. Write the minutes down. Do not guess.",
+            "**Tuesday:** put your facts in one page: prices, areas, timings and rules.",
+            "**Wednesday and Thursday:** use the prompt below on real questions, with names, phone numbers and addresses removed.",
+            "**Friday:** compare the minutes, count the replies you had to correct, and decide."
+          ]
+        },
+        {
+          "t": "copy",
+          "label": "Prompt for drafting enquiry replies",
+          "x": "You draft replies for [business name], which sells [products] in [city].\n\nUse only the facts between the lines. If the answer is not there, write CHECK WITH STAFF and say what is missing. Never guess a price, stock level, discount or delivery date.\n\n---\n[Paste your one page of facts]\n---\n\nReply in the customer's language. Use simple words and at most 80 words. End with one clear next step.\n\nCustomer's question, with personal details removed:\n[Paste question]"
+        },
+        {
+          "t": "p",
+          "x": "If staff will use AI every day, agree what may be pasted first. Our [staff policy on customer data](/business-guides/customer-data-in-chatgpt-staff-policy/) is ready to copy. If the task passes and you want to spend money on it, run a proper [AI pilot](/business-guides/ai-pilot-project-plan/) next."
+        }
+      ]
+    },
+    {
+      "h": "What to expect, and what to leave alone",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Expect a modest gain. Zoho's director of AI research says even its most digitally mature small and medium customers reported only [10% to 30% higher productivity](https://www.zoho.com/the-long-game/sme-ai-adoption.html) after adding AI, and Zoho sells these tools."
+        },
+        {
+          "t": "p",
+          "x": "Do not let a tool make these decisions alone: tax treatment, final prices or discounts, rejecting a job applicant, or medical, legal and safety advice. AI can prepare the draft. A named person should decide."
+        },
+        {
+          "t": "p",
+          "x": "If no task scores 3 or more, skip AI for now. Putting prices, customers or stock into one clean sheet will help you more, and it makes a later AI project cheaper to attempt."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Which AI tool should a small business start with?",
+      "Any well-known chat tool is enough to test a writing task. ChatGPT has a free tier, and so do others. Choose by task, not brand: for bills, bank statements or GST matching, look at your accounting software first."
+    ],
+    [
+      "Can AI do my GST return?",
+      "Use software to match entries and find gaps, but have your accountant review and file the return. A chat tool can misread a figure and still sound certain."
+    ],
+    [
+      "Can AI work in Kannada, Hindi or Tamil?",
+      "Yes, for drafts. Quality varies by language and by the words your customers use, so ask someone who speaks the language to check price, date and quantity words before you rely on it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Reconcile GSTR-2B, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/gstr-2b-reconciliation/"
+    },
+    {
+      "title": "Bank Reconciliation, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/bank-reconciliation-tally/"
+    },
+    {
+      "title": "Docs by Ira in TallyPrime, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/docs-by-ira/"
+    },
+    {
+      "title": "WhatsApp Business app features, WhatsApp (checked 22 Dec 2026)",
+      "url": "https://whatsappbusiness.com/products/business-app-features/"
+    },
+    {
+      "title": "Introducing Business AI on WhatsApp for Small Businesses in India, Meta (checked 22 Dec 2026)",
+      "url": "https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/"
+    },
+    {
+      "title": "Google Workspace pricing for India, Google (checked 22 Dec 2026)",
+      "url": "https://workspace.google.com/pricing?hl=en_in"
+    },
+    {
+      "title": "ChatGPT Business pricing, OpenAI (checked 22 Dec 2026)",
+      "url": "https://openai.com/business/pricing/"
+    },
+    {
+      "title": "ChatGPT Free Tier FAQ, OpenAI (checked 22 Dec 2026)",
+      "url": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq"
+    },
+    {
+      "title": "Data controls in ChatGPT, OpenAI (checked 22 Dec 2026)",
+      "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt"
+    },
+    {
+      "title": "A step-by-step roadmap for SME AI adoption, Zoho (checked 22 Dec 2026)",
+      "url": "https://www.zoho.com/the-long-game/sme-ai-adoption.html"
+    }
+  ],
+  "related": [
+    "ai-pilot-project-plan",
+    "customer-data-in-chatgpt-staff-policy",
+    "purchase-invoice-to-tally-automation"
+  ]
+}

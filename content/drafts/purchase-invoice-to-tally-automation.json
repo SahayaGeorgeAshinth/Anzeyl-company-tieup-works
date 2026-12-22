@@ -1,0 +1,417 @@
+{
+ "slug": "purchase-invoice-to-tally-automation",
+ "audience": "business",
+ "cluster": "Tally, accounts and document work",
+ "title": "Purchase invoice to Tally: buy a tool or build your own?",
+ "seo": "Purchase Invoice to Tally Automation: Buy or Build",
+ "description": "Compare Tally's own bill capture, low-cost tools and custom work using dated prices, then test them on 50 of your bills with a ready scoring sheet.",
+ "query": "purchase invoice to tally automation",
+ "course": null,
+ "service": "document-ai",
+ "topic": "Purchase bills into Tally",
+ "hold": null,
+ "updated": "2026-12-22",
+ "intro": [
+  "Buy a tool. Ordinary purchase bill entry rarely needs a custom build. Tally's own Docs by Ira reads printed bills and creates draft vouchers, and it costs Rs 500 plus GST for 500 pages at today's offer price. Other tools start at about Rs 400 to 500 a month.",
+  "No seller can tell you how well a tool reads your suppliers' bills. So test it on 50 of your own before you pay for a year. The scoring sheet is below."
+ ],
+ "takeaways": [
+  "Try Docs by Ira first if your bills are printed, in English and clear. The first 100 pages are free.",
+  "Handwritten bills and other languages are not supported by Docs by Ira. Test another tool for those.",
+  "Count silent mistakes separately. A wrong value with no warning costs more than a blank.",
+  "Keep a person approving every voucher, even after a perfect test.",
+  "Pay for custom work only for your own rules, such as matching bills to orders and site approvals."
+ ],
+ "sections": [
+  {
+   "h": "Prices compared, for 50, 300 and 1,000 bills a month",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "These are yearly costs before GST, worked out from each seller's page on 22 December 2026. We assumed one page per bill. We have not tested these tools."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Option",
+      "50 bills",
+      "300 bills",
+      "1,000 bills",
+      "How it is charged"
+     ],
+     "rows": [
+      [
+       "[Docs by Ira](https://tallysolutions.com/tally-ira/) (Tally's own)",
+       "Rs 1,000",
+       "Rs 4,000",
+       "Rs 9,999",
+       "Rs 500 for 500 pages, or Rs 9,999 unlimited. Each lasts one year"
+      ],
+      [
+       "[TrulyInvoice](https://www.trulyinvoice.com/pricing)",
+       "Rs 4,788",
+       "Rs 4,788",
+       "Rs 4,788",
+       "Rs 399 a month for 1,000 pages. Page does not say if GST is extra"
+      ],
+      [
+       "[TaskAutomate](https://taskautomate.io/pricing)",
+       "Rs 4,990",
+       "Rs 29,990",
+       "Rs 79,990",
+       "Yearly plans for 50, 500 and 2,000 bills a month"
+      ],
+      [
+       "Custom build",
+       "Rs 2 lakh or more",
+       "Rs 2 lakh or more",
+       "Rs 2 lakh or more",
+       "One-time, plus upkeep. [One agency's range](https://codingclave.com/blog/custom-software-development-cost-india) for an invoice reading module is Rs 2 to 12 lakh"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Read these before comparing:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Tally's prices are marked as a limited 50% offer. At the full price, its three figures become Rs 2,000, Rs 8,000 and Rs 19,998.",
+      "Docs by Ira needs an active Tally subscription (TSS). If yours has lapsed, [renewal for Silver](https://tallysolutions.com/renew-tss/) is Rs 4,500 a year plus GST.",
+      "Tally and TrulyInvoice count pages, so a three-page bill costs three. TaskAutomate counts bills.",
+      "The lowest price is not always the best. TaskAutomate takes bills on WhatsApp and checks that the bill carries your GSTIN. That may matter more to you."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "At Rs 9,999 a year, Tally's unlimited pack would take 20 years to reach Rs 2 lakh. At full price it would take 10. That is why we do not suggest a custom build for plain bill entry."
+    }
+   ]
+  },
+  {
+   "h": "What Tally's own capture can and cannot do",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "[Docs by Ira](https://help.tallysolutions.com/docs-by-ira/) takes PDF and image files from the computer or the TallyIra phone app. It matches suppliers by GSTIN first, then by exact name. You review a draft, and nothing is posted until you approve it."
+    },
+    {
+     "t": "p",
+     "x": "Check these limits against your own bills:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Handwritten bills and languages other than English are not supported.",
+      "Tally's checklist says the file should not be a photograph or blurred. That rules out many bills sent on WhatsApp.",
+      "All files in one import must be the same voucher type.",
+      "After the voucher is saved in your books, [you cannot open the imported file from Tally](https://help.tallysolutions.com/docs-by-ira-faq/). Keep your own copy.",
+      "Tally's pages disagree on some points. One accepts a PDF with many invoices and files up to 20 MB. Another says one bill per file and 3 MB. Try one before planning around it."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Hoping to skip reading bills altogether? Tally says GSTR-2B data can be used [only for reconciliation](https://help.tallysolutions.com/gst-purchases-tally/), not to create purchase vouchers."
+    }
+   ]
+  },
+  {
+   "h": "The 50-bill test",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Sellers quote accuracy figures, but the type of bill changes everything. One tool's [home page](https://www.trulyinvoice.com/) gives 99.4% near the top. Lower down it says about 96% on clear digital PDFs and 88 to 90% on handwritten or low-quality scans."
+    },
+    {
+     "t": "p",
+     "x": "Pick real purchase bills from the last three months. Do not pick only the neat ones:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "20 clean PDFs from your regular suppliers",
+      "10 long bills, with many items or more than one page",
+      "10 scanned paper bills",
+      "5 phone photos, as they really arrive",
+      "5 awkward ones: other state, two tax rates, freight, discount, handwritten"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Run them in a copy of your Tally company, so test entries do not reach your real books. Mark each field with one letter:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**R** is right, exactly as on the bill.",
+      "**F** is flagged. The tool left it blank or warned you.",
+      "**W** is wrong with no warning. These are the costly ones."
+     ]
+    },
+    {
+     "t": "copy",
+     "label": "Test sheet: paste into cell A1 of Excel or Google Sheets, one bill per row",
+     "x": "Bill\tType\tPages\tGSTIN\tInvoice no\tDate\tTaxable\tTax\tTotal\tItem lines\tLedger\tMinutes\tNo fix needed\n1\tClean PDF\t1\tR\tR\tR\tR\tR\tR\tR\tF\t1.5\t=IF(COUNTIF(D2:K2,\"R\")=8,1,0)"
+    },
+    {
+     "t": "p",
+     "x": "Copy the last formula down to row 51. Then add these below the table:"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Put in",
+      "Formula",
+      "Tells you"
+     ],
+     "rows": [
+      [
+       "D53, copy across to K53",
+       "`=COUNTIF(D2:D51,\"R\")/50`",
+       "Share right for that field"
+      ],
+      [
+       "D54, copy across to K54",
+       "`=COUNTIF(D2:D51,\"W\")`",
+       "Silent mistakes in that field"
+      ],
+      [
+       "L53",
+       "`=AVERAGE(L2:L51)`",
+       "Minutes per bill, with checking"
+      ],
+      [
+       "M53",
+       "`=SUM(M2:M51)/50`",
+       "Share of bills that needed no fix"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Mark **Item lines** R only if every item, quantity, rate and HSN code is right. Mark **Tax** R only if both the amount and the type (CGST and SGST, or IGST) are right. **Ledger** means the tool chose the supplier, purchase ledger and stock items you would have chosen."
+    }
+   ]
+  },
+  {
+   "h": "A filled example, and how to read it",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Field",
+      "Right",
+      "Flagged",
+      "Wrong, no warning",
+      "Score"
+     ],
+     "rows": [
+      [
+       "Supplier GSTIN",
+       "49",
+       "1",
+       "0",
+       "98%"
+      ],
+      [
+       "Invoice number",
+       "48",
+       "1",
+       "1",
+       "96%"
+      ],
+      [
+       "Date",
+       "48",
+       "0",
+       "2",
+       "96%"
+      ],
+      [
+       "Taxable value",
+       "49",
+       "1",
+       "0",
+       "98%"
+      ],
+      [
+       "Tax",
+       "48",
+       "1",
+       "1",
+       "96%"
+      ],
+      [
+       "Total",
+       "50",
+       "0",
+       "0",
+       "100%"
+      ],
+      [
+       "Item lines",
+       "41",
+       "4",
+       "5",
+       "82%"
+      ],
+      [
+       "Ledger and items chosen",
+       "38",
+       "9",
+       "3",
+       "76%"
+      ],
+      [
+       "**All fields**",
+       "**371 of 400**",
+       "**17**",
+       "**12**",
+       "**92.8%**"
+      ]
+     ],
+     "caption": "Example only. These figures are invented to show the scoring."
+    },
+    {
+     "t": "p",
+     "x": "A seller could call this 92.8% accurate. But in this example only 29 of the 50 bills needed no fix, which is 58%. Judge a tool by that second number and by the minutes saved."
+    },
+    {
+     "t": "p",
+     "x": "If typing takes 4 minutes a bill and checking takes 1.5, you save 2.5 minutes each. At 300 bills a month that is 12.5 hours. If checking takes 3.5 minutes, you save only 2.5 hours."
+    },
+    {
+     "t": "p",
+     "x": "Our suggested pass marks, which you can change:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Buy** if it saves at least a minute a bill and has no silent mistakes in GSTIN, invoice number, tax or total.",
+      "**Buy, with a fixed check** if there are one or two. The approver compares those fields with the bill every time. The example above falls here.",
+      "**Do not buy** if there are three or more, or if it saves less than a minute a bill."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ledger mistakes matter less at first. Docs by Ira and TrulyInvoice both say they remember a mapping once you correct it. Run ten more bills from the same suppliers to see if the score rises."
+    },
+    {
+     "t": "note",
+     "x": "Fifty bills is a small sample. Even with no mistakes in a field, the true error rate could be as high as about 6% (the 95% upper limit is 5.8%). So a perfect test is not a reason to remove the approval step."
+    }
+   ]
+  },
+  {
+   "h": "When custom work makes sense",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Reading the bill is now a cheap, solved step for most printed bills. The work around it may not be. Consider custom work if one of these is true:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Each bill must be matched with a purchase order and goods receipt before entry.",
+      "Costs must be split by site, vehicle or project using your own rules.",
+      "Approval depends on amount, branch or department.",
+      "Your bills cannot be sent to an outside service.",
+      "You handle papers these tools do not read well, such as [purchase orders and delivery challans](/business-guides/purchase-order-delivery-challan-data-entry/) in many layouts."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Even then, ask whether a bought tool can read the bill while a small program applies your rule. That is usually less to build and maintain. Our [document automation](/services/document-ai/) page describes this kind of work. For links between Tally and other systems, see [Tally integration options](/business-guides/tally-integration-with-other-software/)."
+    }
+   ]
+  },
+  {
+   "h": "Set it up without spoiling your books",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Back up the Tally company.",
+      "Add the correct GSTIN to every supplier ledger and merge duplicates. This gives the tool something to match.",
+      "Choose one place for bills to arrive, such as one email address. Ask suppliers for the PDF, not a photo.",
+      "Name one person to approve and another to look at ten entries a week.",
+      "Enter the supplier's invoice number exactly. Tally notes that it [must match the number the supplier uploaded](https://help.tallysolutions.com/gst-purchases-tally/) for you to claim input tax credit.",
+      "[Reconcile with GSTR-2B](https://help.tallysolutions.com/gstr-2b-reconciliation/) each month. It can show wrong numbers and amounts that got through.",
+      "Look at the tool's scores again after three months, before you renew."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Is there a free way to enter purchase bills in Tally automatically?",
+   "Docs by Ira gives each eligible serial number 100 free pages. Some of Tally's help pages say these are valid for two months. If you already have bill data in Excel, TallyPrime can also [import it](https://help.tallysolutions.com/getting-started-with-importing-data-into-tallyprime/) at no extra charge, but it does not read the bill for you."
+  ],
+  [
+   "Can it read bills in Kannada or Hindi?",
+   "Tally says Docs by Ira supports only English. For other tools, include such bills in your 50 and score them separately."
+  ],
+  [
+   "Do I need this for 20 bills a month?",
+   "Probably not. At 4 minutes a bill, that is 80 minutes a month. Try the free pages, but do not take a monthly plan only for this."
+  ],
+  [
+   "Can the tool post bills without anyone checking?",
+   "Do not allow it. A wrong tax amount or invoice number can go unnoticed until reconciliation. Checking takes a minute or two."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "TallyIra and Docs by Ira: packs and prices, Tally Solutions (checked 22 Dec 2026)",
+   "url": "https://tallysolutions.com/tally-ira/"
+  },
+  {
+   "title": "Docs by Ira for voucher creation, TallyHelp (checked 22 Dec 2026)",
+   "url": "https://help.tallysolutions.com/docs-by-ira/"
+  },
+  {
+   "title": "Docs by Ira FAQ, TallyHelp (checked 22 Dec 2026)",
+   "url": "https://help.tallysolutions.com/docs-by-ira-faq/"
+  },
+  {
+   "title": "Renew TSS, Tally Solutions (checked 22 Dec 2026)",
+   "url": "https://tallysolutions.com/renew-tss/"
+  },
+  {
+   "title": "GST purchases, TallyHelp (checked 22 Dec 2026)",
+   "url": "https://help.tallysolutions.com/gst-purchases-tally/"
+  },
+  {
+   "title": "GSTR-2B reconciliation, TallyHelp (checked 22 Dec 2026)",
+   "url": "https://help.tallysolutions.com/gstr-2b-reconciliation/"
+  },
+  {
+   "title": "Importing data into TallyPrime, TallyHelp (checked 22 Dec 2026)",
+   "url": "https://help.tallysolutions.com/getting-started-with-importing-data-into-tallyprime/"
+  },
+  {
+   "title": "Pricing, TaskAutomate (checked 22 Dec 2026)",
+   "url": "https://taskautomate.io/pricing"
+  },
+  {
+   "title": "Pricing, TrulyInvoice (checked 22 Dec 2026)",
+   "url": "https://www.trulyinvoice.com/pricing"
+  },
+  {
+   "title": "Home page and FAQ, TrulyInvoice (checked 22 Dec 2026)",
+   "url": "https://www.trulyinvoice.com/"
+  },
+  {
+   "title": "Custom software development cost in India, CodingClave (checked 22 Dec 2026)",
+   "url": "https://codingclave.com/blog/custom-software-development-cost-india"
+  }
+ ],
+ "related": [
+  "purchase-order-delivery-challan-data-entry",
+  "tally-integration-with-other-software",
+  "zoho-crm-tally-integration",
+  "how-to-use-ai-in-small-business-india"
+ ]
+}

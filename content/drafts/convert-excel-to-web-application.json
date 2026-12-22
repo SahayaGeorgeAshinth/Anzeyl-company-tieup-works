@@ -1,0 +1,555 @@
+{
+  "slug": "convert-excel-to-web-application",
+  "audience": "business",
+  "cluster": "Build or buy",
+  "title": "How to convert an Excel sheet into a web application",
+  "seo": "Convert Excel to a web application: worked example",
+  "description": "See one stock sheet become tables, roles, screens and rules, with a script to check your own sheet, a two-week parallel-run checklist and signs to stay.",
+  "query": "convert excel to web application",
+  "course": null,
+  "service": "custom-software",
+  "topic": "Moving an Excel sheet to a web application",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "To convert an Excel sheet into a web application, first check what kind of sheet it is. If it is a calculator (type numbers, get an answer), a converter tool can publish it as it is. If it is a register (many people add rows every day), clean the data, split it into tables, set roles and rules, build a few screens, then run both side by side for two weeks.",
+    "This guide takes one stock register through every step. It also covers when to stay in Excel, because many sheets only need better sharing."
+  ],
+  "takeaways": [
+    "A calculator sheet can be published. A register needs a database.",
+    "Do not copy the sheet's layout. Copy its facts: items, parties, movements and people.",
+    "Never import a typed balance as the truth. Calculate it, then compare it with the shelf.",
+    "Put rules in the database, not only on the screen. Excel's own validation does not stop pasted data.",
+    "Keep Excel as the official record until ten working days are finished and every difference is explained."
+  ],
+  "sections": [
+    {
+      "h": "Do you need a web application at all?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Try the cheapest fix that solves your problem. Stay in Excel if one of these is your case."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Your problem",
+            "Try this first"
+          ],
+          "rows": [
+            [
+              "Only one person can open the file at a time",
+              "Save it to OneDrive or SharePoint and use [co-authoring](https://support.microsoft.com/en-us/excel/get-started/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring). Several people can then edit together, if everyone has a supported version of Excel."
+            ],
+            [
+              "Nobody knows who changed a number",
+              "Use Show Changes. Microsoft says it lists who changed what, with the old value, [for the past 365 days](https://support.microsoft.com/en-us/excel/show-changes-that-were-made-in-a-workbook)."
+            ],
+            [
+              "One or two people use it, mostly for analysis",
+              "Stay. Excel is better than most custom screens for this."
+            ],
+            [
+              "The columns change every month",
+              "Stay until the process settles. Each change in an app needs building and testing."
+            ],
+            [
+              "It is billing, accounts or simple stock",
+              "Test a ready-made accounting or stock product before you build."
+            ]
+          ],
+          "caption": "Signs that you should stay in Excel, or buy instead of build"
+        },
+        {
+          "t": "p",
+          "x": "Moving makes sense when several of these are true:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Three or more people add rows every day, some from a phone.",
+            "Some people must not see everything, such as purchase prices.",
+            "A wrong entry costs money, for example selling stock you do not have.",
+            "The same data is typed again into another sheet, WhatsApp or accounting software."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Hiding and locking cells is not a safe way to keep secrets. Microsoft says worksheet protection is [not intended as a security feature](https://support.microsoft.com/en-us/excel/protection-and-security-in-excel)."
+        }
+      ]
+    },
+    {
+      "h": "Four ways to do it",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Way",
+            "Good for",
+            "Watch out for"
+          ],
+          "rows": [
+            [
+              "Converter tool, such as [SpreadsheetWeb](https://spreadsheetweb.com/excel-to-web-app/)",
+              "Calculators: quotes, loan or material estimates. Your formulas keep running and users see only inputs and results.",
+              "Macros may need separate work. It is a poor match for a daily register."
+            ],
+            [
+              "No-code app, such as AppSheet",
+              "A register with simple rules and a small team.",
+              "You pay per user, every month. Moving away later means rebuilding the screens."
+            ],
+            [
+              "Ready-made software",
+              "Stock, billing, CRM, attendance and other common jobs.",
+              "You change your process to fit the product."
+            ],
+            [
+              "Custom web application",
+              "Rules, approvals or connections that ready-made products do not handle.",
+              "Highest first cost. You also need hosting, backups and someone to maintain it."
+            ]
+          ],
+          "caption": "Ways to move from Excel to the web"
+        },
+        {
+          "t": "p",
+          "x": "A quick price check for the no-code way: AppSheet's [price list](https://about.appsheet.com/pricing/) shows $5, $10 and $20 per user a month, and testing with up to 10 users is free. For 5 users on the $10 plan, that is $600 a year, or about ₹55,400 before tax at ₹92.35 to a dollar. Compare that yearly figure with any custom quote. Our guide to [custom software cost in India](/business-guides/custom-software-development-cost-india/) covers the other side."
+        }
+      ]
+    },
+    {
+      "h": "Step 1: Check the sheet before you design anything",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example: an invented electrical goods trader in Bengaluru keeps stock in one sheet. Here are ten rows from it."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Row",
+            "Date",
+            "Item",
+            "Type",
+            "Qty",
+            "Party",
+            "Balance",
+            "By"
+          ],
+          "rows": [
+            [
+              "2",
+              "01/12/2026",
+              "LED Panel 18W",
+              "Opening",
+              "40",
+              "",
+              "40",
+              "Ravi"
+            ],
+            [
+              "3",
+              "01/12/2026",
+              "MCB 32A",
+              "Opening",
+              "25",
+              "",
+              "25",
+              "Ravi"
+            ],
+            [
+              "4",
+              "02/12/2026",
+              "LED Panel 18W",
+              "In",
+              "100",
+              "Supplier A",
+              "140",
+              "Ravi"
+            ],
+            [
+              "5",
+              "03/12/2026",
+              "led panel 18w",
+              "Out",
+              "30",
+              "Customer P",
+              "110",
+              "Meena"
+            ],
+            [
+              "6",
+              "03/12/2026",
+              "MCB 32A",
+              "Out",
+              "10 nos",
+              "Customer Q",
+              "15",
+              "Meena"
+            ],
+            [
+              "7",
+              "04/12/2026",
+              "LED Pannel 18W",
+              "Out",
+              "20",
+              "Customer Q",
+              "90",
+              "Ravi"
+            ],
+            [
+              "8",
+              "05/12/2026",
+              "LED Panel 18W",
+              "Out",
+              "15",
+              "",
+              "75",
+              "Meena"
+            ],
+            [
+              "9",
+              "05/12/2026",
+              "MCB 32A",
+              "Out",
+              "20",
+              "Customer P",
+              "5",
+              "Ravi"
+            ],
+            [
+              "10",
+              "31/11/2026",
+              "MCB 32A",
+              "In",
+              "50",
+              "Supplier B",
+              "55",
+              "Ravi"
+            ],
+            [
+              "11",
+              "07/12/2026",
+              "LED Panel 18W",
+              "Out",
+              "25",
+              "Customer P",
+              "50",
+              "Meena"
+            ]
+          ],
+          "caption": "Example stock sheet with invented data"
+        },
+        {
+          "t": "p",
+          "x": "It looks fine at first. This Python script finds what is wrong. To use it on your own sheet, match the column names, fill in your item list, and save the sheet as `stock.csv` (CSV UTF-8) in the same folder, with dates showing as DD/MM/YYYY. It needs no extra packages and does not change your file."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import csv, re\nfrom datetime import datetime\nfrom difflib import get_close_matches\n\nITEMS = [\"LED Panel 18W\", \"MCB 32A\"]      # your clean item list\nknown = {i.lower(): i for i in ITEMS}\nstock, problems, total = {}, [], 0\n\nfor line, r in enumerate(csv.DictReader(open(\"stock.csv\", encoding=\"utf-8-sig\")), start=2):\n    total += 1\n    bad = []\n    try:\n        datetime.strptime(r[\"Date\"].strip(), \"%d/%m/%Y\")\n    except ValueError:\n        bad.append(f\"date '{r['Date']}' does not exist or is not DD/MM/YYYY\")\n\n    name = \" \".join(r[\"Item\"].split())\n    guess = get_close_matches(name.lower(), known, n=1)\n    item = known[guess[0]] if guess else name\n    if name != item:\n        bad.append(f\"item '{name}' should probably be '{item}'\")\n    elif not guess:\n        bad.append(f\"item '{name}' is not in the item list\")\n\n    number = re.match(r\"\\d+\", r[\"Qty\"].strip())\n    qty = int(number.group()) if number else 0\n    if r[\"Qty\"].strip() != str(qty) or qty == 0:\n        bad.append(f\"quantity '{r['Qty']}' is not a plain number above 0\")\n\n    kind = r[\"Type\"].strip().lower()\n    if kind in (\"in\", \"out\") and not r[\"Party\"].strip():\n        bad.append(\"party is blank\")\n\n    now = stock.get(item, 0) + (-qty if kind == \"out\" else qty)\n    if now < 0:\n        bad.append(f\"stock goes below zero ({now})\")\n    if r[\"Balance\"].strip() != str(now):\n        bad.append(f\"balance typed as {r['Balance']}, should be {now}\")\n    stock[item] = now\n    problems += [(line, b) for b in bad]\n\nfor line, b in problems:\n    print(f\"Row {line}: {b}\")\nprint(f\"\\n{len({l for l, _ in problems})} of {total} rows need a decision\")\nprint(\"Calculated stock:\", stock)",
+          "caption": "check_sheet.py"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "Row 5: item 'led panel 18w' should probably be 'LED Panel 18W'\nRow 6: quantity '10 nos' is not a plain number above 0\nRow 7: item 'LED Pannel 18W' should probably be 'LED Panel 18W'\nRow 8: party is blank\nRow 9: stock goes below zero (-5)\nRow 9: balance typed as 5, should be -5\nRow 10: date '31/11/2026' does not exist or is not DD/MM/YYYY\nRow 10: balance typed as 55, should be 45\n\n6 of 10 rows need a decision\nCalculated stock: {'LED Panel 18W': 50, 'MCB 32A': 45}",
+          "caption": "Real output for the ten example rows"
+        },
+        {
+          "t": "p",
+          "x": "Six of ten rows need a decision. Row 9 matters most. The sheet had 15 MCBs, 20 went out, and somebody typed 5. Either a purchase was never entered or the count was wrong. No software can tell you which. Count the shelf, then decide."
+        },
+        {
+          "t": "note",
+          "x": "Agree on the clean item list first. If the old names go into the new system, \"LED Panel\" and \"LED Pannel\" become two products with two stock figures."
+        }
+      ]
+    },
+    {
+      "h": "Step 2: Turn columns into tables",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A sheet repeats the same facts on every row. A database stores each fact once and points to it. The seven columns become four tables."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Sheet column",
+            "Goes to",
+            "What changes"
+          ],
+          "rows": [
+            [
+              "Item",
+              "`items` table",
+              "One row per item, with a reorder level. Staff choose from a list."
+            ],
+            [
+              "Party",
+              "`parties` table",
+              "One row per supplier or customer."
+            ],
+            [
+              "By",
+              "`users` table",
+              "Filled from the login. Nobody types it."
+            ],
+            [
+              "Date, Type, Qty",
+              "`stock_moves` table",
+              "One row per movement. Stock in is plus, stock out is minus."
+            ],
+            [
+              "Balance",
+              "Nowhere",
+              "Calculated by adding the movements. Nobody can type over it."
+            ]
+          ],
+          "caption": "Where each column goes"
+        },
+        {
+          "t": "p",
+          "x": "Treat every formula the same way. Write what it means in one sentence, such as \"stock is opening plus in minus out\". If nobody can explain a formula, find out before it is copied into software."
+        },
+        {
+          "t": "p",
+          "x": "Old rows do not have to move. The simplest start is a fresh shelf count entered as the opening stock, with the old workbook kept as a read-only archive."
+        }
+      ]
+    },
+    {
+      "h": "Step 3: Decide roles and screens",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Role",
+            "Can see",
+            "Can do"
+          ],
+          "rows": [
+            [
+              "Owner",
+              "Everything, including purchase prices",
+              "Add items and users, approve corrections"
+            ],
+            [
+              "Store keeper",
+              "Stock and movements, no prices",
+              "Record stock in and out, ask for a correction"
+            ],
+            [
+              "Sales",
+              "Stock today only",
+              "Record stock out for their own customers"
+            ],
+            [
+              "Accounts",
+              "Movements and parties",
+              "Download the monthly report. No entry."
+            ]
+          ],
+          "caption": "Example roles. Write yours before anyone draws a screen."
+        },
+        {
+          "t": "p",
+          "x": "Five screens are enough for the first version:"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "**Stock today:** item, quantity, and a warning when it falls to the reorder level.",
+            "**Record a movement:** item, in or out, quantity, party. It must work on a phone with one hand.",
+            "**Item history:** every movement, with who entered it and when.",
+            "**Items and parties:** the clean lists. Owner only.",
+            "**Monthly report:** a download that opens in Excel, so accounts can keep working their way."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Leave charts, barcode scanning and WhatsApp alerts for version two. You will know after a month whether you need them."
+        }
+      ]
+    },
+    {
+      "h": "Step 4: Write the validation rules",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Excel has data validation, but Microsoft says its messages [do not appear when data is copied or filled](https://support.microsoft.com/en-us/excel/more-on-data-validation). One paste can pass every rule. In a web application, the database can check each entry however it arrives."
+        },
+        {
+          "t": "p",
+          "x": "We put the rules below into a small test database and tried to break each one. All eight bad entries were refused."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Bad entry we tried",
+            "Rule",
+            "Message staff should see"
+          ],
+          "rows": [
+            [
+              "A second item called \"led panel 18w\"",
+              "Item names are unique, ignoring capital letters",
+              "This item already exists"
+            ],
+            [
+              "Quantity \"10 nos\"",
+              "Whole numbers only",
+              "Enter a number, such as 10"
+            ],
+            [
+              "Date 31 November",
+              "Must be a real date",
+              "This date does not exist"
+            ],
+            [
+              "Stock out with no customer",
+              "Party is needed for in and out",
+              "Choose a customer"
+            ],
+            [
+              "20 out when 15 are left",
+              "Stock cannot go below zero",
+              "Only 15 left"
+            ],
+            [
+              "Changing an old entry",
+              "Saved entries are locked",
+              "Add a correction instead"
+            ],
+            [
+              "Deleting an old entry",
+              "Saved entries are locked",
+              "Add a correction instead"
+            ],
+            [
+              "A correction with no reason",
+              "A reason is needed",
+              "Write why, such as \"shelf count on 6 Dec\""
+            ]
+          ],
+          "caption": "Validation rules for the example"
+        },
+        {
+          "t": "p",
+          "x": "Be careful with strict rules. If goods often leave before the purchase entry is made, blocking negative stock will stop real work. In that case, allow it with a warning and show the owner a list each evening."
+        },
+        {
+          "t": "h3",
+          "x": "For your developer: the tested database script"
+        },
+        {
+          "t": "p",
+          "x": "Skip this if you do not write code. It runs on SQLite 3.37 or later. On PostgreSQL or MySQL the syntax differs, and the item row must be locked during the stock check so two people cannot sell the same last piece."
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "PRAGMA foreign_keys = ON;   -- run this on every connection\n\nCREATE TABLE items (\n  id INTEGER PRIMARY KEY,\n  name TEXT NOT NULL UNIQUE COLLATE NOCASE,\n  reorder_level INTEGER NOT NULL CHECK (reorder_level >= 0)\n) STRICT;\nCREATE TABLE parties (id INTEGER PRIMARY KEY, name TEXT NOT NULL UNIQUE COLLATE NOCASE) STRICT;\nCREATE TABLE users (\n  id INTEGER PRIMARY KEY, name TEXT NOT NULL,\n  role TEXT NOT NULL CHECK (role IN ('owner', 'store', 'sales', 'accounts'))\n) STRICT;\n\nCREATE TABLE stock_moves (\n  id INTEGER PRIMARY KEY,\n  moved_on TEXT NOT NULL CHECK (date(moved_on) IS moved_on),\n  item_id INTEGER NOT NULL REFERENCES items,\n  kind TEXT NOT NULL CHECK (kind IN ('opening', 'in', 'out', 'correction')),\n  change INTEGER NOT NULL,               -- plus for in, minus for out\n  party_id INTEGER REFERENCES parties,\n  reason TEXT,\n  entered_by INTEGER NOT NULL REFERENCES users,\n  entered_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,\n  CONSTRAINT sign_matches_kind CHECK (\n    (kind IN ('opening', 'in') AND change > 0) OR\n    (kind = 'out' AND change < 0) OR (kind = 'correction' AND change <> 0)),\n  CONSTRAINT party_needed CHECK (kind IN ('opening', 'correction') OR party_id IS NOT NULL),\n  CONSTRAINT reason_needed CHECK (kind <> 'correction' OR length(trim(coalesce(reason, ''))) > 0)\n) STRICT;\n\nCREATE TRIGGER no_negative_stock BEFORE INSERT ON stock_moves\nWHEN new.change < 0 AND\n  (SELECT coalesce(sum(change), 0) FROM stock_moves WHERE item_id = new.item_id) + new.change < 0\nBEGIN SELECT raise(ABORT, 'Not enough stock'); END;\nCREATE TRIGGER no_edit BEFORE UPDATE ON stock_moves\nBEGIN SELECT raise(ABORT, 'Do not edit. Add a correction'); END;\nCREATE TRIGGER no_delete BEFORE DELETE ON stock_moves\nBEGIN SELECT raise(ABORT, 'Do not delete. Add a correction'); END;\n\nCREATE VIEW stock_today AS\nSELECT i.name, coalesce(sum(m.change), 0) AS stock, i.reorder_level\nFROM items i LEFT JOIN stock_moves m ON m.item_id = i.id GROUP BY i.id;",
+          "caption": "stock.sql, run on SQLite 3.54"
+        }
+      ]
+    },
+    {
+      "h": "Step 5: Run both for two weeks",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "For ten working days, enter everything in both places. Excel stays the official record until the end. It is double work, so keep it short and fix the end date."
+        },
+        {
+          "t": "copy",
+          "label": "Two-week parallel-run checklist",
+          "x": "TWO-WEEK PARALLEL RUN\n\nOwner of the run (one name):\nStart date:            Day 10 (decision):\n\nBEFORE DAY 1\n[ ] Item and party lists cleaned and agreed\n[ ] Shelf counted, and the count entered as opening stock in both places\n[ ] Every user has their own login (no shared password)\n[ ] Each role tested: sales cannot open purchase prices\n[ ] A backup was taken AND restored once as a test\n[ ] Everyone knows: Excel is official until day 10\n\nEVERY DAY, DAYS 1 TO 10\n[ ] Each movement entered in both places on the same day\n[ ] At closing, compare the stock of every item that moved\n[ ] Write each difference: item, Excel figure, app figure, cause, who fixes it\n[ ] Fix the cause, not only the number\n\nDAY 5\n[ ] Ask each user: what was slower than Excel?\n[ ] Fix the slowest screen. Keep other requests for later\n\nDAY 10\n[ ] Count 20 items on the shelf. Compare shelf, Excel and app\n[ ] Run the monthly report and have accounts check it\n[ ] Download all data to Excel once, to prove you can\n\nSWITCH ONLY IF\n[ ] The last 3 days had no unexplained difference\n[ ] All shelf differences are explained\n[ ] Every user has made entries without help\nIf not: fix, then run 5 more days.\n\nAFTER SWITCHING\n[ ] Old workbook made read-only, with the date in its name\n[ ] No new rows in Excel by anyone, including the owner"
+        },
+        {
+          "t": "p",
+          "x": "Expect some differences in the first days, from late entries or a wrong item chosen. That is fine if each one has a known cause. If the app is wrong and nobody can say why, do not switch."
+        }
+      ]
+    },
+    {
+      "h": "What to settle before you pay someone",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**Data export:** you can download every table, any day, without asking the developer.",
+            "**Ownership:** the code, hosting account and domain are in your company's name. See [who owns the source code](/business-guides/software-agreement-source-code-ownership-india/).",
+            "**Finish line:** use the rules table and the switch conditions above as the acceptance test. This makes a [fixed price](/business-guides/fixed-price-vs-time-and-material/) easier to agree.",
+            "**Accounts link:** if stock must also reach Tally, decide which system is the master. Our [Tally integration guide](/business-guides/tally-integration-with-other-software/) explains the options."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Send any developer your sheet with invented names, the roles table, the rules table and the five screens. Our [project brief tool](/tools/project-brief/) can put these on one page. If you want us to look at it, the [custom software page](/services/custom-software/) explains that kind of work."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can I convert Excel to a web application for free?",
+      "You can test for free. AppSheet allows up to 10 test users at no cost. Daily use of an app usually brings a monthly fee or a hosting bill."
+    ],
+    [
+      "Will my Excel formulas work in the web application?",
+      "In a converter tool, most common formulas keep working, but macros may not. In a custom application, each formula is rewritten. Test it with old figures where you already know the correct answer."
+    ],
+    [
+      "Can I still use Excel after moving?",
+      "Yes, for reports and analysis. Download the data and work on the copy. New entries should go only into the application, or you will have two different stock figures."
+    ],
+    [
+      "Is my sheet too big for Excel?",
+      "Probably not. One sheet can hold [1,048,576 rows](https://support.microsoft.com/en-us/excel/excel-specifications-and-limits). Small firms usually move because many people edit, not because of size."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Collaborate on Excel workbooks with co-authoring, Microsoft Support (checked 22 Dec 2026)",
+      "url": "https://support.microsoft.com/en-us/excel/get-started/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring"
+    },
+    {
+      "title": "Show changes made in a workbook, Microsoft Support (checked 22 Dec 2026)",
+      "url": "https://support.microsoft.com/en-us/excel/show-changes-that-were-made-in-a-workbook"
+    },
+    {
+      "title": "Protection and security in Excel, Microsoft Support (checked 22 Dec 2026)",
+      "url": "https://support.microsoft.com/en-us/excel/protection-and-security-in-excel"
+    },
+    {
+      "title": "More on data validation, Microsoft Support (checked 22 Dec 2026)",
+      "url": "https://support.microsoft.com/en-us/excel/more-on-data-validation"
+    },
+    {
+      "title": "Excel specifications and limits, Microsoft Support (checked 22 Dec 2026)",
+      "url": "https://support.microsoft.com/en-us/excel/excel-specifications-and-limits"
+    },
+    {
+      "title": "Excel to web app, SpreadsheetWeb (checked 22 Dec 2026)",
+      "url": "https://spreadsheetweb.com/excel-to-web-app/"
+    },
+    {
+      "title": "AppSheet pricing, Google (checked 22 Dec 2026)",
+      "url": "https://about.appsheet.com/pricing/"
+    },
+    {
+      "title": "RBI reference rate archive, ₹92.3532 to a dollar on 21 Dec 2026, MSEI (checked 22 Dec 2026)",
+      "url": "https://www.msei.in/markets/Currency/Historical-Data/RBIReferenceRateArchives"
+    }
+  ],
+  "related": [
+    "custom-software-development-cost-india",
+    "order-management-for-distributors",
+    "tally-integration-with-other-software",
+    "app-or-website-for-business"
+  ]
+}

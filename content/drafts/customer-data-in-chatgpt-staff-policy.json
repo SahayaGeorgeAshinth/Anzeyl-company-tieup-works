@@ -1,0 +1,334 @@
+{
+  "slug": "customer-data-in-chatgpt-staff-policy",
+  "audience": "business",
+  "cluster": "Starting with AI in a business",
+  "title": "Is it safe to put customer data in ChatGPT? A staff policy",
+  "seo": "Is It Safe to Put Customer Data in ChatGPT?",
+  "description": "What changes between personal and business AI plans, which data staff must never paste, how to clean a prompt, and a one-page policy to copy.",
+  "query": "is it safe to put customer data in chatgpt",
+  "course": null,
+  "service": null,
+  "topic": "Using AI safely with customer data",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "Not in a personal account. On ChatGPT Free, Plus and Pro, chats can be used to train OpenAI's models [unless you turn that setting off](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt). A business plan is safer: OpenAI does not train on it by default and can sign a data processing agreement. Even there, staff should remove any detail the task does not need.",
+    "Most tasks do not need the customer's identity at all. Below is a one-page policy you can copy, a red, amber and green list, and examples of cleaning a prompt."
+  ],
+  "takeaways": [
+    "Ban work use of personal AI accounts, but give staff an approved one to use instead.",
+    "Turning off training does not delete chats or stop them being stored.",
+    "Replace names and numbers with labels, then put the real details back in your own document.",
+    "Passwords, ID numbers, payment details and health information never go in, on any plan."
+  ],
+  "sections": [
+    {
+      "h": "One-page staff policy to copy",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Fill in the brackets and delete anything that does not apply. If a client contract limits how you handle their data, that contract comes first."
+        },
+        {
+          "t": "copy",
+          "label": "AI tools policy for staff",
+          "x": "AI TOOLS POLICY FOR [BUSINESS NAME]\nStart date: [date]   Owner: [name, phone]   Next review: [date, within 6 months]\n\n1. Tools you may use for work\nApproved: [tool and plan], signed in with your work account.\nDo not use a personal account for work. Do not share logins.\n\n2. GREEN: use freely\nPublic information, general questions, blank templates, wording with no real person or client in it.\n\n3. AMBER: remove details first\nComplaints, enquiries, sales figures, call notes, internal documents.\nRemove names, phone numbers, emails, addresses, account numbers and anything else that points to one person. Use labels such as CUSTOMER A. If you cannot remove them, ask [owner] first.\n\n4. RED: never paste, upload, photograph or dictate\n- Passwords, OTPs, PINs, API keys\n- Aadhaar, PAN, passport or other ID numbers and scans\n- Bank, card or UPI details\n- Health, biometric or medical information\n- Information about children\n- Full customer lists, staff salaries, CVs\n- Anything a client contract says is confidential\n\n5. Check before you use the answer\nCheck every name, price, date and rule against our own records. The person who sends it is responsible for it.\nAI must not decide alone on refunds, credit, hiring, prices or complaints.\n\n6. Connections, links and recordings\nDo not connect email, Drive, WhatsApp or accounts to an AI tool without approval from [owner].\nDo not create public links to chats. Do not add AI note-takers to customer calls without approval.\n\n7. If something goes wrong\nTell [owner] the same day: what was pasted, which account, and when. Do not hide it. Early reporting will not be punished. Hiding it may be.\n\nI have read this and asked about anything unclear.\nName:            Signature:            Date:"
+        },
+        {
+          "t": "p",
+          "x": "Spend ten minutes going through it with the team, and ask which AI tools they already use. People will only tell you if they are not in trouble for it."
+        }
+      ]
+    },
+    {
+      "h": "Red, amber and green: what may go in",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Level",
+            "Examples",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "**Green**",
+              "Published prices, your website text, a blank contract format, general GST or Excel questions",
+              "Use freely in the approved tool"
+            ],
+            [
+              "**Amber**",
+              "A complaint, an enquiry, sales by area, meeting notes, a supplier quote",
+              "Remove what identifies people or clients, then use"
+            ],
+            [
+              "**Red**",
+              "OTPs and passwords, Aadhaar and PAN, bank, card and UPI details, medical reports, children's details, CVs, full customer lists",
+              "Never paste into a chat tool, on any plan"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Removing the name is not always enough. \"The dentist opposite our Indiranagar shop who returned a treadmill\" has no name, but your staff know who it is. Ask: **could someone who knows this customer recognise them?** If yes, remove more."
+        }
+      ]
+    },
+    {
+      "h": "Three prompts, before and after",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The people and figures here are invented."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Task",
+            "Before: do not paste",
+            "After: safe to paste"
+          ],
+          "rows": [
+            [
+              "Reply to a complaint",
+              "Write to Ramesh Example, 90000 00000, Flat 12, Example Apartments. His order 4471 is 9 days late and he paid Rs 18,500 by UPI ramesh@okbank.",
+              "Write a short apology to a customer whose furniture order is 9 days late and fully paid. Offer delivery on [DATE] or a refund. Use [NAME] and [ORDER NO]."
+            ],
+            [
+              "Find slow payers",
+              "An export with party names, phone numbers, GSTINs and balances",
+              "A sheet with only Party 1, Party 2, the invoice date, due date and amount. Keep the key that links numbers to names on your own computer."
+            ],
+            [
+              "Summarise a call",
+              "A recording or transcript with the caller's name, employer and health problem",
+              "Caller wants to move a booking from morning to evening and asked about the cancellation fee. Draft a reply."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Put the real name and order number back in your own email or letter, not in the chat."
+        }
+      ]
+    },
+    {
+      "h": "Personal and business plans compared",
+      "blocks": [
+        {
+          "t": "table",
+          "caption": "From OpenAI's own pages, checked 22 December 2026. Terms change, so check again before you buy.",
+          "head": [
+            "Question",
+            "ChatGPT Free, Plus or Pro",
+            "ChatGPT Business"
+          ],
+          "rows": [
+            [
+              "Used for training?",
+              "[Yes by default](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt). You can turn it off for new chats",
+              "[No by default](https://openai.com/enterprise-privacy/)"
+            ],
+            [
+              "If staff click thumbs up or down?",
+              "[The whole chat may be used](https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance), even with training off",
+              "Feedback does not allow training on the chat"
+            ],
+            [
+              "Can the owner see or delete staff chats?",
+              "No. The chats sit in each person's own account",
+              "Yes. Workspace admins can view, export and delete them"
+            ],
+            [
+              "Who can open a shared link?",
+              "[Anyone who has the link](https://help.openai.com/en/articles/7925741-sharing-conversations-and-scheduled-tasks-in-chatgpt)",
+              "Only eligible members of the same workspace"
+            ],
+            [
+              "Data processing agreement?",
+              "Not listed for personal plans",
+              "Yes, OpenAI can sign one"
+            ],
+            [
+              "Listed price in India",
+              "Rs 0 for Free. We did not compare Plus and Pro",
+              "[Rs 2,250 per standard seat a month](https://openai.com/business/pricing/), or Rs 1,800 if paid yearly"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "A business plan does not mean nobody can ever see a chat. OpenAI says authorised staff and contractors may access Business conversations for limited reasons, such as support, legal compliance and checking for abuse."
+        },
+        {
+          "t": "p",
+          "x": "**Temporary Chat is not a way around the policy.** It is not used for training, but OpenAI [may keep a copy for up to 30 days](https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt)."
+        },
+        {
+          "t": "h3",
+          "x": "Gemini and Claude"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Gemini, personal account:** Google says human reviewers read some chats and asks users [not to enter confidential information](https://support.google.com/gemini/answer/13594961?hl=en). Reviewed chats can be kept for up to three years, even if you delete your history.",
+            "**Gemini with a paid Workspace account:** Google says chats and uploaded files are [not human reviewed or used for training](https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=en) outside your organisation without permission. This covers most Workspace editions, so check yours.",
+            "**Claude Free, Pro and Max:** chats are used for training [if you allow it](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training), if they are flagged for safety review, or if you send feedback.",
+            "**Claude for Work:** inputs are [not used for training by default](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training), but a chat you send as feedback may be."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If your team only does green work, you may not need a paid plan. Turn training off, keep the red list, and review it later."
+        }
+      ]
+    },
+    {
+      "h": "What Indian law says",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This is general information, not legal advice."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Now:** under section 43A of the IT Act, a business that is careless with sensitive personal data can be liable to pay compensation if that causes someone wrongful loss. The list includes passwords, payment details, health information and biometrics. [Taxmann's explanation](https://www.taxmann.com/post/blog/spdi-rules-vs-dpdp-act) notes that sole proprietorships are covered.",
+            "**From 13 May 2027:** the main duties of the Digital Personal Data Protection Act start, and they cover all digital personal data. [Section 8](https://www.dpdpa.com/dpdpa2023/chapter-2/section8.html) keeps your business responsible when another company processes data for you, and requires a valid contract with that company.",
+            "**Size:** there is [no small-business threshold](https://www.taxmann.com/post/blog/dpdp-act-compliance-checklist-for-businesses) in the Act. The government can exempt some groups by notification."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Ask your lawyer whether the AI vendor's agreement is enough for your data, and what your customer notice should say. Our [DPDP checklist](/business-guides/dpdp-checklist-small-business-website/) covers the wider work."
+        }
+      ]
+    },
+    {
+      "h": "If someone has already pasted customer data",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Write down what was pasted, in which account and when.",
+            "Change any password, key or PIN that was included. Deleting the chat is not enough.",
+            "Delete any shared link, then the chat. Check the file library too, because [uploaded files can be saved separately](https://help.openai.com/en/articles/8983778-chat-and-file-retention-in-chatgpt).",
+            "Remember that deletion is not instant. OpenAI schedules deleted chats for removal within 30 days, with some exceptions.",
+            "Turn off \"Improve the model for everyone\" under Settings, Data controls. This covers new chats, not old ones.",
+            "If it included red data or many customers, speak to a lawyer about whether anyone must be told. Check your client contracts too."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "For long lists: mask numbers with a script",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Someone comfortable with Python can run this on an office computer before text goes to any AI tool. Nothing is sent anywhere."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import re\n\nRULES = [\n    (\"EMAIL\", r\"\\b[\\w.+-]+@[\\w-]+\\.[\\w.-]+\\b\"),\n    (\"UPI\", r\"\\b[\\w.-]{2,}@[a-z]{2,}\\b\"),\n    (\"GSTIN\", r\"\\b\\d{2}[A-Z]{5}\\d{4}[A-Z][A-Z\\d]Z[A-Z\\d]\\b\"),\n    (\"PAN\", r\"\\b[A-Z]{5}\\d{4}[A-Z]\\b\"),\n    (\"PHONE\", r\"(?<!\\d)(?:\\+?91[ -]?|0)?[6-9]\\d{4}[ -]?\\d{5}(?!\\d)\"),\n    (\"LONG_NUMBER\", r\"(?<!\\d)\\d(?:[ -]?\\d){8,17}(?!\\d)\"),\n]\n\ndef mask(text):\n    for name, pattern in RULES:\n        text = re.sub(pattern, f\"[{name}]\", text, flags=re.I)\n    return text\n\nsample = \"\"\"Ramesh Example, 90000 00000, ramesh@example.com\nUPI ramesh@okbank, PAN ABCDE1234F, card 4111 1111 1111 1111\nFlat 12, Example Apartments, HSR Layout. Order 4471, Rs 18,500, 9 days late.\"\"\"\n\nprint(mask(sample))",
+          "caption": "mask.py, using only Python's standard library"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "Ramesh Example, [PHONE], [EMAIL]\nUPI [UPI], PAN [PAN], card [LONG_NUMBER]\nFlat 12, Example Apartments, HSR Layout. Order 4471, Rs 18,500, 9 days late.",
+          "caption": "Actual output"
+        },
+        {
+          "t": "p",
+          "x": "**Look at what it missed:** the name and the full address are still there. Patterns catch numbers, not people. It can also hide too much, such as an amount followed by a date. A person must read the result before pasting it."
+        },
+        {
+          "t": "p",
+          "x": "If staff need answers from real customer records every day, stop copying and pasting. Look at an [assistant for company documents](/business-guides/ai-assistant-for-company-documents/) with its own access rules. If you are still choosing a task, start with [how to use AI in a small business](/business-guides/how-to-use-ai-in-small-business-india/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is it safe if I turn off chat training?",
+      "It is safer, not safe for everything. The chat is still stored in the account, and anyone who gets into that account can read it. Keep red data out."
+    ],
+    [
+      "Can I upload a customer Excel sheet to ChatGPT?",
+      "Not as it is. Delete the columns with names, phone numbers, emails, addresses and tax numbers, and use row numbers instead. If the task needs those columns, use a system the owner has approved."
+    ],
+    [
+      "Can staff use ChatGPT on their own phones?",
+      "Only when signed in to the approved work account. If they use a personal account, you cannot see, export or delete the work chats when they leave."
+    ],
+    [
+      "Is a business plan enough to follow the DPDP Act?",
+      "No plan does that alone. A data processing agreement helps with one part. You still need a proper reason to use the data, a clear notice, security and a way to delete it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Data controls in ChatGPT, OpenAI (checked 22 Dec 2026)",
+      "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt"
+    },
+    {
+      "title": "How your data is used to improve model performance, OpenAI (checked 22 Dec 2026)",
+      "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"
+    },
+    {
+      "title": "Enterprise privacy, OpenAI (checked 22 Dec 2026)",
+      "url": "https://openai.com/enterprise-privacy/"
+    },
+    {
+      "title": "ChatGPT Business pricing, OpenAI (checked 22 Dec 2026)",
+      "url": "https://openai.com/business/pricing/"
+    },
+    {
+      "title": "Temporary chat in ChatGPT, OpenAI (checked 22 Dec 2026)",
+      "url": "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt"
+    },
+    {
+      "title": "Chat and file retention in ChatGPT, OpenAI (checked 22 Dec 2026)",
+      "url": "https://help.openai.com/en/articles/8983778-chat-and-file-retention-in-chatgpt"
+    },
+    {
+      "title": "Sharing conversations in ChatGPT, OpenAI (checked 22 Dec 2026)",
+      "url": "https://help.openai.com/en/articles/7925741-sharing-conversations-and-scheduled-tasks-in-chatgpt"
+    },
+    {
+      "title": "Gemini Apps Privacy Hub, Google (checked 22 Dec 2026)",
+      "url": "https://support.google.com/gemini/answer/13594961?hl=en"
+    },
+    {
+      "title": "Generative AI in Google Workspace Privacy Hub, Google (checked 22 Dec 2026)",
+      "url": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=en"
+    },
+    {
+      "title": "Is my data used for model training? Consumer products, Anthropic (checked 22 Dec 2026)",
+      "url": "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training"
+    },
+    {
+      "title": "Is my data used for model training? Commercial products, Anthropic (checked 22 Dec 2026)",
+      "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training"
+    },
+    {
+      "title": "SPDI Rules and the DPDP Act, Taxmann (checked 22 Dec 2026)",
+      "url": "https://www.taxmann.com/post/blog/spdi-rules-vs-dpdp-act"
+    },
+    {
+      "title": "DPDP Act compliance checklist, Taxmann (checked 22 Dec 2026)",
+      "url": "https://www.taxmann.com/post/blog/dpdp-act-compliance-checklist-for-businesses"
+    },
+    {
+      "title": "Section 8, DPDP Act 2023, DPDPA.com (checked 22 Dec 2026)",
+      "url": "https://www.dpdpa.com/dpdpa2023/chapter-2/section8.html"
+    }
+  ],
+  "related": [
+    "how-to-use-ai-in-small-business-india",
+    "ai-assistant-for-company-documents",
+    "dpdp-checklist-small-business-website"
+  ]
+}

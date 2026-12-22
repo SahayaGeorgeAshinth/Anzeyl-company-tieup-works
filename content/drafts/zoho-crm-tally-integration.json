@@ -1,0 +1,436 @@
+{
+ "slug": "zoho-crm-tally-integration",
+ "audience": "business",
+ "cluster": "Tally, accounts and document work",
+ "title": "Zoho CRM and Tally integration: field mapping that holds up",
+ "seo": "Zoho CRM and Tally Integration: GST Field Mapping",
+ "description": "A GST field mapping table for Zoho CRM and TallyPrime, an error log you can read, real connector prices, and when to buy, build or do neither.",
+ "query": "zoho crm integration with tally",
+ "course": null,
+ "service": "workflow-automation",
+ "topic": "Zoho CRM and Tally integration",
+ "hold": null,
+ "updated": "2026-12-22",
+ "intro": [
+  "Yes, Zoho CRM can be connected to TallyPrime. You need a paid connector or a custom link, plus a small program running where Tally runs. We found one ready connector on Zoho Marketplace, and its developer lists it at Rs 2,500 a month. If you raise fewer than about 280 invoices a month, the typing time saved may not cover that.",
+  "The hard part is the mapping, not the connection. A wrong place of supply or a mistyped GSTIN can still produce an entry that looks normal. Use the table below to agree every field before you pay anyone."
+ ],
+ "takeaways": [
+  "Send customers, items and approved invoices from CRM to Tally. Send only payment status back.",
+  "Decide which system issues the invoice number. Never let both do it.",
+  "Keep place of supply as its own field. Do not copy it from the shipping address.",
+  "The ready connector creates memorandum vouchers from CRM invoices. These do not affect your books until someone converts them.",
+  "The Tally app on Zapier is a form builder with the same name, not TallyPrime."
+ ],
+ "sections": [
+  {
+   "h": "First, check that it is the right Tally",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The [Tally and Zoho CRM page on Zapier](https://zapier.com/apps/tally/integrations/zoho-crm) starts from \"a new form submission\". That is Tally, the online form builder. It cannot create a voucher in TallyPrime."
+    },
+    {
+     "t": "p",
+     "x": "TallyPrime usually runs on an office computer. For another program to reach it, [Tally's own guide](https://help.tallysolutions.com/pre-requisites-for-integrations/) says it must be running on a set port with at least one company loaded. A cloud service such as Zoho CRM also needs a route to that computer, normally a small connector program installed beside Tally. If the computer goes home at 6 pm, so does your sync."
+    }
+   ]
+  },
+  {
+   "h": "Field mapping table for GST invoices",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Fill in the last column with your accountant. If your CRM has no field for an item marked \"custom\", add one."
+    },
+    {
+     "t": "table",
+     "head": [
+      "What",
+      "Take it from Zoho CRM",
+      "Put it in TallyPrime",
+      "Rule to agree"
+     ],
+     "rows": [
+      [
+       "Customer",
+       "Account (the company), not the contact person",
+       "Party ledger under Sundry Debtors",
+       "One company, one ledger. Save the exact Tally ledger name on the Account"
+      ],
+      [
+       "GSTIN",
+       "Account, custom",
+       "GSTIN/UIN in the ledger",
+       "15 characters, and the last one must pass the check digit test"
+      ],
+      [
+       "Registration type",
+       "Account, custom list",
+       "GST registration type",
+       "Regular, unregistered, SEZ and so on. Never guess it from a blank GSTIN"
+      ],
+      [
+       "Place of supply",
+       "Invoice, custom list of states",
+       "Place of supply in the voucher",
+       "A person confirms it. No automatic copy from the shipping address"
+      ],
+      [
+       "Item",
+       "Product code",
+       "Stock item, or a sales ledger for services",
+       "Match on code, not on name"
+      ],
+      [
+       "HSN or SAC",
+       "Product, custom",
+       "HSN/SAC in the stock item or ledger",
+       "4 digits, or 6 above Rs 5 crore turnover"
+      ],
+      [
+       "Quantity and unit",
+       "Invoice line",
+       "Quantity and unit",
+       "Units must match: \"Nos\" and \"Pcs\" are different units"
+      ],
+      [
+       "Taxable value",
+       "Line total after discount",
+       "Item or sales ledger amount",
+       "Discount is taken off once, in one system"
+      ],
+      [
+       "Tax",
+       "Tax on each line",
+       "CGST and SGST ledgers, or IGST ledger",
+       "Same state: CGST and SGST. Other state: normally IGST"
+      ],
+      [
+       "Rounding",
+       "Total minus the lines",
+       "Round-off ledger",
+       "Send it as its own line"
+      ],
+      [
+       "Invoice number",
+       "Invoice, one field",
+       "Voucher number",
+       "One system issues it. 16 characters or fewer"
+      ],
+      [
+       "CRM record ID",
+       "System ID",
+       "Narration or a reference field",
+       "Used to stop the same invoice posting twice"
+      ],
+      [
+       "Payment status",
+       "Read only",
+       "Receipts against the invoice",
+       "Tally to CRM only"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Three of these rules come straight from GST law:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Place of supply.** If your customer asks you to deliver goods to someone else, [section 10 of the IGST Act](https://www.mahagst.gov.in/public/uploads/mvatservices/1760513935IGST_Act.pdf) looks at your customer's principal place of business, not the delivery address. A sync that copies the shipping state gets this wrong. Services have separate rules, so ask your accountant.",
+      "**Invoice number.** [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html) allows up to 16 characters, using letters, numbers, hyphen and slash. It must run in sequence and be unique in the financial year.",
+      "**HSN.** [Notification 78/2020](https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-78-central-tax-english-2020.pdf) asks for 4 digits if turnover last year was up to Rs 5 crore and 6 digits above that. Smaller firms may leave it out on invoices to unregistered buyers."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Who issues the invoice number?",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "For most small firms, we suggest Tally. Sales approves the order in CRM, accounts raises the invoice in Tally, and the number goes back to CRM. Edits, credit notes and e-invoices then stay with accounts."
+    },
+    {
+     "t": "p",
+     "x": "If CRM must issue it, set the numbering method of that Tally voucher type to Manual or Automatic (Manual Override), and [turn on the option that prevents duplicate numbers](https://help.tallysolutions.com/use-voucher-numbering-methods/). Tally allows that option only before the first entry is recorded with that voucher type, so create a new type for CRM invoices."
+    }
+   ]
+  },
+  {
+   "h": "An error log an owner can read",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ask for a daily log like this. Each line should say what is wrong and who fixes it, without technical codes. The firm, customers and invoices are invented."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Invoice",
+      "Customer",
+      "Result",
+      "What is wrong",
+      "Who fixes it"
+     ],
+     "rows": [
+      [
+       "101",
+       "Example Traders",
+       "Posted",
+       "Nothing",
+       "Nobody"
+      ],
+      [
+       "103",
+       "Example Traders",
+       "Held",
+       "GSTIN has a letter O where a zero should be",
+       "Sales, with the customer"
+      ],
+      [
+       "104",
+       "Example Pumps",
+       "Held",
+       "Customer is in Tamil Nadu, but CGST and SGST were charged",
+       "Accounts"
+      ],
+      [
+       "105",
+       "Example Pumps Pvt Ltd",
+       "Held",
+       "Tally knows this customer as \"Example Pumps\"",
+       "Accounts, link the ledger"
+      ],
+      [
+       "106",
+       "Example Traders",
+       "Held",
+       "Place of supply is blank and the HSN code is too short",
+       "Sales"
+      ],
+      [
+       "107",
+       "Example Traders",
+       "Held",
+       "Total is 50 paise more than the lines. Round-off is missing",
+       "Accounts"
+      ],
+      [
+       "108",
+       "Example Traders",
+       "Held",
+       "The same invoice was sent twice",
+       "Accounts, keep one"
+      ],
+      [
+       "109",
+       "Example Pumps",
+       "Waiting",
+       "Tally was closed at 6:10 pm. It will be sent tomorrow",
+       "Nobody"
+      ],
+      [
+       "110",
+       "Example Pumps",
+       "Check first",
+       "Sent, but Tally did not reply. It may already be posted",
+       "Accounts, look in the Day Book"
+      ]
+     ],
+     "caption": "Example log for one day"
+    },
+    {
+     "t": "p",
+     "x": "The last line matters most. Tally's developer guide warns that [a lost connection does not mean Tally missed the request](https://help.tallysolutions.com/secure-websocket-integration-with-tallyprime/). A link that simply sends again can create two invoices."
+    }
+   ]
+  },
+  {
+   "h": "Buy, build or do neither",
+   "blocks": [
+    {
+     "t": "table",
+     "head": [
+      "Choice",
+      "Suits you when",
+      "Watch for"
+     ],
+     "rows": [
+      [
+       "**Neither.** Type it, or import Excel",
+       "You raise a few invoices a day",
+       "TallyPrime can [import vouchers from Excel](https://help.tallysolutions.com/getting-started-with-importing-data-into-tallyprime/). Its guide lists the GST columns to include"
+      ],
+      [
+       "**Buy a connector**",
+       "One company, simple items, standard invoices",
+       "Voucher type created, GST fields covered, and your Zoho edition"
+      ],
+      [
+       "**Build a link**",
+       "Several GSTINs or Tally companies, your own approval steps, or special pricing",
+       "Someone must maintain it when Zoho, Tally or your process changes"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "The connector we found is [Tally Sync for Zoho CRM](https://marketplace.zoho.com/app/crm/tally-sync-for-zoho-crm), by EasyToCheck Software Solutions. We have not used it. On 22 December 2026 its pages said:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "The price is [Rs 2,500 a month per organisation](https://www.easytocheck.com/zoho-tally-integration), with a 10-day trial. That is Rs 30,000 a year. Ask if GST is extra.",
+      "It works with the Enterprise, Ultimate, CRM Plus and Zoho One editions. Standard and Professional are not listed.",
+      "CRM contacts become ledgers, products become stock items, and invoices become memorandum vouchers.",
+      "Neither page mentions GSTIN, HSN or place of supply. Ask before you pay.",
+      "It had no user reviews yet."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Tally says a [memorandum voucher does not affect your books](https://help.tallysolutions.com/create-memorandum-voucher/) until you convert it. That gives accounts a useful checking step, but it is still a step for every invoice."
+    },
+    {
+     "t": "p",
+     "x": "**Is it worth it?** Suppose typing one invoice takes 5 minutes and the person costs Rs 22,000 a month for 26 days of 8 hours. That is about Rs 8.80 an invoice, so Rs 2,500 equals about 284 invoices. Below that, buy only if mistakes or delays cost you more than typing does. These are assumptions, so put in your own figures."
+    },
+    {
+     "t": "p",
+     "x": "**What a custom link may cost:** [one Indian agency](https://codingclave.com/blog/custom-software-development-cost-india) quotes Rs 30,000 to 60,000 to connect a clean, documented system and Rs 1 to 3 lakh for a difficult one, plus GST. That is one firm's price, not a market average. Our guides to [connecting Tally with other software](/business-guides/tally-integration-with-other-software/) and [custom CRM or Zoho CRM](/business-guides/custom-crm-vs-zoho-crm/) cover the wider choice. If you only need approved deals to reach accounts, a small [workflow automation](/services/workflow-automation/) may be enough."
+    },
+    {
+     "t": "copy",
+     "label": "Questions to send any connector seller or developer",
+     "x": "1. Which Tally voucher type do you create from a CRM invoice? Does it affect our books at once?\n2. Is the Tally ledger made from the CRM Account (company) or the Contact (person)?\n3. Where do our GSTIN, registration type, place of supply and HSN fields go in Tally?\n4. What happens if the customer already exists in Tally under a slightly different name?\n5. Which system issues the invoice number?\n6. If Tally is closed or does not reply, how do you avoid posting the invoice twice?\n7. What happens when an invoice is edited or cancelled after it has synced?\n8. Can we see a sample error log?\n9. We have __ GSTINs and __ Tally companies. Is each one charged separately?\n10. What is the yearly cost with GST, and who fixes the link after a Zoho or Tally update?"
+    }
+   ]
+  },
+  {
+   "h": "Test it for one week",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Back up the Tally company and make a separate test company from the copy.",
+      "Clean the customer list. Merge duplicates and save the Tally ledger name on each CRM Account.",
+      "Send ten old invoices: same state, other state, a discount, a round-off, an unregistered buyer, and delivery to a third party.",
+      "Compare each one with the invoice your accountant had typed. Check the GST report too, not only the voucher.",
+      "Send one invoice twice, and close Tally in the middle of another. You should end with one voucher each time.",
+      "Go live with sales invoices only. Add receipts and credit notes later."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "For your developer: a check to run before posting",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "This Python script reads a CRM export and holds any invoice that breaks the rules above. It needs no extra libraries and does not touch Tally. We ran it on nine invented invoices."
+    },
+    {
+     "t": "code",
+     "lang": "python",
+     "x": "import csv, sys\nfrom decimal import Decimal as D\nfrom collections import Counter\n\nSELLER_STATE = \"29\"          # your own GST state code\nHSN_DIGITS = 4               # 6 if last year's turnover was above Rs 5 crore\nA = \"0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ\"\n\ndef gstin_ok(g):\n    if len(g) != 15 or any(c not in A for c in g):\n        return False\n    total = 0\n    for i, c in enumerate(g[:14]):\n        n = A.index(c) * (1 + i % 2)\n        total += n // 36 + n % 36\n    return A[-total % 36] == g[14]\n\ndef problems(r, seen, ledgers):\n    p, no, g, pos = [], r[\"invoice_no\"], r[\"gstin\"], r[\"place_of_supply\"]\n    if seen[no] > 1: p.append(\"Invoice number used twice\")\n    if not no or len(no) > 16 or not all(c.isalnum() or c in \"-/\" for c in no):\n        p.append(\"Invoice number breaks the 16-character rule\")\n    if r[\"tally_ledger\"] not in ledgers: p.append(\"Customer ledger not found in Tally\")\n    if g and not gstin_ok(g): p.append(\"GSTIN has a typing mistake\")\n    if len(r[\"hsn\"]) < HSN_DIGITS: p.append(\"HSN code missing or too short\")\n    cgst, sgst, igst = (D(r[k]) for k in (\"cgst\", \"sgst\", \"igst\"))\n    if not pos: p.append(\"Place of supply is blank\")\n    elif pos == SELLER_STATE and igst: p.append(\"Same state, but IGST charged\")\n    elif pos != SELLER_STATE and (cgst or sgst): p.append(\"Other state, but CGST and SGST charged\")\n    gap = D(r[\"total\"]) - D(r[\"taxable\"]) - cgst - sgst - igst - D(r[\"round_off\"])\n    if gap: p.append(f\"Total is off by Rs {abs(gap)}\")\n    return p\n\nif __name__ == \"__main__\":\n    rows = list(csv.DictReader(open(sys.argv[1])))\n    ledgers = {line.strip() for line in open(sys.argv[2])}\n    seen = Counter(r[\"invoice_no\"] for r in rows)\n    held = 0\n    for r in rows:\n        p = problems(r, seen, ledgers)\n        held += bool(p)\n        print(f'{r[\"invoice_no\"]:<12} {\"HOLD \" if p else \"READY\"} {\"; \".join(p)}'.rstrip())\n    print(f\"{len(rows) - held} ready, {held} held\")",
+     "caption": "check.py. Run: python3 check.py invoices.csv ledgers.txt"
+    },
+    {
+     "t": "code",
+     "lang": "text",
+     "x": "AE/26-27/101 READY\nAE/26-27/102 READY\nAE/26-27/103 HOLD  GSTIN has a typing mistake\nAE/26-27/104 HOLD  Other state, but CGST and SGST charged\nAE/26-27/105 HOLD  Customer ledger not found in Tally\nAE/26-27/106 HOLD  HSN code missing or too short; Place of supply is blank\nAE/26-27/107 HOLD  Total is off by Rs 0.50\nAE/26-27/108 HOLD  Invoice number used twice\nAE/26-27/108 HOLD  Invoice number used twice\n2 ready, 7 held",
+     "caption": "Real output from the invented test file"
+    },
+    {
+     "t": "p",
+     "x": "The CSV needs these columns: `invoice_no, tally_ledger, gstin, place_of_supply, hsn, taxable, cgst, sgst, igst, round_off, total`. Place of supply is the two-digit state code. `ledgers.txt` has one Tally ledger name per line. The script does not handle SEZ, exports or reverse charge, and it cannot tell whether a GSTIN is active."
+    },
+    {
+     "t": "p",
+     "x": "To find the exact tag names for GST fields, follow [Tally's advice](https://help.tallysolutions.com/sample-xml/): enter one correct voucher by hand, export it as XML and copy its structure. Tally also refuses a voucher when debit and credit differ, even by one rupee."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Is there an official Zoho CRM connector for Tally?",
+   "We did not find one made by Zoho or Tally. Zoho lists a [Tally connector for Zoho Inventory](https://www.zoho.com/in/inventory/tally-connector/), made by Octfis Techno. It moves data from Zoho Inventory to Tally. The Zoho CRM connector described here is from a different company."
+  ],
+  [
+   "Should the sync work in both directions?",
+   "Start with one direction, CRM to Tally, plus payment status coming back. If both systems can edit the same customer, you need a rule for which edit wins."
+  ],
+  [
+   "Would Zoho Books be simpler?",
+   "It may be, if you are ready to move your accounts out of Tally. Ask your accountant first, because it changes how they work and not only how the data moves."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Tally Sync for Zoho CRM, Zoho Marketplace (checked 22 Dec 2026)",
+   "url": "https://marketplace.zoho.com/app/crm/tally-sync-for-zoho-crm"
+  },
+  {
+   "title": "Tally Integration with Zoho, EasyToCheck Software Solutions (checked 22 Dec 2026)",
+   "url": "https://www.easytocheck.com/zoho-tally-integration"
+  },
+  {
+   "title": "Tally and Zoho CRM integrations, Zapier (checked 22 Dec 2026)",
+   "url": "https://zapier.com/apps/tally/integrations/zoho-crm"
+  },
+  {
+   "title": "Pre-requisites for integrations, TallyHelp (checked 22 Dec 2026)",
+   "url": "https://help.tallysolutions.com/pre-requisites-for-integrations/"
+  },
+  {
+   "title": "Secure WebSocket integration with TallyPrime, TallyHelp (checked 22 Dec 2026)",
+   "url": "https://help.tallysolutions.com/secure-websocket-integration-with-tallyprime/"
+  },
+  {
+   "title": "Sample XML, TallyHelp (checked 22 Dec 2026)",
+   "url": "https://help.tallysolutions.com/sample-xml/"
+  },
+  {
+   "title": "Memorandum voucher, TallyHelp (checked 22 Dec 2026)",
+   "url": "https://help.tallysolutions.com/create-memorandum-voucher/"
+  },
+  {
+   "title": "Voucher numbering methods, TallyHelp (checked 22 Dec 2026)",
+   "url": "https://help.tallysolutions.com/use-voucher-numbering-methods/"
+  },
+  {
+   "title": "Importing data into TallyPrime, TallyHelp (checked 22 Dec 2026)",
+   "url": "https://help.tallysolutions.com/getting-started-with-importing-data-into-tallyprime/"
+  },
+  {
+   "title": "IGST Act 2017, section 10, Maharashtra GST Department (checked 22 Dec 2026)",
+   "url": "https://www.mahagst.gov.in/public/uploads/mvatservices/1760513935IGST_Act.pdf"
+  },
+  {
+   "title": "CGST Rules, rule 46, CBIC (checked 22 Dec 2026)",
+   "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html"
+  },
+  {
+   "title": "Notification 78/2020 Central Tax, GST Council (checked 22 Dec 2026)",
+   "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-78-central-tax-english-2020.pdf"
+  },
+  {
+   "title": "Zoho Inventory Tally connector, Zoho (checked 22 Dec 2026)",
+   "url": "https://www.zoho.com/in/inventory/tally-connector/"
+  },
+  {
+   "title": "Custom software development cost in India, CodingClave (checked 22 Dec 2026)",
+   "url": "https://codingclave.com/blog/custom-software-development-cost-india"
+  }
+ ],
+ "related": [
+  "tally-integration-with-other-software",
+  "custom-crm-vs-zoho-crm",
+  "purchase-invoice-to-tally-automation",
+  "indiamart-leads-to-crm-and-whatsapp"
+ ]
+}

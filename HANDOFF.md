@@ -6,12 +6,26 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
-- **Who stopped:** Claude Code on George's Mac
-- **When:** 21 Dec 2026, 17:33 UTC (23:03 IST)
-- **Branch and commit:** `claude-code`, the commit "Study guides blog, one-tap form options, contact icons, interactive dot logo",
-  merged to `main` by George's instruction through a pull request. Nothing unfinished. Preview artifact is up to date.
-- **Exact next step:** Anzeyl to review the 8 study guides, approve the logo colours and confirm the FAQ answers; real content still to come.
-  Not live: Deploy skips until Anzeyl sets up AWS per `docs/DEPLOY.md` (waits for George's yes).
+- **Who stopped:** Claude Code on George's Mac, at the plan's 5-hour usage limit
+- **When:** 22 Dec 2026, about 12:45 UTC (18:15 IST)
+- **Branch:** `claude-code`, draft pull request to `main`. Tests, types and the production build pass. Not reviewed end to end yet, so don't merge.
+- **Exact next steps:**
+  1. Finish the build pass: work through `../anzeyl-research/build-list.md` (outside the repo) and tick off anything not done, then
+     review in a browser by lens (leads, security, layout, truth, SEO) and fix. Check all 160 questions in `content/courses.json` independently.
+  2. Fact-check the 27 drafts in `content/drafts/` (sources, sums, code) and move each to `content/articles/` when it passes.
+     Run `node scripts/articles.mjs --dir content/drafts`. Drafts are never built into the site.
+  3. Write the remaining topics in `content/topics.json` (skip those marked `later`), strengthen the 8 existing guides, then fill `order` in `content/release.json`.
+  4. Rebuild the one-page preview (`scripts/preview`), which doesn't know the new pages yet.
+- **Waits for Anzeyl:** the facts sheet in `docs/GROWTH.md` section 6. `scripts/check-launch.mjs` blocks the live deploy until it's done.
+
+## Growth work, 22 Dec 2026
+
+- Plan: `docs/GROWTH.md`. How articles work: `docs/ARTICLES.md`. Facts about Anzeyl live only in `content/facts.json`; a null fact is not shown.
+- API: login on AWS fixed (cookies), admin access needs a password reset by email first, shared-connection limits raised, enquiries
+  survive a database or email failure, more phone and name formats accepted, topic, consent, optional details, tap counts.
+- New pages: services (7, plus clinics), internships, about, portal build story, how we make guides, business guides, three tools.
+- Mock tests start without an account. Lessons rewritten in full; 20 practice and 20 mock questions per course.
+- Infra: AWS-only mode, deploy role, alarms, redirects that keep campaign tags, launch gate, scheduled deploys. Not tried on a live AWS account.
 
 ## Done (do not redo)
 
