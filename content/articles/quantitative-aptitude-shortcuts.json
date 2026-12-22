@@ -1,0 +1,104 @@
+{
+  "slug": "quantitative-aptitude-shortcuts",
+  "audience": "student",
+  "cluster": "Placements and aptitude",
+  "title": "Quantitative aptitude shortcuts for placement tests",
+  "seo": "Quantitative Aptitude Shortcuts for Placements",
+  "description": "Fast methods for percentages, ratios, profit and loss, and time and work questions in campus placement aptitude tests, with worked examples.",
+  "query": "quantitative aptitude shortcuts for placement tests",
+  "course": "aptitude-placement-prep",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-21",
+  "intro": [
+    "Placement aptitude tests are less about hard maths and more about speed. Most questions use school-level arithmetic; the challenge is answering 20 or 30 of them in as many minutes.",
+    "These shortcuts cover the topics that come up most. Learn the method, then practise until you can apply it without writing much down."
+  ],
+  "takeaways": [
+    "Turn percentages into fractions you already know.",
+    "For time and work, think in units of work per day.",
+    "Skip a question after 90 seconds and come back to it."
+  ],
+  "sections": [
+    {
+      "h": "Percentages: use fractions",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Memorise the common ones: 50% = 1/2, 25% = 1/4, 20% = 1/5, 12.5% = 1/8, 10% = 1/10. To find 37.5% of 640, think 3/8 of 640: 640 ÷ 8 = 80, times 3 = 240. No calculator needed. Our lesson [Percentages without a calculator](/study-materials/aptitude-placement-prep/percentages/) has more practice."
+        }
+      ]
+    },
+    {
+      "h": "Successive percentage changes",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A rise of a% followed by a rise of b% is a total change of a + b + (a × b ÷ 100) percent. A 20% rise then a 10% rise is 20 + 10 + 2 = 32%. For a fall, use a negative number: a 20% rise then a 20% fall is 20 − 20 − 4 = −4%, a 4% fall overall."
+        }
+      ]
+    },
+    {
+      "h": "Profit and loss",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Profit percentage is always on the cost price, not the selling price. If an item costs ₹800 and sells for ₹1,000, profit is ₹200, which is 25% of the cost. Questions often try to trick you into dividing by the selling price instead."
+        }
+      ]
+    },
+    {
+      "h": "Ratios",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "If A : B = 2 : 3 and the total is 250, split the total into 2 + 3 = 5 parts of 50 each: A gets 100 and B gets 150. To combine ratios like A : B = 2 : 3 and B : C = 4 : 5, make B the same in both (12): A : B : C = 8 : 12 : 15."
+        }
+      ]
+    },
+    {
+      "h": "Time and work: units per day",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Instead of fractions, give the whole job a number of units divisible by everyone's days. If A finishes a job in 10 days and B in 15 days, call the job 30 units. A does 3 units a day and B does 2, so together they do 5 units a day and finish in 30 ÷ 5 = 6 days."
+        },
+        {
+          "t": "p",
+          "x": "The same trick handles pipes filling and emptying tanks: a pipe that empties counts as negative units. See [Time and work](/study-materials/aptitude-placement-prep/time-and-work/) for more examples."
+        }
+      ]
+    },
+    {
+      "h": "Test-day strategy",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Read the options before solving; you can often eliminate two straight away.",
+            "Answer the questions you're sure of first.",
+            "Move on after 90 seconds on a single question.",
+            "Check whether wrong answers lose marks before you guess."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Then put it together under time pressure with the [aptitude speed test](/mock-tests/aptitude-speed-test/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Which topics come up most in placement aptitude tests?",
+      "Percentages, profit and loss, ratios, time and work, time speed and distance, averages, and number series. Logical reasoning and verbal ability usually appear in separate sections."
+    ],
+    [
+      "How many days do I need to prepare for aptitude?",
+      "Most students see a clear improvement in three to four weeks of daily practice: learn one topic's method each day, then do timed sets of mixed questions."
+    ]
+  ],
+  "sources": [],
+  "related": []
+}

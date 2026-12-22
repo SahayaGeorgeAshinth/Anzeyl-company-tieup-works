@@ -1,0 +1,122 @@
+{
+  "slug": "full-stack-developer-roadmap",
+  "audience": "student",
+  "cluster": "Coding skills",
+  "title": "Full stack developer roadmap for beginners",
+  "seo": "Full Stack Developer Roadmap for Beginners",
+  "description": "A clear full stack developer roadmap: HTML, CSS, JavaScript, a front-end framework, APIs, databases and deployment, in the order to learn them.",
+  "query": "full stack developer roadmap for beginners",
+  "course": "full-stack-web-development",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-21",
+  "intro": [
+    "A full stack developer builds both halves of a web app: the front end people see in the browser and the back end that stores data and runs the logic. It sounds like a lot, and it is, which is why the order you learn things in matters.",
+    "This roadmap follows the path of a real project: build a page, make it interactive, connect it to a server and a database, then put it online."
+  ],
+  "takeaways": [
+    "Start with HTML, CSS and JavaScript. Every framework is built on them.",
+    "Learn one front-end framework and one back-end language well, not five of each.",
+    "Treat security and deployment as core skills, not extras.",
+    "Finish and deploy small projects; a live link is your best CV."
+  ],
+  "sections": [
+    {
+      "h": "1. How the web works",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Before any code, understand what happens when you type a web address: the browser asks a server for a page, the server sends back HTML, and the browser draws it. Our free lesson [How the web works](/study-materials/full-stack-web-development/how-the-web-works/) explains requests, responses and status codes in plain English."
+        }
+      ]
+    },
+    {
+      "h": "2. HTML and CSS",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "HTML gives a page its structure: headings, paragraphs, links, forms. CSS controls how it looks: colours, spacing and layout. Learn flexbox and grid for layout, and make every page work on a phone screen first. Build three static pages, such as a profile, a menu for a local restaurant and a simple product page."
+        }
+      ]
+    },
+    {
+      "h": "3. JavaScript",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "JavaScript makes pages interactive. Focus on variables, functions, arrays, objects, events (like a button click), and fetch() for loading data from a server. Then learn async/await, because almost everything on the web waits for something."
+        }
+      ]
+    },
+    {
+      "h": "4. One front-end framework",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "React is the most widely used, so it gives you the most job options. Learn components, props, state and how to load data. Resist the urge to also learn Vue, Angular and Svelte; the ideas carry over once you know one well."
+        }
+      ]
+    },
+    {
+      "h": "5. The back end: APIs and databases",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Pick one back-end language. Node.js lets you keep using JavaScript; Python with Django or FastAPI is also a strong choice. Learn to build an API with a few routes that create, read, update and delete records."
+        },
+        {
+          "t": "p",
+          "x": "Then add a database. Start with SQL (PostgreSQL or MySQL): tables, keys, and SELECT, INSERT, UPDATE and DELETE queries."
+        }
+      ]
+    },
+    {
+      "h": "6. Security basics",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Every form on the internet gets attacked eventually. Learn to validate input on the server, hash passwords, and avoid SQL injection by using parameterised queries. The lesson [Never trust user input](/study-materials/full-stack-web-development/never-trust-input/) covers the essentials."
+        }
+      ]
+    },
+    {
+      "h": "7. Deploy it",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A project that only runs on your laptop doesn't count for much. Learn Git and GitHub, environment variables for secrets, and how to deploy to a hosting service. Read [Shipping to production](/study-materials/full-stack-web-development/shipping/) for a checklist."
+        }
+      ]
+    },
+    {
+      "h": "Projects to build along the way",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "A to-do app with user accounts",
+            "A booking form for a local business that emails the owner",
+            "A small online store with a cart and an admin page"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Each one uses the full stack, and each is the kind of thing real clients ask for."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "How long does it take to become a full stack developer?",
+      "With steady daily practice, most beginners can build and deploy a simple full stack app in four to six months. Being job-ready usually takes a few finished projects and some time reading other people's code."
+    ],
+    [
+      "Which is better for beginners, front end or back end?",
+      "Start with the front end. You see results immediately, which keeps you motivated, and you need it to test your back end anyway."
+    ]
+  ],
+  "sources": [],
+  "related": []
+}

@@ -12,7 +12,6 @@ export const site = {
   email: env(process.env.NEXT_PUBLIC_EMAIL, "info@anzeylsolutions.in"),
   gaId: env(process.env.NEXT_PUBLIC_GA_ID, ""),
   address: { street: "L-194, Venkatapura, Santhosapuram, Sector 6, HSR Layout", city: "Bengaluru", region: "Karnataka", postal: "560102", country: "IN" },
-  founders: ["Nagoor Meeran I", "Afsal Rahuman R"],
 };
 // True only if a build sets a 000 placeholder number.
 export const phoneIsPlaceholder = /0{8,}/.test(site.phone);

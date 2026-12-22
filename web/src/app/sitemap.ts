@@ -1,12 +1,20 @@
 import type { MetadataRoute } from "next";
-import { courses } from "@/lib/content";
-import { guides } from "@/lib/guides";
+import { courses, isFullLesson } from "@/lib/content";
+import { articles, guidePath } from "@/lib/guides";
+import { services } from "@/lib/services";
+import { openRoles } from "@/lib/internships";
 import { site } from "@/site";
 export const dynamic = "force-static";
+// Only pages with a real edit date get lastModified: a build-time stamp on everything teaches Google to ignore it.
+// Lessons are left out until they are full lessons (see LESSON_MIN_WORDS in lib/content.ts).
 export default function sitemap(): MetadataRoute.Sitemap {
-  const u = (p: string, priority = 0.6) => ({ url: `${site.url}${p}`, lastModified: new Date(), priority });
+  const u = (p: string) => ({ url: `${site.url}${p}` });
   return [
-    u("/", 1), u("/students/", 0.9), u("/courses/", 0.9), u("/contact/", 0.8), u("/study-materials/"), u("/guides/", 0.8), ...guides.map((g) => ({ ...u(`/guides/${g.slug}/`, 0.7), lastModified: new Date(`${g.updated}T00:00:00Z`) })), u("/practice/"), u("/mock-tests/"), u("/signup/", 0.4), u("/privacy/", 0.2), u("/terms/", 0.2),
-    ...courses.flatMap((c) => [u(`/courses/${c.slug}/`, 0.8), u(`/practice/${c.slug}/`, 0.5), u(`/mock-tests/${c.mock.slug}/`, 0.5), ...c.lessons.map((l) => u(`/study-materials/${c.slug}/${l.slug}/`, 0.5))]),
+    ...["/", "/services/", "/services/whatsapp-chatbot/clinics/", "/work/learning-portal/", "/about/", "/contact/", "/business-guides/", "/tools/whatsapp-cost-calculator/", "/tools/project-brief/",
+      "/students/", "/internships/", "/courses/", "/guides/", "/study-materials/", "/practice/", "/mock-tests/", "/tools/internship-readiness/", "/how-we-make-guides/", "/privacy/", "/terms/"].map(u),
+    ...services.map((s) => u(`/services/${s.slug}/`)),
+    ...openRoles.map((r) => u(`/internships/${r.slug}/`)),
+    ...articles.map((g) => ({ ...u(guidePath(g)), lastModified: g.updated })),
+    ...courses.flatMap((c) => [u(`/courses/${c.slug}/`), u(`/practice/${c.slug}/`), u(`/mock-tests/${c.mock.slug}/`), ...c.lessons.filter(isFullLesson).map((l) => u(`/study-materials/${c.slug}/${l.slug}/`))]),
   ];
 }

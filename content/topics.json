@@ -1,0 +1,920 @@
+[
+ {
+  "slug": "custom-software-development-cost-india",
+  "audience": "business",
+  "cluster": "What software and AI cost in India",
+  "title": "Custom software development cost in India, with 3 sample scopes",
+  "query": "custom software development cost in india",
+  "mustInclude": "Three sample scopes (one-team tracker, order and billing system, customer portal), each listing screens, integrations, exclusions, timeline and yearly running costs, plus a table of what raises or lowers each quote. Use Anzeyl-confirmed ranges. Until supplied, use published ranges attributed to the named source with GST status and date checked.",
+  "wave": 1
+ },
+ {
+  "slug": "website-development-cost-small-business-india",
+  "audience": "business",
+  "cluster": "What software and AI cost in India",
+  "title": "Website development cost in India for a small business",
+  "query": "website development cost in india for small business",
+  "mustInclude": "Cost table by goal (get calls, take bookings, sell online) separating build, domain, hosting, email and yearly renewal. Checklist of 12 things a cheap quote often leaves out. Small section on what an annual maintenance (AMC) quote must contain.",
+  "wave": 1
+ },
+ {
+  "slug": "mobile-app-development-cost-india",
+  "audience": "business",
+  "cluster": "What software and AI cost in India",
+  "title": "Mobile app development cost in India: what you are paying for",
+  "query": "mobile app development cost in india",
+  "mustInclude": "Feature-by-feature effort table (login, payments, maps, chat, offline, admin panel), store fees linked to official pages, and one idea cut from a full app to a smaller first version with the removed items listed.",
+  "wave": 2
+ },
+ {
+  "slug": "ai-chatbot-cost-india",
+  "audience": "business",
+  "cluster": "What software and AI cost in India",
+  "title": "AI chatbot cost in India: setup, monthly bills and limits",
+  "query": "ai chatbot cost in india",
+  "mustInclude": "Worked monthly bill at 500, 2,000 and 10,000 chats, with separate lines for tool or hosting, AI model usage, WhatsApp charges and upkeep. Show every assumption so readers can change it. Include when an FAQ page or a cheap bot tool is enough.",
+  "wave": 1
+ },
+ {
+  "slug": "ai-calling-agent-cost-india",
+  "audience": "business",
+  "cluster": "What software and AI cost in India",
+  "title": "AI calling agent price in India: the real cost per call",
+  "query": "ai calling agent price in india",
+  "mustInclude": "All-in cost per completed 1, 3 and 5 minute call, built from published per-minute, telephony pulse and number rental prices with date checked. Decision table of which calls should stay with a person. Link to the TRAI rules article.",
+  "wave": 3
+ },
+ {
+  "slug": "how-to-choose-software-company-bangalore",
+  "audience": "business",
+  "cluster": "Hiring a software team safely",
+  "title": "How to choose a software development company in Bangalore",
+  "query": "how to choose a software development company in bangalore",
+  "mustInclude": "Copyable 100-point scoring sheet, 10 first-meeting questions with good and weak answers, how to check a small or new firm through GST and Udyam, and Anzeyl's own answers to the same questions. No ranked list of companies and no self-award.",
+  "wave": 1
+ },
+ {
+  "slug": "freelancer-vs-agency-software-project",
+  "audience": "business",
+  "cluster": "Hiring a software team safely",
+  "title": "Freelancer or agency for your software project? How to decide",
+  "query": "freelancer vs agency for software project",
+  "mustInclude": "Decision table by project size, risk, deadline and the owner's own management hours, including cases where a freelancer is the better choice, plus a continuity plan for when one person leaves.",
+  "wave": 2
+ },
+ {
+  "slug": "software-agreement-source-code-ownership-india",
+  "audience": "business",
+  "cluster": "Hiring a software team safely",
+  "title": "Software agreements in India: who owns the source code?",
+  "query": "software development agreement india source code ownership",
+  "mustInclude": "Plain-language clause checklist (written assignment, scope of rights, term, territory, repository and account access, third-party code, handover) with a question to ask for each. A handover inventory template. Needs a lawyer's review and must say it is not legal advice.",
+  "wave": 1
+ },
+ {
+  "slug": "fixed-price-vs-time-and-material",
+  "audience": "business",
+  "cluster": "Hiring a software team safely",
+  "title": "Fixed price or time and material: which contract suits you?",
+  "query": "fixed price vs time and material software contract",
+  "mustInclude": "Sample milestone schedule tied to accepted deliverables, a change-request form, and one example project run under fixed, hourly and mixed models to show who carries the risk in each.",
+  "wave": 3
+ },
+ {
+  "slug": "developer-left-project-incomplete",
+  "audience": "business",
+  "cluster": "Hiring a software team safely",
+  "title": "Developer left your project incomplete? What to do first",
+  "query": "developer left my software project incomplete what to do",
+  "mustInclude": "First-day access checklist (domain, hosting, repository, database, store accounts, API keys), a polite handover request message, a code-audit checklist and a fix-or-rebuild decision table.",
+  "wave": 2
+ },
+ {
+  "slug": "whatsapp-business-api-charges-india",
+  "audience": "business",
+  "cluster": "WhatsApp for business",
+  "title": "WhatsApp Business API charges in India after October 2026",
+  "query": "whatsapp business api charges in india",
+  "mustInclude": "Calculator or formula table for marketing, utility, authentication and service messages, with the 1,000 free service messages applied, and Meta's fee, provider markup and GST on separate lines. Take rates from Meta's current rate card with a visible last-checked date. Section on the INR billing change and what to check if messages stop, written in the past tense after 31 December 2026.",
+  "wave": 1
+ },
+ {
+  "slug": "whatsapp-business-app-vs-api",
+  "audience": "business",
+  "cluster": "WhatsApp for business",
+  "title": "WhatsApp Business app or API: which one do you need?",
+  "query": "whatsapp business app vs api",
+  "mustInclude": "Test based on message volume, staff count and integrations, a feature comparison linked to Meta's documentation, steps for keeping the same number, and clear cases where the free app is enough.",
+  "wave": 2
+ },
+ {
+  "slug": "custom-whatsapp-chatbot-vs-wati-aisensy-interakt",
+  "audience": "business",
+  "cluster": "WhatsApp for business",
+  "title": "Custom WhatsApp chatbot or WATI, AiSensy and Interakt?",
+  "query": "custom chatbot vs wati vs aisensy vs interakt",
+  "mustInclude": "Same message mix priced on each provider's own pricing page with date checked and Meta charges shown separately, plus a decision table by integrations and staff that says when the ready tool wins. State openly that Anzeyl sells the custom option.",
+  "wave": 2
+ },
+ {
+  "slug": "whatsapp-ai-chatbot-rules",
+  "audience": "business",
+  "cluster": "WhatsApp for business",
+  "title": "Are AI chatbots allowed on WhatsApp Business?",
+  "query": "are ai chatbots allowed on whatsapp business",
+  "mustInclude": "Allowed and not-allowed table built from Meta's terms, opt-in wording examples, a human handover rule and a pre-launch checklist. Link the primary terms with the date checked.",
+  "wave": 2
+ },
+ {
+  "slug": "kannada-whatsapp-chatbot",
+  "audience": "business",
+  "cluster": "WhatsApp for business",
+  "title": "Building a Kannada WhatsApp chatbot: what works, what fails",
+  "query": "kannada whatsapp chatbot for business",
+  "mustInclude": "30 real test messages in Kannada script, Kanglish and mixed text, with the bot's actual replies, failures and fixes, scored by a native reader. Do not publish until that test has been done.",
+  "wave": 4
+ },
+ {
+  "slug": "how-to-use-ai-in-small-business-india",
+  "audience": "business",
+  "cluster": "Starting with AI in a business",
+  "title": "How to use AI in a small business: pick your first task",
+  "query": "how to use ai in small business india",
+  "mustInclude": "Ten back-office tasks scored on hours saved, error cost and data readiness, each marked free tool, paid tool or custom. One-page worksheet with a filled example clearly labelled as an example.",
+  "wave": 1
+ },
+ {
+  "slug": "ai-pilot-project-plan",
+  "audience": "business",
+  "cluster": "Starting with AI in a business",
+  "title": "How to run an AI pilot project before spending big",
+  "query": "ai pilot project cost and success criteria",
+  "mustInclude": "One-page pilot template with test set size, pass and fail numbers, owner, stop date and go or no-go decision, filled in for one example such as sorting support emails.",
+  "wave": 2
+ },
+ {
+  "slug": "customer-data-in-chatgpt-staff-policy",
+  "audience": "business",
+  "cluster": "Starting with AI in a business",
+  "title": "Is it safe to put customer data in ChatGPT? A staff policy",
+  "query": "is it safe to put customer data in chatgpt",
+  "mustInclude": "Copy-ready one-page staff policy, a red, amber and green list of data types, before-and-after examples of removing personal details from a prompt, and consumer versus business plan differences linked to vendor pages.",
+  "wave": 3
+ },
+ {
+  "slug": "ai-assistant-for-company-documents",
+  "audience": "business",
+  "cluster": "Starting with AI in a business",
+  "title": "AI assistant for company documents: cost, access and accuracy",
+  "query": "ai assistant for company documents cost",
+  "mustInclude": "Document readiness checklist (clean, scanned, multilingual), an access-control matrix by role, a 25-question acceptance test sheet and the cost lines that change with document condition.",
+  "wave": 3
+ },
+ {
+  "slug": "tally-integration-with-other-software",
+  "audience": "business",
+  "cluster": "Tally, accounts and document work",
+  "title": "Tally integration with other software: the options that work",
+  "query": "tally integration with third party software",
+  "mustInclude": "Diagram of the real connection methods with what must stay switched on for each, a data-cleaning checklist, and a one-way first sync plan with duplicate and failure handling. Check each method against Tally's own documentation.",
+  "wave": 1
+ },
+ {
+  "slug": "zoho-crm-tally-integration",
+  "audience": "business",
+  "cluster": "Tally, accounts and document work",
+  "title": "Zoho CRM and Tally integration: field mapping that holds up",
+  "query": "zoho crm integration with tally",
+  "mustInclude": "Field mapping table for customer, GSTIN, place of supply, HSN, tax and invoice number, a sample error log an owner can read, and buy-a-connector versus build guidance.",
+  "wave": 2
+ },
+ {
+  "slug": "tally-with-claude-or-chatgpt",
+  "audience": "business",
+  "cluster": "Tally, accounts and document work",
+  "title": "Connect Tally to Claude or ChatGPT without risking your books",
+  "query": "tally integration with claude or chatgpt",
+  "mustInclude": "Setup actually run on a test company: backup, write tools blocked (BLOCK_WRITE=1 on the open-source server), and ten useful questions with real outputs and any wrong answers. Explain what data leaves the computer.",
+  "wave": 3
+ },
+ {
+  "slug": "purchase-invoice-to-tally-automation",
+  "audience": "business",
+  "cluster": "Tally, accounts and document work",
+  "title": "Purchase invoice to Tally: buy a tool or build your own?",
+  "query": "purchase invoice to tally automation",
+  "mustInclude": "50-bill accuracy test sheet with field-level scoring, a comparison of Tally's own capture, low-cost tools and custom work using dated prices, and a plain statement that ordinary bill entry rarely needs a custom build.",
+  "wave": 3
+ },
+ {
+  "slug": "purchase-order-delivery-challan-data-entry",
+  "audience": "business",
+  "cluster": "Tally, accounts and document work",
+  "title": "Automate purchase order and delivery challan data entry",
+  "query": "purchase order and delivery challan data entry automation",
+  "mustInclude": "A made-up, labelled purchase order and challan taken through extraction to structured fields, with matching rules for quantity, rate and item code, an exceptions queue and human approval. Covers papers that invoice tools skip.",
+  "wave": 4
+ },
+ {
+  "slug": "custom-crm-vs-zoho-crm",
+  "audience": "business",
+  "cluster": "Build or buy",
+  "title": "Custom CRM or Zoho CRM? A five-year cost comparison",
+  "query": "custom crm vs zoho crm",
+  "mustInclude": "Editable five-year cost sheet for 5, 15 and 50 users with every assumption visible and dated Zoho list prices, plus the situations where Zoho is the right answer. Totals must agree everywhere on the page.",
+  "wave": 2
+ },
+ {
+  "slug": "convert-excel-to-web-application",
+  "audience": "business",
+  "cluster": "Build or buy",
+  "title": "How to convert an Excel sheet into a web application",
+  "query": "convert excel to web application",
+  "mustInclude": "One sample stock or job sheet turned into tables, roles, screens and validation rules, a two-week parallel-run checklist, and signs that you should stay in Excel.",
+  "wave": 2
+ },
+ {
+  "slug": "erpnext-vs-odoo-vs-custom-erp",
+  "audience": "business",
+  "cluster": "Build or buy",
+  "title": "ERPNext, Odoo or custom ERP for a small manufacturer",
+  "query": "erpnext vs odoo vs custom erp for small manufacturer",
+  "mustInclude": "Process-by-process comparison (BOM, job work, GST, shop floor, quality) from official documentation, first-year cost worksheet including data entry and training, and a demo script using the reader's own product.",
+  "wave": 3
+ },
+ {
+  "slug": "app-or-website-for-business",
+  "audience": "business",
+  "cluster": "Build or buy",
+  "title": "Do you need an app or a website for your business?",
+  "query": "app or website for my business",
+  "mustInclude": "Decision tree covering website, installable web app and native app, applied to six business types, with the features that truly require a native app.",
+  "wave": 3
+ },
+ {
+  "slug": "shopify-vs-custom-ecommerce-india",
+  "audience": "business",
+  "cluster": "Build or buy",
+  "title": "Shopify or a custom online store in India: when to switch",
+  "query": "shopify vs custom ecommerce website india",
+  "mustInclude": "Monthly cost worked at three order volumes with plan, apps, gateway fees, cash-on-delivery returns and upkeep, using dated official prices, plus a list of signals that custom starts to pay.",
+  "wave": 4
+ },
+ {
+  "slug": "indiamart-leads-to-crm-and-whatsapp",
+  "audience": "business",
+  "cluster": "Leads, enquiries and quotes",
+  "title": "Send IndiaMART leads to your CRM and WhatsApp automatically",
+  "query": "indiamart leads to crm and whatsapp",
+  "mustInclude": "Push versus Pull comparison from IndiaMART's help pages, field mapping, duplicate rules, an alert before the 48-hour failure cut-off, and three consent-safe first-reply messages.",
+  "wave": 1
+ },
+ {
+  "slug": "99acres-magicbricks-leads-to-crm",
+  "audience": "business",
+  "cluster": "Leads, enquiries and quotes",
+  "title": "Get 99acres and MagicBricks leads into WhatsApp and a CRM",
+  "query": "99acres magicbricks leads to whatsapp and crm",
+  "mustInclude": "Webhook, CRM sync, email parsing and CSV compared on reliability and failure mode, with buyer matching rules and an agent-assignment table. Say that access must be confirmed with the portal account manager.",
+  "wave": 3
+ },
+ {
+  "slug": "why-website-not-getting-leads",
+  "audience": "business",
+  "cluster": "Leads, enquiries and quotes",
+  "title": "Why is your website not getting leads? A 20-minute check",
+  "query": "why is my website not getting leads",
+  "mustInclude": "Timed self-audit that separates a traffic problem from a page problem, using free tools and a phone, with a filled score sheet and a fix order. Include a form and WhatsApp delivery test.",
+  "wave": 2
+ },
+ {
+  "slug": "quotation-automation-for-manufacturers",
+  "audience": "business",
+  "cluster": "Leads, enquiries and quotes",
+  "title": "Quotation automation for manufacturers: enquiry to quote",
+  "query": "quotation automation for manufacturers",
+  "mustInclude": "One labelled example enquiry followed through missing-detail questions, price sheet lookup, margin rule, manager approval and final quote. Include a sample price-sheet structure and what must never be automated.",
+  "wave": 4
+ },
+ {
+  "slug": "whatsapp-chatbot-for-clinics",
+  "audience": "business",
+  "cluster": "Software by industry",
+  "title": "WhatsApp chatbot for clinics: a safe appointment flow",
+  "query": "whatsapp chatbot for clinics bangalore",
+  "mustInclude": "Full booking, reminder and reschedule script with sample messages, a list of questions the bot must hand to staff, patient data rules, and a before-and-after tracking sheet for missed appointments.",
+  "wave": 2
+ },
+ {
+  "slug": "clinic-management-software-price",
+  "audience": "business",
+  "cluster": "Software by industry",
+  "title": "Clinic management software price: what a small clinic needs",
+  "query": "clinic management software price for small clinic",
+  "mustInclude": "Needs checklist by clinic size, the low-cost government e-Sushrut@Clinic option with eligibility and official source, a demo script, and the gaps that justify paying more.",
+  "wave": 3
+ },
+ {
+  "slug": "coaching-institute-app-vs-classplus",
+  "audience": "business",
+  "cluster": "Software by industry",
+  "title": "Own app or Classplus? A guide for coaching institutes",
+  "query": "classplus alternative own app for coaching institute",
+  "mustInclude": "Ownership test covering student data, store account, fees and exit, a cost worksheet by student count, and cases where the platform is the better choice.",
+  "wave": 3
+ },
+ {
+  "slug": "order-management-for-distributors",
+  "audience": "business",
+  "cluster": "Software by industry",
+  "title": "Order management for distributors: beyond WhatsApp and Excel",
+  "query": "order management software for distributors",
+  "mustInclude": "Screen-by-screen example from WhatsApp order to stock check, credit limit, dispatch and dues, with a scheme calculation, offline field-order case and three-phase rollout plan.",
+  "wave": 4
+ },
+ {
+  "slug": "hotel-direct-booking-website",
+  "audience": "business",
+  "cluster": "Software by industry",
+  "title": "Hotel booking website or OTA commission? Do the maths",
+  "query": "hotel booking website cost and ota commission",
+  "mustInclude": "Break-even sheet where the hotel enters its own commission, gateway fee, ad spend and build cost, one worked example labelled as assumptions, and double-booking checks for channel sync.",
+  "wave": 4
+ },
+ {
+  "slug": "upi-payment-gateway-charges-website",
+  "audience": "business",
+  "cluster": "Rules, payments and compliance",
+  "title": "Payment gateway and UPI charges for a business website",
+  "query": "payment gateway integration in website cost",
+  "mustInclude": "Fee worked out on orders of Rs 500, Rs 2,500, Rs 20,000 and Rs 1,00,000 under the October 2026 UPI rules with exceptions, separating gateway fees and one-time build. Find the NPCI circular before publishing and show the check date.",
+  "wave": 2
+ },
+ {
+  "slug": "dpdp-checklist-small-business-website",
+  "audience": "business",
+  "cluster": "Rules, payments and compliance",
+  "title": "DPDP Act checklist for a small business website or app",
+  "query": "dpdp act compliance checklist for small business website",
+  "mustInclude": "One enquiry form rewritten with sample notice and consent wording, a data inventory template, and deletion and breach steps. Link the official Act and Rules, state the mid-May 2027 start and get a lawyer's review.",
+  "wave": 3
+ },
+ {
+  "slug": "trai-rules-automated-ai-calls",
+  "audience": "business",
+  "cluster": "Rules, payments and compliance",
+  "title": "TRAI rules for automated and AI calls: a business checklist",
+  "query": "trai rules for ai and automated calls for business",
+  "mustInclude": "Checklist for declaring automated calls, number series and consent records, a timeline for the seven-day enquiry window, and a list of points still unclear. Cite the TRAI regulation itself and confirm the Gazette date.",
+  "wave": 3
+ },
+ {
+  "slug": "gst-tds-on-software-development-bill",
+  "audience": "business",
+  "cluster": "Rules, payments and compliance",
+  "title": "GST and TDS on a software development bill, line by line",
+  "query": "gst and tds on software development services",
+  "mustInclude": "Annotated sample invoice with SAC code, GST, TDS base and net payable, for a registered and an unregistered vendor. Section numbers and rates must be checked by a chartered accountant and dated.",
+  "wave": 4
+ },
+ {
+  "slug": "how-we-built-a-learning-portal",
+  "audience": "business",
+  "cluster": "How we build: logs and tests",
+  "title": "How we built our own learning portal: decisions and trade-offs",
+  "query": "learning portal development case study",
+  "mustInclude": "Write-up of Anzeyl's own product, labelled as such: screenshots, architecture diagram, login and scoring decisions, what was hard, what is still missing and what a similar build must plan for. No invented user numbers.",
+  "wave": 2
+ },
+ {
+  "slug": "whatsapp-ai-bot-build-log",
+  "audience": "business",
+  "cluster": "How we build: logs and tests",
+  "title": "Build log: a WhatsApp enquiry bot, tested with 50 questions",
+  "query": "how to build a whatsapp ai chatbot for business",
+  "mustInclude": "Real build with flow diagram, prompt and handover rules, the 50 test questions, pass and fail results, cost log and fixes. Publish only after the test has been run on a demo bot.",
+  "wave": 3
+ },
+ {
+  "slug": "ai-document-extraction-test",
+  "audience": "business",
+  "cluster": "How we build: logs and tests",
+  "title": "We tested AI on messy business documents: the error log",
+  "query": "ai document data extraction accuracy",
+  "mustInclude": "Own experiment on self-made or permitted documents (clean PDF, scan, phone photo, handwriting) with field-level accuracy, error categories, method and downloadable test sheet. Publish measured results only.",
+  "wave": 4
+ },
+ {
+  "slug": "website-speed-static-export-case",
+  "audience": "business",
+  "cluster": "How we build: logs and tests",
+  "title": "How we made this website fast, and how to check yours",
+  "query": "how to make a business website load faster",
+  "mustInclude": "Measured Core Web Vitals of the live Anzeyl site with method and date, the specific changes made, a short code or config example, and a five-step check an owner can run on any site.",
+  "wave": 4
+ },
+ {
+  "slug": "fake-internship-offer-letter-check",
+  "audience": "student",
+  "cluster": "Internship and job scam checks",
+  "title": "Is this internship offer letter fake? A 10-minute check",
+  "query": "fake internship offer letter check",
+  "mustInclude": "Two annotated sample letters made for the article and labelled as samples, one sound and one suspicious. Timed 10-step check, a message to send the company, and 1930 and cybercrime.gov.in steps if money was sent.",
+  "wave": 1
+ },
+ {
+  "slug": "how-to-check-company-is-real-india",
+  "audience": "student",
+  "cluster": "Internship and job scam checks",
+  "title": "How to check if a company is real or fake in India",
+  "query": "how to check company is real or fake in india",
+  "mustInclude": "Lookup steps on the official MCA, GST and Udyam sites, including sole proprietorships that are not on MCA, a table of what each record does and does not prove, and the same check applied to Anzeyl.",
+  "wave": 1
+ },
+ {
+  "slug": "should-you-pay-for-an-internship",
+  "audience": "student",
+  "cluster": "Internship and job scam checks",
+  "title": "Should you pay for an internship? How to decide",
+  "query": "should i pay for an internship",
+  "mustInclude": "Training course versus internship test, a table of AICTE portal, Internshala and VTU portal fee rules with links, refund questions, and Anzeyl's own fee and stipend terms. Hold until Anzeyl confirms those terms in writing.",
+  "wave": 1
+ },
+ {
+  "slug": "aicte-internship-portal-guide",
+  "audience": "student",
+  "cluster": "Internship and job scam checks",
+  "title": "AICTE internship portal: is it real, and how to check listings",
+  "query": "aicte internship portal real or fake",
+  "mustInclude": "Official address, five-minute listing check, the rule against fees for applying, selection or placement cited from the portal's terms, and what to do if a listed company asks for money.",
+  "wave": 2
+ },
+ {
+  "slug": "telegram-task-job-scam",
+  "audience": "student",
+  "cluster": "Internship and job scam checks",
+  "title": "Telegram part-time job scam: how it works and how to exit",
+  "query": "telegram part time job scam",
+  "mustInclude": "Message-by-message example conversation written for the article with the stop point marked, a first-hour action list, evidence to save, and official reporting routes including what to do about penalty threats.",
+  "wave": 3
+ },
+ {
+  "slug": "internship-in-bangalore-with-stipend",
+  "audience": "student",
+  "cluster": "Finding the right internship",
+  "title": "Internships in Bangalore with stipend: where to look",
+  "query": "internship in bangalore with stipend for college students",
+  "mustInclude": "Where-to-look table, a monthly budget worksheet for commute and stay that students fill in, stipend questions to ask, and Anzeyl's own openings with pay or no pay stated plainly. Needs Anzeyl's confirmed facts.",
+  "wave": 1
+ },
+ {
+  "slug": "vtu-internship-rules",
+  "audience": "student",
+  "cluster": "Finding the right internship",
+  "title": "VTU internship rules and portal: a plain student guide",
+  "query": "vtu internship rules and portal",
+  "mustInclude": "Step sequence and document checklist checked against current VTU circulars, the rule that paid internship fees go only through the portal, questions for the company, and a complaint route. State Anzeyl's actual approval status.",
+  "wave": 1
+ },
+ {
+  "slug": "internship-for-first-and-second-year-students",
+  "audience": "student",
+  "cluster": "Finding the right internship",
+  "title": "Internships for first and second year students",
+  "query": "internship for first year and second year students",
+  "mustInclude": "Route table by skill level and month with eligibility limits checked at source, plus a four-week self-made project brief as a fallback. Differs from the existing internship guide by covering only early-year limits and options.",
+  "wave": 2
+ },
+ {
+  "slug": "summer-internship-2027-timeline",
+  "audience": "student",
+  "cluster": "Finding the right internship",
+  "title": "Summer internship 2027: a month-by-month timeline",
+  "query": "summer internship 2027",
+  "mustInclude": "Calendar of deadlines verified on official pages only, such as CMI on 31 January and GSoC on 15 to 30 March 2027, each with link, eligibility and last-checked date, plus a weekly preparation tracker.",
+  "wave": 1
+ },
+ {
+  "slug": "virtual-internship-with-certificate",
+  "audience": "student",
+  "cluster": "Finding the right internship",
+  "title": "Are virtual internships with certificates worth it?",
+  "query": "virtual internship with certificate free worth it",
+  "mustInclude": "Ten-point scorecard covering real task, reviewer, output and verification, applied to two made-up offers, plus truthful resume wording and why buying a certificate is a risk.",
+  "wave": 3
+ },
+ {
+  "slug": "chatgpt-prompts-for-exam-preparation",
+  "audience": "student",
+  "cluster": "Study better with AI",
+  "title": "ChatGPT prompts for exam preparation that make you think",
+  "query": "chatgpt prompts for exam preparation",
+  "mustInclude": "One real syllabus unit worked end to end with 8 copy-ready prompts, actual outputs, one error found and corrected, and a revision timetable prompt that uses hours actually free.",
+  "wave": 1
+ },
+ {
+  "slug": "ai-notes-from-pdf-and-lectures",
+  "audience": "student",
+  "cluster": "Study better with AI",
+  "title": "Use AI to make notes from PDFs and lectures, and check them",
+  "query": "ai to make notes from pdf and youtube",
+  "mustInclude": "Same openly licensed PDF run through three free tools, scored on what each missed, with a 10-minute checking routine, note template and date tested.",
+  "wave": 2
+ },
+ {
+  "slug": "chatgpt-vs-gemini-vs-claude-for-students",
+  "audience": "student",
+  "cluster": "Study better with AI",
+  "title": "ChatGPT, Gemini or Claude? 8 student tasks compared",
+  "query": "chatgpt vs gemini vs claude for students",
+  "mustInclude": "Eight identical student prompts run on each free plan, with outputs, scoring rubric, winner per task, limits hit and the test date. Publish only tests actually run.",
+  "wave": 3
+ },
+ {
+  "slug": "use-ai-without-plagiarism",
+  "audience": "student",
+  "cluster": "Study better with AI",
+  "title": "How to use AI for assignments without plagiarism",
+  "query": "how to use ai for assignments without plagiarism",
+  "mustInclude": "Allowed, ask first and not allowed table, one paragraph shown as copied, badly reworded and properly written, a disclosure statement template, and similarity score versus AI score explained. No tricks for beating detectors.",
+  "wave": 2
+ },
+ {
+  "slug": "ai-hallucination-examples",
+  "audience": "student",
+  "cluster": "Study better with AI",
+  "title": "AI hallucination examples and how to catch them",
+  "query": "ai hallucination examples",
+  "mustInclude": "Five reproducible wrong answers on engineering topics with the prompt, tool, date and correct source, plus a two-minute check for facts, code, maths and citations.",
+  "wave": 2
+ },
+ {
+  "slug": "ai-for-literature-review",
+  "audience": "student",
+  "cluster": "Study better with AI",
+  "title": "Using AI for a literature review: a step-by-step workflow",
+  "query": "ai for literature review",
+  "mustInclude": "Search, screen, extract and compare workflow on one narrow topic with six real papers opened and checked, a downloadable comparison matrix and a log of any invented citations found.",
+  "wave": 4
+ },
+ {
+  "slug": "generative-ai-roadmap",
+  "audience": "student",
+  "cluster": "AI careers and learning paths",
+  "title": "Generative AI roadmap for beginners: 8 weeks, 8 small builds",
+  "query": "generative ai roadmap for beginners",
+  "mustInclude": "Week table with one item to ship each week, a done test, hours, what to skip and a cost ceiling. Covers LLM APIs, retrieval and agents only, and links to the existing machine learning guide for classic ML.",
+  "wave": 2
+ },
+ {
+  "slug": "ai-jobs-for-freshers",
+  "audience": "student",
+  "cluster": "AI careers and learning paths",
+  "title": "AI jobs for freshers in India: roles, skills and proof",
+  "query": "ai jobs for freshers",
+  "mustInclude": "Role map with typical tasks, skills and one proof project each, a dated hand count of real fresher listings with the method shown, and an honest section on prompt engineering as a job title.",
+  "wave": 2
+ },
+ {
+  "slug": "ai-course-after-12th-without-maths",
+  "audience": "student",
+  "cluster": "AI careers and learning paths",
+  "title": "AI courses after 12th without maths: which routes are open?",
+  "query": "ai course after 12th without maths",
+  "mustInclude": "Route chooser by stream, time and budget, maths really needed per role, sample eligibility checks on official college pages, and 10 questions parents should ask any institute.",
+  "wave": 4
+ },
+ {
+  "slug": "free-government-ai-courses",
+  "audience": "student",
+  "cluster": "AI careers and learning paths",
+  "title": "Free AI courses from the government: YUVA AI, SWAYAM, NPTEL",
+  "query": "free ai course by government of india with certificate",
+  "mustInclude": "Comparison of hours, language, exam fee, certificate and official enrolment link, each dated, with who each course suits and a six-week plan for one of them.",
+  "wave": 3
+ },
+ {
+  "slug": "will-ai-replace-software-engineers-india",
+  "audience": "student",
+  "cluster": "AI careers and learning paths",
+  "title": "Will AI replace software engineers in India?",
+  "query": "will ai replace software engineers in india",
+  "mustInclude": "Evidence table for both sides with source, date and limits, a task-level view of what is shrinking and growing, and a semester-by-semester response plan. No unsourced job numbers.",
+  "wave": 4
+ },
+ {
+  "slug": "machine-learning-projects-for-beginners",
+  "audience": "student",
+  "cluster": "Build with AI and machine learning",
+  "title": "3 machine learning projects for beginners, with code",
+  "query": "machine learning projects for beginners with source code",
+  "mustInclude": "Three projects on public Indian datasets with licence, code that has been run, baseline versus model score, five wrong predictions explained, and a first-week Kaggle route.",
+  "wave": 2
+ },
+ {
+  "slug": "rag-project-for-beginners",
+  "audience": "student",
+  "cluster": "Build with AI and machine learning",
+  "title": "Build a RAG chatbot for your syllabus, then test it",
+  "query": "rag projects for beginners",
+  "mustInclude": "Runnable code, 30-question test set with expected answers, retrieval and answer scoring sheet, before-and-after results from one change, cost log and deployment steps.",
+  "wave": 3
+ },
+ {
+  "slug": "ai-agent-project-for-beginners",
+  "audience": "student",
+  "cluster": "Build with AI and machine learning",
+  "title": "Build your first AI agent: two tools and a stop button",
+  "query": "ai agent projects for beginners",
+  "mustInclude": "Complete small agent with two tools, step limit, logs and human approval, one real failure trace explained, and a plain script doing the same job for comparison.",
+  "wave": 4
+ },
+ {
+  "slug": "learn-coding-with-ai",
+  "audience": "student",
+  "cluster": "Build with AI and machine learning",
+  "title": "How to learn coding with AI without depending on it",
+  "query": "how to learn coding with ai",
+  "mustInclude": "Tutor prompt that gives hints before answers, a try-hint-explain-rewrite example on one bug, a weekly no-AI test with scoring, and how to review an app built only by prompting.",
+  "wave": 2
+ },
+ {
+  "slug": "maths-for-machine-learning",
+  "audience": "student",
+  "cluster": "Build with AI and machine learning",
+  "title": "Maths for machine learning: only what a first model needs",
+  "query": "maths for machine learning",
+  "mustInclude": "Skip-ahead self-test with answers, one gradient descent step done by hand and then in NumPy, and a table linking each topic to where it appears in a first model.",
+  "wave": 4
+ },
+ {
+  "slug": "git-and-github-for-beginners",
+  "audience": "student",
+  "cluster": "Coding skills for students",
+  "title": "Git and GitHub for beginners: 10 commands for team projects",
+  "query": "git and github for beginners",
+  "mustInclude": "Two-person exercise with exact commands and output, a merge conflict solved line by line, a rescue table for common mistakes, and a copyable README template for a student project.",
+  "wave": 2
+ },
+ {
+  "slug": "deploy-full-stack-project-free",
+  "audience": "student",
+  "cluster": "Coding skills for students",
+  "title": "How to deploy a full stack project for free",
+  "query": "how to deploy a full stack project for free",
+  "mustInclude": "One sample app deployed end to end with commands, dated free-tier limits from official pages, a secrets checklist and fixes for five errors met during the run.",
+  "wave": 3
+ },
+ {
+  "slug": "python-vs-java-for-placements",
+  "audience": "student",
+  "cluster": "Coding skills for students",
+  "title": "Python or Java for placements: which should you learn first?",
+  "query": "python vs java for placements",
+  "mustInclude": "Same two placement-style problems solved in both languages, a decision table by target role and semester, and when switching is a mistake. Include how to check fresher listings yourself.",
+  "wave": 4
+ },
+ {
+  "slug": "dsa-questions-for-placement",
+  "audience": "student",
+  "cluster": "Coding skills for students",
+  "title": "How many DSA questions do you need for placements?",
+  "query": "dsa for placement how many leetcode questions",
+  "mustInclude": "Pattern checklist with a test for having learned each one, target ranges marked as judgement, a 12-week tracker, a stop rule and one problem solved from brute force to better.",
+  "wave": 3
+ },
+ {
+  "slug": "rest-api-projects-for-beginners",
+  "audience": "student",
+  "cluster": "Coding skills for students",
+  "title": "3 REST API projects for beginners, from easy to hard",
+  "query": "rest api projects for beginners",
+  "mustInclude": "Three briefs with endpoint tables, data models, error cases and acceptance tests, plus full code for the easiest one and a downloadable request collection.",
+  "wave": 4
+ },
+ {
+  "slug": "sql-joins-practice-questions",
+  "audience": "student",
+  "cluster": "Data analytics portfolio",
+  "title": "SQL joins practice: 15 questions with answers",
+  "query": "sql joins practice questions",
+  "mustInclude": "Small dataset with create-table script, 15 graded tasks using NULLs and duplicates, predict-the-row-count step, tested answers and the common wrong query for each.",
+  "wave": 2
+ },
+ {
+  "slug": "power-bi-project-for-beginners",
+  "audience": "student",
+  "cluster": "Data analytics portfolio",
+  "title": "Power BI project for beginners: one dashboard, start to end",
+  "query": "power bi projects for beginners",
+  "mustInclude": "One public dataset taken through cleaning, star schema, date table and six DAX measures with code, screenshots, a downloadable file and a review rubric.",
+  "wave": 3
+ },
+ {
+  "slug": "data-analyst-projects-for-resume",
+  "audience": "student",
+  "cluster": "Data analytics portfolio",
+  "title": "Data analyst projects for your resume: 4 worth finishing",
+  "query": "data analyst projects for resume for freshers",
+  "mustInclude": "Four briefs with dataset link and licence, business questions, hours, quality checklist and sample resume bullets with placeholders, not invented results. One findings note written in full.",
+  "wave": 3
+ },
+ {
+  "slug": "data-analyst-vs-business-analyst-vs-data-scientist",
+  "audience": "student",
+  "cluster": "Data analytics portfolio",
+  "title": "Data analyst, business analyst or data scientist?",
+  "query": "data analyst vs business analyst vs data scientist",
+  "mustInclude": "The same company problem handled by each role, a self-quiz with scoring, a first task to try in one evening for each role, and entry requirements taken from dated listings.",
+  "wave": 4
+ },
+ {
+  "slug": "tcs-nqt-preparation",
+  "audience": "student",
+  "cluster": "Placement test practice",
+  "title": "TCS NQT preparation: pattern, 3-week plan and practice",
+  "query": "tcs nqt preparation",
+  "mustInclude": "Pattern table with official source where available and conflicts between sources marked, a 21-day plan, 10 original practice questions with solutions and a link to the site's mock test.",
+  "wave": 2
+ },
+ {
+  "slug": "wipro-nlth-exam-pattern",
+  "audience": "student",
+  "cluster": "Placement test practice",
+  "title": "Wipro NLTH exam pattern and how to write the essay",
+  "query": "wipro nlth exam pattern",
+  "mustInclude": "Full and shorter formats explained with a check-your-invitation note, two original sample essays marked against a rubric, a 20-minute essay plan and last-checked date.",
+  "wave": 4
+ },
+ {
+  "slug": "seating-arrangement-questions",
+  "audience": "student",
+  "cluster": "Placement test practice",
+  "title": "Seating arrangement questions: a drawing method that works",
+  "query": "seating arrangement questions for placement",
+  "mustInclude": "Linear, circular and two-row sets drawn move by move, six original practice sets with explained answers, target times and a rule for when to skip.",
+  "wave": 3
+ },
+ {
+  "slug": "data-interpretation-questions",
+  "audience": "student",
+  "cluster": "Placement test practice",
+  "title": "Data interpretation questions: solve faster by estimating",
+  "query": "data interpretation questions with solutions",
+  "mustInclude": "Six original table and chart sets by difficulty, each solved by exact and estimated methods with step counts, and an error log template. Do not repeat the existing aptitude shortcuts guide.",
+  "wave": 4
+ },
+ {
+  "slug": "self-introduction-for-freshers",
+  "audience": "student",
+  "cluster": "Interview practice",
+  "title": "Self introduction for freshers: build yours in 10 minutes",
+  "query": "self introduction for freshers in interview",
+  "mustInclude": "Fill-in builder and five full examples (no project, study gap, non-CS, BCA, regional medium), a weak version edited to a better one, and a record-and-check list with an AI practice prompt.",
+  "wave": 1
+ },
+ {
+  "slug": "explain-project-in-interview",
+  "audience": "student",
+  "cluster": "Interview practice",
+  "title": "How to explain your project in an interview",
+  "query": "how to explain project in interview for freshers",
+  "mustInclude": "Two-minute script template filled for one sample project, wording for your own part in team work, 15 follow-up questions and honest answers about AI-written code.",
+  "wave": 2
+ },
+ {
+  "slug": "python-interview-questions-freshers",
+  "audience": "student",
+  "cluster": "Interview practice",
+  "title": "Python interview questions for freshers: predict the output",
+  "query": "python interview questions for freshers",
+  "mustInclude": "25 short snippets run on a stated Python version, with the output, why each common wrong answer is wrong, and one class example grown through the main OOP ideas.",
+  "wave": 3
+ },
+ {
+  "slug": "sql-interview-questions-freshers",
+  "audience": "student",
+  "cluster": "Interview practice",
+  "title": "SQL interview questions for freshers on one small dataset",
+  "query": "sql interview questions for freshers",
+  "mustInclude": "One dataset script and 25 interview tasks covering grouping, subqueries, windows and ranking, with tested output and spoken explanations. Link to the joins article and do not repeat its tasks.",
+  "wave": 3
+ },
+ {
+  "slug": "hr-interview-questions-freshers",
+  "audience": "student",
+  "cluster": "Interview practice",
+  "title": "HR interview questions for freshers, answered honestly",
+  "query": "hr interview questions for freshers with answers",
+  "mustInclude": "15 questions with what each checks, a weak and a better answer, including backlog, bond, relocation and salary, plus a practice scoring sheet for two friends.",
+  "wave": 4
+ },
+ {
+  "slug": "resume-for-freshers-no-experience",
+  "audience": "student",
+  "cluster": "Resume and job search",
+  "title": "Resume for freshers with no experience: format and example",
+  "query": "resume for freshers with no experience",
+  "mustInclude": "Free one-page Word template with no sign-up, one labelled sample resume before and after, project bullets for CSE, ECE and BCom, a copy-paste text test for parsing, and prompts that improve wording without inventing facts.",
+  "wave": 1
+ },
+ {
+  "slug": "cold-email-for-internship",
+  "audience": "student",
+  "cluster": "Resume and job search",
+  "title": "Cold email for an internship: 5 examples you can adapt",
+  "query": "cold email for internship",
+  "mustInclude": "Five full messages by situation with notes on each line, one poor email rewritten, a follow-up message, a tracker sheet and a plain note that no reliable reply rate for Indian students was found.",
+  "wave": 3
+ },
+ {
+  "slug": "off-campus-placement-for-freshers",
+  "audience": "student",
+  "cluster": "Resume and job search",
+  "title": "Off-campus placements for freshers: a weekly system",
+  "query": "off campus placement for freshers",
+  "mustInclude": "Weekly hour plan, application tracker template, how to read batch and eligibility wording with examples, LinkedIn profile checklist and fake-drive checks.",
+  "wave": 3
+ },
+ {
+  "slug": "low-cgpa-backlog-placement",
+  "audience": "student",
+  "cluster": "Resume and job search",
+  "title": "Low CGPA or backlogs: which placements are still open?",
+  "query": "low cgpa and backlog placement eligibility",
+  "mustInclude": "Eligibility wording decoded with dated official examples, active versus cleared backlog table, three truthful interview answers and a 60-day proof-of-skill plan.",
+  "wave": 4
+ },
+ {
+  "slug": "machine-learning-course-fees-bangalore",
+  "audience": "student",
+  "cluster": "Course fees and job offers",
+  "title": "Machine learning course fees in Bangalore: how to compare",
+  "query": "machine learning course fees in bangalore",
+  "mustInclude": "Dated table of publicly listed fees linked to each institute's own page, with tax, mode, hours and refund terms, free alternatives, and Anzeyl's own fee once confirmed. State clearly that Anzeyl sells courses.",
+  "wave": 2
+ },
+ {
+  "slug": "placement-guarantee-courses",
+  "audience": "student",
+  "cluster": "Course fees and job offers",
+  "title": "Placement guarantee courses: read these clauses first",
+  "query": "placement guarantee and pay after placement courses",
+  "mustInclude": "Clause checklist (what counts as placement, triggers, refund, instalments, evidence behind percentages), a sample clause rewritten in plain words, and Anzeyl's own answers. Cite the 2024 coaching advertising guidelines.",
+  "wave": 3
+ },
+ {
+  "slug": "ctc-vs-in-hand-salary",
+  "audience": "student",
+  "cluster": "Course fees and job offers",
+  "title": "CTC vs in-hand salary: read your first offer letter",
+  "query": "ctc vs in hand salary for freshers",
+  "mustInclude": "Labelled sample offer decoded line by line to monthly pay, an editable calculator with visible assumptions, and variable pay and joining bonus traps. Tax and labour-code points checked by a qualified person and dated.",
+  "wave": 3
+ },
+ {
+  "slug": "service-bond-for-freshers",
+  "audience": "student",
+  "cluster": "Course fees and job offers",
+  "title": "Service bonds for freshers: what to check before signing",
+  "query": "service bond for freshers in it companies",
+  "mustInclude": "Clause checklist, eight questions for HR with a sample email, and a plain summary of what the 2025 Supreme Court case did and did not decide, linked to the judgment. Needs a lawyer's review before publishing.",
+  "wave": 4
+ },
+ {
+  "slug": "final-year-ai-project-ideas",
+  "audience": "student",
+  "cluster": "Final year projects and college work",
+  "title": "Final year AI project ideas: 12 you can finish and defend",
+  "query": "final year project ideas for computer science ai",
+  "mustInclude": "12 project cards with dataset link and licence, difficulty, metric, cost, four-person split, week plan, scope cut and main risk, plus an approval checklist to use with a guide. Offer mentoring, never finished submissions.",
+  "wave": 1
+ },
+ {
+  "slug": "final-year-project-viva-questions",
+  "audience": "student",
+  "cluster": "Final year projects and college work",
+  "title": "Final year project viva questions about your own work",
+  "query": "final year project viva questions",
+  "mustInclude": "30 fill-in questions about the student's own data, choices, results and failures, sample answers for one project, a mock viva score sheet and a slide order for the review.",
+  "wave": 2
+ },
+ {
+  "slug": "internship-report-and-daily-diary",
+  "audience": "student",
+  "cluster": "Final year projects and college work",
+  "title": "Internship report and daily diary: format with an example",
+  "query": "internship report format and daily diary",
+  "mustInclude": "Editable report template, a filled four-week diary written as a labelled sample, what to leave out for confidentiality, and a check against AICTE or VTU format with 'follow your college's rule first'.",
+  "wave": 3
+ },
+ {
+  "slug": "hackathon-plan-for-college-students",
+  "audience": "student",
+  "cluster": "Final year projects and college work",
+  "title": "Hackathon plan for college students: idea to 3-minute pitch",
+  "query": "hackathon project ideas for college students",
+  "mustInclude": "Idea filter scored against judging criteria, an hour-by-hour 24-hour plan with roles, a three-minute pitch script, a demo failure plan and four problem statements scoped for a small team.",
+  "wave": 4
+ }
+]

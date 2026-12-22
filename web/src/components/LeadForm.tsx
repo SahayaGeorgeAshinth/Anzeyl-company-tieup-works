@@ -12,7 +12,7 @@ const AREAS: Record<Variant, string[]> = {
   student: ["An internship", "A course", "Mock tests", "Something else"],
 };
 
-export function LeadForm({ variant = "business", title }: { variant?: Variant; title?: string }) {
+export function LeadForm({ variant = "business", title }: { variant?: Variant; title?: string; defaultArea?: string; topic?: string; switchable?: boolean }) {
   const form = useRef<HTMLFormElement>(null);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "failed">("idle");

@@ -14,7 +14,8 @@ const Ic = ({ k, bg, fg }: { k: keyof typeof I; bg?: string; fg?: string }) => (
 );
 import { site, waLink, phoneIsPlaceholder, phoneDisplay, addressLine } from "@/site";
 
-export function Contact({ variant = "business", heading, lead }: { variant?: "business" | "student"; heading: string; lead: string }) {
+export interface ContactProps { variant?: "business" | "student"; heading: string; lead: string; area?: string; topic?: string; switchable?: boolean }
+export function Contact({ variant = "business", heading, lead, area, topic, switchable }: ContactProps) {
   return (
     <section className="sec" id="contact" style={{ paddingTop: 40 }}>
       <div className="w">
@@ -29,7 +30,7 @@ export function Contact({ variant = "business", heading, lead }: { variant?: "bu
               <div><Ic k="pin" bg="var(--or)" fg="var(--ink)" /><span>Visit<small>{addressLine}</small></span></div>
             </div>
           </div>
-          <LeadForm variant={variant} />
+          <LeadForm variant={variant} defaultArea={area} topic={topic} switchable={switchable} />
         </div>
         {phoneIsPlaceholder && <p className="note">Phone and WhatsApp numbers are placeholders until Anzeyl confirms them.</p>}
       </div>

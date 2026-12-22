@@ -4,11 +4,17 @@ import "@fontsource/ibm-plex-sans/400.css";
 import "@fontsource/ibm-plex-sans/500.css";
 import "@fontsource/ibm-plex-sans/600.css";
 import "./globals.css";
+import "./styles/articles.css";
+import "./styles/forms.css";
+import "./styles/student.css";
+import "./styles/business.css";
+import "./styles/admin.css";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 import { Dock } from "@/components/Dock";
 import { Effects } from "@/components/Effects";
 import { JsonLd } from "@/components/Text";
+import { fact } from "@/lib/facts";
 import { site, ogImage } from "@/site";
 
 export const metadata: Metadata = {
@@ -26,11 +32,11 @@ export const viewport: Viewport = { themeColor: "#1a1410", width: "device-width"
 
 const org = {
   "@context": "https://schema.org",
-  "@type": ["EducationalOrganization", "LocalBusiness"],
+  "@type": ["EducationalOrganization", "LocalBusiness"], "@id": `${site.url}/#org`,
   name: site.name, url: site.url, logo: `${site.url}/logo.png`, image: `${site.url}/logo.png`, email: site.email, telephone: site.phone,
   description: site.description,
   address: { "@type": "PostalAddress", streetAddress: site.address.street, addressLocality: site.address.city, addressRegion: site.address.region, postalCode: site.address.postal, addressCountry: site.address.country },
-  founder: site.founders.map((name) => ({ "@type": "Person", name })),
+  founder: (fact<string[]>("founders") ?? []).map((name) => ({ "@type": "Person", name })),
   areaServed: [{ "@type": "City", name: "Bengaluru" }, { "@type": "Country", name: "India" }],
   knowsAbout: ["Artificial intelligence", "AI chatbots", "WhatsApp automation", "Document AI", "Custom software development", "Website development", "Mobile app development", "AI and machine learning training"],
 };

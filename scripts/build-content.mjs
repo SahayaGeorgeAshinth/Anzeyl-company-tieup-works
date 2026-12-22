@@ -2,10 +2,13 @@
 // Splits content/courses.json into:
 //   web/src/generated/content.json  -> everything the browser may see (NO mock test answers)
 //   api/src/generated/answers.json  -> mock test answer keys, bundled only into the API Lambda
+// and turns content/articles/*.json into web/src/generated/articles.json (only the ones that are live, see
+// content/release.json) plus article-index.json (slug and state of every article, for links and tests).
 // Practice questions keep their answers on purpose: practice shows explanations instantly.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { loadArticles, check, knownRoutes, schedule } from "./articles.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const src = JSON.parse(readFileSync(join(root, "content/courses.json"), "utf8"));
@@ -42,8 +45,16 @@ for (const c of src.courses) {
   });
 }
 
+const articles = loadArticles();
+const ctx = { routes: knownRoutes(articles), courses: new Set(src.courses.map((c) => c.slug)) };
+for (const a of articles) { const p = a.bad ? [a.bad] : check(a, ctx); if (p.length) fail(`article ${a.slug}: ${p.join("; ")}`); }
+const planned = schedule(articles);
+
 const out = (p, data) => { mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, JSON.stringify(data, null, 2) + "\n"); };
 out(join(root, "web/src/generated/content.json"), web);
+out(join(root, "web/src/generated/articles.json"), planned.filter((a) => a.released));
+out(join(root, "web/src/generated/article-index.json"), planned.map(({ slug, audience, title, released, hold }) => ({ slug, audience, title, released, hold })));
 out(join(root, "api/src/generated/answers.json"), answers);
 if (web.courses.some((c) => c.mock.questions.some((q) => "answer" in q || "explain" in q))) fail("mock answers leaked into web content");
 console.log(`content: ${web.courses.length} courses, ${Object.keys(answers).length} mock tests, ${qids.size} questions`);
+console.log(`articles: ${planned.filter((a) => a.released).length} live, ${planned.filter((a) => !a.released && !a.hold).length} scheduled, ${planned.filter((a) => a.hold).length} on hold`);

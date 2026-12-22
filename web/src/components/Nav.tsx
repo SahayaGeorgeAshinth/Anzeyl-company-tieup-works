@@ -5,21 +5,22 @@ import { useEffect, useState } from "react";
 import { Logo } from "./Logo";
 
 const BUSINESS = [
-  { href: "/#ai", label: "AI solutions" },
-  { href: "/#services", label: "Services" },
-  { href: "/#how", label: "How we work" },
+  { href: "/services/", label: "Services" },
+  { href: "/work/learning-portal/", label: "Our work" },
+  { href: "/business-guides/", label: "Guides" },
+  { href: "/about/", label: "About" },
   { href: "/students/", label: "Students" },
   { href: "/contact/", label: "Contact" },
 ];
 const STUDENT = [
   { href: "/", label: "For business" },
   { href: "/courses/", label: "Courses" },
-  { href: "/study-materials/", label: "Study materials" },
+  { href: "/guides/", label: "Study guides" },
   { href: "/practice/", label: "Practice" },
   { href: "/mock-tests/", label: "Mock tests" },
-  { href: "/students/#internships", label: "Internships" },
+  { href: "/internships/", label: "Internships" },
 ];
-const STUDENT_AREA = /^\/(students|courses|study-materials|practice|mock-tests|dashboard|login|signup)\//;
+const STUDENT_AREA = /^\/(students|internships|courses|guides|study-materials|practice|mock-tests|tools\/internship-readiness|dashboard|login|signup|forgot-password|reset-password)\//;
 
 export function Nav() {
   const path = usePathname() ?? "/";
