@@ -1,0 +1,413 @@
+{
+  "slug": "shopify-vs-custom-ecommerce-india",
+  "audience": "business",
+  "cluster": "Build or buy",
+  "title": "Shopify or a custom online store in India: when to switch",
+  "seo": "Shopify vs Custom Ecommerce Website in India",
+  "description": "Monthly cost of Shopify and a custom store at 100, 500 and 3,000 orders, with plan, apps, gateway and COD returns, and the signs it is time to switch.",
+  "query": "shopify vs custom ecommerce website india",
+  "course": null,
+  "service": "website-development",
+  "topic": "Shopify or a custom online store",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "Start on Shopify unless your way of selling doesn't fit it. In our worked example, Shopify costs less than a custom store at 100, 500 and even 3,000 orders a month. Fees alone rarely justify a switch. The usual good reason is a checkout, pricing rule or stock process that Shopify can't do on a plan you can afford.",
+    "The bigger surprise is cash on delivery. At 3,000 orders, undelivered orders cost Rs 93,600 a month in the example, on either platform. Shopify's own plan and fee come to Rs 19,999."
+  ],
+  "takeaways": [
+    "At 500 orders a month, the example comes to Rs 46,077 on Shopify and Rs 70,556 on a custom store, before GST.",
+    "Shopify charges its extra fee on prepaid orders in India, because Shopify Payments isn't available here. Manual COD orders are exempt.",
+    "Move from Basic to Grow when prepaid sales pass about Rs 4.1 lakh a month.",
+    "Fix COD returns before you change platform. They follow you to any platform.",
+    "Before a full rebuild, check whether a custom app or a custom front end on Shopify would solve the problem."
+  ],
+  "sections": [
+    {
+      "h": "What Shopify charges in India today",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Plan",
+            "Paid yearly, per month",
+            "Paid monthly",
+            "Shopify's fee when another company takes the payment"
+          ],
+          "rows": [
+            [
+              "Basic",
+              "Rs 1,499",
+              "Rs 1,994",
+              "2%"
+            ],
+            [
+              "Grow",
+              "Rs 5,599",
+              "Rs 7,447",
+              "1%"
+            ],
+            [
+              "Advanced",
+              "Rs 22,680",
+              "Rs 30,164",
+              "0.6%"
+            ],
+            [
+              "Plus",
+              "From Rs 1,75,000",
+              "From Rs 1,75,000",
+              "0.2%"
+            ]
+          ],
+          "caption": "From Shopify's India pricing page, read on 22 December 2026. Before GST."
+        },
+        {
+          "t": "p",
+          "x": "That last column is easy to miss. You pay it to Shopify, on top of the payment gateway's own charge. It is worked out on [the order value including tax and shipping](https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees). Manual payment methods, such as cash on delivery, are exempt."
+        },
+        {
+          "t": "p",
+          "x": "Razorpay's published rate is [2% plus GST](https://razorpay.com/pricing/) for most domestic payments. So on Basic, a prepaid order of Rs 1,200 costs Rs 24 to the gateway and Rs 24 to Shopify, before GST. A custom store pays only the first Rs 24. Our guide to [gateway and UPI charges](/business-guides/upi-payment-gateway-charges-website/) covers other options."
+        },
+        {
+          "t": "p",
+          "x": "New stores can get 0.5% of sales through other payment providers back as Shopify credit, for up to six months. We left it out because it ends."
+        }
+      ]
+    },
+    {
+      "h": "Monthly cost at 100, 500 and 3,000 orders",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example, with an invented store. The average order is Rs 1,200 and 60% of orders are COD. The large store is on Grow and the others are on Basic, which is the cheapest plan for each."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Cost per month",
+            "100 orders",
+            "500 orders",
+            "3,000 orders"
+          ],
+          "rows": [
+            [
+              "**On Shopify only**",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Plan, paid yearly",
+              "Rs 1,499",
+              "Rs 1,499",
+              "Rs 5,599"
+            ],
+            [
+              "Shopify's fee on prepaid orders",
+              "Rs 960",
+              "Rs 4,800",
+              "Rs 14,400"
+            ],
+            [
+              "Paid apps",
+              "Rs 1,500",
+              "Rs 4,500",
+              "Rs 12,000"
+            ],
+            [
+              "Upkeep and small changes",
+              "Rs 2,000",
+              "Rs 4,000",
+              "Rs 10,000"
+            ],
+            [
+              "Setup, spread over 36 months",
+              "Rs 1,667",
+              "Rs 2,778",
+              "Rs 5,556"
+            ],
+            [
+              "**On a custom store only**",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Hosting and paid services",
+              "Rs 3,500",
+              "Rs 6,500",
+              "Rs 16,000"
+            ],
+            [
+              "Upkeep, 20% of build a year",
+              "Rs 10,000",
+              "Rs 13,333",
+              "Rs 20,000"
+            ],
+            [
+              "Build, spread over 36 months",
+              "Rs 16,667",
+              "Rs 22,222",
+              "Rs 33,333"
+            ],
+            [
+              "**The same on both**",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Payment gateway, 2%",
+              "Rs 960",
+              "Rs 4,800",
+              "Rs 28,800"
+            ],
+            [
+              "COD collection fees",
+              "Rs 1,620",
+              "Rs 8,100",
+              "Rs 48,600"
+            ],
+            [
+              "Undelivered orders",
+              "Rs 3,120",
+              "Rs 15,600",
+              "Rs 93,600"
+            ],
+            [
+              "**Total on Shopify**",
+              "Rs 13,326",
+              "Rs 46,077",
+              "Rs 2,18,555"
+            ],
+            [
+              "**Total on custom**",
+              "Rs 35,867",
+              "Rs 70,556",
+              "Rs 2,40,333"
+            ]
+          ],
+          "caption": "Before GST. Leaves out delivery of successful orders, advertising and products, which are the same on both. Rows are rounded, so they may differ from the totals by a rupee."
+        },
+        {
+          "t": "p",
+          "x": "Where the numbers come from:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Assumed by us:** order value, setup and build cost (Rs 6, 8 and 12 lakh), upkeep, hosting and the app budget. These aren't market rates or Anzeyl prices.",
+            "**Apps:** the budget covers a few paid apps. For scale, one GST invoice app costs [about Rs 914 a month for up to 500 orders](https://apps.shopify.com/gst-invoice-india). A reviews app costs [about Rs 1,385](https://apps.shopify.com/judgeme). The app store's rupee prices move with the exchange rate.",
+            "**COD fee:** Rs 36 for each delivered order. Shiprocket's help page uses [Rs 36 or 2.5%, whichever is higher](https://support.shiprocket.in/support/solutions/articles/152000000168-how-to-check-the-applied-cod-charges-), as its example. Your courier's rate will differ.",
+            "**Undelivered orders:** 25% of COD and 2.5% of prepaid. ClickPost's report puts [COD at 22.3% on Meesho and 37.5% on its own network](https://www.clickpost.ai/blog/ecommerce-rto-statistics-india), with prepaid at 2.7% and 5.3%. There is no official figure for India.",
+            "**Rs 195 for each undelivered order:** Rs 70 to send, Rs 70 to bring back, Rs 30 for handling and Rs 25 for packing. All four are within ClickPost's ranges. Wasted advertising would add more."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "When does custom become cheaper?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "In this example, not until prepaid sales reach about Rs 36 lakh a month. That is roughly 7,500 orders at the same order value and COD share. It assumes hosting, apps and upkeep cost the same as at 3,000 orders, so treat it as a rough guide."
+        },
+        {
+          "t": "p",
+          "x": "Changing your Shopify plan can also cut the fee, with no developer needed:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Basic to Grow:** worth it above Rs 4,10,000 of prepaid sales a month. Grow costs Rs 4,100 more, and saves 1%.",
+            "**Grow to Advanced:** worth it on fees alone above about Rs 43 lakh of prepaid sales a month. Advanced costs Rs 17,081 more, and saves 0.4%."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Shopify's fee is charged only on prepaid orders. If 90% of your orders are COD, leaving Shopify to avoid that fee saves very little."
+        }
+      ]
+    },
+    {
+      "h": "Fix COD returns first",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "At 3,000 orders, bringing undelivered COD orders down from 25% to 20% means 90 more deliveries a month. You save Rs 17,550 in wasted cost and pay Rs 3,240 more in COD fees. The net saving is Rs 14,310, plus your margin on 90 more sales. Shopify's fee for the same store is Rs 14,400."
+        },
+        {
+          "t": "p",
+          "x": "You can do all of this on either platform:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Confirm each COD order by WhatsApp or a call before you pack it.",
+            "Check the pincode and ask for a landmark at checkout.",
+            "Offer a small discount for paying online, and test that it pays for itself.",
+            "Switch COD off for pincodes where most parcels come back.",
+            "Call the customer the same day a delivery fails."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Signs that custom starts to pay",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tick only what is true today, not what you might want later."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Sign",
+            "Check this first"
+          ],
+          "rows": [
+            [
+              "Checkout needs steps Shopify doesn't allow, such as approval by a dealer's manager",
+              "Shopify lists full checkout customisation only on Plus. Price Plus against a build"
+            ],
+            [
+              "Price depends on size, material or a drawing",
+              "A product-options app, tested with your 10 hardest orders"
+            ],
+            [
+              "Each dealer has a different price list",
+              "Shopify allows up to 3 B2B catalogs below Plus. Do your dealers fit into 3 groups?"
+            ],
+            [
+              "Stock is shared live with a factory, shop or ERP, and overselling happens every week",
+              "A connector or small custom app. This is often enough"
+            ],
+            [
+              "You pay for many apps and staff still copy data between them",
+              "Add up the app bills and the hours for one month"
+            ],
+            [
+              "You sell rentals, bookings, subscriptions or many sellers' goods together",
+              "A ready platform made for that business"
+            ]
+          ],
+          "caption": "Plan limits are from Shopify's India pricing page, read on 22 December 2026."
+        },
+        {
+          "t": "p",
+          "x": "Two or more signs that survive the second column are worth a quote. These are weak reasons: wanting a unique design, hoping for better Google rankings, or disliking the monthly fee. A custom Shopify theme can look unique, and a custom site doesn't rank higher just because it is custom."
+        }
+      ]
+    },
+    {
+      "h": "Options between the two",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**A custom app on Shopify.** Shopify keeps the checkout and orders. Your app handles the one unusual step. Try this first.",
+            "**A custom front end on Shopify.** You design every page, and Shopify still runs the cart and payment. You take on hosting and upkeep, and Shopify's fees stay.",
+            "**An open-source store such as WooCommerce.** It is free to download, with [no platform fee or share of sales](https://woocommerce.com/pricing/). You or your developer handle hosting, updates and security.",
+            "**Fully custom.** Every screen and rule is yours, and so is every fault at 11 pm on a sale day."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Put in your own numbers",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Paste this into cell A1 of an empty Google Sheet or Excel sheet, then change rows 2 to 18. Type percentages as decimals, so 25% is 0.25."
+        },
+        {
+          "t": "copy",
+          "label": "Monthly store cost sheet",
+          "x": "Monthly store cost in rupees before GST\tSmall\tMedium\tLarge\nOrders per month\t100\t500\t3000\nAverage order value\t1200\t1200\t1200\nShare of orders on COD\t0.6\t0.6\t0.6\nCOD orders returned undelivered\t0.25\t0.25\t0.25\nPrepaid orders returned undelivered\t0.025\t0.025\t0.025\nShopify plan per month\t1499\t1499\t5599\nShopify fee on prepaid sales\t0.02\t0.02\t0.01\nPayment gateway fee\t0.02\t0.02\t0.02\nPaid apps per month\t1500\t4500\t12000\nCOD fee per delivered order\t36\t36\t36\nCost of one undelivered order\t195\t195\t195\nShopify setup (one time)\t60000\t100000\t200000\nShopify upkeep per month\t2000\t4000\t10000\nCustom build (one time)\t600000\t800000\t1200000\nCustom hosting and paid services per month\t3500\t6500\t16000\nCustom upkeep per year as part of build\t0.2\t0.2\t0.2\nMonths to spread one-time costs\t36\t36\t36\nPrepaid sales per month\t=B2*(1-B4)*B3\t=C2*(1-C4)*C3\t=D2*(1-D4)*D3\nUndelivered orders per month\t=B2*B4*B5+B2*(1-B4)*B6\t=C2*C4*C5+C2*(1-C4)*C6\t=D2*D4*D5+D2*(1-D4)*D6\nSame on both: gateway\t=B19*B9\t=C19*C9\t=D19*D9\nSame on both: COD fees\t=B2*B4*(1-B5)*B11\t=C2*C4*(1-C5)*C11\t=D2*D4*(1-D5)*D11\nSame on both: undelivered orders\t=B20*B12\t=C20*C12\t=D20*D12\nShopify only\t=B7+B19*B8+B10+B14+B13/B18\t=C7+C19*C8+C10+C14+C13/C18\t=D7+D19*D8+D10+D14+D13/D18\nCustom only\t=B16+B15*B17/12+B15/B18\t=C16+C15*C17/12+C15/C18\t=D16+D15*D17/12+D15/D18\nSHOPIFY TOTAL\t=B21+B22+B23+B24\t=C21+C22+C23+C24\t=D21+D22+D23+D24\nCUSTOM TOTAL\t=B21+B22+B23+B25\t=C21+C22+C23+C25\t=D21+D22+D23+D25\nShopify cost per order\t=B26/B2\t=C26/C2\t=D26/D2\nCustom cost per order\t=B27/B2\t=C27/C2\t=D27/D2"
+        }
+      ]
+    },
+    {
+      "h": "If you do switch",
+      "blocks": [
+        {
+          "t": "copy",
+          "label": "Store switch checklist",
+          "x": "BEFORE THE BUILD\n[ ] The two or three things Shopify could not do, written down\n[ ] Named person to call when checkout fails, with reply time\n[ ] Domain, code, hosting and gateway accounts in our name\n\nBEFORE GOING LIVE\n[ ] Products, stock, customers and past orders exported and counted\n[ ] Every old page address sends visitors to the matching new page\n[ ] Customers told how they will log in\n[ ] Test orders: UPI, card, failed payment, COD, refund, cancelled order\n[ ] GST invoice checked by our accountant\n[ ] Courier booking and tracking tested with one real parcel\n[ ] Launch date is not in the month before a festival sale\n\nAFTER GOING LIVE\n[ ] Shopify kept on until refunds and open orders are closed\n[ ] Payments matched to bank deposits daily for two weeks"
+        },
+        {
+          "t": "p",
+          "x": "Get the ownership part into the contract. See [who owns the source code](/business-guides/software-agreement-source-code-ownership-india/). If you're building your first store and none of the signs above apply, you don't need a [custom website](/services/website-development/) yet, from us or anyone else."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Does Shopify Payments work in India?",
+      "Not at present. Razorpay, an Indian gateway, [says the same](https://razorpay.com/blog/cheapest-payment-gateway-for-shopify-india/). You connect an Indian gateway, and Shopify adds its 2%, 1% or 0.6% fee depending on your plan."
+    ],
+    [
+      "Does Shopify charge a fee on COD orders?",
+      "Shopify says its third-party fee doesn't apply to manual payment methods, including cash on delivery. If you use an app to take COD orders, check your first bill to see that the exemption still applies. Your courier's COD fee is separate."
+    ],
+    [
+      "Do I get Shopify's fee back when I refund an order?",
+      "Shopify says that where Shopify Payments isn't available, it credits the fee in proportion to the refund. Ask your gateway separately whether it returns its own charge."
+    ],
+    [
+      "Is WooCommerce cheaper than Shopify?",
+      "It can be, because it has no plan fee or fee on sales. You pay for hosting, some plugins and someone to keep it updated. In the sheet, put your WooCommerce quote in the custom rows and compare."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Shopify pricing, India (checked 22 Dec 2026)",
+      "url": "https://www.shopify.com/in/pricing"
+    },
+    {
+      "title": "Third-party transaction fees, Shopify Help Center (checked 22 Dec 2026)",
+      "url": "https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees"
+    },
+    {
+      "title": "Offers, Shopify Help Center: credit for new stores (checked 22 Dec 2026)",
+      "url": "https://help.shopify.com/en/manual/your-account/manage-billing/offers"
+    },
+    {
+      "title": "Razorpay pricing (checked 22 Dec 2026)",
+      "url": "https://razorpay.com/pricing/"
+    },
+    {
+      "title": "Payment gateways for Shopify in India, Razorpay (checked 22 Dec 2026)",
+      "url": "https://razorpay.com/blog/cheapest-payment-gateway-for-shopify-india/"
+    },
+    {
+      "title": "Ecommerce RTO statistics India 2026, ClickPost, which sells delivery software (checked 22 Dec 2026)",
+      "url": "https://www.clickpost.ai/blog/ecommerce-rto-statistics-india"
+    },
+    {
+      "title": "How to check the applied COD charges, Shiprocket support (checked 22 Dec 2026)",
+      "url": "https://support.shiprocket.in/support/solutions/articles/152000000168-how-to-check-the-applied-cod-charges-"
+    },
+    {
+      "title": "WooCommerce pricing (checked 22 Dec 2026)",
+      "url": "https://woocommerce.com/pricing/"
+    },
+    {
+      "title": "GST Invoice India by WebPlanex, Shopify App Store (checked 22 Dec 2026)",
+      "url": "https://apps.shopify.com/gst-invoice-india"
+    },
+    {
+      "title": "Judge.me Product Reviews, Shopify App Store (checked 22 Dec 2026)",
+      "url": "https://apps.shopify.com/judgeme"
+    }
+  ],
+  "related": [
+    "upi-payment-gateway-charges-website",
+    "website-development-cost-small-business-india",
+    "app-or-website-for-business",
+    "software-agreement-source-code-ownership-india"
+  ]
+}

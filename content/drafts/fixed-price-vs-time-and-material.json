@@ -1,0 +1,429 @@
+{
+  "slug": "fixed-price-vs-time-and-material",
+  "audience": "business",
+  "cluster": "Hiring a software team safely",
+  "title": "Fixed price or time and material: which contract suits you?",
+  "seo": "Fixed Price vs Time and Material Contracts",
+  "description": "One example project costed under fixed, hourly and mixed contracts, with a milestone payment schedule and a change-request form you can copy.",
+  "query": "fixed price vs time and material software contract",
+  "course": null,
+  "service": "custom-software",
+  "topic": "fixed price or hourly contract",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "Choose a fixed price when you can write down exactly what \"finished\" means and don't expect it to change. Choose time and material, where you pay for hours worked, when the work can't be described well yet and you can check progress every week. For most first systems in a small business, a mix is safer: a short paid planning stage, a fixed price for the clear part, and capped hours for the uncertain part.",
+    "The real question is who pays when the work takes longer than expected. Below, one example project is costed all three ways so you can see it."
+  ],
+  "takeaways": [
+    "Fixed price puts the risk of a wrong estimate on the builder. You usually pay a buffer for that.",
+    "Hourly puts that risk on you, but you keep the saving if the work goes quickly.",
+    "Neither one covers a change of mind. New work costs extra in every model.",
+    "Divide the fixed quote by the hourly rate. That is how many hours the job must take before fixed price saves you money.",
+    "Never sign an hourly contract without an upper limit and a weekly report."
+  ],
+  "sections": [
+    {
+      "h": "Who carries which risk",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "What can go wrong",
+            "Fixed price",
+            "Time and material",
+            "Mixed, with a cap"
+          ],
+          "rows": [
+            [
+              "The estimate was too low",
+              "Builder",
+              "You",
+              "You up to the cap, then the builder"
+            ],
+            [
+              "You ask for something new",
+              "You, through a change request",
+              "You, as more hours",
+              "You, through a change request"
+            ],
+            [
+              "The team works slowly",
+              "Builder",
+              "You",
+              "You up to the cap"
+            ],
+            [
+              "Corners are cut to save time",
+              "You, unless you test before paying",
+              "Less pressure to cut, but still test",
+              "You, unless you test before paying"
+            ],
+            [
+              "The work turns out easier",
+              "Builder keeps the saving",
+              "You keep the saving",
+              "Shared"
+            ],
+            [
+              "Your weekly time",
+              "Heavy at the start and at each test",
+              "Steady, every week",
+              "Steady, but lighter"
+            ]
+          ],
+          "caption": "\"Then the builder\" holds only if the contract says capped work must be finished without extra payment."
+        },
+        {
+          "t": "p",
+          "x": "The Indian government's own buying manual warns of the same things. On fixed price, it says the consultant may [cut corners on quality and scope](https://finance.delhi.gov.in/sites/default/files/Finance/generic_multiple_files/mfpocs_2025_0.pdf), so pay only against a certificate that the work was accepted. On time-based contracts, it calls time and cost overrun a major risk and asks for an upper limit on total payment. It is written for government departments, but both rules suit a private buyer too."
+        }
+      ]
+    },
+    {
+      "h": "One project, three contracts",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example, with invented figures: a distributor in Bengaluru wants an order tracker. Staff enter orders, the owner sees pending deliveries, and sales entries pass to the accounts software. The builder estimates 400 hours at Rs 1,000 an hour."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Fixed:** Rs 4,80,000. That is 400 hours plus a 20% buffer. New work is charged at Rs 1,200 an hour.",
+            "**Hourly:** Rs 1,000 for each hour worked, with no limit.",
+            "**Mixed:** 40 hours of planning, billed hourly. Then a fixed Rs 2,64,000 for the order screens (240 hours plus a 10% buffer). The accounts link is hourly, estimated at 120 hours and capped at 160. New work is Rs 1,000 an hour."
+          ]
+        },
+        {
+          "t": "table",
+          "head": [
+            "What happens",
+            "Hours",
+            "Fixed: you pay",
+            "Hourly: you pay",
+            "Mixed: you pay"
+          ],
+          "rows": [
+            [
+              "Work goes quickly",
+              "340",
+              "Rs 4,80,000",
+              "Rs 3,40,000",
+              "Rs 3,94,000"
+            ],
+            [
+              "Work goes to plan",
+              "400",
+              "Rs 4,80,000",
+              "Rs 4,00,000",
+              "Rs 4,24,000"
+            ],
+            [
+              "Estimate was 30% too low",
+              "520",
+              "Rs 4,80,000",
+              "Rs 5,20,000",
+              "Rs 4,64,000"
+            ],
+            [
+              "To plan, and you add 80 hours of new work",
+              "480",
+              "Rs 5,76,000",
+              "Rs 4,80,000",
+              "Rs 5,04,000"
+            ],
+            [
+              "30% too low, and you add 80 hours",
+              "600",
+              "Rs 5,76,000",
+              "Rs 6,00,000",
+              "Rs 5,44,000"
+            ]
+          ],
+          "caption": "Example only, before GST. These are not market rates or Anzeyl prices. In the 520-hour case, the screens take 290 hours and the accounts link 190."
+        },
+        {
+          "t": "p",
+          "x": "What the table shows:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**The fixed price is a kind of insurance.** You pay Rs 80,000 more than the plan so that a wrong estimate costs you nothing.",
+            "**Fixed doesn't mean final.** The 80 hours of new work raised the fixed bill by Rs 96,000.",
+            "**The builder's loss is your problem too.** When the estimate is 30% low, the fixed builder works 520 hours for the price of 480, and the mixed one for the price of 464. A builder losing money may rush, argue about scope or walk away.",
+            "**The mix has a narrower range.** Without new work, you pay between Rs 3,94,000 and Rs 4,64,000. Hourly runs from Rs 3,40,000 to Rs 5,20,000."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Check your own quotes with one division",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Ask the same builder for a fixed quote, an hourly rate and an estimate of hours. Then divide the fixed quote by the hourly rate."
+        },
+        {
+          "t": "p",
+          "x": "In the example, Rs 4,80,000 divided by Rs 1,000 is 480 hours. If you think the job will take fewer than 480 hours, hourly is cheaper. If it could easily take more, fixed is cheaper. Compare that number with the estimate: 480 against 400 means a 20% buffer."
+        },
+        {
+          "t": "p",
+          "x": "A buffer isn't cheating. It is the price of moving the risk. But a very large one says the builder finds your brief unclear, so improve the brief first. The [project brief tool](/tools/project-brief/) can help."
+        }
+      ]
+    },
+    {
+      "h": "What the research says, and what it doesn't",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Two studies published in 2017, one of small outsourced jobs and one of Norwegian public projects, [linked fixed-price contracts with a higher risk of failure](https://nva.sikt.no/registration/019e68a8c06e-8e5ec5a3-6b59-4127-81ee-ce4975180efe). In the Norwegian study, the authors point to how the supplier was chosen and how involved the client stayed, among other things."
+        },
+        {
+          "t": "p",
+          "x": "A [2021 experiment with 16 small projects](https://nva.sikt.no/registration/019e690c87cd-a7af229e-4666-4c05-983d-b1bb443734f8) found that hourly contracts cost less than fixed-price ones, but the software and the process were no better. None of this is about Indian small businesses, so treat it as a hint. The useful lesson is that a fixed price doesn't let you stop paying attention."
+        }
+      ]
+    },
+    {
+      "h": "Which one suits your project",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Your situation",
+            "Start with"
+          ],
+          "rows": [
+            [
+              "You can list every screen and give an example of each result",
+              "Fixed price"
+            ],
+            [
+              "Your budget has a hard limit and features can be dropped",
+              "Hourly with a cap, most important features first"
+            ],
+            [
+              "You are replacing an Excel sheet and staff disagree on how it works",
+              "Paid planning stage, then decide"
+            ],
+            [
+              "The job depends on another company's system or old data",
+              "Mixed, with that part hourly and capped"
+            ],
+            [
+              "You need small fixes and changes every month",
+              "Hourly, with a monthly limit"
+            ],
+            [
+              "You can't give even two hours a week",
+              "Fixed price, but you must still test each milestone"
+            ],
+            [
+              "It is an AI feature and nobody knows how accurate it will be",
+              "Small capped trial with a pass mark, then decide"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Sample milestone schedule",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This is the example fixed contract of Rs 4,80,000 over 12 weeks. Each payment is tied to something you can open and test, not to a date or a percentage \"completed\"."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Milestone",
+            "You accept it when",
+            "Share",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "1. Scope signed",
+              "Every screen is listed with one test for each. Code, domain and hosting accounts are in your name",
+              "10%",
+              "Rs 48,000"
+            ],
+            [
+              "2. Order entry, week 4",
+              "Staff enter 20 past orders on a test link and the totals match",
+              "25%",
+              "Rs 1,20,000"
+            ],
+            [
+              "3. Deliveries and report, week 7",
+              "The pending list matches your own register for one full day",
+              "25%",
+              "Rs 1,20,000"
+            ],
+            [
+              "4. Accounts link and old data, week 10",
+              "One week of entries reaches the accounts software with no mismatch",
+              "20%",
+              "Rs 96,000"
+            ],
+            [
+              "5. Live, week 12",
+              "Staff are trained, and a second person can run the software from the notes",
+              "15%",
+              "Rs 72,000"
+            ],
+            [
+              "6. After 30 days of use",
+              "Faults reported in those 30 days are fixed",
+              "5%",
+              "Rs 24,000"
+            ]
+          ],
+          "caption": "Example split, before GST. The shares are open to negotiation. A builder may fairly ask for a larger first payment."
+        },
+        {
+          "t": "p",
+          "x": "Agree three more things in writing: how many working days you have to test each milestone, what happens if you don't reply in that time, and the difference between a fault and a change. A simple rule is that if the signed scope says it should work and it doesn't, it is a fault and the fix is free. If the scope never mentioned it, it is a change."
+        },
+        {
+          "t": "p",
+          "x": "The payment terms should sit beside the ownership terms. See [who owns the source code](/business-guides/software-agreement-source-code-ownership-india/) and [GST and TDS on a software bill](/business-guides/gst-tds-on-software-development-bill/)."
+        }
+      ]
+    },
+    {
+      "h": "Change-request form",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Most arguments start with \"we discussed this on the call\". Agree that nothing extra is built, and nothing extra is charged, without this form. A reply saying \"approved\" by email is enough if your contract says so."
+        },
+        {
+          "t": "copy",
+          "label": "Change-request form",
+          "x": "CHANGE REQUEST No. ____        Date: ________\nProject: ____________          Asked by: ____________\n\n1. What should change?\n____________________________________________\n2. Why? What happens if we don't do it?\n____________________________________________\n3. Is it in the signed scope?   [ ] Yes, so it is a fault (no charge)\n                                [ ] No, so it is a change\nFILLED IN BY THE BUILDER\n4. Extra hours: ____   Rate: Rs ____   Extra cost: Rs ____ + GST\n5. New finish date: ________ (was ________)\n6. Other screens or tests affected: ____________\n7. Could we remove something of equal size instead? ____________\n8. How we will test it: ____________\n\nDECISION   [ ] Approve   [ ] Swap with item: ________\n           [ ] Do it after launch   [ ] Reject\nContract total before: Rs ______   After: Rs ______\nApproved by (you): ____________   (builder): ____________"
+        },
+        {
+          "t": "p",
+          "x": "The example project's form could read like this:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Field",
+            "Example entry"
+          ],
+          "rows": [
+            [
+              "Change",
+              "Salespeople enter orders from their own phones"
+            ],
+            [
+              "In the signed scope?",
+              "No. The scope says office staff enter orders"
+            ],
+            [
+              "Extra work",
+              "80 hours at Rs 1,200 = Rs 96,000 plus GST"
+            ],
+            [
+              "New finish date",
+              "Two weeks later"
+            ],
+            [
+              "Swap offered",
+              "Drop the printed daily report, saving 15 hours"
+            ],
+            [
+              "Test",
+              "Two salespeople enter five orders each on mobile data"
+            ],
+            [
+              "Contract total",
+              "Rs 4,80,000 before, Rs 5,76,000 after"
+            ]
+          ],
+          "caption": "Invented example."
+        },
+        {
+          "t": "p",
+          "x": "That one change adds 20%. The government manual says extras on a fixed-price consultancy contract should in general stay within 10 to 15%. If your changes pass that, stop and agree the scope again rather than adding more forms."
+        }
+      ]
+    },
+    {
+      "h": "If you go hourly, ask for these limits",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**A cap.** Work stops at the agreed total until you approve more in writing.",
+            "**Warnings at 50% and 80%.** At each point the builder tells you what is done and what is left. The government manual uses the same two marks.",
+            "**A weekly report.** Hours by task and by person, next to a link where you can see the result.",
+            "**Named people and rates.** You should know if a junior is billed at a senior's rate.",
+            "**A stop option.** You can end after any week with short notice, pay for work done, and receive the code."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Three offers to question",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**A fixed price after one phone call.** Nobody can price a system they haven't seen described. Expect either a large buffer or many paid changes.",
+            "**An hourly quote with no estimate.** Ask for a range and the reason for it. If they can't give one, pay for a short planning stage.",
+            "**Milestones named by date only.** \"30% in month two\" pays for time passing. Ask what you will be able to test."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "You may not need any of these contracts. If a ready-made product covers most of the job, a monthly subscription puts far less money at risk than [custom software](/services/custom-software/). If you do build, our guide on [freelancers and agencies](/business-guides/freelancer-vs-agency-software-project/) covers who to hire. This page is general information, not legal advice. For a large contract, have a lawyer read it."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "What does \"material\" mean in a software contract?",
+      "It covers costs other than working hours, such as hosting, paid software, SMS or API charges and travel. Ask for these to be billed at actual cost with receipts, or put the accounts in your own name and pay them directly."
+    ],
+    [
+      "Can a fixed-price contract go over budget?",
+      "Yes. The price covers only the signed scope. New features, missing details and changes in another company's system can all become paid changes. Keep some money aside for them."
+    ],
+    [
+      "Is hourly the same as hiring a dedicated developer?",
+      "It is similar, but a dedicated developer is usually billed by the month whether or not you have enough work. That suits you only if you can plan their tasks every week."
+    ],
+    [
+      "Can we switch from hourly to fixed price midway?",
+      "Yes, and it is a sensible plan. Use hourly for planning and the first working piece. Once both sides know the work, fix the price for the rest in a signed addition to the contract."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Manual for Procurement of Consultancy Services, Second Edition 2025, Ministry of Finance, copy hosted by the Delhi Finance Department: paras 4.1.1, 4.1.2 and Chapter 10 (checked 22 Dec 2026)",
+      "url": "https://finance.delhi.gov.in/sites/default/files/Finance/generic_multiple_files/mfpocs_2025_0.pdf"
+    },
+    {
+      "title": "Direct and indirect connections between type of contract and software project outcome, Jørgensen, Mohagheghi and Grimstad, 2017, abstract, Norwegian research archive (checked 22 Dec 2026)",
+      "url": "https://nva.sikt.no/registration/019e68a8c06e-8e5ec5a3-6b59-4127-81ee-ce4975180efe"
+    },
+    {
+      "title": "A field experiment on trialsourcing and the effect of contract types on outsourced software development, Jørgensen and Grov, 2021, abstract, Norwegian research archive (checked 22 Dec 2026)",
+      "url": "https://nva.sikt.no/registration/019e690c87cd-a7af229e-4666-4c05-983d-b1bb443734f8"
+    }
+  ],
+  "related": [
+    "freelancer-vs-agency-software-project",
+    "software-agreement-source-code-ownership-india",
+    "gst-tds-on-software-development-bill",
+    "custom-software-development-cost-india"
+  ]
+}

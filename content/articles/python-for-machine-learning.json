@@ -1,0 +1,119 @@
+{
+  "slug": "python-for-machine-learning",
+  "audience": "student",
+  "cluster": "Build with AI and machine learning",
+  "title": "Python for machine learning: what beginners actually need",
+  "seo": "Python for Machine Learning: What You Need",
+  "description": "The Python you actually need for machine learning: core syntax, pandas, NumPy and scikit-learn, with what to skip and a simple practice plan.",
+  "query": "python for machine learning: what beginners actually need",
+  "course": "ai-machine-learning",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-21",
+  "intro": [
+    "Python is the language of machine learning, but you don't need all of it. Beginners often spend weeks on features like classes, decorators and generators that they won't use for months.",
+    "Here is the short list that covers almost everything you'll do in your first ML projects, plus what you can safely skip for now."
+  ],
+  "takeaways": [
+    "Core Python: variables, lists, dictionaries, loops, functions and f-strings.",
+    "Three libraries do most of the work: pandas, NumPy and scikit-learn.",
+    "Practise on real CSV files, not toy exercises."
+  ],
+  "sections": [
+    {
+      "h": "The core Python you need",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Variables and types: numbers, strings, booleans",
+            "Lists and dictionaries, and how to loop over them",
+            "if/else conditions",
+            "Functions with parameters and return values",
+            "f-strings for printing results clearly",
+            "Reading error messages and fixing them"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "That last one matters most. Learning to read a traceback, find the line that failed and search the exact error message will save you more time than any other skill."
+        }
+      ]
+    },
+    {
+      "h": "pandas: working with tables",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "pandas lets you load a spreadsheet or CSV file into a table called a DataFrame and work with it in a few lines. Learn to load a file, look at the first rows, select columns, filter rows, fill or drop missing values, group by a column and compute totals or averages. These cover most data preparation."
+        }
+      ]
+    },
+    {
+      "h": "NumPy: fast numbers",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "NumPy handles arrays of numbers quickly. You'll use it mostly through pandas and scikit-learn, so you only need the basics: creating arrays, their shape, and simple maths across a whole array at once."
+        }
+      ]
+    },
+    {
+      "h": "scikit-learn: models in a few lines",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "scikit-learn gives every model the same simple pattern: create the model, call fit() with training data, then call predict() on new data. Learn train_test_split, one regression model, one classification model and a couple of scoring functions. That is enough for your first several projects."
+        }
+      ]
+    },
+    {
+      "h": "What you can skip for now",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Writing your own classes",
+            "Decorators, generators and async code",
+            "Advanced string formatting and regular expressions",
+            "Building web apps around your model"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "All of these are useful later. None of them stop you from training your first model."
+        }
+      ]
+    },
+    {
+      "h": "A two-week practice plan",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Days 1 to 5: one short Python exercise a day on lists, dictionaries, loops and functions.",
+            "Days 6 to 10: download a public CSV file and answer five questions about it with pandas.",
+            "Days 11 to 14: train one scikit-learn model on that same data and measure it on a test set."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Then check your understanding with the free [AI and machine learning practice questions](/practice/ai-machine-learning/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is Python enough for machine learning?",
+      "Python plus its libraries (pandas, NumPy, scikit-learn, and later PyTorch or TensorFlow) covers almost all machine learning work. You'll also want basic SQL to pull data from databases."
+    ],
+    [
+      "Should I learn Python 2 or Python 3?",
+      "Python 3. Python 2 stopped receiving updates in 2020 and no new projects use it."
+    ]
+  ],
+  "sources": [],
+  "related": []
+}

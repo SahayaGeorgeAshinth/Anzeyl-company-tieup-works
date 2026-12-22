@@ -1,0 +1,4 @@
+{
+  "_note": "Real, open roles only. Each needs: slug, title, open, datePosted, validThrough, location, remote, stipend, feeToApply (must be 0), feeToJoin, hoursPerWeek, durationWeeks, places, tasks[], skills[], selection[], mentor (or null).",
+  "roles": []
+}

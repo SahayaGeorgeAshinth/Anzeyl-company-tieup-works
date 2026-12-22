@@ -1,0 +1,471 @@
+{
+  "slug": "custom-crm-vs-zoho-crm",
+  "audience": "business",
+  "cluster": "Build or buy",
+  "title": "Custom CRM or Zoho CRM? A five-year cost comparison",
+  "seo": "Custom CRM vs Zoho CRM: Five-Year Cost in India",
+  "description": "Five-year cost of Zoho CRM and a custom CRM for 5, 15 and 50 users, with dated prices, every assumption shown and a sheet you can edit.",
+  "query": "custom crm vs zoho crm",
+  "course": null,
+  "service": "custom-software",
+  "topic": "custom CRM or Zoho CRM",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "For most small sales teams, Zoho CRM is cheaper and safer than a custom CRM. In the example below, five years for 15 users costs Rs 13.4 lakh on Zoho's Professional plan and Rs 17.4 lakh for a custom CRM, before GST. Custom wins when you would need one of Zoho's higher plans for many users, and the build stays close to its quote.",
+    "The Zoho prices are its own list prices, read on 22 December 2026. The custom figures are assumptions, not market rates or Anzeyl's prices. You can change every one of them in the sheet."
+  ],
+  "takeaways": [
+    "The Zoho plan matters as much as the number of users. Work out which plan you need first.",
+    "At 5 users, Zoho is cheaper on every plan. At 50 users, custom beats Professional but not Standard in our example.",
+    "A 50% overrun takes the 15-user custom CRM from Rs 17.4 lakh to Rs 24.6 lakh, more than Zoho Enterprise.",
+    "Before asking for quotes, work out the highest build price that still makes sense for you.",
+    "If only one step doesn't fit Zoho, build that step and keep Zoho for the rest."
+  ],
+  "sections": [
+    {
+      "h": "What Zoho CRM costs today",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Plan",
+            "Per user per month, paid yearly",
+            "Per user per month, paid monthly",
+            "5 users, 5 years",
+            "15 users, 5 years",
+            "50 users, 5 years"
+          ],
+          "rows": [
+            [
+              "Standard",
+              "Rs 800",
+              "Rs 1,300",
+              "Rs 2,40,000",
+              "Rs 7,20,000",
+              "Rs 24,00,000"
+            ],
+            [
+              "Professional",
+              "Rs 1,400",
+              "Rs 2,100",
+              "Rs 4,20,000",
+              "Rs 12,60,000",
+              "Rs 42,00,000"
+            ],
+            [
+              "Enterprise",
+              "Rs 2,400",
+              "Rs 3,000",
+              "Rs 7,20,000",
+              "Rs 21,60,000",
+              "Rs 72,00,000"
+            ],
+            [
+              "Ultimate",
+              "Rs 2,600",
+              "Rs 3,200",
+              "Rs 7,80,000",
+              "Rs 23,40,000",
+              "Rs 78,00,000"
+            ]
+          ],
+          "caption": "Licences only, at the yearly-payment price. GST is extra. Assumes the price and user count don't change for five years."
+        },
+        {
+          "t": "p",
+          "x": "These come from [Zoho's pricing page](https://www.zoho.com/crm/zohocrm-pricing.html), set to rupees. Two cheaper options are easy to miss:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Zoho CRM Free** covers up to 3 users.",
+            "**Bigin**, Zoho's simpler CRM, costs [Rs 400, Rs 720 or Rs 1,080 per user per month](https://www.bigin.com/pricing.html), paid yearly. Five users on the Rs 720 plan come to Rs 2,16,000 over five years."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Five-year cost for 5, 15 and 50 users",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example, with invented businesses. The custom CRM covers leads, follow-ups, quotes, user roles and reports, and works in a phone browser. It does only what the team uses. It doesn't copy everything in Zoho."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Assumption",
+            "5 users",
+            "15 users",
+            "50 users"
+          ],
+          "rows": [
+            [
+              "Zoho setup and data import",
+              "40 hours",
+              "80 hours",
+              "160 hours"
+            ],
+            [
+              "Custom build",
+              "600 hours",
+              "800 hours",
+              "1,200 hours"
+            ],
+            [
+              "Rate for both",
+              "Rs 1,000 an hour",
+              "Rs 1,000 an hour",
+              "Rs 1,000 an hour"
+            ],
+            [
+              "Custom upkeep, years 2 to 5",
+              "20% of build a year",
+              "20% of build a year",
+              "20% of build a year"
+            ],
+            [
+              "Custom hosting, backups and email",
+              "Rs 5,000 a month",
+              "Rs 5,000 a month",
+              "Rs 10,000 a month"
+            ]
+          ]
+        },
+        {
+          "t": "table",
+          "head": [
+            "Five-year total",
+            "5 users",
+            "15 users",
+            "50 users"
+          ],
+          "rows": [
+            [
+              "Zoho Standard",
+              "Rs 2,80,000",
+              "Rs 8,00,000",
+              "Rs 25,60,000"
+            ],
+            [
+              "Zoho Professional",
+              "Rs 4,60,000",
+              "Rs 13,40,000",
+              "Rs 43,60,000"
+            ],
+            [
+              "Zoho Enterprise",
+              "Rs 7,60,000",
+              "Rs 22,40,000",
+              "Rs 73,60,000"
+            ],
+            [
+              "Zoho Ultimate",
+              "Rs 8,20,000",
+              "Rs 24,20,000",
+              "Rs 79,60,000"
+            ],
+            [
+              "Custom CRM",
+              "Rs 13,80,000",
+              "Rs 17,40,000",
+              "Rs 27,60,000"
+            ],
+            [
+              "Custom CRM, 50% over quote",
+              "Rs 19,20,000",
+              "Rs 24,60,000",
+              "Rs 38,40,000"
+            ]
+          ],
+          "caption": "Before GST. Zoho rows are licences plus setup. Left out because they affect both: your staff's time, phone and WhatsApp charges."
+        },
+        {
+          "t": "p",
+          "x": "How to read it:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**5 users:** Zoho wins on every plan. Even Ultimate costs Rs 5,60,000 less than custom.",
+            "**15 users:** Zoho wins on Standard and Professional. Custom is Rs 5,00,000 cheaper than Enterprise, but a 50% overrun wipes that out.",
+            "**50 users:** custom is Rs 16,00,000 cheaper than Professional. If Standard does the job, Zoho is still Rs 2,00,000 cheaper."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Are the custom assumptions reasonable? One Indian agency [publishes Rs 4 to 8 lakh for a focused custom CRM](https://innovativeais.com/blog/custom-crm-development-cost-india/), Rs 10 to 25 lakh for a full sales and service one, and 15% to 25% of the build cost a year for upkeep. It sells custom CRMs, so treat that as an asking price. Use your own quotes instead."
+        }
+      ]
+    },
+    {
+      "h": "When the money leaves your account",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A custom CRM is paid for before anyone uses it. This is the 15-user example, adding up year by year."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Paid by the end of",
+            "Zoho Professional",
+            "Zoho Enterprise",
+            "Custom CRM"
+          ],
+          "rows": [
+            [
+              "Year 1",
+              "Rs 3,32,000",
+              "Rs 5,12,000",
+              "Rs 8,60,000"
+            ],
+            [
+              "Year 2",
+              "Rs 5,84,000",
+              "Rs 9,44,000",
+              "Rs 10,80,000"
+            ],
+            [
+              "Year 3",
+              "Rs 8,36,000",
+              "Rs 13,76,000",
+              "Rs 13,00,000"
+            ],
+            [
+              "Year 4",
+              "Rs 10,88,000",
+              "Rs 18,08,000",
+              "Rs 15,20,000"
+            ],
+            [
+              "Year 5",
+              "Rs 13,40,000",
+              "Rs 22,40,000",
+              "Rs 17,40,000"
+            ]
+          ],
+          "caption": "Same assumptions as above. Before GST."
+        },
+        {
+          "t": "p",
+          "x": "Against Enterprise, custom only becomes cheaper in year 3. Until then you have paid more and carried the risk that the build is late or wrong. You can leave Zoho after a year. You can't return a custom build."
+        }
+      ]
+    },
+    {
+      "h": "The most you should pay for a build",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Turn the question around. Take the five-year Zoho cost, subtract custom hosting, and divide by 1.8 (the build plus four years of 20% upkeep). A build quote above that number makes custom the dearer choice."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Zoho plan you'd need",
+            "5 users",
+            "15 users",
+            "50 users"
+          ],
+          "rows": [
+            [
+              "Standard",
+              "None. Zoho always wins here",
+              "Rs 2,78,000",
+              "Rs 10,89,000"
+            ],
+            [
+              "Professional",
+              "Rs 89,000",
+              "Rs 5,78,000",
+              "Rs 20,89,000"
+            ],
+            [
+              "Enterprise",
+              "Rs 2,56,000",
+              "Rs 10,78,000",
+              "Rs 37,56,000"
+            ]
+          ],
+          "caption": "Rounded to the nearest thousand. Uses the setup and hosting assumptions above."
+        },
+        {
+          "t": "p",
+          "x": "Suppose you have 15 people and Professional covers your needs. A quote above about Rs 5.8 lakh then costs you more than Zoho, however good the software is. You may still choose it for another reason, but cost isn't that reason."
+        }
+      ]
+    },
+    {
+      "h": "Your own cost sheet",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Copy this, then paste it into cell A1 of an empty Google Sheet or Excel sheet. Change rows 2 to 10. The rest works itself out. As supplied, it shows Zoho Professional and gives the same totals as the tables above."
+        },
+        {
+          "t": "copy",
+          "label": "Five-year CRM cost sheet",
+          "x": "Five-year CRM cost in rupees before GST\t5 users\t15 users\t50 users\nUsers\t5\t15\t50\nZoho price per user per month\t1400\t1400\t1400\nZoho setup hours\t40\t80\t160\nRate per hour\t1000\t1000\t1000\nZoho add-ons per month\t0\t0\t0\nCustom build hours\t600\t800\t1200\nOverrun (0.5 means 50% over)\t0\t0\t0\nUpkeep per year as part of build cost\t0.2\t0.2\t0.2\nCustom hosting per month\t5000\t5000\t10000\nZoho licences for 60 months\t=B2*B3*60\t=C2*C3*60\t=D2*D3*60\nZoho setup\t=B4*B5\t=C4*C5\t=D4*D5\nZoho add-ons for 60 months\t=B6*60\t=C6*60\t=D6*60\nZOHO TOTAL\t=B11+B12+B13\t=C11+C12+C13\t=D11+D12+D13\nCustom build\t=B7*B5*(1+B8)\t=C7*C5*(1+C8)\t=D7*D5*(1+D8)\nCustom upkeep in years 2 to 5\t=B15*B9*4\t=C15*C9*4\t=D15*D9*4\nCustom hosting for 60 months\t=B10*60\t=C10*60\t=D10*60\nCUSTOM TOTAL\t=B15+B16+B17\t=C15+C16+C17\t=D15+D16+D17\nCustom minus Zoho\t=B18-B14\t=C18-C14\t=D18-D14\nHighest build price at which custom is not dearer\t=(B14-B17)/(1+4*B9)\t=(C14-C17)/(1+4*C9)\t=(D14-D17)/(1+4*D9)"
+        },
+        {
+          "t": "p",
+          "x": "For another plan, change row 3 to 800, 2400 or 2600. Type a percentage as a decimal, so 20% is 0.2. Put paid extras, such as calling or marketing tools, in row 6."
+        }
+      ]
+    },
+    {
+      "h": "When Zoho is the right answer",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Your sales process is enquiry, follow-up, quote, won or lost.",
+            "You have fewer than about 15 users, or most of them only need basic access.",
+            "You are moving from Excel and don't know yet what your team will really use.",
+            "You need it within weeks.",
+            "You already use other Zoho apps such as Books or Desk.",
+            "Nobody in your company can test software, answer a developer's questions and decide what comes first."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "In these cases, buy it and spend a little on setup. You don't need Anzeyl or any other developer for a custom build."
+        }
+      ]
+    },
+    {
+      "h": "When a custom CRM starts to make sense",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Look for a hard limit, not a small annoyance. These are some limits from [Zoho's feature list](https://www.zoho.com/crm/complete-feature-list.html):"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Limit",
+            "Standard",
+            "Professional",
+            "Enterprise"
+          ],
+          "rows": [
+            [
+              "Your own modules (such as Site visits)",
+              "10",
+              "25",
+              "200"
+            ],
+            [
+              "Custom fields in each module",
+              "10",
+              "155",
+              "300"
+            ],
+            [
+              "Blueprints (step-by-step processes)",
+              "Not included",
+              "3",
+              "50"
+            ],
+            [
+              "Validation rules in each layout",
+              "Not included",
+              "5",
+              "10"
+            ],
+            [
+              "Workflow actions that run your own code",
+              "Not included",
+              "Not included",
+              "Included"
+            ],
+            [
+              "Free data backups",
+              "2 a month",
+              "2 a month",
+              "2 a month"
+            ]
+          ],
+          "caption": "Read on 22 December 2026."
+        },
+        {
+          "t": "p",
+          "x": "Enterprise removes most of these limits, so \"Zoho can't do it\" is often really \"our plan can't do it\". Custom is worth a quote when at least two of these are true:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Your main record isn't a customer or a deal. For example, a broker tracks flats, blocks, buyers and channel partners together.",
+            "Many people need a small part of the system, such as 200 dealers who only check order status, and paying per user makes no sense. Check Zoho's portals and team user licences first.",
+            "The CRM must work closely with your own stock, production or pricing software all day.",
+            "You have tried a ready-made CRM and can name the steps where it failed."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Test it in two weeks before you decide",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Write down your last 20 enquiries and what happened to each one.",
+            "Start a free trial on the lowest Zoho plan that might work. Enter those 20, using only the standard screens.",
+            "Let two salespeople use it for all new enquiries for two weeks.",
+            "List every step they did outside it, in Excel or WhatsApp, and why.",
+            "Mark each step: a setting, a higher plan, a small add-on, or impossible.",
+            "Price the answer in the sheet above."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If one or two steps are impossible, ask for a small tool that connects to Zoho. That is usually a far smaller job than a whole CRM. Common ones are [IndiaMART leads](/business-guides/indiamart-leads-to-crm-and-whatsapp/) and [Tally entries](/business-guides/zoho-crm-tally-integration/). If most steps are impossible, use the list as your brief. The [project brief tool](/tools/project-brief/) helps you turn it into something a [custom software](/services/custom-software/) team can price."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is a custom CRM a one-time cost?",
+      "No. You also pay for hosting, backups, security updates, fixes and changes. Our example uses 20% of the build cost a year. Ask every developer for that figure in writing."
+    ],
+    [
+      "Can I move my data out of Zoho CRM later?",
+      "Yes. Zoho's feature list shows exports of up to 200,000 records per module on every plan, and two free backups a month on the main paid plans. Your records can move. Your automations, screens and reports have to be built again."
+    ],
+    [
+      "Will Zoho raise its prices?",
+      "We don't know. The sheet assumes today's prices for five years. To test a rise, increase row 3 by 10% or 20% and see if the answer changes."
+    ],
+    [
+      "Who owns a custom CRM?",
+      "Only a written agreement settles it. Read [who owns the source code](/business-guides/software-agreement-source-code-ownership-india/) before you pay an advance."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Zoho CRM pricing, Zoho, prices shown in rupees (checked 22 Dec 2026)",
+      "url": "https://www.zoho.com/crm/zohocrm-pricing.html"
+    },
+    {
+      "title": "Zoho CRM complete feature list, Zoho: modules, fields, Blueprint, export and backup limits (checked 22 Dec 2026)",
+      "url": "https://www.zoho.com/crm/complete-feature-list.html"
+    },
+    {
+      "title": "Bigin pricing, Zoho (checked 22 Dec 2026)",
+      "url": "https://www.bigin.com/pricing.html"
+    },
+    {
+      "title": "Custom CRM development cost in India, innovativeais.com, an agency's own published ranges (checked 22 Dec 2026)",
+      "url": "https://innovativeais.com/blog/custom-crm-development-cost-india/"
+    }
+  ],
+  "related": [
+    "zoho-crm-tally-integration",
+    "custom-software-development-cost-india",
+    "convert-excel-to-web-application",
+    "indiamart-leads-to-crm-and-whatsapp"
+  ]
+}

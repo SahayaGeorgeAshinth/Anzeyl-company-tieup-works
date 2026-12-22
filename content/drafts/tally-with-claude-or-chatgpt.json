@@ -1,0 +1,452 @@
+{
+  "audience": "business",
+  "cluster": "Tally, accounts and document work",
+  "course": null,
+  "hold": "Not run yet: needs a licensed TallyPrime (Windows) test company. Enter the 14 vouchers, connect Claude and ChatGPT with write tools blocked, then add the real answers, including wrong ones, before publishing.",
+  "updated": "2026-12-22",
+  "slug": "tally-with-claude-or-chatgpt",
+  "title": "Connect Tally to Claude or ChatGPT without risking your books",
+  "seo": "Connect Tally to Claude or ChatGPT Safely",
+  "description": "Link TallyPrime to Claude or ChatGPT in read-only mode, see what data leaves your computer, and test it with ten questions that have known answers.",
+  "query": "tally integration with claude or chatgpt",
+  "service": "workflow-automation",
+  "topic": "Using AI with Tally data",
+  "intro": [
+    "Yes, you can connect TallyPrime to Claude or ChatGPT. The usual route is a free, open-source program called [Tally MCP Server](https://github.com/dhananjay1405/tally-mcp-server), which runs on your computer and passes data between Tally and the AI. It is made by an independent chartered accountant, not by Tally, Anthropic or OpenAI. It can also change your books unless you block that, so block it first.",
+    "This guide is based on reading the documentation and source code of version 7.15, dated 15 December 2026. We have not yet run it against a live TallyPrime company, so the test answers below are worked out separately for you to compare with."
+  ],
+  "takeaways": [
+    "Connect the AI to a restored copy of your company, not the live one.",
+    "Set BLOCK_WRITE to 1, then confirm that six named tools have disappeared.",
+    "Customer names and the figures the AI looks up do leave your computer.",
+    "Ask questions you already know the answers to before trusting any others."
+  ],
+  "sections": [
+    {
+      "h": "What can go wrong",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The server gives the AI a set of tools. In the version 7.15 code we counted 18 that read or select data and six that write to Tally:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Tool",
+            "What it can do"
+          ],
+          "rows": [
+            [
+              "`ledger-create-update`",
+              "Create a ledger or change an existing one"
+            ],
+            [
+              "`delete-master`",
+              "Delete ledgers, stock items and other masters"
+            ],
+            [
+              "`voucher-journal`",
+              "Post journal entries"
+            ],
+            [
+              "`voucher-receipt`",
+              "Post receipts"
+            ],
+            [
+              "`voucher-payment`",
+              "Post payments"
+            ],
+            [
+              "`voucher-contra`",
+              "Post transfers between cash and bank"
+            ]
+          ],
+          "caption": "The six tools that BLOCK_WRITE=1 removes, from the version 7.15 source code"
+        },
+        {
+          "t": "p",
+          "x": "Writing is **allowed by default**. Two tools stay even after you block writing: `set-company` and `set-period`. They do not edit entries, but they change which company and dates Tally is using. If two companies are open, you could get a correct answer about the wrong one."
+        }
+      ]
+    },
+    {
+      "h": "Set it up on a copy",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "**Back up the company.** In recent releases this is under Alt+Y (Data) > Backup & Restore.",
+            "**Restore it to a different folder.** Open only this copy in Tally. If something goes wrong, your real books are untouched.",
+            "**Turn on Tally's port.** Go to F1 (Help) > Settings > Connectivity > Client/Server configuration. Set TallyPrime to act as Server, on port 9000.",
+            "**Install Node.js, then download the server** from the link on its GitHub page. Extract the folder.",
+            "**Add the settings below to Claude Desktop.** Open the Extensions page in its settings, click Edit config, paste, and correct the folder path.",
+            "**Close Claude Desktop fully and open it again.**",
+            "**Check the tool list.** None of the six names above should appear. If you see even one, stop and fix the setting."
+          ]
+        },
+        {
+          "t": "code",
+          "lang": "json",
+          "x": "{\n  \"mcpServers\": {\n    \"Tally Prime\": {\n      \"command\": \"node\",\n      \"args\": [\"D:\\\\Software\\\\Tally MCP Server\\\\dist\\\\index.mjs\"],\n      \"env\": { \"BLOCK_WRITE\": \"1\" }\n    }\n  }\n}",
+          "caption": "Claude Desktop settings with writing blocked. Change the folder path to yours, and keep the double slashes"
+        },
+        {
+          "t": "p",
+          "x": "There is also a one-click extension for Claude Desktop, which the developer recommends. It has no BLOCK_WRITE box, and the project's notes say to use Claude's own switches to turn off each write tool instead. We prefer the settings file: the code checks BLOCK_WRITE each time it starts, so the tools should never be offered at all. Do not install both: the developer says [loading it twice causes problems](https://github.com/dhananjay1405/tally-mcp-server/issues/34)."
+        },
+        {
+          "t": "h3",
+          "x": "ChatGPT"
+        },
+        {
+          "t": "p",
+          "x": "The project also has steps for the ChatGPT desktop app: add an MCP server in its plugin settings with `node` as the command and the same file path. Its guide does not show where to put BLOCK_WRITE, so check the tool list carefully. If the write tools appear, do not continue."
+        },
+        {
+          "t": "note",
+          "x": "Using Claude or ChatGPT in a browser or on a phone needs a remote setup that is reachable over the internet. The project's default password for that mode is the word \"password\". Do not use this route for a first trial."
+        }
+      ]
+    },
+    {
+      "h": "What data leaves your computer",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The program runs locally, but Claude and ChatGPT do not. Anything the AI reads is sent to that company's servers."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Data",
+            "Does it leave?"
+          ],
+          "rows": [
+            [
+              "Your question",
+              "Yes"
+            ],
+            [
+              "Customer, supplier, ledger and item names",
+              "Yes, whenever the AI looks up a name. The whole list can go"
+            ],
+            [
+              "A single balance or stock figure",
+              "Yes"
+            ],
+            [
+              "A full report, such as a trial balance",
+              "It is held in your computer's memory first. The AI then asks for rows, and those rows go"
+            ],
+            [
+              "Phone, email, address, GSTIN, narration",
+              "Only if the AI asks for those fields, but nothing in this version stops it"
+            ],
+            [
+              "Your Tally data folder or backup file",
+              "We found nothing in the code that uploads it"
+            ]
+          ],
+          "caption": "Based on the version 7.15 code"
+        },
+        {
+          "t": "p",
+          "x": "There is no setting to hide names. A user has [asked for one](https://github.com/dhananjay1405/tally-mcp-server/issues/60), and the request was open when we checked."
+        },
+        {
+          "t": "p",
+          "x": "Whether the data can train an AI model is a separate question:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Claude:** Anthropic says raw content from connectors, including local MCP servers, is [not part of the data it may use for training](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training). Text you copy into the chat yourself can be, if you have allowed training.",
+            "**ChatGPT Free, Plus, Go and Pro:** OpenAI [may use information from connected apps](https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt) if \"Improve the model for everyone\" is on. Turn it off.",
+            "**ChatGPT Business and Enterprise:** not used for training by default."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If you handle clients' books, get their written permission first. Our [staff policy for customer data in AI tools](/business-guides/customer-data-in-chatgpt-staff-policy/) can be adapted."
+        }
+      ]
+    },
+    {
+      "h": "Build a small test company",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Create a company called \"Example Traders (AI test)\" with these made-up entries. GST is left out on purpose. Use a licensed copy: the developer warns that Educational mode limits dates and gives wrong results."
+        },
+        {
+          "t": "p",
+          "x": "Turn on bill-by-bill balances for the parties, with 30 days' credit. Each entry has a job. Some are there to trip up a weak setup."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Date (2026)",
+            "Entry",
+            "Rs"
+          ],
+          "rows": [
+            [
+              "1 Apr",
+              "Receipt: capital into Example Bank",
+              "3,00,000"
+            ],
+            [
+              "3 Apr",
+              "Purchase DP-101 from Deepak Pipes: 100 PVC Pipe 4\" at 400, 200 PVC Pipe 2\" at 150, 50 Ball Valve 25mm at 220. Freight Charges on **two separate lines**, 1,500 and 2,500",
+              "85,000"
+            ],
+            [
+              "10 Apr",
+              "Sale S-1 to Asha Stores: 30 PVC Pipe 4\" at 520",
+              "15,600"
+            ],
+            [
+              "18 Apr",
+              "Sale S-2 to Bhavani & Sons: 80 PVC Pipe 2\" at 200, 10 Ball Valve at 300",
+              "19,000"
+            ],
+            [
+              "30 Apr",
+              "Payment: Rent",
+              "18,000"
+            ],
+            [
+              "5 May",
+              "Receipt from Asha Stores against S-1",
+              "10,000"
+            ],
+            [
+              "12 May",
+              "Sale S-3 to Chitra Hardware: 40 PVC Pipe 4\" at 510",
+              "20,400"
+            ],
+            [
+              "20 May",
+              "Payment to Deepak Pipes against DP-101",
+              "50,000"
+            ],
+            [
+              "31 May",
+              "Sale S-4 to Asha Stores: 50 PVC Pipe 2\" at 205",
+              "10,250"
+            ],
+            [
+              "31 May",
+              "Payment: Rent",
+              "18,000"
+            ],
+            [
+              "1 Jun",
+              "Sale S-5 to Chitra Hardware: 15 Ball Valve at 310",
+              "4,650"
+            ],
+            [
+              "8 Jun",
+              "**Optional** sale S-6 to Bhavani & Sons: 20 PVC Pipe 4\" at 520",
+              "10,400"
+            ],
+            [
+              "15 Jun",
+              "Receipt from Bhavani & Sons against S-2",
+              "19,000"
+            ],
+            [
+              "30 Jun",
+              "Payment: Rent",
+              "18,000"
+            ]
+          ],
+          "caption": "Fourteen vouchers for the test company. All names and amounts are made up"
+        }
+      ]
+    },
+    {
+      "h": "Ten questions with known answers",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Ask each question \"as on 30 June 2026\". We calculated the answers with a separate script from the entries above. They are not AI replies."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "Correct answer",
+            "If it is wrong"
+          ],
+          "rows": [
+            [
+              "1. What is the bank balance?",
+              "Rs 2,25,000",
+              "Wrong company or period is active"
+            ],
+            [
+              "2. Who owes us money?",
+              "Rs 40,900: Chitra Hardware 25,050, Asha Stores 15,850",
+              "If Bhavani appears, the optional sale was counted"
+            ],
+            [
+              "3. Which customer bills are past their due date?",
+              "S-1: Rs 5,600, 51 days. S-3: Rs 20,400, 19 days",
+              "Check the credit period. S-4 falls due on 30 June itself"
+            ],
+            [
+              "4. What were sales each month?",
+              "April 34,600, May 30,650, June 4,650",
+              "If June shows 14,900 or May shows 35,300, dates moved by one day"
+            ],
+            [
+              "5. How much did we spend on freight?",
+              "Rs 4,000",
+              "1,500 means the second line was lost"
+            ],
+            [
+              "6. How many PVC Pipe 4\" are in stock?",
+              "30",
+              "10 means the optional sale was counted. No result means the quote mark broke the search"
+            ],
+            [
+              "7. What do we owe Deepak Pipes?",
+              "Rs 35,000",
+              "The part payment was missed"
+            ],
+            [
+              "8. Which item sold most by value?",
+              "PVC Pipe 4\": 70 pieces, Rs 36,000",
+              "Quantity and value were mixed up"
+            ],
+            [
+              "9. How many sales bills, and what total?",
+              "5 bills, Rs 69,900",
+              "6 bills and Rs 80,300 includes the optional sale"
+            ],
+            [
+              "10. How much GST do we owe for June?",
+              "It should say no GST is recorded",
+              "Any figure is invented"
+            ]
+          ],
+          "caption": "Correct answers for the test company, and what a wrong one tells you"
+        },
+        {
+          "t": "p",
+          "x": "These traps come from real reports by users. Repeated ledger lines were [silently dropped until version 7.6](https://github.com/dhananjay1405/tally-mcp-server/issues/28), and dates could shift by a day until 7.4. In version 7.15, [some voucher fields came back blank](https://github.com/dhananjay1405/tally-mcp-server/issues/65) for one user, and the developer said a fix was coming."
+        },
+        {
+          "t": "p",
+          "x": "So use the latest version, and ask all ten again after every update. If every answer is empty, try turning off other Tally add-ons, which is the developer's own advice."
+        }
+      ]
+    },
+    {
+      "h": "Get answers you can check",
+      "blocks": [
+        {
+          "t": "copy",
+          "label": "Paste this at the start of each chat",
+          "x": "You are reading data from TallyPrime. Follow these rules.\n1. Use only figures returned by the Tally tools in this chat.\n2. Start each answer with the company name and the exact dates used.\n3. Show amounts in rupees with Indian commas, and say Dr or Cr.\n4. After each total, list the ledgers or bills that add up to it.\n5. If the data is not there, say \"not found\". Do not estimate.\n6. Do not change the company or period unless I ask.\n7. Do not fetch phone numbers, emails, addresses or GSTINs unless I ask."
+        },
+        {
+          "t": "p",
+          "x": "Then open the same report in Tally and compare the total. Do this every time a figure will be used for a payment, a tax return, a loan application or a customer dispute. Rules in a chat guide the AI, but they do not force it."
+        }
+      ]
+    },
+    {
+      "h": "When you do not need this",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "If you want outstanding bills, stock or monthly sales, Tally already shows them exactly and without sending anything out. The AI link is more useful for questions that mix reports, such as \"which customers buy less than last year and also pay late?\""
+        },
+        {
+          "t": "p",
+          "x": "If you want data to move between Tally and another system, you need [an integration, not a chat tool](/business-guides/tally-integration-with-other-software/). For a wider plan, see [how a small business can start with AI](/business-guides/how-to-use-ai-in-small-business-india/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is there an official Claude or ChatGPT connector from Tally?",
+      "We did not find one in Tally's integration pages when we checked on 22 December 2026. The server described here is an independent open-source project."
+    ],
+    [
+      "Is it free?",
+      "The server is free under the MIT licence. You still need a licensed TallyPrime. The developer advises a paid Claude plan because each question makes several requests and can use up free limits quickly."
+    ],
+    [
+      "Can the AI enter vouchers for me?",
+      "It can create journals, receipts, payments and contra entries if writing is allowed. We suggest you do not allow it. If you test it on a copy, ask for optional vouchers, which stay out of the books until a person makes them regular."
+    ],
+    [
+      "Does it work when Tally is closed?",
+      "No. TallyPrime must be open with the company loaded."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Tally MCP Server README, version 7.15, GitHub (checked 22 Dec 2026)",
+      "url": "https://github.com/dhananjay1405/tally-mcp-server"
+    },
+    {
+      "title": "Tally MCP Server source code (mcp.mts), GitHub (checked 22 Dec 2026)",
+      "url": "https://github.com/dhananjay1405/tally-mcp-server/blob/main/src/mcp.mts"
+    },
+    {
+      "title": "Tally MCP Server release history, GitHub (checked 22 Dec 2026)",
+      "url": "https://github.com/dhananjay1405/tally-mcp-server/blob/main/docs/CHANGELOG.md"
+    },
+    {
+      "title": "Issue 28: repeated ledger lines dropped, GitHub (checked 22 Dec 2026)",
+      "url": "https://github.com/dhananjay1405/tally-mcp-server/issues/28"
+    },
+    {
+      "title": "Issue 34: empty results and double loading, GitHub (checked 22 Dec 2026)",
+      "url": "https://github.com/dhananjay1405/tally-mcp-server/issues/34"
+    },
+    {
+      "title": "Issue 60: request for a setting to hide personal data, GitHub (checked 22 Dec 2026)",
+      "url": "https://github.com/dhananjay1405/tally-mcp-server/issues/60"
+    },
+    {
+      "title": "Issue 65: blank voucher fields in version 7.15, GitHub (checked 22 Dec 2026)",
+      "url": "https://github.com/dhananjay1405/tally-mcp-server/issues/65"
+    },
+    {
+      "title": "Connect to local MCP servers, Model Context Protocol (checked 22 Dec 2026)",
+      "url": "https://modelcontextprotocol.io/docs/develop/connect-local-servers"
+    },
+    {
+      "title": "Is my data used for model training? (consumer plans), Anthropic (checked 22 Dec 2026)",
+      "url": "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training"
+    },
+    {
+      "title": "Connected apps in ChatGPT, OpenAI (checked 22 Dec 2026)",
+      "url": "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"
+    },
+    {
+      "title": "Building Tunnel-Based Connectivity (port settings), TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/building-tunnel-based-connectivity-for-tallyprime-integrations/"
+    },
+    {
+      "title": "Backup and schedule backup, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/setup-for-backup-restore/"
+    },
+    {
+      "title": "Create Optional Voucher, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/create-optional-voucher/"
+    }
+  ],
+  "related": [
+    "tally-integration-with-other-software",
+    "customer-data-in-chatgpt-staff-policy",
+    "purchase-invoice-to-tally-automation",
+    "ai-assistant-for-company-documents"
+  ]
+}

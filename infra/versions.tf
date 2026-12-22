@@ -1,7 +1,8 @@
 terraform {
-  required_version = ">= 1.6"
+  required_version = ">= 1.11"
   required_providers {
-    aws    = { source = "hashicorp/aws", version = "~> 6.0" }
+    # 6.28 is the first version that lets a public function URL be called on accounts made after October 2025.
+    aws    = { source = "hashicorp/aws", version = "~> 6.28" }
     random = { source = "hashicorp/random", version = "~> 3.6" }
   }
   # Recommended once the AWS account exists: keep state in S3 so it isn't lost with one laptop.

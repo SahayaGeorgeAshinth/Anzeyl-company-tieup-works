@@ -1,5 +1,6 @@
 // Local preview: serves the exported site and the API (in-memory store, emails printed to the console).
 // Usage: npm run preview (from the repo root) then open http://localhost:4173
+// To open /admin/: sign up with an admin email, then use "Forgot password" once. The reset link is printed here.
 import { createServer } from "node:http";
 import { readFile, stat } from "node:fs/promises";
 import { join, extname, normalize } from "node:path";
@@ -13,7 +14,7 @@ const store = memoryStore();
 const deps = {
   store,
   mailer: { async send(to: string, subject: string, text: string) { console.log(`\n[email to ${to}] ${subject}\n${text}\n`); } },
-  config: { allowedOrigins: [origin, `http://127.0.0.1:${port}`], adminEmails: (process.env.ADMIN_EMAILS ?? "owner@example.com").split(","), leadTo: "team@example.com", siteName: "Anzeyl", ipSalt: "local" },
+  config: { allowedOrigins: [origin, `http://127.0.0.1:${port}`], adminEmails: (process.env.ADMIN_EMAILS ?? "owner@example.com").split(","), leadTo: ["team@example.com"], siteName: "Anzeyl", ipSalt: "local", confirmEmails: process.env.CONFIRM_EMAILS === "1" },
   log: (m: string, e?: object) => console.log(m, e ?? ""),
 };
 const types: Record<string, string> = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".json": "application/json", ".txt": "text/plain", ".xml": "application/xml", ".woff2": "font/woff2", ".png": "image/png", ".ico": "image/x-icon" };

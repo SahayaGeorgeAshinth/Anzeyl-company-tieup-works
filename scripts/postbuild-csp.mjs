@@ -21,7 +21,9 @@ for (const f of files) {
     if (!m[2]) continue;
     hashes.add(`'sha256-${createHash("sha256").update(m[2], "utf8").digest("base64")}'`);
   }
-  const csp = ["script-src 'self'", ...hashes, "https://www.googletagmanager.com"].join(" ") + "; object-src 'none'; base-uri 'self'";
+  // Google's script is allowed only in builds that have a GA ID, and ga.js still waits for the visitor's yes.
+  const ga = /<script[^>]*\bsrc="\/ga\.js"/.test(html) ? ["https://www.googletagmanager.com"] : [];
+  const csp = ["script-src 'self'", ...hashes, ...ga].join(" ") + "; object-src 'none'; base-uri 'self'";
   html = html.replace(/<head>/, `<head><meta http-equiv="Content-Security-Policy" content="${csp}"/>`);
   writeFileSync(f, html);
   total += hashes.size;

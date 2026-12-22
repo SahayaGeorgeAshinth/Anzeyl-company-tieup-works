@@ -1,0 +1,482 @@
+{
+  "slug": "why-website-not-getting-leads",
+  "audience": "business",
+  "cluster": "Leads, enquiries and quotes",
+  "title": "Why is your website not getting leads? A 20-minute check",
+  "seo": "Why Is My Website Not Getting Leads? 20-Min Check",
+  "description": "Find out in 20 minutes if your problem is lost enquiries, too few visitors or a weak page. With a score sheet, a filled example and a fix order.",
+  "query": "why is my website not getting leads",
+  "course": null,
+  "service": "website-development",
+  "topic": "a website that gets no enquiries",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "A website with no leads has one of three problems: enquiries are sent but never reach you, too few of the right people visit, or the right people visit and the page doesn't persuade them. Check them in that order. A broken form looks exactly like \"no interest\", and it's often the cheapest of the three to fix.",
+    "You need a phone, a second email address, and your logins for Google Search Console and your analytics. If you don't have those logins, do the first and last parts today and ask your web person for access."
+  ],
+  "takeaways": [
+    "Test the form, WhatsApp button and phone number before you change anything else.",
+    "Zero enquiries from 30 visits proves nothing. Zero from 150 good visits is a warning.",
+    "Count calls and WhatsApp chats as leads, not only forms.",
+    "If most search clicks come from your company name, new customers aren't finding you.",
+    "Fix delivery first, then the weaker of traffic and page. Don't start with a redesign."
+  ],
+  "sections": [
+    {
+      "h": "The 20 minutes, step by step",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Minutes",
+            "What to do",
+            "Tool",
+            "It answers"
+          ],
+          "rows": [
+            [
+              "0 to 6",
+              "Send a test through the form, WhatsApp button and phone number",
+              "Your phone on mobile data",
+              "Do enquiries reach a person?"
+            ],
+            [
+              "6 to 11",
+              "Read visits and search clicks for the last 3 months",
+              "Analytics, Search Console",
+              "Do the right people arrive?"
+            ],
+            [
+              "11 to 17",
+              "Open your main selling page as a stranger",
+              "Your phone",
+              "Would a buyer ask?"
+            ],
+            [
+              "17 to 20",
+              "Run a speed test and fill in the score",
+              "PageSpeed Insights, score sheet",
+              "What do you fix first?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Minutes 0 to 6: do your enquiries arrive?",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Turn off Wi-Fi. Open your site on a phone that has never saved your business number.",
+            "Fill in the form with the name \"TEST\", today's date and an email address that isn't your company's. Note the time.",
+            "Look for the enquiry in the inbox, then the spam folder. Is it also saved somewhere else, such as the website's admin page, a sheet or a CRM?",
+            "Press Reply on that email. The reply should go to the customer's address, not to your own website.",
+            "Tap the WhatsApp button. Check that it opens the right number, send the message, and time the answer.",
+            "Tap the phone number. Does it dial, and does someone answer?"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**Don't trust the \"Thank you\" message.** It can appear even when the email never arrives. On WordPress sites, for example, the standard mail function can report success although [the user received nothing](https://developer.wordpress.org/reference/functions/wp_mail/)."
+        },
+        {
+          "t": "table",
+          "head": [
+            "What you saw",
+            "Likely cause",
+            "Ask your web person to"
+          ],
+          "rows": [
+            [
+              "Email in spam, or missing",
+              "The site sends mail that isn't verified for your domain",
+              "Send through a proper mail service, and set up SPF and DKIM for the domain"
+            ],
+            [
+              "Email went to an old staff member",
+              "The form has an old address",
+              "Change it to a shared address that two people read"
+            ],
+            [
+              "Arrived, but isn't saved anywhere else",
+              "Email is the only copy",
+              "Save every enquiry in a database or sheet too"
+            ],
+            [
+              "WhatsApp shows an error or a wrong number",
+              "The link is badly written",
+              "Use wa.me/91 and the 10-digit number, with no plus sign, spaces or extra zero"
+            ],
+            [
+              "Everything arrived, but nobody replied for hours",
+              "This is a staff problem, not a website problem",
+              "Name one person for each shift"
+            ]
+          ],
+          "caption": "Google asks everyone who sends mail to Gmail accounts to set up SPF or DKIM. WhatsApp's help page gives the link format."
+        },
+        {
+          "t": "p",
+          "x": "If the form failed, search the spam folder and the website's admin page for old enquiries before you do anything else. Some of those buyers may still be waiting."
+        }
+      ]
+    },
+    {
+      "h": "Minutes 6 to 11: is it a traffic problem?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Look only at the pages that sell something: product, service and contact pages. Leave out blog visits, job seekers, and your own staff."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "**Analytics:** how many visits did those pages get in the last 3 months?",
+            "**Search Console, Performance report:** open the Queries tab. How many clicks came from what you sell, such as \"corrugated box manufacturer Peenya\", and how many from your company name?",
+            "**Search Console, URL Inspection:** paste the address of your main selling page. \"URL is not on Google\" explains a lot."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Now ask if you have enough visits to judge the page at all. This table shows how often you'd get **zero** leads by pure chance, even with a page that works."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Visits to selling pages",
+            "If 2 in 100 enquire",
+            "If 3 in 100 enquire",
+            "If 5 in 100 enquire"
+          ],
+          "rows": [
+            [
+              "30",
+              "55%",
+              "40%",
+              "21%"
+            ],
+            [
+              "60",
+              "30%",
+              "16%",
+              "5%"
+            ],
+            [
+              "100",
+              "13%",
+              "5%",
+              "under 1%"
+            ],
+            [
+              "150",
+              "5%",
+              "1%",
+              "under 1%"
+            ],
+            [
+              "300",
+              "under 1%",
+              "under 1%",
+              "under 1%"
+            ]
+          ],
+          "caption": "Chance of zero leads. Our calculation: (1 - rate) to the power of visits, treating each visit as separate. In a sheet: =(1-0.03)^100"
+        },
+        {
+          "t": "p",
+          "x": "So with 30 visits, zero leads is quite normal and a redesign won't help you. With 150 good visits, zero leads would be rare for a working page. Look at the page, the form, or whether those visitors were real buyers."
+        },
+        {
+          "t": "p",
+          "x": "What rate should you expect? Nobody can tell you for your site. Ruler Analytics, a tracking company, reports [an average of 5.13%](https://www.ruleranalytics.com/blog/insight/conversion-rate-by-industry/) across 13 industries among the businesses it tracks. That counts qualified leads and sales, including calls. Small Indian sites may be very different, so we used lower rates too. In the same data, calls were 52.6% of conversions for professional services. If you count only forms, you may be missing half the picture."
+        }
+      ]
+    },
+    {
+      "h": "Minutes 11 to 17: is it a page problem?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Open your main selling page on the phone and look at the first screen for five seconds. Better still, hand the phone to someone outside your business. Then answer these."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "Weak (Example)",
+            "Better (Example)"
+          ],
+          "rows": [
+            [
+              "What do you sell, to whom, and where?",
+              "\"Quality is our passion\"",
+              "\"Printed corrugated boxes for food brands. Made in Peenya, delivered across Bengaluru\""
+            ],
+            [
+              "What will it cost, roughly?",
+              "\"Contact us for best price\"",
+              "\"Rs 14 to Rs 22 a box for 1,000 pieces, 3-ply, one colour\""
+            ],
+            [
+              "Can I trust you?",
+              "Stock photo of a handshake",
+              "Photos of your own unit, full address, GST-registered name"
+            ],
+            [
+              "What do I do next?",
+              "A \"Submit\" button",
+              "\"Send size and quantity, get a quote by tomorrow evening\""
+            ],
+            [
+              "Is asking easy?",
+              "9 fields, all compulsory",
+              "Name, phone or email, and what you need"
+            ]
+          ],
+          "caption": "The company and prices are invented. Promise a reply time only if you can keep it."
+        },
+        {
+          "t": "p",
+          "x": "If you can fix only one of these, start with price. Nielsen Norman Group, which studies how people use websites, found that price was [the top information need](https://www.nngroup.com/articles/show-price/) of business buyers, and that some left for competitors who showed it. The article is from 2013, but the advice is still practical: if you can't give an exact price, show a few typical orders and what they cost."
+        }
+      ]
+    },
+    {
+      "h": "Minutes 17 to 20: speed, score and decision",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Put the same page into [PageSpeed Insights](https://pagespeed.web.dev/) and read the Mobile result. Find Largest Contentful Paint (LCP), the time until the main content shows. Google calls 2.5 seconds or less good, and more than 4 seconds poor. A site with few visitors may have no real-user data, so use the lab result."
+        },
+        {
+          "t": "p",
+          "x": "Then score each line: 2 for yes, 1 for partly, 0 for no or don't know. Here is a filled sheet for an invented box maker with 114 visits and no enquiries in 3 months."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Part",
+            "Check",
+            "Score",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Delivery",
+              "Test enquiry reached the inbox within 5 minutes",
+              "0",
+              "Landed in spam"
+            ],
+            [
+              "Delivery",
+              "Enquiries are also saved outside email",
+              "0",
+              "Email only"
+            ],
+            [
+              "Delivery",
+              "WhatsApp button opens the right chat, and someone replied",
+              "2",
+              "Reply in 12 minutes"
+            ],
+            [
+              "Delivery",
+              "Phone number can be tapped, and someone answered",
+              "1",
+              "Second call was answered"
+            ],
+            [
+              "Traffic",
+              "At least 100 visits in 3 months to the pages that sell",
+              "2",
+              "114 visits"
+            ],
+            [
+              "Traffic",
+              "Search clicks come from what you sell, not only your name",
+              "1",
+              "9 of 52 clicks"
+            ],
+            [
+              "Traffic",
+              "Main selling page can appear on Google",
+              "2",
+              "URL is on Google"
+            ],
+            [
+              "Page",
+              "First screen says what, for whom and where",
+              "1",
+              "No city or minimum order"
+            ],
+            [
+              "Page",
+              "A price, range or minimum order is shown",
+              "0",
+              "\"Contact for price\""
+            ],
+            [
+              "Page",
+              "Proof a stranger can check: photos, address, GST name",
+              "1",
+              "Address only"
+            ],
+            [
+              "Page",
+              "Form is easy on a phone, with 4 fields or fewer",
+              "1",
+              "7 fields"
+            ],
+            [
+              "Page",
+              "Main content loads within 2.5 seconds (LCP)",
+              "1",
+              "3.4 seconds"
+            ]
+          ],
+          "caption": "Example. Delivery 3 of 8, Traffic 5 of 6, Page 4 of 10."
+        },
+        {
+          "t": "p",
+          "x": "**How to read it.** With 114 visits, a page where 3 in 100 enquire would bring about 3 enquiries, and zero would happen only about 3% of the time. But the form was sending mail to spam, so there may have been enquiries that nobody saw. The owner should fix the form and search the spam folder first. Next comes the page, because 4 of 10 is weaker than 5 of 6 for traffic. Buying ads now would send more people to a page with no price and a seven-field form."
+        },
+        {
+          "t": "copy",
+          "label": "Blank score sheet",
+          "x": "SCORE: 2 = yes, 1 = partly, 0 = no or don't know\n\nDELIVERY (out of 8)\n[ ] Test enquiry reached the inbox within 5 minutes\n[ ] Enquiries are also saved outside email\n[ ] WhatsApp button opens the right chat, and someone replied\n[ ] Phone number can be tapped, and someone answered\n\nTRAFFIC (out of 6)\n[ ] At least 100 visits in 3 months to the pages that sell\n[ ] Search clicks come from what you sell, not only your name\n[ ] Main selling page can appear on Google\n\nPAGE (out of 10)\n[ ] First screen says what, for whom and where\n[ ] A price, range or minimum order is shown\n[ ] Proof a stranger can check: photos, address, GST name\n[ ] Form is easy on a phone, with 4 fields or fewer\n[ ] Main content loads within 2.5 seconds (LCP)\n\nFIX FIRST\n1. Any 0 or 1 in Delivery\n2. The lower of Traffic and Page, as a share of its total\n\nRepeat on: ____ (3 months from today)"
+        }
+      ]
+    },
+    {
+      "h": "What to fix first",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "What you found",
+            "Fix in this order"
+          ],
+          "rows": [
+            [
+              "Delivery has a 0 or 1",
+              "Form email, saved copy, WhatsApp link, who answers. Then test again on a Sunday"
+            ],
+            [
+              "Few visits to selling pages",
+              "One clear page for each thing you sell, with your area named. Then your Google Business Profile, then a small ad test"
+            ],
+            [
+              "Search clicks mostly from your own name",
+              "Write pages for what buyers type, not for what you call it inside the company"
+            ],
+            [
+              "Often shown in search, but few clicks",
+              "Rewrite the page title and description. Check that the searches match what you sell"
+            ],
+            [
+              "Enough visits, few people start the form",
+              "First screen, price, proof"
+            ],
+            [
+              "People start the form but don't send it",
+              "Remove fields, fix errors on the phone, offer WhatsApp or a call instead"
+            ],
+            [
+              "Enquiries come, but from the wrong people",
+              "State the minimum order, area served and price range"
+            ]
+          ],
+          "caption": "Google Analytics can record form_start and form_submit through its enhanced measurement setting. Check that yours is switched on."
+        },
+        {
+          "t": "p",
+          "x": "Change one group at a time and write down the date. Compare after at least 100 more visits to those pages, not after three days."
+        }
+      ]
+    },
+    {
+      "h": "When you don't need a new website",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "You can do most of this list on the site you have. Mail settings, a WhatsApp link, a shorter form and a price line are small jobs. Consider a rebuild if you can't edit the pages yourself, nobody has the logins, or the site stays slow after its images are fixed. In that case, read [what a small business website costs](/business-guides/website-development-cost-small-business-india/) before you ask for quotes."
+        },
+        {
+          "t": "p",
+          "x": "If you sell through IndiaMART too, [send those leads to the same place](/business-guides/indiamart-leads-to-crm-and-whatsapp/) so one person can see everything. If the check points to the page or the form and you want help, we do [website development](/services/website-development/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "How many visitors do I need to get one lead?",
+      "It depends on the page and the visitor. If 3 in 100 enquire, you need about 33 visits for one lead on average, and 99 visits to have a 95% chance of at least one. Count only visits from people who could buy from you."
+    ],
+    [
+      "My website gets traffic but no enquiries. Why?",
+      "Test the form first. If it works, check which pages people visit. Blog readers, students and job seekers add visits but rarely buy. If the right people do reach your selling pages, look at price, proof and the length of the form."
+    ],
+    [
+      "Should I run Google Ads to get leads faster?",
+      "Only after your test enquiry arrives and the page shows a clear offer. Ads can bring visitors sooner, but they can't repair a form."
+    ],
+    [
+      "How do I know if my website is on Google?",
+      "Use URL Inspection in Search Console. Searching for site: and your address is a quick look, but Google says it may not list every indexed page."
+    ],
+    [
+      "How often should I repeat this check?",
+      "Send a test enquiry every month and after any change to the site, hosting, domain or email. Do the full check every three months."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "wp_mail() function reference, WordPress Developer Resources (checked 22 Dec 2026)",
+      "url": "https://developer.wordpress.org/reference/functions/wp_mail/"
+    },
+    {
+      "title": "Email sender guidelines, Google (checked 22 Dec 2026)",
+      "url": "https://support.google.com/mail/answer/81126"
+    },
+    {
+      "title": "How to use click to chat, WhatsApp Help Center (checked 22 Dec 2026)",
+      "url": "https://faq.whatsapp.com/5913398998672934/"
+    },
+    {
+      "title": "Performance report, Search Console Help (checked 22 Dec 2026)",
+      "url": "https://support.google.com/webmasters/answer/7576553"
+    },
+    {
+      "title": "URL Inspection tool, Search Console Help (checked 22 Dec 2026)",
+      "url": "https://support.google.com/webmasters/answer/9012289"
+    },
+    {
+      "title": "site: search operator, Google Search Central (checked 22 Dec 2026)",
+      "url": "https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site"
+    },
+    {
+      "title": "Enhanced measurement events, Google Analytics Help (checked 22 Dec 2026)",
+      "url": "https://support.google.com/analytics/answer/9216061"
+    },
+    {
+      "title": "About PageSpeed Insights, Google (checked 22 Dec 2026)",
+      "url": "https://developers.google.com/speed/docs/insights/v5/about"
+    },
+    {
+      "title": "Conversion rate benchmarks by industry, Ruler Analytics (checked 22 Dec 2026)",
+      "url": "https://www.ruleranalytics.com/blog/insight/conversion-rate-by-industry/"
+    },
+    {
+      "title": "State the price on B2B sites, Nielsen Norman Group, 2013 (checked 22 Dec 2026)",
+      "url": "https://www.nngroup.com/articles/show-price/"
+    }
+  ],
+  "related": [
+    "website-development-cost-small-business-india",
+    "indiamart-leads-to-crm-and-whatsapp",
+    "whatsapp-business-app-vs-api"
+  ]
+}

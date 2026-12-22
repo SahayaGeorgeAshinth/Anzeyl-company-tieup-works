@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
 import { ForgotForm } from "@/components/PasswordReset";
-export const metadata: Metadata = { title: "Reset your password", description: "Get a link to choose a new password for your Anzeyl learning portal account.", alternates: { canonical: "/forgot-password/" }, robots: { index: false, follow: true } };
+import { pageMeta } from "@/lib/meta";
+export const metadata = pageMeta({ title: "Reset your password", path: "/forgot-password/", noindex: true, description: "Get an email with a link to choose a new password for your Anzeyl learning portal account." });
 export default function Forgot() { return <section className="auth"><ForgotForm /></section>; }

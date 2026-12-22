@@ -1,15 +1,26 @@
-# Copy to terraform.tfvars (kept out of git) and fill in.
-domain        = "anzeylsolutions.in"
-origin_host   = "origin.anzeylsolutions.in"
-hostinger_ip  = "" # from Hostinger hPanel, e.g. "203.0.113.10"
-lead_to_email = "info@anzeylsolutions.in"
-mail_from     = "website@anzeylsolutions.in"
-admin_emails  = ["owner@anzeylsolutions.in"]
-github_repo   = "anzeyl/website"
-budget_email  = "info@anzeylsolutions.in"
+# Copy to terraform.tfvars (kept out of git) and fill in. example.com stands for your real domain.
+domain         = "example.com"
+lead_to_emails = ["info@example.com"]
+alert_email    = "someone@another-provider.example" # not one of the lead inboxes
+admin_emails   = ["owner@example.com"]
+github_subject = "repo:OWNER@OWNER-ID/REPO@REPO-ID:environment:production" # copy it from the "Show deploy identity" workflow
 
-# Copy Hostinger email records here before switching nameservers, or email stops.
+# Records that must not be lost when the domain moves to Route 53. Copy your real ones, or email stops.
 # extra_dns_records = [
-#   { name = "", type = "MX", ttl = 3600, records = ["5 mx1.hostinger.com", "10 mx2.hostinger.com"] },
-#   { name = "", type = "TXT", ttl = 3600, records = ["v=spf1 include:_spf.mail.hostinger.com include:amazonses.com ~all"] },
+#   { name = "", type = "MX", ttl = 3600, records = ["5 mx1.mail-host.example", "10 mx2.mail-host.example"] },
+#   { name = "", type = "TXT", ttl = 3600, records = ["v=spf1 include:spf.mail-host.example include:amazonses.com ~all"] },
 # ]
+
+# Student enquiries to a different inbox:
+# lead_to_students_emails = ["training@example.com"]
+
+# Once AWS has approved SES production access, visitors who gave an email can get a confirmation:
+# confirm_emails = true
+# contact_phone  = "+91 98765 43210"
+# contact_email  = "info@example.com"
+
+# Once AWS has raised the Lambda concurrency quota:
+# lambda_reserved_concurrency = 20
+
+# Only if pages should come from a Hostinger server first, with S3 as the backup (DEPLOY.md, "Optional: Hostinger"):
+# hostinger_ip = "203.0.113.10"

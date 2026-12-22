@@ -1,0 +1,305 @@
+{
+  "audience": "business",
+  "cluster": "Tally, accounts and document work",
+  "course": null,
+  "hold": null,
+  "updated": "2026-12-22",
+  "slug": "tally-integration-with-other-software",
+  "title": "Tally integration with other software: the options that work",
+  "seo": "Tally Integration With Other Software: Options",
+  "description": "Five ways to connect TallyPrime to other software, what must stay switched on for each, a ledger clean-up script and a safe plan for the first sync.",
+  "query": "tally integration with third party software",
+  "service": "workflow-automation",
+  "topic": "Connecting Tally to other software",
+  "intro": [
+    "TallyPrime can connect to other software in five ways: importing a file, direct XML or JSON requests on the office network, a connector for cloud software, a read-only ODBC link for reports, or an add-on that runs inside Tally. For live connections, [TallyPrime must be running with a company loaded](https://help.tallysolutions.com/pre-requisites-for-integrations/). If the Tally computer is off, the sync stops.",
+    "Start with the simplest one that does the job. For a few entries a week, that is often Tally's own Excel import, which needs no developer."
+  ],
+  "takeaways": [
+    "Cloud software cannot normally reach Tally on an office computer without a connector or tunnel in between.",
+    "Name the company in every request. Tally warns that otherwise data can go into whichever company is active.",
+    "If a request times out, check Tally before sending it again. The entry may already be there.",
+    "Clean up ledger and item names before the first sync, and send data one way only to begin with."
+  ],
+  "sections": [
+    {
+      "h": "The five connection methods",
+      "blocks": [
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "1. FILE\n   Other software --> Excel, XML or JSON file --> a person imports it --> Tally\n\n2. DIRECT, same computer or office network\n   Other software --> Tally's port (9000 by default) --> Tally\n\n3. CLOUD SOFTWARE\n   Cloud app --> connector or tunnel --> Tally's port --> Tally\n\n4. REPORTS ONLY\n   Tally --> ODBC --> Excel or a dashboard\n\n5. ADD-ON INSIDE TALLY (written in TDL, Tally's own language)\n   Tally --> button or schedule --> Other software",
+          "caption": "How data moves in each method"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Method",
+            "What must stay on",
+            "Good for"
+          ],
+          "rows": [
+            [
+              "1. File import",
+              "Nothing between imports. Excel needs release 4.0 or later; JSON needs 7.0",
+              "Weekly or monthly batches, and moving old data once"
+            ],
+            [
+              "2. Direct requests",
+              "TallyPrime, the right company, and its server port",
+              "Billing or stock software in the same office"
+            ],
+            [
+              "3. Cloud connector",
+              "Everything in method 2, plus the connector and the internet",
+              "CRM, online store or a web app"
+            ],
+            [
+              "4. ODBC",
+              "TallyPrime, the right company, and the ODBC port",
+              "Excel reports and dashboards, not posting entries"
+            ],
+            [
+              "5. TDL add-on",
+              "TallyPrime with the add-on loaded. The other system must be reachable too",
+              "Sending an invoice out when it is saved in Tally"
+            ]
+          ],
+          "caption": "Methods checked against Tally's help pages. The \"good for\" column is our judgement."
+        },
+        {
+          "t": "p",
+          "x": "The port setting is under F1 (Help) > Settings > Connectivity > Client/Server configuration. Set Tally to act as Server or Both. Older releases may show it elsewhere."
+        },
+        {
+          "t": "note",
+          "x": "Never open Tally's port directly to the internet. For cloud links, [Tally's own tunnel guide](https://help.tallysolutions.com/building-tunnel-based-connectivity-for-tallyprime-integrations/) says a separate checking service should confirm who is calling, which company they may use and what they may do. A tunnel alone does none of that."
+        }
+      ]
+    },
+    {
+      "h": "Which one should you choose?",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**A few entries a week:** use Excel import. Tally provides sample files, or you can map the columns of your own sheet.",
+            "**Popular software such as Zoho or Shopify:** look for a ready connector first. Ask for a trial on a copy of your company.",
+            "**Only reports in Excel:** use ODBC. You do not need a sync.",
+            "**Your own software, or rules no connector handles:** this is where [custom integration work](/services/workflow-automation/) makes sense."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Two common cases have their own guides: [Zoho CRM with Tally](/business-guides/zoho-crm-tally-integration/) and [purchase invoices into Tally](/business-guides/purchase-invoice-to-tally-automation/). If you want to ask questions of your data, not move it, read [connecting Tally to Claude or ChatGPT](/business-guides/tally-with-claude-or-chatgpt/)."
+        }
+      ]
+    },
+    {
+      "h": "Clean your data first",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A sync matches names exactly as they are written. If one customer has three ledgers, it will pick the wrong one or fail."
+        },
+        {
+          "t": "copy",
+          "label": "Data clean-up checklist",
+          "x": "BEFORE THE FIRST SYNC\n[ ] Full backup taken, and restored once to prove it opens\n[ ] Each customer and supplier has one ledger, under the right group\n[ ] Duplicate ledgers reviewed by accounts and combined\n[ ] GSTIN and state filled in for every registered party\n[ ] Each stock item has one name and one unit (Nos, Kg, Box)\n[ ] Pack sizes written down (1 box = how many pieces?)\n[ ] Tax, freight, discount and round-off ledgers named and listed\n[ ] Voucher types and number series for synced entries decided\n[ ] One person named who may create new ledgers and items\n[ ] A list matching each name in the other software to its Tally name"
+        },
+        {
+          "t": "p",
+          "x": "Exported your ledger names? This Python script finds likely duplicates. It needs nothing else installed."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import re\nfrom collections import defaultdict\nfrom difflib import SequenceMatcher\n\n# Paste your ledger names between the quotes, one per line. These are made up.\nNAMES = \"\"\"\nAsha Traders\nASHA TRADERS.\nM/s Asha Traders\nBharat Steel Pvt Ltd\nBharat Steel Private Limited\nBharath Steels\nChitra Hardware - Hosur\nChitra Hardware - Peenya\nDeepa Enterprises\n\"\"\".strip().splitlines()\n\ndef key(name):\n    s = re.sub(r\"\\bm/s\\b\", \" \", name.lower())\n    s = s.replace(\"private\", \"pvt\").replace(\"limited\", \"ltd\")\n    return re.sub(r\"[^a-z0-9]\", \"\", s)\n\ngroups = defaultdict(list)\nfor n in NAMES:\n    groups[key(n)].append(n.strip())\n\nprint(\"SAME NAME, WRITTEN DIFFERENTLY\")\nfor g in groups.values():\n    if len(g) > 1:\n        print(\"  \" + \" | \".join(g))\n\nprint(\"SIMILAR, A PERSON MUST DECIDE\")\nkeys = sorted(groups)\nfor i, a in enumerate(keys):\n    for b in keys[i + 1:]:\n        x, y = a.replace(\"pvtltd\", \"\"), b.replace(\"pvtltd\", \"\")\n        if SequenceMatcher(None, x, y).ratio() >= 0.75:\n            print(f\"  {groups[a][0]} | {groups[b][0]}\")",
+          "caption": "Finds ledger names that look like the same party"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "SAME NAME, WRITTEN DIFFERENTLY\n  Asha Traders | ASHA TRADERS. | M/s Asha Traders\n  Bharat Steel Pvt Ltd | Bharat Steel Private Limited\nSIMILAR, A PERSON MUST DECIDE\n  Bharath Steels | Bharat Steel Pvt Ltd",
+          "caption": "Real output for the made-up names above"
+        },
+        {
+          "t": "p",
+          "x": "Treat the result as a list to check, not a list to merge. Two branches of one company may need separate ledgers, and two different firms can have similar names. Compare GSTINs before deciding."
+        }
+      ]
+    },
+    {
+      "h": "Plan the first sync in one direction",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Do not begin with a two-way sync. Pick one type of entry and one direction, such as approved sales invoices from your billing software into Tally."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "**Decide who is right.** For example, billing software owns the invoice and Tally owns the payment status.",
+            "**Use a copy of the company.** Restore a backup and test there, never in the live books.",
+            "**Send ten invoices.** Include a discount, a round-off, an out-of-state customer and a cancelled bill.",
+            "**Compare every field with accounts.** Check party, date, tax, total, item and quantity.",
+            "**Try to break it.** Close Tally halfway, use a missing ledger, and send the same invoice twice.",
+            "**Go live with one type of entry.** Check the totals daily for two weeks before adding another."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If you use bills with GST, ask your accountant to approve the test entries before going live."
+        }
+      ]
+    },
+    {
+      "h": "Stop duplicates and lost entries",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The risky moment is when a request is sent and no reply comes back. Tally may have saved the invoice before the connection dropped. [Tally's integration guidance](https://help.tallysolutions.com/secure-websocket-integration-with-tallyprime/) says not to assume that sending a request again is safe."
+        },
+        {
+          "t": "p",
+          "x": "Give every entry a permanent ID, such as the invoice number from the source software, and store it in the voucher. Then keep a status for each one:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Status",
+            "Meaning",
+            "What happens next"
+          ],
+          "rows": [
+            [
+              "Waiting",
+              "Approved but not sent, or Tally is closed",
+              "Send when Tally is available"
+            ],
+            [
+              "Created",
+              "Tally replied CREATED 1 and ERRORS 0",
+              "Save Tally's voucher ID. Never send again"
+            ],
+            [
+              "Rejected",
+              "Tally gave a reason, such as a missing ledger or totals that do not match",
+              "A person fixes it, then it returns to Waiting"
+            ],
+            [
+              "Unknown",
+              "Sent, but no clear reply",
+              "Search Tally for the ID. Found: mark Created. Not found: return to Waiting"
+            ]
+          ],
+          "caption": "A simple status list for a one-way sync"
+        },
+        {
+          "t": "p",
+          "x": "A normal web success code is not proof either. The software must read Tally's reply and look for the created and error counts."
+        },
+        {
+          "t": "p",
+          "x": "At the end of each day, compare the count and total value on both sides. If they differ, stop the sync until someone finds the reason."
+        }
+      ]
+    },
+    {
+      "h": "What to ask a connector company or developer",
+      "blocks": [
+        {
+          "t": "copy",
+          "label": "Questions to send before you pay",
+          "x": "1. Which of these do you use: file import, XML/JSON on Tally's port, ODBC or a TDL add-on?\n2. What must stay on, and what happens if Tally is closed for a day?\n3. Which TallyPrime releases have you tested? Who fixes it after an update?\n4. How do you make sure data goes to the right company?\n5. If a request times out, how do you avoid a duplicate voucher?\n6. Where do we see failed entries, and who gets the alert?\n7. Does our data pass through your server? What do you store, and for how long?\n8. Can we test on a copy of our company with 10 of our own invoices?\n9. If we stop paying, what stops working and what do we keep?"
+        },
+        {
+          "t": "p",
+          "x": "Question 5 tells you the most. A good answer describes how they check Tally before retrying. \"It never happens\" is not an answer."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can Tally connect to software through an API?",
+      "Yes. TallyPrime accepts XML requests over HTTP on a port you choose, and supports native JSON from release 7.0. It runs on your own computer or server, so outside software still needs a safe route to reach it."
+    ],
+    [
+      "Does Tally have to be open for integration to work?",
+      "For live connections, yes. TallyPrime must be running with a company loaded. File import is the exception, because a person opens Tally and imports when ready."
+    ],
+    [
+      "Can Excel update Tally?",
+      "Yes, through Tally's import feature from release 4.0. The ODBC link in Excel is for reading data out."
+    ],
+    [
+      "Will importing the same Excel file twice create duplicates?",
+      "Do not assume Tally will stop it. During an Excel import, Tally tells transactions apart by voucher type, date and number, but its help page does not promise that a repeat import is ignored. Try it on a test company first."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Pre-requisites for Integrations, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/pre-requisites-for-integrations/"
+    },
+    {
+      "title": "Integration Methods and Technologies, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/integration-methods-and-technologies/"
+    },
+    {
+      "title": "Integration Initiated From TPAs, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/integration-initiated-from-tpas/"
+    },
+    {
+      "title": "Integration Initiated from Tally, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/integration-initiated-from-tally/"
+    },
+    {
+      "title": "How to Integrate with TallyPrime Using JSON, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/tally-prime-integration-using-json-1/"
+    },
+    {
+      "title": "Building Tunnel-Based Connectivity, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/building-tunnel-based-connectivity-for-tallyprime-integrations/"
+    },
+    {
+      "title": "Secure WebSocket Bridge for TallyPrime, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/secure-websocket-integration-with-tallyprime/"
+    },
+    {
+      "title": "Integration using ODBC Interface, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/odbc-integrations/"
+    },
+    {
+      "title": "Integration Capabilities: ODBC Interface (Read Only), Tally Developer Reference (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/docs/td9rel54/integration-capabilities/introduction.htm"
+    },
+    {
+      "title": "Data Source Name not Found (ODBC port), TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/data-source-name-not-found/"
+    },
+    {
+      "title": "Sample XML and error replies, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/sample-xml/"
+    },
+    {
+      "title": "Import Data from JSON or XML, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/import-data-from-xml-or-json/"
+    },
+    {
+      "title": "Import Data using Any Excel File, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/import-data/import-data-using-any-excel-file/"
+    },
+    {
+      "title": "Set Up Unique Values in Mapping Templates, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/set-up-unique-values-in-mapping-templates/"
+    }
+  ],
+  "related": [
+    "zoho-crm-tally-integration",
+    "purchase-invoice-to-tally-automation",
+    "tally-with-claude-or-chatgpt",
+    "purchase-order-delivery-challan-data-entry"
+  ]
+}

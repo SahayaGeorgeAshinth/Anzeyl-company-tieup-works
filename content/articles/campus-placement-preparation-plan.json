@@ -1,0 +1,108 @@
+{
+  "slug": "campus-placement-preparation-plan",
+  "audience": "student",
+  "cluster": "Placements and aptitude",
+  "title": "A 6-week campus placement preparation plan",
+  "seo": "Campus Placement Preparation: A 6-Week Plan",
+  "description": "A week-by-week plan to prepare for campus placements: aptitude, coding or domain skills, your resume, group discussions and interviews.",
+  "query": "a 6-week campus placement preparation plan",
+  "course": "aptitude-placement-prep",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-21",
+  "intro": [
+    "Campus placements usually have three or four rounds: an online aptitude test, a technical or coding round, sometimes a group discussion, and one or two interviews. Most students prepare for one and get caught out by the others.",
+    "This six-week plan covers all of them, with about two hours a day. Adjust it to the companies visiting your campus."
+  ],
+  "takeaways": [
+    "Aptitude every day: short, timed and mixed.",
+    "Fix your resume early; it decides which interviews you get.",
+    "Practise speaking answers out loud, not just in your head."
+  ],
+  "sections": [
+    {
+      "h": "Weeks 1 and 2: Aptitude foundations",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Learn one topic a day: percentages, ratios, averages, profit and loss, time and work, time speed and distance, then number series and logical reasoning. Finish each day with 15 timed questions. Our [aptitude shortcuts guide](/guides/quantitative-aptitude-shortcuts/) has the fastest methods."
+        }
+      ]
+    },
+    {
+      "h": "Weeks 3 and 4: Technical skills",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "For software roles, practise coding questions on arrays, strings and basic data structures in one language, and revise database and networking basics. For analytics roles, focus on SQL and Excel."
+        },
+        {
+          "t": "p",
+          "x": "Keep doing 20 minutes of mixed aptitude daily so it stays sharp."
+        }
+      ]
+    },
+    {
+      "h": "Week 4: Your resume",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Keep it to one page.",
+            "List projects with what you built, the tools you used and one result.",
+            "Use the job description's words where they honestly describe your skills.",
+            "Remove anything you can't talk about for two minutes in an interview."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Week 5: Group discussion and communication",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "In a group discussion, quality beats volume. Open with a clear point if you can, build on others' points by name, and summarise at the end. Practise with friends on current topics, and time yourself so you speak in short, clear bursts."
+        }
+      ]
+    },
+    {
+      "h": "Week 6: Interviews and mock tests",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Prepare short stories for common questions: tell me about yourself, a project you're proud of, a time you solved a problem, and why this company. Our lesson [Answering interview questions](/study-materials/aptitude-placement-prep/interviews/) shows a simple structure."
+        },
+        {
+          "t": "p",
+          "x": "Take at least two full timed mock tests, like the [aptitude speed test](/mock-tests/aptitude-speed-test/), to practise your pacing."
+        }
+      ]
+    },
+    {
+      "h": "The day before",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Revise formulas, not new topics.",
+            "Print your resume and check your ID and admit card.",
+            "Sleep properly; tiredness costs more marks than any topic you might have missed."
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "When should I start preparing for campus placements?",
+      "Ideally three to six months before placements begin. If you have less time, this six-week plan covers the essentials."
+    ],
+    [
+      "What if I don't clear the aptitude round?",
+      "Aptitude improves quickly with daily timed practice. Review which topics cost you marks, drill those, and apply to off-campus openings in the meantime."
+    ]
+  ],
+  "sources": [],
+  "related": []
+}

@@ -6,12 +6,48 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
-- **Who stopped:** Claude Code on George's Mac
-- **When:** 21 Dec 2026, 17:33 UTC (23:03 IST)
-- **Branch and commit:** `claude-code`, the commit "Study guides blog, one-tap form options, contact icons, interactive dot logo",
-  merged to `main` by George's instruction through a pull request. Nothing unfinished. Preview artifact is up to date.
-- **Exact next step:** Anzeyl to review the 8 study guides, approve the logo colours and confirm the FAQ answers; real content still to come.
-  Not live: Deploy skips until Anzeyl sets up AWS per `docs/DEPLOY.md` (waits for George's yes).
+- **Who stopped:** Claude Code on George's Mac, near the plan's 5-hour usage limit
+- **When:** 22 Dec 2026, about 17:47 UTC (23:17 IST)
+- **Branch:** `claude-code`, draft pull request 15 to `main`. The build is finished and reviewed. 132 API and 63 web tests, types and the
+  production build pass on the combined site, new theme included. Don't merge until George says so.
+- **Exact next steps:**
+  1. Finish fact-checking `content/drafts/` (27 files). A check was running on these nine when this was written, one article at a time, saved in
+     place: upi-payment-gateway-charges-website, shopify-vs-custom-ecommerce-india, app-or-website-for-business; whatsapp-chatbot-for-clinics,
+     clinic-management-software-price, indiamart-leads-to-crm-and-whatsapp; freelancer-vs-agency-software-project, ai-pilot-project-plan,
+     convert-excel-to-web-application. An article counts as checked only when it has moved to `content/articles/`; check the rest again.
+  2. Move each one that passes to `content/articles/`. Once there are more than 20, list every slug in `order` in `content/release.json`,
+     the 8 live ones first, or the launch check fails.
+  3. Write the remaining topics in `content/topics.json` (skip those marked `later`) and strengthen the 8 existing guides.
+  4. After any page change, run `npm run preview:page`.
+- **Known and left alone:** sign-up says when an email already has an account; login guesses sent at the same instant can pass the limit of 5;
+  old enquiries are never deleted automatically. Terraform and the deploy have never run on a real AWS account: try one enquiry, login and reset after the first deploy.
+- **Waits for Anzeyl:** the facts sheet in `docs/GROWTH.md` section 6, the real syllabus, how long to keep enquiries, and a lawyer's look at the
+  privacy page (students under 18). WhatsApp rates must be rechecked before 21 Feb 2027. `scripts/check-launch.mjs` blocks the live deploy until the facts are done.
+
+## Client changes, 22 Dec 2026 (night)
+
+Two Claude sessions were editing this folder on `claude-code` at the same time. This part is from the theme session.
+
+- **Theme.** Anzeyl asked for no gold, orange, blue or green, and not plain white. The site is now plum, burgundy, blush and rose.
+  Tokens are at the top of `globals.css`. `--or` is still the accent's name but is now burgundy (light rose on dark areas),
+  `--onor` is the text on it, `--orh` its hover, `--sf` replaces `#fff`. Logo, orb, dot logo, favicon, app icon and og.png match.
+  WhatsApp buttons are no longer green. Green stays only for correct answers and strong results. Anzeyl has not seen the colours or the recoloured logo yet.
+  Notes further down about orange, espresso, ivory or gold are history.
+- **Phone.** Calls and WhatsApp now use +91 84314 86891 (`web/src/site.ts`, `web/.env.example`), given by Anzeyl. The GitHub
+  variables `PHONE` and `WHATSAPP` override it, so use the same number there.
+- **Preview.** `npm run preview:page` builds the real pages into `preview/index.html` (`scripts/preview/build.mjs`). It replaces build.py and app.js.
+- **Questions.** All 160 checked: 58 recomputed by code, SQL or sums, 102 read. No wrong answers. A teacher should still read them.
+- **Docs.** `docs/DEPLOY.md` rewritten for AWS only, with no real domain in it. New `docs/dark-pattern-check.md`, which a named person must sign.
+  The Claude Doc copy of the deploy guide is out of date.
+
+## Growth work, 22 Dec 2026
+
+- Plan: `docs/GROWTH.md`. How articles work: `docs/ARTICLES.md`. Facts about Anzeyl live only in `content/facts.json`; a null fact is not shown.
+- API: login on AWS fixed (cookies), admin access needs a password reset by email first, shared-connection limits raised, enquiries
+  survive a database or email failure, more phone and name formats accepted, topic, consent, optional details, tap counts.
+- New pages: services (7, plus clinics), internships, about, portal build story, how we make guides, business guides, three tools.
+- Mock tests start without an account. Lessons rewritten in full; 20 practice and 20 mock questions per course.
+- Infra: AWS-only mode, deploy role, alarms, redirects that keep campaign tags, launch gate, scheduled deploys. Not tried on a live AWS account.
 
 ## Done (do not redo)
 
@@ -25,11 +61,10 @@ it before you stop. The rules are in CLAUDE.md.
   GitHub OIDC deploy role, budget and error alerts. `terraform validate` passes (also in CI).
 - GitHub Actions: CI (green) and Deploy (stays skipped until the AWS repository variables are set).
 - Deploy guide for Anzeyl: `docs/DEPLOY.md`, also a Claude Doc (https://claude.ai/artifact/76SiRWsZGsUG41inRGUtMy).
-- Working preview: `scripts/preview/build.py` + `scripts/preview/app.js` build one-page `preview/index.html`
+- Working preview: `scripts/preview/build.mjs` builds one-page `preview/index.html`
   (the preview host can't run the Next.js export: it reserves `_` paths and has no folder index pages).
 
-- Real contact details (from the 20 Dec 2026 agreement): phone and WhatsApp +91 90955 58355 (Nagoor Meeran),
-  full address L-194, Venkatapura, Santhosapuram, Sector 6, HSR Layout, Bengaluru 560102 (`web/src/site.ts`).
+- Real contact details (from the 20 Dec 2026 agreement): full address L-194, Venkatapura, Santhosapuram, Sector 6, HSR Layout, Bengaluru 560102 (`web/src/site.ts`).
 - Home and Students pass (Claude Code, 21 Dec): phone-width overflow from the marquee fixed (it widened the page and
   the call dock), seamless marquee loop, hydration warning on `<html>` fixed, tighter section spacing, compact hero orb
   on phones, hero-text failsafe, orange primary buttons, proof rows, end-of-section CTAs, FAQ sections with FAQPage
@@ -44,7 +79,7 @@ it before you stop. The rules are in CLAUDE.md.
   tap targets 44px. Verified with a 32-check API script, browser runs of every flow, a link crawl and a 3-width scan.
 - Logo (21 Dec): Anzeyl's mark (white "A", swoosh, rounded square; recoloured to the site navy and button orange at George's request) redrawn as a vector from the JPEG they
   sent; `web/public/logo.svg` (also favicon.svg), `logo.png` 256px for schema, `apple-touch-icon.png` full-square 180px,
-  inline in `components/Logo.tsx`; `scripts/make-og.py` puts it on og.png (needs fonttools + brotli). Orange buttons kept.
+  inline in `components/Logo.tsx`; `scripts/make-og.py` puts it on og.png (needs only Pillow).
 - Design pass (21 Dec, evening): warm palette (espresso ink, ivory, gold `--vi`, copper-orange `--or`) with the hero
   kept in its original lavender/peach with a violet-to-orange orb (George's choice). Research-based usability fixes
   (pause controls on moving content per WCAG 2.2.2, visible label on the hero input, optional fields marked, orange
@@ -91,8 +126,7 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Open items
 
-- Waiting on Anzeyl: confirmation of the FAQ answers on Home and Students, whether to keep Nagoor's personal
-  number on the site or use a business number, the old site's text (the old site and its archive could
+- Waiting on Anzeyl: confirmation of the FAQ answers on Home and Students, the old site's text (the old site and its archive could
   not be reached), course syllabus, real product list, legal review of privacy policy and terms.
 - Deploying to any live host or domain, or touching Anzeyl's Hostinger, AWS or DNS, waits for George's yes.
   Under the plan, Anzeyl deploys into its own accounts using `docs/DEPLOY.md`.

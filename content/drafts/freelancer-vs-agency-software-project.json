@@ -1,0 +1,357 @@
+{
+  "slug": "freelancer-vs-agency-software-project",
+  "audience": "business",
+  "cluster": "Hiring a software team safely",
+  "title": "Freelancer or agency for your software project? How to decide",
+  "seo": "Freelancer vs Agency for a Software Project",
+  "description": "A decision table by size, risk, deadline and your own hours, a cost sum that counts your time, and a plan for the day your developer leaves.",
+  "query": "freelancer vs agency for software project",
+  "course": null,
+  "service": "custom-software",
+  "topic": "choosing between a freelancer and a company",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "Hire a freelancer when the job is small, needs one main skill, can wait a week if they fall ill, and someone on your side can check the work. Hire an agency when the job needs several skills at once, has a date you can't move, or would stop your business if it broke.",
+    "Anzeyl is a software company, so we have an interest in this answer. For many small jobs a good freelancer is the better choice, and this page says which ones."
+  ],
+  "takeaways": [
+    "Let risk decide first. Price comes after it.",
+    "Count your own hours. A freelancer's lower quote often includes you as the project manager.",
+    "A small agency can also depend on one person. Ask who else can run and change your software.",
+    "Ratings and CVs are weak evidence. A small paid piece of the real work tells you more.",
+    "Whoever you hire, keep the domain, hosting, code and store accounts in your business's name from day one."
+  ],
+  "sections": [
+    {
+      "h": "Decision table: size, risk, deadline and your hours",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Answer each row for your project. The limits are our judgement, not an industry standard, so adjust them."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "Freelancer fits",
+            "Agency fits"
+          ],
+          "rows": [
+            [
+              "How big is it?",
+              "Up to about 6 weeks of work for one person",
+              "Several months, or parts that must be built at the same time"
+            ],
+            [
+              "How many skills?",
+              "One or two, such as a website or a report",
+              "Design, app, server, testing and integrations together"
+            ],
+            [
+              "What if it stops for a week?",
+              "Annoying. Staff can go back to the old way",
+              "Orders, billing or customer service stop"
+            ],
+            [
+              "Does it hold money or private data?",
+              "No, or very little",
+              "Payments, health records, or many customers' details"
+            ],
+            [
+              "Is the date fixed?",
+              "It can move by two or three weeks",
+              "It is tied to a launch, season or contract"
+            ],
+            [
+              "How many hours a week can you give?",
+              "6 to 10, to plan, test and follow up",
+              "2 to 4, to decide and approve"
+            ],
+            [
+              "Who can judge the work?",
+              "You have a technical friend, employee or paid reviewer",
+              "Nobody, so you need testing included"
+            ]
+          ],
+          "caption": "A guide for choosing. If your answers are split, use the risk rows (3 and 4) to break the tie."
+        },
+        {
+          "t": "p",
+          "x": "Not sure how big the job is? Fill in the [project brief tool](/tools/project-brief/) first. A one-page brief also makes the quotes easier to compare."
+        }
+      ]
+    },
+    {
+      "h": "When a freelancer is the better choice",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**A small, clear job.** A five-page website, one report, a data clean-up, a fix to an existing plugin.",
+            "**A rare skill for a short time.** You need a Tally or payment gateway specialist for two weeks, not a full team.",
+            "**An early trial.** You want to see if staff will use the idea before you spend more.",
+            "**You already have a technical person.** They can set tasks and review code, so an agency's project manager adds little.",
+            "**You want to talk to the builder.** With many agencies you speak to a manager who passes the message on."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If a ready-made app does the job, you may need neither."
+        }
+      ]
+    },
+    {
+      "h": "Compare the real cost, including your time",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example, with invented figures: a 12-week order tracking system. The freelancer quotes Rs 3,00,000 and needs about 8 of your hours a week. The agency quotes Rs 4,20,000 and needs about 3."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Value of one hour of your time",
+            "Freelancer: quote plus 96 of your hours",
+            "Agency: quote plus 36 of your hours",
+            "Lower"
+          ],
+          "rows": [
+            [
+              "Rs 500",
+              "Rs 3,48,000",
+              "Rs 4,38,000",
+              "Freelancer"
+            ],
+            [
+              "Rs 1,000",
+              "Rs 3,96,000",
+              "Rs 4,56,000",
+              "Freelancer"
+            ],
+            [
+              "Rs 2,000",
+              "Rs 4,92,000",
+              "Rs 4,92,000",
+              "Same"
+            ],
+            [
+              "Rs 3,000",
+              "Rs 5,88,000",
+              "Rs 5,28,000",
+              "Agency"
+            ]
+          ],
+          "caption": "Example only. These are not market rates or Anzeyl prices. GST is left out."
+        },
+        {
+          "t": "p",
+          "x": "To do this with your own quotes, divide the gap between them by the extra hours you'd spend managing the freelancer. Here that is Rs 1,20,000 divided by 60 hours, or Rs 2,000. If an hour of your time is worth less than that, the freelancer is still cheaper."
+        },
+        {
+          "t": "p",
+          "x": "Check that both quotes cover the same work. Testing, hosting set-up, data import, training and fixes after launch are often in one quote and missing from the other."
+        }
+      ]
+    },
+    {
+      "h": "Good ratings don't tell you enough",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "In 2012 a researcher [paid six providers to build the same small system](https://web-backend.simula.no/sites/default/files/publications/Simula.simula.2116.pdf) from the same 11-page specification. All six had average client ratings of 9.65 or more out of 10. Their prices ran from 412 to 5,684 US dollars, and the work took them between 29 and 527 hours. The cheapest one had the fewest errors in testing."
+        },
+        {
+          "t": "p",
+          "x": "That doesn't mean you should pick the lowest bid. The same paper says that, on average, a bid far below the others carries more risk of failure. It means the usual signs did not show who was good."
+        },
+        {
+          "t": "p",
+          "x": "The paper also looked at 8,571 fixed-price jobs on one freelance marketplace. When a client hired someone they had used before, the risk of failure was less than half. So create that experience cheaply: pay for one small part of the real project first."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Pick one complete piece, such as a single form that saves a record and shows it in a list.",
+            "Pay for it. Allow a week or two, and agree the price and date in writing.",
+            "Ask for it on a test link, with the code in your own repository and set-up notes.",
+            "Leave one detail unclear on purpose. See if they ask or guess.",
+            "Have someone else follow the notes and run it. If they can't, fix that before the next stage."
+          ]
+        },
+        {
+          "t": "note",
+          "x": "A paid trial is a filter, not a guarantee. In a [2021 experiment with 36 freelancers who passed a two-hour test](https://nva.sikt.no/registration/019e690c87cd-a7af229e-4666-4c05-983d-b1bb443734f8), the test may have kept out weak developers, but scores among those selected did not predict how well they did on the project."
+        }
+      ]
+    },
+    {
+      "h": "An agency can also be one person",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "\"If someone leaves, we replace them\" is only true if a second person already knows your project. Ask any agency, including us:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Who will write the code, and are they employees or freelancers you hire?",
+            "Who else can put a fix live if that person is away tomorrow?",
+            "Can you show me the set-up notes from a past project, with private details removed?",
+            "How much notice do I get if you change the main developer, and who pays for the new person's learning time?"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If the answers are vague, you'd pay an agency price for a freelancer's risk. A freelancer who names a trusted stand-in may be safer. Our guide to [choosing a software company in Bangalore](/business-guides/how-to-choose-software-company-bangalore/) has more questions."
+        }
+      ]
+    },
+    {
+      "h": "The code isn't yours just because you paid",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This catches people with both freelancers and agencies. Under [sections 17 to 19 of the Copyright Act](https://copyright.gov.in/Copyright_Act_1957/chapter_iv.html), the person who creates a work is normally its first owner. The main exception is an employee, whose employer owns it. A freelancer is not your employee, and neither is an agency's staff."
+        },
+        {
+          "t": "p",
+          "x": "Ownership moves to you through a written assignment signed by the owner or their authorised agent. It must name the work, the rights, the period and the territory. If the period is missing, the law treats it as five years. If the territory is missing, it is taken as India only."
+        },
+        {
+          "t": "p",
+          "x": "If an agency uses freelancers, ask it to confirm in writing that they have assigned their work to it. This is general information, not legal advice. See [who owns the source code](/business-guides/software-agreement-source-code-ownership-india/) before you sign."
+        }
+      ]
+    },
+    {
+      "h": "A continuity plan for when one person leaves",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Make this plan in the first week, while everyone is friendly. Start with accounts, because they are the hardest to get back. On GitHub, for example, [only someone with admin access can transfer a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository). For an iPhone app, the [Account Holder of the current account has to start the transfer](https://developer.apple.com/help/app-store-connect/transfer-an-app/overview-of-app-transfer). For Android, [both developer accounts must be active](https://support.google.com/googleplay/android-developer/answer/6230247?hl=en-GB). If the developer owns the account and stops replying, you are stuck."
+        },
+        {
+          "t": "table",
+          "head": [
+            "What",
+            "Set it up like this",
+            "How to check it"
+          ],
+          "rows": [
+            [
+              "Domain and hosting",
+              "Registered with your business email, paid by you",
+              "You log in without asking anyone"
+            ],
+            [
+              "Source code",
+              "Repository in your account, developer added as a user",
+              "You can see this week's changes"
+            ],
+            [
+              "App store accounts",
+              "Opened by your business, developer invited",
+              "You can see the list of users"
+            ],
+            [
+              "Paid services and API keys",
+              "In your name, listed in one sheet",
+              "You know what each one costs a month"
+            ],
+            [
+              "Database",
+              "Automatic daily backup you can reach",
+              "Someone restored one copy this quarter"
+            ],
+            [
+              "Know-how",
+              "Set-up notes kept with the code",
+              "A second person followed them and it ran"
+            ]
+          ]
+        },
+        {
+          "t": "copy",
+          "label": "One-page continuity plan",
+          "x": "CONTINUITY PLAN\nProject: ____________   Date: ________   Review every 3 months\n\n1. PEOPLE\nMain developer: ____________\nStand-in who has seen the code: ____________\nOur owner for this software: ____________\n\n2. ACCESS (all in our business's name)\n[ ] Domain        [ ] Hosting       [ ] Code repository\n[ ] Database      [ ] App stores    [ ] Email / SMS / WhatsApp / payments\nAdmin login held by: ____________  and  ____________\n\n3. PROOF IT WORKS WITHOUT ONE PERSON\nStand-in ran the software from the notes on: ________\nBackup restored on: ________\nSmall change put live by the stand-in on: ________\n\n4. IF THE DEVELOPER GIVES NOTICE\nNotice period agreed: ____ days\nHandover: list of open work, known faults, passwords changed\nFinal payment is released after the stand-in completes section 3\n\n5. IF THE DEVELOPER STOPS REPLYING\nDay 1: write to them on email. Check every login in section 2\nDay 2: download the code and a database backup\nDay 3: remove their access, change shared passwords and keys\nDay 5: stand-in lists what works, what is half done, what is broken\nUntil then, staff will work by: ____________ (paper / Excel / old system)\n\nAgreed by: ____________   ____________"
+        },
+        {
+          "t": "p",
+          "x": "Before removing access on day 3, check that nothing runs on the developer's personal account, or you may switch off your own system. If you are already in this position, start with [what to do when a developer leaves your project incomplete](/business-guides/developer-left-project-incomplete/)."
+        }
+      ]
+    },
+    {
+      "h": "A middle path that often works",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "You don't have to pick one for everything. Three mixes to consider:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Freelancer plus reviewer.** One person builds. Another developer is paid for a few hours each month to read the code and test the set-up notes.",
+            "**Agency first, freelancer later.** The agency builds and launches. A freelancer handles small monthly changes.",
+            "**Freelancer first, agency later.** The freelancer builds a trial version. If staff use it, ask an agency whether to extend or rebuild it."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If your answers point to an agency, compare at least one other firm before you talk to us about [custom software](/services/custom-software/). If they point to a freelancer, take the continuity plan with you."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is a freelancer always cheaper than an agency?",
+      "The quote is often lower, but add your own hours, a code review and anything the quote leaves out, such as testing or hosting set-up. For small, clear jobs the freelancer usually stays cheaper. For longer jobs the gap can close."
+    ],
+    [
+      "Can I start with a freelancer and move to an agency later?",
+      "Yes, if the code, accounts and set-up notes are already yours. Expect the agency to charge for reading and checking the existing code. Ask for that as a separate small job, with a written opinion on what to keep."
+    ],
+    [
+      "Should I pay a freelancer fully in advance?",
+      "Avoid it. Split the payment across finished pieces you can test, and keep a part until handover is complete. A modest advance to book their time is a normal request."
+    ],
+    [
+      "Two freelancers or one agency?",
+      "Two freelancers can work if one of them clearly leads and you can settle disagreements. If nobody leads, you become the project manager, so count those hours before you decide."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Better Selection of Software Providers Through Trialsourcing, Magne Jørgensen, Simula Research Laboratory (checked 22 Dec 2026)",
+      "url": "https://web-backend.simula.no/sites/default/files/publications/Simula.simula.2116.pdf"
+    },
+    {
+      "title": "A field experiment on trialsourcing and the effect of contract types on outsourced software development, Jørgensen and Grov, 2021, abstract, Norwegian research archive (checked 22 Dec 2026)",
+      "url": "https://nva.sikt.no/registration/019e690c87cd-a7af229e-4666-4c05-983d-b1bb443734f8"
+    },
+    {
+      "title": "Copyright Act 1957, Chapter IV, Copyright Office, Government of India (checked 22 Dec 2026)",
+      "url": "https://copyright.gov.in/Copyright_Act_1957/chapter_iv.html"
+    },
+    {
+      "title": "Transferring a repository, GitHub Docs (checked 22 Dec 2026)",
+      "url": "https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository"
+    },
+    {
+      "title": "Overview of app transfer, App Store Connect Help, Apple (checked 22 Dec 2026)",
+      "url": "https://developer.apple.com/help/app-store-connect/transfer-an-app/overview-of-app-transfer"
+    },
+    {
+      "title": "Transfer apps to a different developer account, Play Console Help, Google (checked 22 Dec 2026)",
+      "url": "https://support.google.com/googleplay/android-developer/answer/6230247?hl=en-GB"
+    }
+  ],
+  "related": [
+    "fixed-price-vs-time-and-material",
+    "how-to-choose-software-company-bangalore",
+    "software-agreement-source-code-ownership-india",
+    "developer-left-project-incomplete"
+  ]
+}

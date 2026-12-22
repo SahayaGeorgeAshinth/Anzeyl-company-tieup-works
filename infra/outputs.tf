@@ -9,9 +9,9 @@ output "cloudfront_distribution_id" {
   description = "GitHub repository variable CLOUDFRONT_DISTRIBUTION_ID"
   value       = aws_cloudfront_distribution.site.id
 }
-output "failover_bucket" {
+output "site_bucket" {
   description = "GitHub repository variable S3_BUCKET"
-  value       = aws_s3_bucket.failover.bucket
+  value       = aws_s3_bucket.site.bucket
 }
 output "deploy_role_arn" {
   description = "GitHub repository variable AWS_DEPLOY_ROLE_ARN"
@@ -22,7 +22,11 @@ output "api_function_name" {
   value       = aws_lambda_function.api.function_name
 }
 output "origin_secret" {
-  description = "Optional: put this in the Hostinger nginx rule so only CloudFront can reach the origin."
+  description = "Only with Hostinger: GitHub secret ORIGIN_SECRET, and the value in the nginx config on a VPS. Read it with: terraform output -raw origin_secret"
   value       = random_password.origin_secret.result
   sensitive   = true
+}
+output "mail_from" {
+  description = "Sender of the site's emails. Add include:amazonses.com to the domain's SPF record."
+  value       = local.mail_from
 }

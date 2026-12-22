@@ -1,0 +1,109 @@
+{
+  "slug": "how-to-become-a-data-analyst",
+  "audience": "student",
+  "cluster": "Data analytics",
+  "title": "How to become a data analyst: skills, tools and a first project",
+  "seo": "How to Become a Data Analyst in India",
+  "description": "What a data analyst does, the skills to learn (Excel, SQL, a dashboard tool), how to build a portfolio project, and how to prepare for interviews.",
+  "query": "how to become a data analyst: skills, tools and a first project",
+  "course": "data-analytics",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-21",
+  "intro": [
+    "A data analyst turns messy business data into clear answers: which products sell, where costs are rising, which customers are leaving. Nearly every kind of company needs this, from startups to hospitals to retail chains.",
+    "The good news is that the core tools are learnable in a few months. Here's what to learn, in what order, and how to show employers you can do the job."
+  ],
+  "takeaways": [
+    "Learn Excel, SQL and one dashboard tool. Python is a bonus, not a starting point.",
+    "The real skill is asking the right business question.",
+    "One portfolio project with a clear story beats many certificates."
+  ],
+  "sections": [
+    {
+      "h": "What a data analyst actually does",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A typical week: a manager asks why sales fell in one region, you pull the data with SQL, clean it in Excel or Python, find that one big customer stopped ordering, and present it in a dashboard or a short slide. The tools matter, but the job is answering the question clearly."
+        }
+      ]
+    },
+    {
+      "h": "Skill 1: Excel or Google Sheets",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Spreadsheets are still everywhere. Learn sorting and filtering, formulas like SUMIFS, COUNTIFS and XLOOKUP, pivot tables, and basic charts. Pivot tables alone answer a surprising number of business questions."
+        }
+      ]
+    },
+    {
+      "h": "Skill 2: SQL",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Company data lives in databases, and SQL is how you get it out. Focus on SELECT, WHERE, GROUP BY and JOIN. Our guide [SQL for beginners](/guides/sql-for-beginners/) covers these with examples."
+        }
+      ]
+    },
+    {
+      "h": "Skill 3: A dashboard tool",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Learn one of Power BI, Tableau or Looker Studio (free). The goal is a dashboard a busy owner can read in ten seconds. The lesson [Dashboards people use](/study-materials/data-analytics/dashboards/) explains what makes one useful."
+        }
+      ]
+    },
+    {
+      "h": "Skill 4: Asking the right question",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "\"Show me the data\" isn't a question. \"Which products lost the most repeat customers this quarter?\" is. Practise turning vague requests into specific ones; it's the skill that separates good analysts. Start with the lesson [Ask the right question](/study-materials/data-analytics/ask-the-right-question/)."
+        }
+      ]
+    },
+    {
+      "h": "Build one portfolio project",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Pick a public dataset that interests you: cricket stats, city air quality, or retail sales.",
+            "Write three business questions it could answer.",
+            "Clean the data and answer each question with SQL or a spreadsheet.",
+            "Build a one-page dashboard and write a short summary of what you found and what you'd recommend."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Put it online and link it on your CV. In interviews, walk through your questions and decisions, not just the charts."
+        }
+      ]
+    },
+    {
+      "h": "Preparing for interviews",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Expect a SQL test, an Excel task, and a case question like \"sales dropped 10% last month; how would you investigate?\" Many companies also include an aptitude round, so practise with our [placement preparation plan](/guides/campus-placement-preparation-plan/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can a non-IT graduate become a data analyst?",
+      "Yes. Commerce, economics, science and engineering graduates all move into data analytics. Employers care that you can answer business questions with data, which you show through projects."
+    ],
+    [
+      "Do I need Python to become a data analyst?",
+      "Not to start. Excel, SQL and a dashboard tool are enough for many entry-level roles. Python helps later for automation and bigger datasets."
+    ]
+  ],
+  "sources": [],
+  "related": []
+}

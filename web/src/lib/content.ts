@@ -11,3 +11,9 @@ export interface Course {
 export const courses = (data as { courses: Course[] }).courses;
 export const getCourse = (slug: string) => courses.find((c) => c.slug === slug);
 export const getMock = (slug: string) => courses.find((c) => c.mock.slug === slug);
+export const LESSON_MIN_WORDS = 350;
+export const lessonWords = (l: Lesson) => l.body.join(" ").split(/\s+/).filter(Boolean).length;
+/** Reading time from the real text, at 200 words a minute. */
+export const lessonMinutes = (l: Lesson) => Math.max(1, Math.round(lessonWords(l) / 200));
+/** Short sample lessons stay out of search until they are written in full. */
+export const isFullLesson = (l: Lesson) => lessonWords(l) >= LESSON_MIN_WORDS;

@@ -1,0 +1,148 @@
+{
+  "slug": "learn-machine-learning-from-scratch",
+  "audience": "student",
+  "cluster": "Build with AI and machine learning",
+  "title": "How to learn machine learning from scratch",
+  "seo": "How to Learn Machine Learning from Scratch",
+  "description": "A step-by-step plan to learn machine learning from zero: the Python, maths and projects you need, in the right order, with free practice.",
+  "query": "how to learn machine learning from scratch",
+  "course": "ai-machine-learning",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-21",
+  "intro": [
+    "Most people who try to learn machine learning stall in the same place: they spend months on theory and never build anything. The fix is to learn in the order you will use things, and to build a small working model as early as week three.",
+    "This guide gives you that order. You don't need a maths degree or a powerful laptop. You need about an hour a day, a free notebook tool like Google Colab, and the patience to finish one project before starting the next."
+  ],
+  "takeaways": [
+    "Learn Python and data handling before algorithms. Most real ML work is cleaning data.",
+    "You only need school-level maths to start: averages, percentages, graphs and a little probability.",
+    "Build one complete project end to end before you study deep learning.",
+    "Judge a model on data it has never seen, never on the data it learned from."
+  ],
+  "sections": [
+    {
+      "h": "Step 1: Get comfortable with Python",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Machine learning code is mostly ordinary Python: loading files, looping over rows and calling library functions. Before touching a model, make sure you can do these without looking anything up:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Variables, lists, dictionaries and loops",
+            "Writing small functions",
+            "Reading a CSV file with pandas and looking at the first rows",
+            "Filtering rows and computing an average for a column"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Two to three weeks of daily practice is enough for this. If you can answer a question like \"what is the average sale per city?\" from a spreadsheet in pandas, you are ready to move on."
+        }
+      ]
+    },
+    {
+      "h": "Step 2: Learn to look at data",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A model is only as good as the data you feed it. Spend a week just exploring datasets: count missing values, plot a few columns, and look for rows that don't make sense, like an age of 300 or a price of zero."
+        },
+        {
+          "t": "p",
+          "x": "Our free lesson [Data comes first](/study-materials/ai-machine-learning/data-first/) walks through this with examples. The habit you're building is to ask \"is this data telling the truth?\" before you trust any result."
+        }
+      ]
+    },
+    {
+      "h": "Step 3: Understand what a model actually does",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A machine learning model is a function that learns a pattern from examples. Show it thousands of past house sales with their size, area and price, and it learns to estimate the price of a house it hasn't seen."
+        },
+        {
+          "t": "p",
+          "x": "There are two kinds of problem to know first. Regression predicts a number, like a price. Classification predicts a category, like spam or not spam. Read [What machine learning really is](/study-materials/ai-machine-learning/what-is-ml/) for a plain-English explanation with no formulas."
+        }
+      ]
+    },
+    {
+      "h": "Step 4: Train your first model",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Use scikit-learn, the standard beginner library. A first model takes about ten lines of code. The important part is the process, which is the same for every project:"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Split your data into a training set and a test set, usually 80% and 20%.",
+            "Train a simple model, such as linear regression or a decision tree, on the training set.",
+            "Measure how well it does on the test set only.",
+            "Change one thing at a time and measure again."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "The lesson [Your first model](/study-materials/ai-machine-learning/first-model/) shows this step by step."
+        }
+      ]
+    },
+    {
+      "h": "Step 5: Add the maths you now need",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Once you have trained a few models, the maths makes far more sense because you've seen what it describes. Learn these in this order: mean and spread (standard deviation), correlation, basic probability, and what a gradient is. Linear algebra can wait until you start neural networks."
+        }
+      ]
+    },
+    {
+      "h": "Step 6: Build one project you can explain",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Pick a small, real problem: predicting which customers might stop buying, sorting support emails into categories, or forecasting next week's sales from past sales. Use a public dataset from Kaggle or the Indian government's open data portal."
+        },
+        {
+          "t": "p",
+          "x": "Write a one-page summary of what you tried, what worked, and what you'd do next. Interviewers ask about this far more than about algorithms, and being able to explain your choices is what gets you hired."
+        }
+      ]
+    },
+    {
+      "h": "Common mistakes to avoid",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Testing on the training data. Your model will look brilliant and fail on anything new.",
+            "Jumping to deep learning first. Start with simple models; they are often good enough and much easier to debug.",
+            "Collecting certificates instead of projects. One finished project beats five half-watched courses.",
+            "Ignoring the business question. Accuracy means nothing if the model doesn't help someone make a decision."
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can I learn machine learning without a computer science degree?",
+      "Yes. You need Python, school-level maths and steady practice. Many working ML engineers came from commerce, mechanical or science backgrounds and learned by building projects."
+    ],
+    [
+      "How long does it take to learn machine learning?",
+      "With an hour a day, most beginners can train and explain a simple model in about three months. Getting job-ready usually takes six months to a year of projects and practice."
+    ],
+    [
+      "Do I need a powerful laptop for machine learning?",
+      "No. Free tools like Google Colab run your code in the cloud, so an ordinary laptop with a browser is enough for learning and small projects."
+    ]
+  ],
+  "sources": [],
+  "related": []
+}

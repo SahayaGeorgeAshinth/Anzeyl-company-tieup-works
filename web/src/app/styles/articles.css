@@ -1,0 +1,29 @@
+/* Articles: blocks shared by the student and business guides. Uses the tokens and radius/padding rules in globals.css. */
+.guide{overflow-wrap:break-word}
+.guide h3{scroll-margin-top:96px}
+.guide .gnote{margin:24px 0;padding:18px 22px;border-radius:var(--r-m);background:var(--paper);border-left:4px solid var(--vi)}
+.guide :not(pre)>code{padding:.1em .35em;border-radius:6px;background:var(--paper);font-size:.92em;overflow-wrap:anywhere}
+.gtable{margin:28px 0;overflow:hidden;border-radius:var(--r-m);box-shadow:inset 0 0 0 1.5px var(--line)}
+.gts{overflow-x:auto}.gts:focus-visible{outline-offset:-3px}
+.gtable table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+.gtable .cap{padding:14px 18px;font-size:15px;line-height:1.4;font-weight:600;color:var(--ink)}
+.gtable th,.gtable td{padding:12px 18px;text-align:left;vertical-align:top;border-top:1px solid var(--line);min-width:8.5em}
+.gtable thead th{background:var(--paper);color:var(--ink);font-weight:600}
+.gtable tbody th{font-weight:600;color:var(--ink)}
+.copyb{margin:28px 0;border-radius:var(--r-m);overflow:hidden;background:var(--paper);box-shadow:inset 0 0 0 1.5px var(--line)}
+.copyb .cph{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px 8px 8px 18px;font-size:14px;line-height:1.4;font-weight:600;color:var(--ink)}
+.copyb button{flex:none;min-height:44px;padding:0 16px;border:0;border-radius:999px;background:var(--sf);box-shadow:inset 0 0 0 1.5px var(--line);font:600 14px/1 "IBM Plex Sans",sans-serif;color:var(--ink);cursor:pointer}
+.copyb pre{margin:0;padding:14px 18px 20px;overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;font:400 15px/1.65 "IBM Plex Sans",sans-serif;color:var(--ink2)}
+.copyb pre code{font:inherit}
+.copyb.code{background:var(--dk);box-shadow:none}
+.copyb.code .cph{color:#fff}
+.copyb.code pre{white-space:pre;font:400 14px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#f7e4ec}
+.gcta{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:40px 0;padding:24px 28px;border-radius:var(--r-l);background:var(--peach)}
+.gcta p{margin:0;font-size:16px;line-height:1.55}.gcta .btn{flex:none}
+.gsrc{font-size:15px;overflow-wrap:anywhere}
+.gby{margin-top:40px!important;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--grey)}
+.gjump{position:static;display:flex;flex-wrap:wrap;gap:10px;margin-bottom:64px;background:none;border:0;box-shadow:none}
+.gjump a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--line);text-decoration:none;font-size:15px;font-weight:600;color:var(--ink)}
+.gjump small{color:var(--grey)}
+.ggroup+.ggroup{margin-top:88px}.ggroup h2{margin-bottom:32px;scroll-margin-top:96px}
+@media(max-width:640px){.gcta{flex-direction:column;align-items:stretch;padding:var(--pad-s)}.gjump{margin-bottom:40px}.ggroup+.ggroup{margin-top:56px}.ggroup h2{margin-bottom:20px}.gtable th,.gtable td{padding:10px 14px}.gtable .cap{padding:12px 14px}}

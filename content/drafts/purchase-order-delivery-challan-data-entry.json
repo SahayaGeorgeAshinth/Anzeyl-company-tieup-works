@@ -1,0 +1,388 @@
+{
+  "audience": "business",
+  "cluster": "Tally, accounts and document work",
+  "course": null,
+  "hold": null,
+  "updated": "2026-12-22",
+  "slug": "purchase-order-delivery-challan-data-entry",
+  "title": "Automate purchase order and delivery challan data entry",
+  "seo": "Automate Purchase Order and Challan Data Entry",
+  "description": "A purchase order and challan taken from photo to matched entry, with real reading errors, matching rules, a working script and an exceptions list.",
+  "query": "purchase order and delivery challan data entry automation",
+  "service": "document-ai",
+  "topic": "Reading purchase orders and challans",
+  "intro": [
+    "You can automate it in four steps: software reads the paper, turns it into fields, compares it with the order, and sends anything that does not match to a person. The comparison matters most. In our test, a blurred photo made the software misread the order number and two rates, while reporting full confidence in each.",
+    "Many invoice tools stop at the bill. This guide covers the papers before it: the purchase order (PO) and the delivery challan that comes with the goods. It follows one made-up order from photo to approval."
+  ],
+  "takeaways": [
+    "Do not trust the confidence score alone. Check each challan against the order.",
+    "Keep a list that links each supplier's item codes to yours, and record pack sizes.",
+    "Let matching lines through and stop only the lines that differ.",
+    "A person approves before stock is updated. The software never guesses a quantity."
+  ],
+  "sections": [
+    {
+      "h": "The example: one order, one challan",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example Fabricators in Peenya orders fasteners from Example Fasteners. Both are made up. The PO is number EF/PO/0147. The goods arrive with handwritten challan DC-2291."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Our item code",
+            "Ordered",
+            "Rate (Rs)",
+            "Challan code",
+            "Challan quantity",
+            "Challan rate (Rs)"
+          ],
+          "rows": [
+            [
+              "HB-M10-50, hex bolt",
+              "500 Nos",
+              "8.40",
+              "HB1050",
+              "5 Box",
+              "840.00"
+            ],
+            [
+              "HN-M10, hex nut",
+              "500 Nos",
+              "2.10",
+              "HN-M10",
+              "450 Nos",
+              "2.10"
+            ],
+            [
+              "FW-M10, flat washer",
+              "1,000 Nos",
+              "0.65",
+              "W10F",
+              "1,000 Nos",
+              "0.65"
+            ],
+            [
+              "TR-M12-1M, threaded rod",
+              "40 Nos",
+              "96.00",
+              "TR-M12-1M",
+              "45 Nos",
+              "98.00"
+            ],
+            [
+              "Not ordered",
+              "-",
+              "-",
+              "SW-M10, spring washer",
+              "200 Nos",
+              "0.80"
+            ]
+          ],
+          "caption": "What was ordered, and what the challan says"
+        },
+        {
+          "t": "p",
+          "x": "A person who knows the supplier sees at once that 5 boxes are 500 bolts and that W10F is the flat washer. Software knows neither until you tell it."
+        }
+      ]
+    },
+    {
+      "h": "What the software read, and got wrong",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "On 22 December 2026 we made both papers on a computer and read them with Apple's Vision text reader, which is built into macOS. The challan used a handwriting-style font, tilted, on cream paper. We then blurred it to copy a poor phone photo."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Paper",
+            "Quantities and rates",
+            "Main other errors"
+          ],
+          "rows": [
+            [
+              "Typed PO, clean image",
+              "All correct",
+              "Missed one serial number"
+            ],
+            [
+              "Challan, clear photo",
+              "All correct",
+              "W10F read as W1OF, with the letter O"
+            ],
+            [
+              "Challan, slightly blurred",
+              "All correct",
+              "HN-M10 read as HN-M1O, SW-M10 as SW-M1O, W10F as W1OFF"
+            ],
+            [
+              "Challan, badly blurred",
+              "Quantity 5 missing. 840.00 read as $40.00. 0.80 read as 0.20",
+              "PO number 0147 read as **0149**. Three of five item codes also wrong"
+            ]
+          ],
+          "caption": "Results from our small test. One made-up challan, not a measure of accuracy on real papers"
+        },
+        {
+          "t": "p",
+          "x": "The reader gave its highest confidence score, 1.0, to the wrong PO number and to both wrong rates. A rule like \"send low-confidence fields to a person\" would have let them through."
+        },
+        {
+          "t": "p",
+          "x": "Real handwriting, carbon copies, stamps and folds will be harder than our font. Test any tool on your own worst papers."
+        }
+      ]
+    },
+    {
+      "h": "Fields to capture",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Paper",
+            "Top of the page",
+            "Each line"
+          ],
+          "rows": [
+            [
+              "PO you send",
+              "PO number, date, supplier, delivery date",
+              "Item code, quantity, unit, rate"
+            ],
+            [
+              "Challan you receive",
+              "Challan number, date, supplier, your PO number",
+              "Supplier's code, description, quantity, unit, rate if shown"
+            ],
+            [
+              "PO a customer sends you",
+              "Customer, their PO number and date, delivery address, terms",
+              "Their code, description, quantity, unit, rate"
+            ]
+          ],
+          "caption": "Keep the list short. Every extra field is one more to check"
+        },
+        {
+          "t": "p",
+          "x": "If your POs are made in Tally or other software, do not scan them. Take the data directly from there."
+        },
+        {
+          "t": "p",
+          "x": "Not every challan will show the same details. GST [Rule 55](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule55_v1.00.html) lists what a challan used in place of an invoice must contain, including number, date, both parties, HSN code, description, quantity and taxable value. It applies to certain movements, such as goods sent for job work. Ask your accountant which of your challans it covers."
+        }
+      ]
+    },
+    {
+      "h": "The matching rules",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Check",
+            "Rule",
+            "If it fails"
+          ],
+          "rows": [
+            [
+              "Duplicate",
+              "Same supplier and challan number not seen before",
+              "Hold the whole challan"
+            ],
+            [
+              "PO number",
+              "Exists, is open, and belongs to this supplier",
+              "Hold the whole challan"
+            ],
+            [
+              "Item code",
+              "Matches ours, or an approved supplier code",
+              "Ask. Suggest a match but never accept it automatically"
+            ],
+            [
+              "Unit",
+              "Convert to our unit using a saved pack size",
+              "Ask. Do not assume a box is 100"
+            ],
+            [
+              "Quantity",
+              "Not more than what is still pending on the PO",
+              "Ask if more. If less, accept and keep the balance open"
+            ],
+            [
+              "Rate",
+              "Equals the PO rate after unit conversion",
+              "Ask purchase, not stores"
+            ]
+          ],
+          "caption": "Run the checks in this order. Set the limits with your stores and purchase staff"
+        },
+        {
+          "t": "p",
+          "x": "Compare with the **pending** quantity, not the ordered quantity. Otherwise three part-deliveries can each look fine and still add up to too much."
+        },
+        {
+          "t": "p",
+          "x": "The script below applies these rules to the lines read from the clear photo. It runs in Python with nothing else to install."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "# Purchase order (our copy) and the challan rows exactly as the text reader returned them.\nPO = {\"no\": \"EF/PO/0147\", \"supplier\": \"Example Fasteners\", \"lines\": {\n    \"HB-M10-50\": {\"pending\": 500,  \"rate\": 8.40},\n    \"HN-M10\":    {\"pending\": 500,  \"rate\": 2.10},\n    \"FW-M10\":    {\"pending\": 1000, \"rate\": 0.65},\n    \"TR-M12-1M\": {\"pending\": 40,   \"rate\": 96.00}}}\nALIAS = {(\"Example Fasteners\", \"HB1050\"): \"HB-M10-50\",   # supplier code -> our code, approved once\n         (\"Example Fasteners\", \"W10F\"): \"FW-M10\"}\nPACK = {(\"HB-M10-50\", \"BOX\"): 100}                       # pieces in one box, per item\nSEEN = set()                                             # (supplier, challan no) already posted\nCHALLAN = {\"no\": \"DC-2291\", \"po\": \"EF/PO/0147\", \"supplier\": \"Example Fasteners\", \"lines\": [\n    (\"HB1050\", 5, \"BOX\", 840.00), (\"HN-M10\", 450, \"Nos\", 2.10), (\"W1OF\", 1000, \"Nos\", 0.65),\n    (\"TR-M12-1M\", 45, \"Nos\", 98.00), (\"SW-M10\", 200, \"Nos\", 0.80)]}\n\ndef lookalike(code):                                     # O and 0, I or L and 1, S and 5\n    return code.upper().translate(str.maketrans(\"OILS\", \"0115\"))\n\ndef check(ch, po):\n    if (ch[\"supplier\"], ch[\"no\"]) in SEEN: return [(\"WHOLE CHALLAN\", \"HOLD\", \"already posted\")]\n    if ch[\"po\"] != po[\"no\"]: return [(\"WHOLE CHALLAN\", \"HOLD\", \"PO number not found or closed\")]\n    known = {c: c for c in po[\"lines\"]} | {a: c for (s, a), c in ALIAS.items() if s == ch[\"supplier\"]}\n    out, received = [], set()\n    for code, qty, unit, rate in ch[\"lines\"]:\n        item = known.get(code)\n        if not item:\n            guess = [c for k, c in known.items() if lookalike(k) == lookalike(code)]\n            received.update(guess)\n            out.append((code, \"ASK\", f\"read as {code}; is it {guess[0]}?\" if guess else \"not on this PO\"))\n            continue\n        received.add(item)\n        pack = 1 if unit.upper() == \"NOS\" else PACK.get((item, unit.upper()))\n        if not pack: out.append((item, \"ASK\", f\"pack size of 1 {unit} not known\")); continue\n        line, qty, rate = po[\"lines\"][item], qty * pack, round(rate / pack, 4)\n        why = []\n        if qty > line[\"pending\"]: why.append(f\"{qty} came, {line['pending']} pending\")\n        if rate != line[\"rate\"]: why.append(f\"rate {rate:.2f}, PO says {line['rate']:.2f}\")\n        short = line[\"pending\"] - qty\n        out.append((item, \"ASK\", \"; \".join(why)) if why else\n                   (item, \"OK\", f\"{qty} received\" + (f\", {short} still due\" if short else \"\")))\n    return out + [(c, \"NOTE\", \"nothing received\") for c in po[\"lines\"] if c not in received]\n\nfor item, status, note in check(CHALLAN, PO):\n    print(f\"{item:<11}{status:<5}{note}\")",
+          "caption": "Matches one challan with one purchase order"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "HB-M10-50  OK   500 received\nHN-M10     OK   450 received, 50 still due\nW1OF       ASK  read as W1OF; is it FW-M10?\nTR-M12-1M  ASK  45 came, 40 pending; rate 98.00, PO says 96.00\nSW-M10     ASK  not on this PO",
+          "caption": "Real output"
+        },
+        {
+          "t": "p",
+          "x": "Two lines pass and three go to a person. When we changed the PO number to the misread EF/PO/0149, the script held the whole challan. It also held the challan when we marked it as already posted."
+        },
+        {
+          "t": "note",
+          "x": "This is a teaching example. A real system must also add up repeated lines for the same item, check that the PO belongs to the supplier, save what it has seen, and record who approved what."
+        }
+      ]
+    },
+    {
+      "h": "The exceptions list and approval",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Show the person the photo next to the question. They should never need to retype the paper. This is the list for our example:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line",
+            "Question",
+            "Who decides",
+            "Decision"
+          ],
+          "rows": [
+            [
+              "W1OF, 1,000 Nos",
+              "Is this FW-M10?",
+              "Stores",
+              "Yes. The code is really W10F, already on our list"
+            ],
+            [
+              "TR-M12-1M",
+              "45 came, 40 pending",
+              "Stores and purchase",
+              "Accept 40, return 5"
+            ],
+            [
+              "TR-M12-1M",
+              "Rate 98.00, PO says 96.00",
+              "Purchase",
+              "Supplier confirms 96.00 in writing"
+            ],
+            [
+              "SW-M10, 200 Nos",
+              "Not on this PO",
+              "Purchase",
+              "Reject and return"
+            ]
+          ],
+          "caption": "Exceptions list for challan DC-2291 (made-up)"
+        },
+        {
+          "t": "p",
+          "x": "The paper shows what the supplier says was sent. It does not prove what arrived. Someone still has to count the goods and enter the counted quantity before approving."
+        },
+        {
+          "t": "p",
+          "x": "After approval, the entry can go into Tally as a Receipt Note. Tally lets you [link it to the purchase order and later to the invoice](https://help.tallysolutions.com/receipt-notes/), so goods received but not yet billed stay visible. See [ways to connect Tally](/business-guides/tally-integration-with-other-software/) for the safe way to send entries."
+        }
+      ]
+    },
+    {
+      "h": "When customers send you purchase orders",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The same method works for sales orders, with different checks:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Price:** compare with the agreed price list or your quotation, and show the difference before anyone confirms.",
+            "**Changed orders:** the same PO number with new contents is a revision, not a duplicate. Show old and new side by side.",
+            "**Delivery address:** a new address needs a person's approval.",
+            "**Stock and date:** the software can check these, but a person makes the promise to the customer."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "For orders that mostly arrive as chat messages, not documents, read [order management for distributors](/business-guides/order-management-for-distributors/)."
+        }
+      ]
+    },
+    {
+      "h": "Is it worth automating for you?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Collect one ordinary week of papers and fill this in first."
+        },
+        {
+          "t": "copy",
+          "label": "One-week count",
+          "x": "PAPERS THIS WEEK\nCustomer POs:            Supplier challans:\nAverage lines on each:\nTyped:        Handwritten:        Photos on WhatsApp:\n\nTIME\nMinutes to enter one paper:\nMinutes to check it against the order:\nTotal hours this week:\n\nMISTAKES FOUND THIS WEEK\nWrong item or code:\nWrong quantity:\nWrong rate:\nEntered twice:\n\nBEFORE WE CAN AUTOMATE\n[ ] Every item has one code\n[ ] Supplier codes are linked to our codes\n[ ] Pack sizes are written down\n[ ] Suppliers write our PO number on the challan\n[ ] One person owns the exceptions list"
+        },
+        {
+          "t": "p",
+          "x": "If the week adds up to only an hour or two, a shared sheet with an item list is probably enough. The cheapest improvement is often a rule for suppliers: print our PO number and our item codes on every challan."
+        },
+        {
+          "t": "p",
+          "x": "If most of your work is ordinary purchase bills, look at a ready-made tool first, as our guide to [purchase invoices into Tally](/business-guides/purchase-invoice-to-tally-automation/) explains. Custom [document reading](/services/document-ai/) suits mixed papers and matching rules that those tools do not handle."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can software read handwritten delivery challans?",
+      "Often, but not reliably enough to skip checking. In our small test with a handwriting-style font, clear photos gave correct quantities while a badly blurred one lost a quantity and changed two rates. Real handwriting can be worse."
+    ],
+    [
+      "Is a delivery challan the same as an invoice?",
+      "No. A challan travels with goods and records what was sent. An invoice asks for payment and shows the tax. Tally keeps them separate too: a Receipt Note for goods, and a Purchase entry for the bill."
+    ],
+    [
+      "What is three-way matching?",
+      "Comparing the purchase order, the record of goods received and the supplier's invoice before paying. This guide covers the first two. The invoice should then be checked against the quantity you accepted, not the quantity on the challan."
+    ],
+    [
+      "Can staff send photos on WhatsApp?",
+      "Yes, if a system collects them and gives each photo a number. Ask for one paper per photo, taken flat in good light, and make the software reject an unreadable photo while the driver is still there."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Rule 55, CGST Rules: transportation of goods without issue of invoice, CBIC (checked 22 Dec 2026)",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule55_v1.00.html"
+    },
+    {
+      "title": "Receipt Notes in TallyPrime, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/receipt-notes/"
+    },
+    {
+      "title": "Purchase Orders in TallyPrime, TallyHelp (checked 22 Dec 2026)",
+      "url": "https://help.tallysolutions.com/purchase-orders-2/"
+    }
+  ],
+  "related": [
+    "purchase-invoice-to-tally-automation",
+    "tally-integration-with-other-software",
+    "order-management-for-distributors"
+  ]
+}

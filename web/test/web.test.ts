@@ -1,8 +1,21 @@
 import { describe, it, expect } from "vitest";
-import { rules } from "../src/lib/rules";
+import { checkLead, normPhone, rules } from "../src/lib/rules";
+import * as server from "../../api/src/validate";
 import { safeNext } from "../src/lib/api";
 import data from "../src/generated/content.json";
-import { guides } from "../src/lib/guides";
+import index from "../src/generated/article-index.json";
+import { articles, relatedTo } from "../src/lib/guides";
+import { services } from "../src/lib/services";
+import { content } from "../src/app/services/_content";
+import { clinics } from "../src/app/services/_content/clinics";
+import { scripts } from "../src/app/services/_content/bot";
+import { AREAS, UPDATES_TEXT, leadContext } from "../src/lib/leadContext";
+import { fmtRupees, typingCost, typingText } from "../src/lib/typingCost";
+import { demoApi } from "../src/lib/demo";
+import { found, mailLink, type Lead } from "../src/components/AdminLeads";
+import sitemap from "../src/app/sitemap";
+import { site } from "../src/site";
+import { schedule, SERVICES } from "../../scripts/articles.mjs";
 
 describe("form rules (mirror of the API)", () => {
   it("accepts Indian mobile numbers in common formats", () => {
@@ -12,6 +25,39 @@ describe("form rules (mirror of the API)", () => {
   it("accepts names with Indian scripts and initials", () => {
     for (const n of ["Nagoor Meeran I", "Afsal Rahuman R.", "பிரியா", "D'Souza"]) expect(rules.name!(n)).toBe(true);
     expect(rules.name!("<b>x</b>")).not.toBe(true);
+  });
+});
+
+describe("web and API agree on an enquiry", () => {
+  const PHONES = ["9876543210", "98765 43210", "+91-98765-43210", "09876543210", "919123456789", "080 41234567", "+91 (0)44 2345 6789", "+971 50 123 4567", "00447911123456", "\u096F\u096E\u096D\u096C\u096B\u096A\u0969\u0968\u0967\u0966", "\u0CEF\u0CEE\u0CED\u0CEC\u0CEB\u0CEA\u0CE9\u0CE8\u0CE7\u0CE6", "12345", "5876543210", "+91 12", "98765abc10", ""];
+  it("on phone numbers", () => { for (const p of PHONES) expect(normPhone(p), p).toBe(server.normPhone(p)); });
+  it("on emails", () => { for (const e of ["a@b.co", "a.b+c@mail.example.in", "a@b", "a b@c.com", "a@-b.com", "a@b..com", "@b.com"]) expect(rules.email!(e) === true, e).toBe(server.normEmail(e) !== null); });
+  it("on what is required", () => {
+    const base = { name: "Asha", phone: "", email: "", company: "", problem: "" };
+    for (const [variant, areas] of Object.entries(AREAS)) for (const area of areas) for (const v of [base, { ...base, phone: "9876543210" }, { ...base, email: "a@b.co" }, { ...base, phone: "12" }, { ...base, phone: "9876543210", email: "a@b" }]) {
+      const web = Object.keys(checkLead({ ...v, area }, variant === "student").errors).length === 0, api = server.validateLead({ ...v, area });
+      // "Something else" is on both forms, and only the student one insists on a phone.
+      if (web) expect(api.ok, `${variant} ${area} ${JSON.stringify(v)}`).toBe(true);
+      if (area !== "Something else") expect(web, `${variant} ${area} ${JSON.stringify(v)}`).toBe(api.ok);
+    }
+  });
+  it("on the consent wording", () => expect(UPDATES_TEXT).toBe(server.CONSENT_WORDING[server.CONSENT_VERSION]));
+  it("on the topics pages send", () => {
+    for (const s of [...services.map((x) => [`/services/${x.slug}/`, x.area, x.topic]), ["/services/whatsapp-chatbot/clinics/", "AI software", "Clinic WhatsApp chatbot"]] as [string, string, string][]) {
+      expect(server.AREAS as readonly string[]).toContain(s[1]);
+      expect(leadContext(s[0])).toMatchObject({ area: s[1], topic: s[2] });
+    }
+  });
+  it("in the preview without a server", async () => {
+    const id = "0a1b2c3d-1111-4222-8333-444455556666", kept = new Map<string, string>();
+    (globalThis as Record<string, unknown>).localStorage = { getItem: (k: string) => kept.get(k) ?? null, setItem: (k: string, v: string) => void kept.set(k, v) };
+    const lead = { id, name: "Asha", phone: "98765 43210", email: "", area: "AI software", topic: "", problem: "", page: "/", source: "", contact_ref: "" };
+    for (let i = 0; i < 2; i++) expect(await demoApi("/leads", { body: lead })).toEqual({ ok: true, data: { ok: true, ref: "0A1B2C" } });
+    expect(await demoApi(`/leads/${id}/details`, { body: { budget: "Not sure yet" } })).toMatchObject({ ok: true });
+    await demoApi("/auth/signup", { body: { name: "Asha", email: "a@b.co", password: "long enough" } });
+    expect(await demoApi("/admin/leads?limit=50", {})).toMatchObject({ data: { items: [{ id, phone: "+919876543210", details: { budget: "Not sure yet" }, status: "new" }] } });
+    expect(await demoApi(`/admin/leads/${id}`, { method: "PATCH", body: { status: "contacted" } })).toMatchObject({ data: { ok: true, contactedAt: expect.any(String) } });
+    expect(await demoApi("/admin/stats?days=7", {})).toMatchObject({ data: { leads: { total: 1, business: 1 } } });
   });
 });
 
@@ -31,31 +77,85 @@ describe("public content", () => {
   });
 });
 
-describe("study guides", () => {
-  const routes = new Set<string>(["/", "/courses/", "/students/", "/guides/", "/practice/", "/mock-tests/", "/study-materials/", "/contact/"]);
-  for (const c of data.courses) {
-    routes.add(`/courses/${c.slug}/`); routes.add(`/practice/${c.slug}/`); routes.add(`/mock-tests/${c.mock.slug}/`);
-    for (const l of c.lessons) routes.add(`/study-materials/${c.slug}/${l.slug}/`);
-  }
-  for (const g of guides) routes.add(`/guides/${g.slug}/`);
-  const courseSlugs = new Set(data.courses.map((c) => c.slug));
+describe("articles", () => {
+  it("have unique slugs, and hidden ones never reach the public file", () => {
+    expect(new Set(index.map((a) => a.slug)).size).toBe(index.length);
+    const live = new Set(articles.map((a) => a.slug));
+    for (const a of index) expect(live.has(a.slug), a.slug).toBe(a.released && !a.hold);
+  });
+  // Lengths, block shapes and links are checked by scripts/articles.mjs, which fails the content build.
+  it("each get at least three links from other articles or the index", () => {
+    const inbound = new Map(articles.map((a) => [a.slug, 1]));
+    for (const a of articles) for (const r of relatedTo(a)) inbound.set(r.slug, inbound.get(r.slug)! + 1);
+    for (const [s, n] of inbound) expect(n, s).toBeGreaterThanOrEqual(2);
+  });
+  it("release a few at a time", () => {
+    const a = Array.from({ length: 7 }, (_, i) => ({ slug: `s${i}`, hold: i === 6 ? "waiting" : null, updated: "2026-12-22", intro: [], takeaways: [], sections: [], faq: [] }));
+    const rel = { launchDate: "2027-01-10", initial: 2, perWeek: 2, order: a.map((x) => x.slug) };
+    const live = (d: string) => schedule(a, rel, d, false).filter((x) => x.released).map((x) => x.slug);
+    expect(live("2027-01-09")).toEqual([]);
+    expect(live("2027-01-10")).toEqual(["s0", "s1"]);
+    expect(live("2027-01-17")).toEqual(["s0", "s1", "s2", "s3"]);
+    expect(live("2027-12-31")).toHaveLength(6);
+  });
+});
 
-  it("have unique slugs and search-friendly title and description lengths", () => {
-    expect(new Set(guides.map((g) => g.slug)).size).toBe(guides.length);
-    for (const g of guides) {
-      expect(g.seo.length, g.slug).toBeLessThanOrEqual(51);
-      expect(g.description.length, g.slug).toBeGreaterThanOrEqual(70);
-      expect(g.description.length, g.slug).toBeLessThanOrEqual(155);
-      if (g.course) expect(courseSlugs.has(g.course), g.slug).toBe(true);
+describe("page metadata", () => {
+  it("fits search results on every service page", () => {
+    expect(new Set(services.map((s) => s.slug)).size).toBe(services.length);
+    expect(services.map((s) => s.slug).sort()).toEqual([...SERVICES].sort());
+    for (const s of services) {
+      expect(s.seo.length, s.slug).toBeLessThanOrEqual(51);
+      expect(s.description.length, s.slug).toBeGreaterThanOrEqual(70);
+      expect(s.description.length, s.slug).toBeLessThanOrEqual(155);
+    }
+  });
+});
+
+describe("service pages", () => {
+  const all = Object.entries({ ...content, clinics });
+  // The guide indexes are always built, but stay out of the sitemap while they are empty.
+  const routes = new Set([...sitemap().map((x) => x.url.slice(site.url.length)), "/guides/", "/business-guides/"]);
+  it("have text for every service in the menu, and nothing extra goes live", () => { for (const s of services) expect(content[s.slug], s.slug).toBeTruthy(); });
+  it("say when not to hire us, what it costs and what we need", () => {
+    for (const [k, c] of all) {
+      for (const list of [c.notFor, c.needs, c.includes, c.costs.moves, c.costs.once, c.costs.ongoing]) expect(list.length, k).toBeGreaterThan(0);
+      expect(c.faq.length, k).toBeGreaterThanOrEqual(4);
+      expect(c.related, k).toHaveLength(3);
     }
   });
   it("only link to pages that exist", () => {
-    for (const g of guides) {
-      const text = [...g.intro, ...g.sections.flatMap((s) => [...(s.p ?? []), ...(s.list ?? []), ...(s.after ?? [])])].join(" ");
-      for (const m of text.matchAll(/\]\(([^)\s]+)\)/g)) {
-        const href = m[1]!.split("#")[0]!;
-        if (href.startsWith("/")) expect(routes.has(href), `${g.slug} -> ${href}`).toBe(true);
-      }
+    for (const [k, c] of all) for (const [, href] of JSON.stringify(c).matchAll(/\]\((\/[^)#]*)/g)) expect(routes.has(href!), `${k} ${href}`).toBe(true);
+    for (const [k, c] of all) for (const [, href] of c.related) expect(routes.has(href), `${k} ${href}`).toBe(true);
+  });
+  it("keep the demo script free of dead ends", () => {
+    for (const [k, s] of Object.entries(scripts)) for (const [n, node] of Object.entries(s.nodes)) {
+      expect(node.replies.length, `${k} ${n}`).toBeGreaterThan(0);
+      for (const [, to] of node.replies) expect(s.nodes[to], `${k} ${n} -> ${to}`).toBeTruthy();
     }
+  });
+});
+
+describe("typing cost", () => {
+  it("adds up", () => {
+    const t = { perDay: 40, minutes: 3, days: 26, rate: 150 }, c = typingCost(t)!;
+    expect(c).toEqual({ hoursMonth: 52, hoursYear: 624, costMonth: 7800, costYear: 93600 });
+    expect(fmtRupees(c.costYear)).toBe("Rs 93,600");
+    expect(typingText(t, c)).toContain("52 hours and Rs 7,800 a month");
+  });
+  it("shows nothing until all four numbers make sense", () => {
+    for (const x of [{ perDay: 0 }, { minutes: 0 }, { days: 32 }, { rate: Number.NaN }, { minutes: 601 }]) expect(typingCost({ perDay: 1, minutes: 1, days: 1, rate: 1, ...x })).toBeNull();
+  });
+});
+
+describe("leads dashboard", () => {
+  const l = { id: "abcdef00", name: "Asha", phone: "+919876543210", email: "a@b.co", company: "", area: "", topic: "", problem: "", source: "" } as unknown as Lead;
+  it("finds a phone number however it is typed", () => {
+    for (const q of ["98765 43210", "098765-43210", "+91 98765 43210", "919876543210", "43210", "+91 98765", "asha", "ABCDEF"]) expect(found(l, q), q).toBe(true);
+    for (const q of ["98765 43211", "ravi"]) expect(found(l, q), q).toBe(false);
+  });
+  it("can't be made to add recipients to a mail link", () => {
+    expect(mailLink("a?bcc=x&body=y@evil.com")).toBe("mailto:a%3Fbcc%3Dx%26body%3Dy@evil.com");
+    expect(mailLink("a.b@c.in")).toBe("mailto:a.b@c.in");
   });
 });

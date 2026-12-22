@@ -5,6 +5,8 @@ import { getName } from "@/lib/visitor";
 
 /** Hero particle orb from the v14 preview. Move through it and particles scatter; type a problem
  *  (an "anzeyl:stir" event) and it turns to chaos, then the "AI" pulls it back into order. */
+// Plum to rose, worked out once: building 2,200 colour strings a frame kept phones busy.
+const SHADES = Array.from({ length: 321 }, (_, i) => { const m = i / 256 - 0.25; return `rgb(${Math.round(90 + 136 * m)},${Math.round(22 + 48 * m)},${Math.round(72 + 52 * m)})`; });
 export function Orb({ k = 1.25, caption = false, id, className = "orb", children }: { k?: number; caption?: boolean; id?: string; className?: string; children?: ReactNode }) {
   const cv = useRef<HTMLCanvasElement>(null);
   const cap = useRef<HTMLParagraphElement>(null);
@@ -13,6 +15,7 @@ export function Orb({ k = 1.25, caption = false, id, className = "orb", children
     const orb = cv.current;
     if (!orb) return;
     const box = orb.parentElement!;
+    const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const N = 2200, g = Math.PI * (3 - Math.sqrt(5));
     type P = { b: number[]; d: number[]; s: number; ox: number; oy: number; vx: number; vy: number };
     const P: P[] = [];
@@ -38,6 +41,7 @@ export function Orb({ k = 1.25, caption = false, id, className = "orb", children
     say("idle");
     const onName = () => say(capState || "idle", true);
     const stir = (amt: number) => {
+      if (RM) return; // the orb is still, so its caption would stay on "Reading your problem"
       target = Math.min(1, target + amt); state = "busy"; say("busy");
       clearTimeout(idle); idle = window.setTimeout(() => { target = 0; state = "solving"; }, 900);
     };
@@ -60,7 +64,7 @@ export function Orb({ k = 1.25, caption = false, id, className = "orb", children
       c.clearRect(0, 0, w, h);
       const R = (Math.min(w, h) * 0.34) / 1.5 * k, cx = w / 2, cy = h / 2;
       const a = t * 0.25 + (W.__px ?? 0) * 0.8, ca = Math.cos(a), sa = Math.sin(a), tl = 0.35 + (W.__py ?? 0) * 0.5, ct = Math.cos(tl), st = Math.sin(tl);
-      if (pulse > 0) { c.beginPath(); c.arc(cx, cy, R * (1.1 + (1 - pulse) * 0.9), 0, Math.PI * 2); c.strokeStyle = `rgba(255,106,43,${pulse * 0.5})`; c.lineWidth = 2; c.stroke(); }
+      if (pulse > 0) { c.beginPath(); c.arc(cx, cy, R * (1.1 + (1 - pulse) * 0.9), 0, Math.PI * 2); c.strokeStyle = `rgba(156,28,80,${pulse * 0.5})`; c.lineWidth = 2; c.stroke(); }
       for (const q of P) {
         const p = q.b as [number, number, number], d = q.d as [number, number, number];
         const n = 1 + 0.11 * Math.sin(p[0] * 3 + t * 1.1) * Math.cos(p[1] * 4 - t * 0.8) + 0.08 * Math.sin(p[2] * 5 + t * 1.4);
@@ -74,10 +78,11 @@ export function Orb({ k = 1.25, caption = false, id, className = "orb", children
         q.vx += -q.ox * 12 * dt; q.vy += -q.oy * 12 * dt; q.vx *= 0.86; q.vy *= 0.86; q.ox += q.vx; q.oy += q.vy;
         px += q.ox; py += q.oy;
         const dep = (z2 + 1.2) / 2.4, mix = Math.min(1, (x1 + 1) / 2 + chaos * 0.6 + pulse * 0.4);
-        c.fillStyle = `rgba(${Math.round(80 + 175 * mix)},${Math.round(64 + 42 * mix)},${Math.round(240 - 197 * mix)},${0.28 + dep * 0.72})`; // violet to orange (original hero look)
+        c.fillStyle = SHADES[Math.max(0, Math.round((mix + 0.25) * 256))]!; c.globalAlpha = Math.min(1, Math.max(0, 0.28 + dep * 0.72));
         const sz = 0.8 + dep * 2;
         c.fillRect(px - sz / 2, py - sz / 2, sz, sz);
       }
+      c.globalAlpha = 1;
     });
     return () => {
       stop(); clearTimeout(idle);
