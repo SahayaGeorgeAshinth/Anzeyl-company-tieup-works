@@ -18,7 +18,7 @@ export function TypingCost() {
   const used = useToolUsed();
   const problem = (f: (typeof FIELDS)[number]) => {
     const n = readNumber(v[f.key], f.decimals);
-    return n === null ? `Use a number, ${f.decimals ? "like 2.5" : "like 25"}.` : f.max && n > f.max ? `Use ${f.max} or less.` : null;
+    return n === null ? f.decimals ? "Use a number, like 2.5." : "Use a whole number, like 25." : f.max && n > f.max ? `Use ${f.max} or less.` : null;
   };
   const t = Object.fromEntries(FIELDS.map((f) => [f.key, readNumber(v[f.key], f.decimals) ?? 0])) as unknown as Typing;
   const c = FIELDS.some(problem) ? null : typingCost(t);
@@ -30,7 +30,7 @@ export function TypingCost() {
           return (
             <div key={f.key}>
               <label htmlFor={id}>{f.label}<small id={`${id}-h`}>{f.hint}</small></label>
-              <input id={id} inputMode={f.decimals ? "decimal" : "numeric"} autoComplete="off" maxLength={12} value={v[f.key]} aria-invalid={bad ? true : undefined} aria-describedby={`${id}-h${bad ? ` ${id}-e` : ""}`}
+              <input id={id} inputMode={f.decimals ? "decimal" : "numeric"} autoComplete="off" maxLength={24} value={v[f.key]} aria-invalid={bad ? true : undefined} aria-describedby={`${id}-h${bad ? ` ${id}-e` : ""}`}
                 onChange={(e) => { const x = e.target.value; setV((p) => ({ ...p, [f.key]: x })); used(); }} />
               {bad && <span className="err" id={`${id}-e`} style={{ display: "block" }}>{bad}</span>}
             </div>
@@ -46,7 +46,7 @@ export function TypingCost() {
             </dl>
             <p>{fmtCount(t.perDay)} a day x {t.minutes.toLocaleString("en-IN")} minutes x {fmtCount(t.days)} days / 60 = {fmtHours(c.hoursMonth)}. Then x {fmtRupees(t.rate)} an hour.</p>
           </>
-        ) : <p>Fill in all four boxes to see the hours and rupees. The sum: number a day x minutes x days / 60 x cost an hour.</p>}
+        ) : <p>Fill in all four boxes with numbers above 0 to see the hours and rupees. The sum: number a day x minutes x days / 60 x cost an hour.</p>}
         <p>Automation will not remove all of this time. Someone still checks and approves.</p>
       </div>
       {c && <button type="button" className="btn gh" onClick={() => toEnquiry(typingText(t, c))}>Put these numbers in my enquiry</button>}

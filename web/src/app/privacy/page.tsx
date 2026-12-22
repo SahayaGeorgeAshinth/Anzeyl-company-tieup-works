@@ -6,6 +6,7 @@ import { addressLine, site } from "@/site";
 export const metadata = pageMeta({ title: "Privacy policy", path: "/privacy/", description: "What personal data Anzeyl Solutions collects through enquiries and student accounts, why we need it, and how to see, correct or delete yours." });
 
 // Keep this in step with the code: api/src/validate.ts (what a lead holds), api/src/app.ts (limits, emails, counters),
+// api/src/dynamo.ts and infra/api.tf (how long counters, logs and backups last),
 // and every localStorage or sessionStorage key in web/src.
 export default function Privacy() {
   return (
@@ -30,8 +31,8 @@ export default function Privacy() {
         </ul>
         <h3>When you use the site</h3>
         <ul>
-          <li><b>Daily totals.</b> We count how many times people tap Call or WhatsApp, start or send a form, or use a tool, by page and by where visitors came from. These are only totals. They hold no names, numbers or addresses.</li>
-          <li><b>Limits against abuse.</b> To stop repeated attempts we keep a scrambled code made from your internet address for a short time. We don&apos;t store the address with your enquiry.</li>
+          <li><b>Daily totals.</b> We count how many times people tap Call or WhatsApp, start or send a form, or use a tool, by page and by where visitors came from. These are only totals. They hold no names, numbers or addresses, and are deleted after about 13 months.</li>
+          <li><b>Limits against abuse.</b> To stop repeated attempts we keep a scrambled code made from your internet address, phone number or email address. It is deleted within a few days. We don&apos;t store your internet address with your enquiry.</li>
           {site.gaId && <li><b>Google Analytics, only if you allow it.</b> If you say yes, Google sets cookies and receives the pages you view, what you tap, and details of your device and rough location. If you say no, or don&apos;t answer, it is not loaded.</li>}
         </ul>
         {site.gaId && <><h2>Your choice about Google Analytics</h2><AnalyticsChoice inline /></>}
@@ -45,7 +46,7 @@ export default function Privacy() {
         <p>To reply to your enquiry, run your student account, show your progress, keep the site secure and see which pages help visitors. We send news about internships, courses or guides only if you ticked the box for it, and you can stop it at any time. We don&apos;t sell your data.</p>
         <h2>Where it is kept, and who can see it</h2>
         <p>Enquiries and accounts are stored with Amazon Web Services in its Mumbai region. New enquiries are also emailed to our team. If you gave an email address, we may send you one message to confirm that your enquiry arrived. If you contact us on WhatsApp, WhatsApp&apos;s own privacy policy applies as well.</p>
-        <p>We keep data for as long as we need it to answer you or run your account, and we delete it when you ask.</p>
+        <p>We keep enquiries and accounts for as long as we need them to answer you or run your account, and we delete them when you ask. Backup copies are erased up to 35 days later. Our server&apos;s technical logs are kept for 30 days. They note that an enquiry arrived and what it was about, but not your name, number or email address.</p>
         <h2>Your rights</h2>
         <p>You can ask to see, correct or delete your data, or take back your consent, by writing to <a href={`mailto:${site.email}`}>{site.email}</a>. Tell us the phone number or email address you used, so we can find it. We reply within 30 days.</p>
         <h2>Contact</h2>

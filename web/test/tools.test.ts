@@ -28,6 +28,10 @@ describe("WhatsApp cost", () => {
     expect(readNumber("10,000")).toBe(10000);
     expect(readNumber("1,00,000")).toBe(100000);
     expect(readNumber("Rs 2,500.50", true)).toBe(2500.5);
+    expect(readNumber("2,500.00")).toBe(2500);
+    expect(readNumber("2.", true)).toBe(2);
+    expect(readNumber(".5", true)).toBe(0.5);
+    for (const bad of [".", "2.555", "1.2.3"]) expect(readNumber(bad, true), bad).toBeNull();
     for (const bad of ["1.5", "-5", "ten", "999999999"]) expect(readNumber(bad), bad).toBeNull();
   });
   it("puts the totals in the WhatsApp message", () => {

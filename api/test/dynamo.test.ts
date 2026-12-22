@@ -30,6 +30,15 @@ describe("dynamo store", () => {
     expect(await setup(refuse).store.putLead(lead)).toBe(false);
     await expect(setup(() => { throw new Error("down"); }).store.putLead(lead)).rejects.toThrow("down");
   });
+  it("does not call a repeated sign-up write a second account, and reads logins fresh", async () => {
+    const a = setup();
+    expect(await a.store.createUser({ email: "a@b.co", name: "A", phone: "", hash: "h", createdAt: "x" })).toBe(true);
+    expect(a.sent[0]!.input.ConditionExpression).toBe("attribute_not_exists(pk) OR #h = :h");
+    consistent(a.sent[0]!);
+    await a.store.getUser("a@b.co"); await a.store.getSession("s");
+    expect(a.sent.slice(1).map((s) => s.input.ConsistentRead)).toEqual([true, true]);
+    expect(await setup(refuse).store.createUser({ email: "a@b.co", name: "A", phone: "", hash: "h2", createdAt: "x" })).toBe(false);
+  });
   it("reads a counter without adding to it", async () => {
     const a = setup(() => ({ Item: { hits: 7 } }));
     expect(await a.store.rateCount("k", 900)).toBe(7);

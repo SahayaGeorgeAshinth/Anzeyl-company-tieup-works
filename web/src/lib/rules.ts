@@ -13,7 +13,7 @@ export function normPhone(v: string): string | null {
   if (/\p{L}/u.test(v)) return null;
   const s = asciiDigits(v).replace(/[^\d+]/g, "");
   const n = (s.startsWith("+") ? "+" : "") + s.replace(/\+/g, "");
-  const local = n.match(/^(?:(?:\+|00|0)?91)?0?([6-9]\d{9})$/) ?? n.match(/^(?:(?:\+|00)91|0)([1-5]\d{9})$/);
+  const local = n.match(/^(?:(?:\+|00|0)?91)?0?([6-9]\d{9})$/) ?? n.match(/^(?:(?:\+|00)910?|0)([1-5]\d{9})$/);
   if (local) return `+91${local[1]}`;
   const abroad = n.match(/^(?:\+|00)((?!91)[1-9]\d{7,14})$/);
   return abroad ? `+${abroad[1]}` : null;

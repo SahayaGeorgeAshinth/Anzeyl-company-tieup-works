@@ -13,7 +13,7 @@ function nextStep(s: Sent): [string, string] {
   if (s.area === "An internship") return ["/tools/internship-readiness/", "Check if you are ready for an internship"];
   if (s.area === "Mock tests") return ["/practice/", "Try a practice set"];
   if (s.student) return ["/guides/", "Read a free study guide"];
-  return s.path.startsWith("/tools/project-brief/") ? ["/business-guides/", "Read our guides for business owners"] : ["/tools/project-brief/", "Write a one-page brief of your project"];
+  return s.path.startsWith("/tools/project-brief/") ? ["/services/", "See each service, with its costs and limits"] : ["/tools/project-brief/", "Write a one-page brief of your project"];
 }
 
 export function LeadSent({ sent }: { sent: Sent }) {

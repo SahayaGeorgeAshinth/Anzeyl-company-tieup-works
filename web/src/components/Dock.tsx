@@ -6,6 +6,7 @@ import { site, waLink } from "@/site";
 // which page the chat came from. The 404 page is built once for every address, hence suppressHydrationWarning.
 export function Dock() {
   const path = usePathname() ?? "/";
+  if (path.startsWith("/admin")) return null; // the team's own page
   return (
     <div className="dock" role="complementary" aria-label="Quick contact">
       <a href={`tel:${site.phone}`} data-ev="click_call">Call us</a>

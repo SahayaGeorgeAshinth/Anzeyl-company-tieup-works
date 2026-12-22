@@ -49,8 +49,8 @@ export function countEvents(events: Stats["events"], by: "page" | "source"): [st
   const sum = (r: Record<string, number>) => Object.values(r).reduce((a, b) => a + b, 0);
   return [...m].sort((a, b) => sum(b[1]) - sum(a[1]));
 }
-// Spreadsheet apps run cells that start with = + - @ as formulas. Prefix them so a lead can't plant one.
-const cell = (v: string) => `"${(/^[=+\-@\t\r]/.test(v) ? `'${v}` : v).replace(/"/g, '""')}"`;
+// Spreadsheet apps run cells that start with = + - @ (or their full width forms) as formulas. Prefix them so a lead can't plant one.
+const cell = (v: string) => `"${(/^[=+\-@\t\r\uff1d\uff0b\uff0d\uff20]/.test(v) ? `'${v}` : v).replace(/"/g, '""')}"`;
 export function toCsv(leads: Lead[]) {
   const head = ["Ref", "Received", "Status", "Check", "Name", "Phone", "Email", "Company", "Area", "Topic", "Problem", "Page", "Source", "Owner", "Next follow-up", "First contacted", "Notes", "Agreed to updates", ...DETAILS.map(([, l]) => l)];
   const rows = leads.map((l) => [refOf(l), l.createdAt, l.status, l.flagged, l.name, l.phone, l.email, l.company, l.area, l.topic, l.problem, l.page, l.source, l.owner, l.nextFollowUp, l.contactedAt, l.notes, l.consentUpdates ? "yes" : "no", ...DETAILS.map(([k]) => l.details?.[k])].map((v) => cell(v ?? "")).join(","));
@@ -66,6 +66,13 @@ function savedReplies(l: Lead): [string, string][] {
       ? `${hi} Thank you for your enquiry${about}. Which year are you in, and when would you like to start?`
       : `${hi} Thank you for your enquiry${about}. What do you use for this today, and what would you like to change?`],
   ];
+}
+/** An address may legally hold ? and &, which a mail link would read as extra recipients and text. */
+export const mailLink = (e: string) => `mailto:${encodeURIComponent(e).replace("%40", "@")}`;
+/** Search text matches anywhere. A phone number matches however it is spaced, with or without 0 or +91 in front. */
+export function found(l: Lead, q: string) {
+  const t = q.trim().toLowerCase(), n = /^[\d\s()+-]{4,}$/.test(t) ? t.replace(/\D/g, "").replace(/^(?:0|91(?=\d{10}$))/, "") : "";
+  return !t || (n.length > 3 && l.phone.includes(n)) || [refOf(l), l.name, l.phone, l.email, l.company, l.topic, l.area, l.problem, l.source, l.owner, l.notes].join(" ").toLowerCase().includes(t);
 }
 const when = (iso: string) => new Date(iso).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
 const errorText = (r: { error: string; errors?: Record<string, string> }) => Object.values(r.errors ?? {})[0] ?? r.error;
@@ -83,7 +90,8 @@ function Row({ l, now, target, save }: { l: Lead; now: number; target: string | 
   const val = (k: "owner" | "notes" | "nextFollowUp") => draft[k] ?? l[k] ?? "";
   const set = (k: "owner" | "notes" | "nextFollowUp") => (e: { target: { value: string } }) => { const { value } = e.target; setDraft((d) => ({ ...d, [k]: value })); setMsg(null); };
   const extra = DETAILS.filter(([k]) => l.details?.[k]);
-  const digits = l.phone.replace(/\D/g, "");
+  // Landlines that can be told apart from mobiles get no WhatsApp button, as in the alert email.
+  const digits = /^\+91[1-5]/.test(l.phone) ? "" : l.phone.replace(/\D/g, "");
   return (
     <li className="al-row">
       <div className="al-when">
@@ -106,7 +114,7 @@ function Row({ l, now, target, save }: { l: Lead; now: number; target: string | 
         {digits && <details className="al-wa"><summary className="al-btn">WhatsApp</summary>
           <ul>{savedReplies(l).map(([n, t]) => <li key={n}><a href={`https://wa.me/${digits}?text=${encodeURIComponent(t)}`} target="_blank" rel="noopener noreferrer"><b>{n}</b><span>{t}</span></a></li>)}</ul>
         </details>}
-        {l.email && <a className="al-btn" href={`mailto:${l.email}`}>{l.email}</a>}
+        {l.email && <a className="al-btn" href={mailLink(l.email)}>{l.email}</a>}
         <label>Status<select value={l.status} disabled={busy} onChange={(e) => void send({ status: e.target.value as Status }, "")}>{STATUSES.map((s) => <option key={s} value={s}>{s}</option>)}</select></label>
       </div>
       <details className="al-more">
@@ -199,8 +207,7 @@ export function AdminLeads({ replyTarget = null }: { replyTarget?: string | null
   const matches = useCallback((l: Lead) => {
     if (tabOf(l) !== tab) return false;
     if (filter === "late" ? !isLate(l, now, replyTarget) : filter === "due" ? !isDue(l, now) : filter !== "all" && l.status !== filter) return false;
-    const t = q.trim().toLowerCase();
-    return !t || [refOf(l), l.name, l.phone, l.email, l.company, l.topic, l.area, l.problem, l.source, l.owner, l.notes].join(" ").toLowerCase().includes(t);
+    return found(l, q);
   }, [tab, filter, q, now, replyTarget]);
   const shown = useMemo(() => leads.filter(matches), [leads, matches]);
   const counts = useMemo(() => { const c = { business: 0, student: 0, check: 0 }; for (const l of leads) c[tabOf(l)]++; return c; }, [leads]);
@@ -238,7 +245,7 @@ export function AdminLeads({ replyTarget = null }: { replyTarget?: string | null
   });
 
   if (state === "loading") return <p className="mut">Loading enquiries.</p>;
-  if (state === "denied") return <div className="empty"><h2 className="al-eh">This page is for the Anzeyl team</h2><p>Your account doesn&apos;t have access to enquiries.</p></div>;
+  if (state === "denied") return <div className="empty"><h2 className="al-eh">This page is for the Anzeyl team</h2><p>Your account doesn&apos;t have access to enquiries. If you are on the team and just signed up, <a href="/forgot-password/">reset your password</a> once. That proves the email address is yours.</p></div>;
   if (state === "error") return <div className="empty"><h2 className="al-eh">We couldn&apos;t load the enquiries</h2><p>Check your connection and try again.</p><button className="btn pri" type="button" disabled={!!busy} onClick={() => void refresh()}>Try again</button></div>;
 
   const num = (n?: number) => (n === undefined ? "..." : n.toLocaleString("en-IN"));

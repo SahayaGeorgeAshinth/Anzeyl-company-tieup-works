@@ -19,9 +19,9 @@ function Field({ id, label, help, value, onChange, decimals }: { id: string; lab
     <div className="tl-field">
       <label htmlFor={id}>{label}</label>
       {help && <span className="tl-help" id={`${id}-h`}>{help}</span>}
-      <input id={id} inputMode={decimals ? "decimal" : "numeric"} autoComplete="off" maxLength={14} value={value} onChange={(e) => onChange(e.target.value)}
+      <input id={id} inputMode={decimals ? "decimal" : "numeric"} autoComplete="off" maxLength={24} value={value} onChange={(e) => onChange(e.target.value)}
         aria-invalid={bad || undefined} aria-describedby={[help && `${id}-h`, bad && `${id}-e`].filter(Boolean).join(" ") || undefined} />
-      {bad && <span className="err" id={`${id}-e`} role="alert">{decimals ? "Use an amount in rupees, like 2,500." : "Use a whole number, like 2,000."}</span>}
+      {bad && <span className="err" id={`${id}-e`} role="alert">{decimals ? "Use an amount up to Rs 9,99,99,999, like 2,500." : "Use a whole number up to 9,99,99,999, like 2,000."}</span>}
     </div>
   );
 }
@@ -76,8 +76,10 @@ export function WaCalculator() {
           <li className="sum"><span>Total for the month</span><b>{fmtRs(e.total)}</b></li>
         </ul>
         {usage.authentication > waRates.authenticationTierFrom && <p>Meta charges a lower rate above {fmtCount(waRates.authenticationTierFrom)} authentication messages a month, so your real bill should be a little lower than this.</p>}
-        <a className="btn or" href={waLink(whatsappText(usage, e))} data-ev="click_whatsapp" rel="noopener">Send this estimate to us on WhatsApp</a>
-        <p className="tl-small">Opens WhatsApp with these totals written in. Nothing is sent until you press send there.</p>
+        {invalid
+          ? <p className="tl-small">Correct the marked number and you can send this estimate to us on WhatsApp.</p>
+          : <><a className="btn or" href={waLink(whatsappText(usage, e))} data-ev="click_whatsapp" rel="noopener">Send this estimate to us on WhatsApp</a>
+            <p className="tl-small">Opens WhatsApp with these totals written in. Nothing is sent until you press send there.</p></>}
       </div>
     </div>
   );

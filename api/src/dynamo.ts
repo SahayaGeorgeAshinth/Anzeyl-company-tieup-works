@@ -34,13 +34,19 @@ export function dynamoStore(table: string, client = DynamoDBDocumentClient.from(
       return Number(r.Item?.hits ?? 0);
     },
     async ping() { await client.send(new GetCommand({ TableName: table, Key: { pk: "HEALTH", sk: "HEALTH" } })); },
+    // Consistent reads: the dashboard asks for the session and the user moments after they are written, and a stale
+    // answer would send someone who just logged in back to the login page.
     async getUser(email) {
-      const r = await client.send(new GetCommand({ TableName: table, Key: { pk: `USER#${email}`, sk: "PROFILE" } }));
+      const r = await client.send(new GetCommand({ TableName: table, Key: { pk: `USER#${email}`, sk: "PROFILE" }, ConsistentRead: true }));
       return (r.Item as User | undefined) ?? null;
     },
     async createUser(u) {
       try {
-        await client.send(new PutCommand({ TableName: table, Item: { pk: `USER#${u.email}`, sk: "PROFILE", ...u }, ConditionExpression: "attribute_not_exists(pk)" }));
+        // The hash is salted, so the same hash is the SDK retrying this very write, not somebody else's account.
+        await client.send(new PutCommand({
+          TableName: table, Item: { pk: `USER#${u.email}`, sk: "PROFILE", ...u },
+          ConditionExpression: "attribute_not_exists(pk) OR #h = :h", ExpressionAttributeNames: { "#h": "hash" }, ExpressionAttributeValues: { ":h": u.hash },
+        }));
         return true;
       } catch (e) { if (e instanceof ConditionalCheckFailedException) return false; throw e; }
     },
@@ -48,7 +54,7 @@ export function dynamoStore(table: string, client = DynamoDBDocumentClient.from(
       await client.send(new PutCommand({ TableName: table, Item: { pk: `SESSION#${hash}`, sk: "SESSION", email, expiresAt, ttl: Math.ceil(expiresAt / 1000) } }));
     },
     async getSession(hash) {
-      const r = await client.send(new GetCommand({ TableName: table, Key: { pk: `SESSION#${hash}`, sk: "SESSION" } }));
+      const r = await client.send(new GetCommand({ TableName: table, Key: { pk: `SESSION#${hash}`, sk: "SESSION" }, ConsistentRead: true }));
       return r.Item ? { email: r.Item.email as string, expiresAt: r.Item.expiresAt as number } : null;
     },
     async deleteSession(hash) {

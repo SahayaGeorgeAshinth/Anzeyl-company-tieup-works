@@ -18,6 +18,7 @@ export interface Config {
   /** Separate inboxes for student enquiries, so they don't bury business ones. Defaults to leadTo. */ leadToStudents?: string[];
   /** Public site address for links in emails; defaults to the first allowed origin. */ siteUrl?: string;
   /** Send a confirmation to people who gave an email. Off until SES production access is approved. */ confirmEmails?: boolean;
+  /** Shortest time a "forgot password" answer takes, in ms, so an email being sent can't be told from no account. */ forgotMs?: number;
   /** Shown in the confirmation email when set. */ contactPhone?: string; contactEmail?: string;
 }
 export interface Deps { store: Store; mailer: Mailer; config: Config; log?: (msg: string, extra?: object) => void }
@@ -228,10 +229,11 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
     if ((await hit(`forgot-ip#${ipKey}`, 3600)) > 60) return tooMany("forgot-ip");
     const email = normEmail(clean(body.email, 254));
     if (!email) return json(422, { errors: { email: "Please enter a valid email address." } });
-    const sent = json(200, { ok: true });
-    if ((await hit(`forgot-em#${sha256(email)}`, 3600)) > 3) return sent;
+    const even = new Promise((r) => setTimeout(r, config.forgotMs ?? 0));
+    const sent = async () => { await even; return json(200, { ok: true }); };
+    if ((await hit(`forgot-em#${sha256(email)}`, 3600)) > 3) return sent();
     const user = await store.getUser(email);
-    if (!user) return sent;
+    if (!user) return sent();
     const token = newToken();
     await store.putReset(sha256(token), email, Date.now() + RESET_MIN * 60_000);
     // Greet by name only when it looks like one, so a sign-up name can't carry a link to somebody else's inbox.
@@ -243,7 +245,7 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
       "If this wasn't you, ignore this email. Your password stays the same.",
     ].join("\n") });
     log("reset.requested", {});
-    return sent;
+    return sent();
   }
 
   if (method === "POST" && path === "/api/auth/reset") {
@@ -254,7 +256,9 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
     const pe = validatePassword(body.password);
     if (pe) return json(422, { errors: { password: pe } });
     const r = await store.takeReset(sha256(token));
-    if (!r || r.expiresAt < Date.now()) return json(400, { error: "This reset link has expired or was already used. Ask for a new one." });
+    // A link sent before the last password change is dead too, so an older email can't undo it.
+    const before = r && (await store.getUser(r.email));
+    if (!r || r.expiresAt < Date.now() || (before?.pwAt && r.expiresAt - RESET_MIN * 60_000 <= before.pwAt)) return json(400, { error: "This reset link has expired or was already used. Ask for a new one." });
     const now = Date.now();
     if (!(await store.setPassword(r.email, await hashPassword(body.password as string), now))) return json(400, { error: "This reset link isn't valid. Ask for a new one." });
     const user = await store.getUser(r.email);

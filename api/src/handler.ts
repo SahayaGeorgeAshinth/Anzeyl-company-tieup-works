@@ -31,6 +31,7 @@ const config = {
   leadTo: list(env("LEAD_TO")),
   leadToStudents: list(env("LEAD_TO_STUDENTS", "")),
   confirmEmails: env("CONFIRM_EMAILS", "") === "1",
+  forgotMs: 1500,
   contactPhone: env("CONTACT_PHONE", ""),
   contactEmail: env("CONTACT_EMAIL", ""),
   siteName: env("SITE_NAME", "Anzeyl Solutions"),

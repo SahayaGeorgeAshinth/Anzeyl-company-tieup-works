@@ -91,7 +91,7 @@ function pages() {
 const PRESSURE = [
   /\b(?:only|just) (?:a few|few|\d+) (?:(?:seats?|spots?|places?|slots?) )?(?:left|remaining|available)\b/i, /\b(?:only|just) (?:a few|few|\d+) (?:seats?|spots?|slots?)\b/i,
   /(?<!in a |in no |no )\bhurry\b/i, /\b(?:last|final) chance\b/i, /\bact (?:now|fast)\b/i, /\blimited (?:seats?|slots?|time|period)\b/i,
-  /\b(?:seats?|slots?|places?|spots?) (?:are )?(?:filling|going|selling) fast\b/i, /\boffer (?:ends|expires|closes)\b/i,
+  /\b(?:seats?|slots?|places?|spots?) (?:are )?(?:filling|going|selling) fast\b/i, /(?<!\b(?:an|after the|before the) )\boffer (?:ends|expires|closes)\b/i,
 ];
 const PROMISE = [
   /\b100 ?(?:%|percent) (?:job|placement|guarantee|assured|selection|success|satisfaction)/i,
@@ -138,6 +138,8 @@ function html(list) {
     else if (!p) bad("The sitemap lists a page that was not built", l);
     else if (p.noindex) bad("The sitemap lists a page that tells Google not to list it", l);
   }
+  const listed = new Set(locs.map((l) => url(l)?.pathname));
+  if (locs.length) for (const p of list) if (!p.noindex && !listed.has(p.path)) bad("A page Google may list is not in the sitemap", p.path);
 }
 
 if (mode !== "words") settings();

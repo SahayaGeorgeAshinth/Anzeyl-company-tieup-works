@@ -16,5 +16,5 @@ export function NoGuidesLinks({ business }: { business?: boolean }) {
   const links = business
     ? [["Work out what WhatsApp will cost you", "/tools/whatsapp-cost-calculator/"], ["Write a one-page software brief", "/tools/project-brief/"], ["See each service, with its costs and limits", "/services/"]]
     : [["Read the free lessons", "/study-materials/"], ["Try the practice questions", "/practice/"], ["Take a timed mock test", "/mock-tests/"]];
-  return <><h2 className="sechead" style={{ marginBottom: 24 }}>Useful until then</h2><ul className="list">{links.map(([n, h]) => <li key={h}><Link href={h!}>{n}</Link></li>)}</ul></>;
+  return <><h2 className="sechead" style={{ marginBottom: 24 }}>Our first guides are still being checked. Try these until then.</h2><ul className="list">{links.map(([n, h]) => <li key={h}><Link href={h!}>{n}</Link></li>)}</ul></>;
 }

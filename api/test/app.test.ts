@@ -266,6 +266,27 @@ describe("password reset", () => {
     expect((await handle(req("POST", "/api/auth/login", { email: signup.email, password: "second long passphrase" }), deps)).status).toBe(200);
   });
 
+  it("ends every other reset link once the password is changed", async () => {
+    await setup();
+    for (let i = 0; i < 2; i++) await handle(req("POST", "/api/auth/forgot", { email: signup.email }), deps);
+    const [first, second] = mails.map((m) => tokenOf(m.text));
+    expect((await handle(req("POST", "/api/auth/reset", { token: second, password: "second long passphrase" }), deps)).status).toBe(200);
+    expect((await handle(req("POST", "/api/auth/reset", { token: first, password: "third long passphrase" }), deps)).status).toBe(400);
+    // A link asked for after the change still works.
+    await handle(req("POST", "/api/auth/forgot", { email: signup.email }), deps);
+    expect((await handle(req("POST", "/api/auth/reset", { token: tokenOf(mails[2]!.text), password: "fourth long passphrase" }), deps)).status).toBe(200);
+  });
+
+  it("takes as long for an unknown email as for a known one", async () => {
+    await setup();
+    deps.config.forgotMs = 150;
+    for (const email of [signup.email, "nobody@example.com"]) {
+      const from = performance.now();
+      await handle(req("POST", "/api/auth/forgot", { email }), deps);
+      expect(performance.now() - from, email).toBeGreaterThan(140);
+    }
+  });
+
   it("refuses unknown and expired links", async () => {
     await setup();
     expect((await handle(req("POST", "/api/auth/reset", { token: "not-a-real-token", password: "second long passphrase" }), deps)).status).toBe(400);

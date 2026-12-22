@@ -22,11 +22,11 @@ export function estimate(u: Usage): Estimate {
   return { lines, meta, providerFee, beforeTax, gst, total: paise(beforeTax + gst) };
 }
 
-/** Reads what people type ("10,000", "Rs 2,500"). Empty counts as 0; null means it is not a number we can use. */
+/** Reads what people type or paste ("10,000", "Rs 2,500", "2,500.00", or "2." on the way to "2.5"). Empty counts as 0; null means it is not a number we can use. */
 export function readNumber(v: string, decimals = false): number | null {
   const s = v.replace(/^\s*(?:rs\.?|₹)/i, "").replace(/[,\s]/g, "");
   if (!s) return 0;
-  return (decimals ? /^\d{1,8}(\.\d{1,2})?$/ : /^\d{1,8}$/).test(s) ? Number(s) : null;
+  return (decimals ? /^(\d{1,8}(\.\d{0,2})?|\.\d{1,2})$/ : /^\d{1,8}(\.0*)?$/).test(s) ? Number(s) : null;
 }
 export const fmtCount = (n: number) => n.toLocaleString("en-IN");
 export const fmtRs = (n: number) => `Rs ${n.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;

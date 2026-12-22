@@ -48,6 +48,9 @@ export function LeadForm({ variant = "business", title, defaultArea = "", topic 
       const q = sessionStorage.getItem(PREFILL);
       if (q && box) { box.value = q.slice(0, PROBLEM_MAX); sessionStorage.removeItem(PREFILL); }
     } catch {}
+    // A choice tapped before this script ran is still ticked on the page, but React doesn't know about it yet.
+    const early = form.current?.querySelector<HTMLInputElement>("[name=area]:checked")?.value;
+    if (early && early !== preset) setPick({ v: variant, area: early });
     // /contact/?for=student&topic=...&q=... is read here because the page is static, then taken out of the address.
     const u = new URL(location.href), g = (k: string) => u.searchParams.get(k) ?? "";
     if (!["for", "topic", "q"].some((k) => u.searchParams.has(k))) return;

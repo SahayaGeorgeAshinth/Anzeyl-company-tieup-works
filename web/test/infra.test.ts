@@ -68,6 +68,9 @@ describe("launch check", () => {
       put("web/out/index.html", page());
       const all = () => run(["--root", dir]);
       expect(all()).toBe("");
+      put("web/out/about/index.html", page("<p>An offer ends when its time passes.</p><h1>Hi</h1>", "https://real-site.in/about/"));
+      expect(all()).toMatch(/1 problem\.\n- A page Google may list is not in the sitemap:\n {4}\/about\//);
+      rmSync(path.join(dir, "web/out/about"), { recursive: true });
       put("content/facts.json", '{"a":{"value":"x","confirmed":false},"b":{"value":null,"requiredForLaunch":true}}');
       put("content/courses.json", '{"_note":"SAMPLE CONTENT","courses":[]}');
       put("content/release.json", '{"launchDate":null,"initial":20,"perWeek":3,"order":["ghost"]}');

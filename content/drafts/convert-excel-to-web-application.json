@@ -417,7 +417,7 @@
             [
               "20 out when 15 are left",
               "Stock cannot go below zero",
-              "Only 15 left"
+              "15 in stock"
             ],
             [
               "Changing an old entry",

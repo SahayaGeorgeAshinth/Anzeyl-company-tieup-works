@@ -17,7 +17,7 @@ export const cleanText = (v: unknown, max: number): string =>
 // ---- Phone ----
 export const PHONE_MAX = 32;
 export const IN_MOBILE = /^(?:(?:\+|00|0)?91)?0?([6-9]\d{9})$/;
-export const IN_LANDLINE = /^(?:(?:\+|00)91|0)([1-5]\d{9})$/;
+export const IN_LANDLINE = /^(?:(?:\+|00)910?|0)([1-5]\d{9})$/;
 export const FOREIGN = /^(?:\+|00)((?!91)[1-9]\d{7,14})$/;
 // First digit of each script people here may type in: Arabic, Urdu, Devanagari, Bengali, Gurmukhi, Gujarati, Odia,
 // Tamil, Telugu, Kannada, Malayalam and full width.

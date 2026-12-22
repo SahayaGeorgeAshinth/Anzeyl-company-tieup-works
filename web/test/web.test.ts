@@ -12,6 +12,7 @@ import { scripts } from "../src/app/services/_content/bot";
 import { AREAS, UPDATES_TEXT, leadContext } from "../src/lib/leadContext";
 import { fmtRupees, typingCost, typingText } from "../src/lib/typingCost";
 import { demoApi } from "../src/lib/demo";
+import { found, mailLink, type Lead } from "../src/components/AdminLeads";
 import sitemap from "../src/app/sitemap";
 import { site } from "../src/site";
 import { schedule, SERVICES } from "../../scripts/articles.mjs";
@@ -28,7 +29,7 @@ describe("form rules (mirror of the API)", () => {
 });
 
 describe("web and API agree on an enquiry", () => {
-  const PHONES = ["9876543210", "98765 43210", "+91-98765-43210", "09876543210", "919123456789", "080 41234567", "+971 50 123 4567", "00447911123456", "\u096F\u096E\u096D\u096C\u096B\u096A\u0969\u0968\u0967\u0966", "\u0CEF\u0CEE\u0CED\u0CEC\u0CEB\u0CEA\u0CE9\u0CE8\u0CE7\u0CE6", "12345", "5876543210", "+91 12", "98765abc10", ""];
+  const PHONES = ["9876543210", "98765 43210", "+91-98765-43210", "09876543210", "919123456789", "080 41234567", "+91 (0)44 2345 6789", "+971 50 123 4567", "00447911123456", "\u096F\u096E\u096D\u096C\u096B\u096A\u0969\u0968\u0967\u0966", "\u0CEF\u0CEE\u0CED\u0CEC\u0CEB\u0CEA\u0CE9\u0CE8\u0CE7\u0CE6", "12345", "5876543210", "+91 12", "98765abc10", ""];
   it("on phone numbers", () => { for (const p of PHONES) expect(normPhone(p), p).toBe(server.normPhone(p)); });
   it("on emails", () => { for (const e of ["a@b.co", "a.b+c@mail.example.in", "a@b", "a b@c.com", "a@-b.com", "a@b..com", "@b.com"]) expect(rules.email!(e) === true, e).toBe(server.normEmail(e) !== null); });
   it("on what is required", () => {
@@ -144,5 +145,17 @@ describe("typing cost", () => {
   });
   it("shows nothing until all four numbers make sense", () => {
     for (const x of [{ perDay: 0 }, { minutes: 0 }, { days: 32 }, { rate: Number.NaN }, { minutes: 601 }]) expect(typingCost({ perDay: 1, minutes: 1, days: 1, rate: 1, ...x })).toBeNull();
+  });
+});
+
+describe("leads dashboard", () => {
+  const l = { id: "abcdef00", name: "Asha", phone: "+919876543210", email: "a@b.co", company: "", area: "", topic: "", problem: "", source: "" } as unknown as Lead;
+  it("finds a phone number however it is typed", () => {
+    for (const q of ["98765 43210", "098765-43210", "+91 98765 43210", "919876543210", "43210", "+91 98765", "asha", "ABCDEF"]) expect(found(l, q), q).toBe(true);
+    for (const q of ["98765 43211", "ravi"]) expect(found(l, q), q).toBe(false);
+  });
+  it("can't be made to add recipients to a mail link", () => {
+    expect(mailLink("a?bcc=x&body=y@evil.com")).toBe("mailto:a%3Fbcc%3Dx%26body%3Dy@evil.com");
+    expect(mailLink("a.b@c.in")).toBe("mailto:a.b@c.in");
   });
 });

@@ -71,6 +71,6 @@ export const website: ServiceContent = {
   related: [
     ["Mobile apps", "/services/mobile-app-development/", "Find out if you need an app as well"],
     ["Website AI chatbots", "/services/ai-chatbot/", "For sites where visitors ask many different questions"],
-    ["Business guides", "/business-guides/", "Costs, vendors and tools, in plain English"],
+    ["Project brief builder", "/tools/project-brief/", "Write down what you need before you ask anyone for a quote"],
   ],
 };
