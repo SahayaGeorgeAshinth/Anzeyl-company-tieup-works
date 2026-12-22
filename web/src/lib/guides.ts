@@ -23,6 +23,8 @@ export const guides = articles.filter((a) => a.audience === "student");
 export const businessGuides = articles.filter((a) => a.audience === "business");
 export const guidePath = (g: { slug: string; audience: string }) => `/${g.audience === "business" ? "business-guides" : "guides"}/${g.slug}/`;
 export const getGuide = (slug: string, audience: Audience = "student") => articles.find((g) => g.slug === slug && g.audience === audience);
+/** Address of the one plain page built for a side that has no live articles. */
+export const NO_GUIDE = "not-here-yet";
 export const guidesFor = (course: string) => guides.filter((g) => g.course === course);
 export const guidesForService = (service: string) => businessGuides.filter((g) => g.service === service);
 

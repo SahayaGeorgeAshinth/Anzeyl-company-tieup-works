@@ -13,6 +13,8 @@ locals {
     "object-src 'none'",
     "upgrade-insecure-requests",
   ])
+  # Without a Hostinger IP the site is AWS only: S3 is the one place pages come from.
+  use_hostinger = var.hostinger_ip != ""
   managed = {
     caching_optimized = "658327ea-f89d-4fab-a63d-7e88639e58f6"
     caching_disabled  = "4135ea2d-6df8-44a3-9df3-4b5a84be39ad"
@@ -25,32 +27,19 @@ resource "random_password" "origin_secret" {
 }
 
 resource "aws_cloudfront_origin_access_control" "s3" {
-  name                              = "anzeyl-failover-oac"
+  name                              = "anzeyl-site-oac"
   origin_access_control_origin_type = "s3"
   signing_behavior                  = "always"
   signing_protocol                  = "sigv4"
 }
 
-# Adds index.html to folder URLs (S3 can't do that on its own) and sends www to the bare domain.
+# Adds index.html to folder URLs (S3 can't do that on its own) and sends www, missing slashes and doubled slashes
+# to one address. Tested by web/test/infra.test.ts.
 resource "aws_cloudfront_function" "rewrite" {
   name    = "anzeyl-rewrite"
   runtime = "cloudfront-js-2.0"
   publish = true
-  code    = <<-JS
-    function handler(event) {
-      var req = event.request;
-      var host = req.headers.host ? req.headers.host.value : "";
-      if (host.indexOf("www.") === 0) {
-        return { statusCode: 301, statusDescription: "Moved Permanently", headers: { location: { value: "https://" + host.slice(4) + req.uri } } };
-      }
-      var uri = req.uri;
-      if (uri.endsWith("/")) { req.uri = uri + "index.html"; }
-      else if (uri.lastIndexOf(".") < uri.lastIndexOf("/")) {
-        return { statusCode: 301, statusDescription: "Moved Permanently", headers: { location: { value: uri + "/" } } };
-      }
-      return req;
-    }
-  JS
+  code    = templatefile("${path.module}/functions/rewrite.js", { domain = var.domain })
 }
 
 resource "aws_cloudfront_response_headers_policy" "security" {
@@ -109,34 +98,37 @@ resource "aws_cloudfront_distribution" "site" {
   enabled             = true
   is_ipv6_enabled     = true
   http_version        = "http2and3"
-  comment             = "anzeylsolutions.in: Hostinger primary, S3 failover, Lambda API"
+  comment             = local.use_hostinger ? "${var.domain}: Hostinger, S3 failover, Lambda API" : "${var.domain}: S3 and Lambda API"
   aliases             = [var.domain, "www.${var.domain}"]
   price_class         = "PriceClass_200" # includes India edge locations
   default_root_object = "index.html"
 
-  origin {
-    origin_id   = "hostinger"
-    domain_name = var.origin_host
-    custom_origin_config {
-      http_port                = 80
-      https_port               = 443
-      origin_protocol_policy   = "https-only"
-      origin_ssl_protocols     = ["TLSv1.2"]
-      origin_read_timeout      = 10
-      origin_keepalive_timeout = 5
-    }
-    # Fail over fast: one try, 3 seconds to connect.
-    connection_attempts = 1
-    connection_timeout  = 3
-    custom_header {
-      name  = "X-Origin-Verify"
-      value = random_password.origin_secret.result
+  dynamic "origin" {
+    for_each = local.use_hostinger ? [local.origin_host] : []
+    content {
+      origin_id   = "hostinger"
+      domain_name = origin.value
+      custom_origin_config {
+        http_port                = 80
+        https_port               = 443
+        origin_protocol_policy   = "https-only"
+        origin_ssl_protocols     = ["TLSv1.2"]
+        origin_read_timeout      = 10
+        origin_keepalive_timeout = 5
+      }
+      # Fail over fast: one try, 3 seconds to connect.
+      connection_attempts = 1
+      connection_timeout  = 3
+      custom_header {
+        name  = "X-Origin-Verify"
+        value = random_password.origin_secret.result
+      }
     }
   }
 
   origin {
-    origin_id                = "s3-failover"
-    domain_name              = aws_s3_bucket.failover.bucket_regional_domain_name
+    origin_id                = "s3"
+    domain_name              = aws_s3_bucket.site.bucket_regional_domain_name
     origin_access_control_id = aws_cloudfront_origin_access_control.s3.id
   }
 
@@ -155,15 +147,19 @@ resource "aws_cloudfront_distribution" "site" {
     }
   }
 
-  origin_group {
-    origin_id = "site"
-    failover_criteria { status_codes = [500, 502, 503, 504] }
-    member { origin_id = "hostinger" }
-    member { origin_id = "s3-failover" }
+  dynamic "origin_group" {
+    for_each = local.use_hostinger ? [1] : []
+    content {
+      origin_id = "hostinger-then-s3"
+      # 403 is here because Hostinger answers it when its copy of the origin secret is wrong or missing.
+      failover_criteria { status_codes = [403, 500, 502, 503, 504] }
+      member { origin_id = "hostinger" }
+      member { origin_id = "s3" }
+    }
   }
 
   default_cache_behavior {
-    target_origin_id           = "site"
+    target_origin_id           = local.use_hostinger ? "hostinger-then-s3" : "s3"
     viewer_protocol_policy     = "redirect-to-https"
     allowed_methods            = ["GET", "HEAD", "OPTIONS"]
     cached_methods             = ["GET", "HEAD"]
@@ -188,6 +184,8 @@ resource "aws_cloudfront_distribution" "site" {
     response_headers_policy_id = aws_cloudfront_response_headers_policy.security.id
   }
 
+  # Do not add a 403 mapping: it would replace the API's own 403 answers. Missing files give a 404 from S3
+  # because the bucket policy lets CloudFront list the bucket (s3.tf).
   custom_error_response {
     error_code            = 404
     response_code         = 404

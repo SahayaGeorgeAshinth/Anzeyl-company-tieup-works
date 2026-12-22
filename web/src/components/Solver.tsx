@@ -60,7 +60,7 @@ export function Solver() {
         <div className="res"><div className="k">Result</div><div className="v"><span className="vt">{cur[2]}</span>{sizer(2)}</div></div>
       </div>
       <div className="sfoot">
-        <span>Sample problems and solutions</span>
+        <span>Example problems and solutions</span>
         <div className="dots" role="group" aria-label="Examples">
           <button type="button" className="pp-btn" aria-label={playing ? "Pause examples" : "Play examples"} aria-pressed={!playing} onClick={() => setPlaying((p) => !p)}>{playing ? "❚❚" : "▶"}</button>
           {SC.map((_, j) => <button key={j} type="button" aria-current={j === i ? "true" : undefined} aria-label={`Example ${j + 1}: ${SC[j]![0]}`} onClick={() => pick(j)}><i /></button>)}

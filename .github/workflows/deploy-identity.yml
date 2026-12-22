@@ -1,0 +1,19 @@
+# Prints the name GitHub gives the Deploy job when it signs in to AWS. Terraform needs the exact text as github_subject.
+# Run it by hand once, after the repository is in the account that will keep it (a rename or transfer changes the text).
+name: Show deploy identity
+on: workflow_dispatch
+permissions:
+  id-token: write
+jobs:
+  show:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: production # must match the Deploy job, because the name includes the environment
+    steps:
+      - name: Print github_subject
+        # Only the sub claim is printed, never the token.
+        run: |
+          curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=sts.amazonaws.com" \
+            | node -e 'let s="";process.stdin.on("data",(d)=>s+=d).on("end",()=>{const c=JSON.parse(Buffer.from(JSON.parse(s).value.split(".")[1],"base64url"));console.log(`github_subject = "${c.sub}"`);console.log(`ref            = "${c.ref}"`)})' \
+            | tee -a "$GITHUB_STEP_SUMMARY"

@@ -1,3 +1,9 @@
+"use client";
+import { useState } from "react";
+import { usePathname } from "next/navigation";
+import { has } from "@/lib/facts";
+import { waText, type Variant } from "@/lib/leadContext";
+import { site, waLink, phoneIsPlaceholder, phoneDisplay, addressLine } from "@/site";
 import { LeadForm } from "./LeadForm";
 
 // Line icons for the contact cards (the old Unicode symbols rendered tiny and differently on every device).
@@ -12,27 +18,42 @@ const Ic = ({ k, bg, fg }: { k: keyof typeof I; bg?: string; fg?: string }) => (
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">{I[k]}</svg>
   </b>
 );
-import { site, waLink, phoneIsPlaceholder, phoneDisplay, addressLine } from "@/site";
 
-export interface ContactProps { variant?: "business" | "student"; heading: string; lead: string; area?: string; topic?: string; switchable?: boolean }
+export interface ContactProps { variant?: Variant; heading: string; lead: string; area?: string; topic?: string; switchable?: boolean }
 export function Contact({ variant = "business", heading, lead, area, topic, switchable }: ContactProps) {
+  const path = usePathname() ?? "/";
+  const [side, setSide] = useState<Variant>(variant);
+  const student = side === "student";
+  const call = !phoneIsPlaceholder && <a key="call" href={`tel:${site.phone}`} data-ev="click_call"><Ic k="call" /><span>Call<small>{phoneDisplay}</small></span></a>;
+  const wa = !phoneIsPlaceholder && <a key="wa" href={waLink(waText(path, topic, student))} data-ev="click_whatsapp" rel="noopener"><Ic k="wa" bg="#15803d" /><span>WhatsApp<small>Chat with the team</small></span></a>;
+  const head = <><h2>{heading}</h2><p className="lead">{lead}</p></>;
+  const ways = (
+    <div className="ways" key="ways">
+      {/* Owners tend to call. Students mostly prefer to write. */}
+      {student ? [wa, call] : [call, wa]}
+      <a href={`mailto:${site.email}`}><Ic k="mail" bg="var(--vi)" /><span>Email<small>{site.email}</small></span></a>
+      <div><Ic k="pin" bg="var(--or)" fg="var(--ink)" /><span>{has("officeVisits") ? "Visit" : "Address"}<small>{addressLine}</small></span></div>
+    </div>
+  );
+  const form = <LeadForm key="form" variant={side} defaultArea={area} topic={topic} onVariant={switchable ? setSide : undefined} />;
   return (
     <section className="sec" id="contact" style={{ paddingTop: 40 }}>
       <div className="w">
-        <div className="connect">
-          <div>
-            <h2>{heading}</h2>
-            <p className="lead">{lead}</p>
-            <div className="ways">
-              <a href={`tel:${site.phone}`} data-ev="click_call"><Ic k="call" /><span>Call<small>{phoneIsPlaceholder ? "Number to confirm with Anzeyl" : phoneDisplay}</small></span></a>
-              <a href={waLink()} data-ev="click_whatsapp" rel="noopener"><Ic k="wa" bg="#1fa855" /><span>WhatsApp<small>Chat with the team</small></span></a>
-              <a href={`mailto:${site.email}`}><Ic k="mail" bg="var(--vi)" /><span>Email<small>{site.email}</small></span></a>
-              <div><Ic k="pin" bg="var(--or)" fg="var(--ink)" /><span>Visit<small>{addressLine}</small></span></div>
+        {switchable ? (
+          <div className="connect sw">
+            <div className="chead">
+              {head}
+              <fieldset className="pick who">
+                <legend>Which are you?</legend>
+                <div className="opts">{([["business", "I run a business"], ["student", "I am a student"]] as const).map(([v, label]) => (
+                  <label key={v}><input type="radio" name="who" value={v} checked={side === v} onChange={() => setSide(v)} /><span>{label}</span></label>
+                ))}</div>
+              </fieldset>
             </div>
+            {/* On phones this is the reading order: owners see Call and WhatsApp first, students the form. */}
+            {student ? [form, ways] : [ways, form]}
           </div>
-          <LeadForm variant={variant} defaultArea={area} topic={topic} switchable={switchable} />
-        </div>
-        {phoneIsPlaceholder && <p className="note">Phone and WhatsApp numbers are placeholders until Anzeyl confirms them.</p>}
+        ) : <div className="connect"><div>{head}{ways}</div>{form}</div>}
       </div>
     </section>
   );

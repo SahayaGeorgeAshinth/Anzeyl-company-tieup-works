@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
 import { AuthForm } from "@/components/AuthForm";
-export const metadata: Metadata = { title: "Create a free student account", description: "Create a free Anzeyl learning portal account: study materials, practice questions and timed mock tests for AI, web development, data analytics and placement prep.", alternates: { canonical: "/signup/" } };
+import { pageMeta } from "@/lib/meta";
+export const metadata = pageMeta({ title: "Create a free student account", path: "/signup/", noindex: true, description: "Create a free Anzeyl learning portal account to save your practice progress and mock test scores. You can try everything first without one." });
 export default function Signup() { return <section className="auth"><AuthForm mode="signup" /></section>; }

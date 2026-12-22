@@ -1,5 +1,4 @@
 import Link from "next/link";
-import type { Metadata } from "next";
 import { Greeting } from "@/components/Greeting";
 import { Orb } from "@/components/Orb";
 import { Pass } from "@/components/Pass";
@@ -12,74 +11,73 @@ import { courses } from "@/lib/content";
 import { guides, guidePath } from "@/lib/guides";
 import { Faq, type QA } from "@/components/Faq";
 import { JsonLd } from "@/components/Text";
-import { site, ogImage, addressLine } from "@/site";
+import { fact, has } from "@/lib/facts";
+import { pageMeta } from "@/lib/meta";
+import { list, plural } from "@/components/studentText";
+import { site, addressLine } from "@/site";
 
-const TITLE = "AI Courses, Mock Tests and Internships in Bengaluru";
-const DESC = "AI and machine learning, full stack, data analytics and placement prep courses in HSR Layout, Bengaluru. Study materials, practice questions, timed mock tests and internships on real client projects.";
-export const metadata: Metadata = {
-  title: TITLE,
-  description: DESC,
-  alternates: { canonical: "/students/" },
-  openGraph: { type: "website", siteName: site.name, locale: "en_IN", url: "/students/", title: `${TITLE} | Anzeyl`, description: DESC, images: [ogImage] },
-};
+export const metadata = pageMeta({
+  title: "AI Courses and Mock Tests in Bengaluru",
+  description: "AI, full stack, data analytics and placement prep in HSR Layout, Bengaluru, with study guides, practice questions and timed mock tests online.",
+  path: "/students/",
+});
 
-const list = (a: string[]) => (a.length > 1 ? `${a.slice(0, -1).join(", ")} and ${a.at(-1)}` : a[0] ?? "");
-// Answers drawn from what the site already promises; Anzeyl to confirm before launch.
+// Only answers the site itself proves. Internship terms live on /internships/, where each one comes from facts.json.
 const FAQ: QA[] = [
-  ["Which courses can I take?", `${list(courses.map((c) => c.title))}. Every course comes with study materials, topic-wise practice questions and a timed mock test in one portal.`],
-  ["Are the practice questions and mock tests free to try?", "Yes. Practice questions show the explanation as soon as you answer. Create a free account to take a timed mock test, and your scores are saved to your dashboard so you can see your progress."],
-  ["How does the internship work?", "Apply with your skills and what you want to build. We match you to a live client project or one of our own AI products, and a mentor reviews your code every week. You finish with a certificate, a portfolio of real work and a reference."],
-  ["Can an internship lead to a job?", "Strong interns can be considered for roles on the team. Either way, you leave with live products to show recruiters, not just a certificate."],
-  ["Where are you, and can I learn online?", `We're at ${addressLine}. Study materials, practice questions and mock tests are all online, so you can learn from anywhere.`],
+  ["Which courses can I ask about?", `${list(courses.map((c) => c.title))}. Each one has free lessons, practice questions and a timed mock test on this site, so you can try the subject first.`],
+  ["Are the practice questions and mock tests free?", "Yes, and you do not need an account. You see the reason for every answer. Create a free account only if you want to save your scores and see your progress."],
+  ["Do you offer internships?", "See the internships page for open roles, what we can tell you up front and how to check us before you apply."],
+  ["Do I need to know coding before I start?", "Not for the first lessons. Start with the free lesson in your track, then try its practice set. If most of it makes sense, you are at the right level."],
+  ["Where are you, and can I learn online?", `We're at ${addressLine}. The lessons, practice questions and mock tests are all online, so you can use them from anywhere.`],
 ];
 
 export default function Students() {
+  const reply = fact("replyPromise");
   return (
     <>
       <section className="hero" id="top"><div className="w"><div className="stage"><div className="hgrid">
         <div>
           <h1><Words lines={["Learn to solve real problems with AI."]} /></h1>
-          <p className="sub">AI, full stack and data analytics courses in Bengaluru, with study materials, practice questions and timed mock tests in one portal. Then intern on the problems real businesses bring us.</p>
-          <div className="ctas"><a className="btn or" href="#contact">Apply for an internship</a><Link className="btn gh" href="/mock-tests/">Try a free mock test</Link></div>
-          <ul className="trust" aria-label="What you get"><li>Practice with instant explanations</li><li>Weekly mentor code reviews</li><li>Certificate and reference</li></ul>
+          <p className="sub">AI, full stack, data analytics and placement prep courses in Bengaluru, with lessons, practice questions and timed mock tests in one portal.</p>
+          <div className="ctas"><Link className="btn or" href="/mock-tests/">Try a free mock test</Link><Link className="btn gh" href="/internships/">See internships</Link></div>
+          <ul className="trust" aria-label="What you get"><li>No account needed to practise</li><li>The reason for every answer</li><li>Free study guides</li></ul>
         </div>
         <div className="orbcol"><Greeting line="Ready to build something real?" /><Orb k={1.35} className="orb st"><Pass /></Orb></div>
       </div></div></div></section>
 
-      <Marquee label="Tracks you can learn" items={["AI and machine learning", "Full stack web development", "Data analytics", "Aptitude and placement prep", "Python", "Prompt engineering"]} />
+      <Marquee label="Courses and free lessons" items={courses.flatMap((c) => [c.title, ...c.lessons.slice(0, 1).map((l) => l.title)])} />
 
       <section className="sec dark" id="why" style={{ marginTop: 72, paddingBottom: 0 }}><div className="w">
+        <h2 className="vh">How you learn here</h2>
         <div className="split">
-          <div><Statement text="Every business has a problem. Be the one who solves it. Businesses bring us their problems. Our teams build the AI that solves them. As an intern, you build it with them." /></div>
-          <ChatDemo status="Demo: built with interns" />
+          <div><Statement text="Every business has a problem. Be the one who solves it. Learn the idea, practise until it sticks, then build something small that works." /></div>
+          <ChatDemo status="Demo conversation" />
         </div>
         <div className="gridx">
-          <div className="cell"><Icon k="flow" /><p className="pb">Real client projects</p><h3>Work on problems businesses actually have</h3></div>
-          <div className="cell"><Icon k="doc" /><p className="pb">Weekly code reviews</p><h3>A mentor reads your code every week</h3></div>
-          <div className="cell"><Icon k="bars" /><p className="pb">A real portfolio</p><h3>Show recruiters live products, not just certificates</h3></div>
-          <div className="cell"><Icon k="chat" /><p className="pb">A path into the team</p><h3>Strong interns can be considered for roles</h3></div>
-          <a className="cell cta" href="#contact" style={{ gridColumn: "1/-1", padding: 56, borderRadius: 28, marginTop: 24 }}>
-            <div><p className="pb" style={{ color: "var(--ink)", opacity: 0.75 }}>Ready?</p><h3 style={{ fontSize: "clamp(26px,3vw,40px)" }}>Don&apos;t just learn AI. Solve something with it.</h3></div>
+          <div className="cell"><Icon k="doc" /><p className="pb">Learn</p><h3>Read free lessons and guides on your phone</h3></div>
+          <div className="cell"><Icon k="chat" /><p className="pb">Practise</p><h3>See the reason behind every answer</h3></div>
+          <div className="cell"><Icon k="bars" /><p className="pb">Test yourself</p><h3>Take a timed test, marked question by question</h3></div>
+          <div className="cell"><Icon k="flow" /><p className="pb">Build</p><h3>Finish one project you can show and explain</h3></div>
+          <Link className="cell cta" href="/tools/internship-readiness/" style={{ gridColumn: "1/-1", padding: 56, borderRadius: 28, marginTop: 24 }}>
+            <div><p className="pb" style={{ color: "var(--ink)", opacity: 0.75 }}>Check if you are ready</p><h3 style={{ fontSize: "clamp(26px,3vw,40px)" }}>Don&apos;t just learn AI. Solve something with it.</h3></div>
             <span className="ar" aria-hidden="true">→</span>
-          </a>
+          </Link>
         </div>
-        <p className="note">Example content, to confirm with Anzeyl.</p>
       </div>
       <DotWave />
       </section>
 
       <section className="sec" id="courses"><div className="w">
-        <div className="shead"><div className="r"><h2>From first line of code to job-ready.</h2><p>Courses in AI, web development and data analytics, with study materials, topic-wise practice and timed mock tests in one portal.</p></div></div>
+        <div className="shead"><div className="r"><h2>From your first line of code to your first project.</h2><p>Start with the free lessons, practise by topic, then take the timed test. Ask us about joining when you know the track suits you.</p></div></div>
         <div className="bento">
           <div className="card lv s7"><span className="t">Courses</span><h3>Pick a track. Learn by building.</h3>
-            <div className="courses">{courses.map((c) => <Link key={c.slug} href={`/courses/${c.slug}/`}>{c.title}<small>{c.weeks} weeks</small></Link>)}</div>
+            <div className="courses">{courses.map((c) => <Link key={c.slug} href={`/courses/${c.slug}/`}>{c.title}<small>{has("courseDurations") ? plural(c.weeks, "week") : c.level}</small></Link>)}</div>
             <Link className="go" href="/courses/">See all courses</Link></div>
           <div className="card dk s5"><span className="t">Mock tests</span><h3>Timed. Scored. Reviewed, question by question.</h3>
             <svg className="ring" style={{ top: "auto", bottom: 40, right: 40 }} viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="40" fill="none" stroke="#2d241e" strokeWidth="8" /><circle cx="48" cy="48" r="40" fill="none" stroke="#ff6a2b" strokeWidth="8" strokeLinecap="round" strokeDasharray="251" strokeDashoffset="43" transform="rotate(-90 48 48)" /></svg>
-            <div className="big" style={{ marginTop: "auto" }} data-count="83">83%</div><p>Sample score on a full-length test</p>
+            <div className="big" style={{ marginTop: "auto" }} data-count="83">83%</div><p>Example score on a practice test</p>
             <Link className="go" href="/mock-tests/">Try a free test</Link></div>
         </div>
-        <p className="note">Sample course names and durations.</p>
       </div></section>
 
       <section className="sec" id="guides" style={{ paddingTop: 0 }}><div className="w">
@@ -93,22 +91,17 @@ export default function Students() {
             </Link>
           ))}
         </div>
-        <p style={{ marginTop: 32 }}><Link className="btn gh" href="/guides/">All {guides.length} study guides</Link></p>
+        <p style={{ marginTop: 32 }}><Link className="btn gh" href="/guides/">See all study guides</Link></p>
       </div></section>
 
       <section className="sec dark" id="internships"><div className="w">
-        <div className="shead"><div className="r"><h2>Your path into real AI work.</h2><p>Work on live client projects and our own products, with a mentor who reviews your code every week.</p></div></div>
-        <div className="steps">
-          {[["Apply", "Tell us your skills and what you want to build."], ["Get matched", "Join a client project or one of our AI products."], ["Build and ship", "Weekly code reviews with your mentor."], ["Graduate", "Certificate, portfolio and a reference."]].map(([h, p], i) => (
-            <div className="step" key={h}><div className="n">0{i + 1}</div><h3>{h}</h3><p>{p}</p></div>
-          ))}
-        </div>
-        <div className="secta"><a className="btn or" href="#contact">Apply for an internship</a><Link className="btn gh" href="/courses/">Start with a course</Link></div>
+        <div className="shead" style={{ marginBottom: 0 }}><div className="r"><h2>Looking for an internship?</h2><p>Open roles, what we can tell you up front and how to check us first are all on one page. If you are not sure you are ready, take the short check and get a free 4-week plan.</p></div></div>
+        <div className="secta"><Link className="btn or" href="/internships/">See internships</Link><Link className="btn gh" href="/tools/internship-readiness/">Check if you&apos;re ready</Link></div>
       </div></section>
 
-      <Faq heading="Questions students ask us." items={FAQ} note="Answers to confirm with Anzeyl." />
+      <Faq heading="Questions students ask us." items={FAQ} />
 
-      <Contact variant="student" heading="Ask about a course or internship." lead="Tell us where you are and what you want to build. We reply the same working day." />
+      <Contact variant="student" heading="Ask about a course or internship." lead={`Tell us your year and what you want to learn.${reply ? ` We reply ${reply}.` : ""}`} />
       <JsonLd data={{
         "@context": "https://schema.org",
         "@type": "ItemList",

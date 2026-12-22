@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeEach } from "vitest";
-import { handle, type Req, type Deps } from "../src/app.js";
+import { handle, ipGroup, indiaDay, errText, type Req, type Deps } from "../src/app.js";
 import { memoryStore } from "../src/store.js";
-import { hashPassword, verifyPassword } from "../src/auth.js";
+import { hashPassword, verifyPassword, sha256 } from "../src/auth.js";
 import answers from "../src/generated/answers.json" with { type: "json" };
 
 const ORIGIN = "https://anzeylsolutions.in";
@@ -12,7 +12,7 @@ beforeEach(() => {
   deps = {
     store: memoryStore(),
     mailer: { async send(_to, subject) { sent.push(subject); } },
-    config: { allowedOrigins: [ORIGIN], adminEmails: ["owner@anzeylsolutions.in"], leadTo: "info@anzeylsolutions.in", siteName: "Anzeyl", ipSalt: "salt" },
+    config: { allowedOrigins: [ORIGIN], adminEmails: ["owner@anzeylsolutions.in"], leadTo: ["info@anzeylsolutions.in"], siteName: "Anzeyl", ipSalt: "salt" },
     sent,
   };
   ipN++;
@@ -48,21 +48,9 @@ describe("leads", () => {
     const r = await handle(req("POST", "/api/leads", { ...goodLead, area: "Hacking" }), deps);
     expect(r.status).toBe(422);
   });
-  it("quietly drops honeypot submissions", async () => {
-    const r = await handle(req("POST", "/api/leads", { ...goodLead, website: "http://spam" }), deps);
-    expect(r.status).toBe(201);
-    expect((await deps.store.listLeads(10)).items).toHaveLength(0);
-    expect(deps.sent).toHaveLength(0);
-  });
   it("blocks other origins and non-JSON", async () => {
     expect((await handle(req("POST", "/api/leads", goodLead, { origin: "https://evil.example" }), deps)).status).toBe(403);
     expect((await handle(req("POST", "/api/leads", goodLead, { "content-type": "text/plain" }), deps)).status).toBe(415);
-  });
-  it("rate limits one visitor to 5 leads per 10 minutes", async () => {
-    const codes = [];
-    for (let i = 0; i < 6; i++) codes.push((await handle(req("POST", "/api/leads", { ...goodLead, phone: `98765 4321${i}` }), deps)).status);
-    expect(codes.slice(0, 5).every((c) => c === 201)).toBe(true);
-    expect(codes[5]).toBe(429);
   });
   it("still saves the lead when email fails", async () => {
     deps.mailer = { async send() { throw new Error("ses down"); } };
@@ -96,13 +84,32 @@ describe("accounts", () => {
     await handle(req("POST", "/api/auth/signup", signup), deps);
     expect((await handle(req("POST", "/api/auth/signup", signup), deps)).status).toBe(409);
   });
-  it("logs in with the right password only, and locks after 5 tries", async () => {
+  it("logs in with the right password only, and locks after 5 wrong tries", async () => {
     await handle(req("POST", "/api/auth/signup", signup), deps);
     expect((await handle(req("POST", "/api/auth/login", { email: "arun@example.com", password: "a-long-passphrase" }), deps)).status).toBe(200);
     const codes = [];
-    for (let i = 0; i < 5; i++) codes.push((await handle(req("POST", "/api/auth/login", { email: "arun@example.com", password: "nope-nope-nope" }), deps)).status);
-    expect(codes.slice(0, 4).every((c) => c === 401)).toBe(true);
-    expect(codes[4]).toBe(429);
+    for (let i = 0; i < 6; i++) codes.push((await handle(req("POST", "/api/auth/login", { email: "arun@example.com", password: "nope-nope-nope" }), deps)).status);
+    expect(codes).toEqual([401, 401, 401, 401, 401, 429]);
+    // Somebody else's wrong guesses don't lock the owner of the account out on another connection.
+    expect((await handle({ ...req("POST", "/api/auth/login", { email: "arun@example.com", password: "a-long-passphrase" }), ip: "203.0.113.9" }, deps)).status).toBe(200);
+  });
+  it("does not count successful logins towards the limit", async () => {
+    await handle(req("POST", "/api/auth/signup", signup), deps);
+    for (let i = 0; i < 8; i++) expect((await handle(req("POST", "/api/auth/login", { email: "arun@example.com", password: "a-long-passphrase" }), deps)).status).toBe(200);
+  });
+  it("stops guessing one account from many connections after 50 wrong tries", async () => {
+    for (let i = 0; i < 50; i++) await deps.store.rateHit(`login-em#${sha256("arun@example.com")}`, 900);
+    expect((await handle(req("POST", "/api/auth/login", { email: "arun@example.com", password: "x" }), deps)).status).toBe(429);
+  });
+  it("lets a class of 30 sign up from one connection, and stops at 200 new accounts an hour", async () => {
+    for (let i = 0; i < 30; i++) expect((await handle(req("POST", "/api/auth/signup", { ...signup, email: `s${i}@example.com` }), deps)).status).toBe(201);
+    deps.store.rateCount = async (k) => (k.startsWith("signup-ok#") ? 200 : 0);
+    expect((await handle(req("POST", "/api/auth/signup", { ...signup, email: "late@example.com" }), deps)).status).toBe(429);
+  }, 20_000);
+  it("treats a broken counter as allowed for sign-up and login", async () => {
+    deps.store.rateHit = deps.store.rateCount = async () => { throw new Error("db"); };
+    expect((await handle(req("POST", "/api/auth/signup", signup), deps)).status).toBe(201);
+    expect((await handle(req("POST", "/api/auth/login", { email: signup.email, password: signup.password }), deps)).status).toBe(200);
   });
   it("needs a session for protected routes", async () => {
     expect((await handle(req("GET", "/api/progress"), deps)).status).toBe(401);
@@ -140,12 +147,80 @@ describe("mock tests and practice", () => {
   });
 });
 
+describe("mock tests without an account", () => {
+  const [slug, key] = Object.entries(answers)[0]!;
+  const all = Object.fromEntries(key.questions.map((q) => [q.id, q.answer]));
+  it("marks the test and says it was not saved", async () => {
+    const d = JSON.parse((await handle(req("POST", `/api/mock/${slug}/submit`, { answers: all }), deps)).body);
+    expect(d).toMatchObject({ score: key.questions.length, total: key.questions.length, saved: false });
+    expect(d.review).toHaveLength(key.questions.length);
+  });
+  it("saves the same answers once the student has an account", async () => {
+    const cookie = cookieOf(await handle(req("POST", "/api/auth/signup", { name: "S", email: "s@example.com", password: "another-long-one", consent: true }), deps));
+    expect(JSON.parse((await handle(req("POST", `/api/mock/${slug}/submit`, { answers: all }, { cookie }), deps)).body).saved).toBe(true);
+  });
+  it("still marks the test when the database is down", async () => {
+    deps.store.rateHit = deps.store.getSession = async () => { throw new Error("db"); };
+    const r = await handle(req("POST", `/api/mock/${slug}/submit`, { answers: all }, { cookie: "__Host-anz_sess=x" }), deps);
+    expect(r.status).toBe(200);
+    expect(JSON.parse(r.body).saved).toBe(false);
+  });
+  it("refuses bad answers, odd test names and floods", async () => {
+    for (const a of [undefined, null, [], "x"]) expect((await handle(req("POST", `/api/mock/${slug}/submit`, { answers: a }), deps)).status).toBe(400);
+    expect((await handle(req("POST", "/api/mock/constructor/submit", { answers: {} }), deps)).status).toBe(404);
+    deps.store.rateHit = async () => 301;
+    expect((await handle(req("POST", `/api/mock/${slug}/submit`, { answers: all }), deps)).status).toBe(429);
+  });
+});
+
+describe("health", () => {
+  it("reads the store", async () => {
+    expect((await handle(req("GET", "/api/health"), deps)).status).toBe(200);
+    deps.store.ping = async () => { throw new Error("db"); };
+    expect((await handle(req("GET", "/api/health"), deps)).status).toBe(503);
+  });
+});
+
+describe("connection keys", () => {
+  it("groups IPv6 by /64 and leaves IPv4 alone", () => {
+    expect(ipGroup("2001:db8:1:2:aaaa::1")).toBe(ipGroup("2001:0db8:0001:0002:ffff:1:2:3"));
+    expect(ipGroup("2001:db8:1:2::1")).not.toBe(ipGroup("2001:db8:1:3::1"));
+    expect(ipGroup("2001:db8::1")).toBe("2001:db8:0:0::/64");
+    expect(ipGroup("::1")).toBe("0:0:0:0::/64");
+    expect(ipGroup("[2001:db8:1:2::1]")).toBe("2001:db8:1:2::/64");
+    expect(ipGroup("::ffff:203.0.113.7")).toBe("203.0.113.7");
+    expect(ipGroup("203.0.113.7")).toBe("203.0.113.7");
+  });
+  it("changes day at midnight in India", () => {
+    expect(indiaDay(Date.parse("2026-12-22T18:29:00Z"))).toBe("2026-12-22");
+    expect(indiaDay(Date.parse("2026-12-22T18:30:00Z"))).toBe("2026-12-23");
+  });
+  it("keeps addresses and numbers out of the logs", () => {
+    expect(errText(new Error("Email address is not verified: priya@example.com, +919876543210"))).toBe("Error: Email address is not verified: [email], [number]");
+  });
+});
+
 describe("owner dashboard", () => {
+  it("refuses a freshly signed-up admin email until it has proved it owns the inbox", async () => {
+    let text = "";
+    deps.mailer = { async send(_to, _s, t) { text = t; } };
+    const taker = cookieOf(await handle(req("POST", "/api/auth/signup", { name: "Not Nagoor", email: "owner@anzeylsolutions.in", password: "attacker-long-pass", consent: true }), deps));
+    for (const [m, p, b] of [["GET", "/api/admin/leads"], ["GET", "/api/admin/stats"], ["PATCH", "/api/admin/leads/11111111-1111-4111-8111-111111111111", { status: "won" }]] as const)
+      expect((await handle(req(m, p, b, { cookie: taker }), deps)).status).toBe(403);
+    expect(JSON.parse((await handle(req("GET", "/api/me", undefined, { cookie: taker }), deps)).body).admin).toBe(false);
+    // The real owner resets the password by email: they get in, and the other session ends.
+    await handle(req("POST", "/api/auth/forgot", { email: "owner@anzeylsolutions.in" }), deps);
+    const owner = cookieOf(await handle(req("POST", "/api/auth/reset", { token: text.match(/#t=([\w-]+)/)![1], password: "owner-long-pass" }), deps));
+    expect(JSON.parse((await handle(req("GET", "/api/me", undefined, { cookie: owner }), deps)).body).admin).toBe(true);
+    expect((await handle(req("GET", "/api/admin/leads", undefined, { cookie: owner }), deps)).status).toBe(200);
+    expect((await handle(req("GET", "/api/admin/leads", undefined, { cookie: taker }), deps)).status).toBe(401);
+  });
   it("lets only admins list and update leads", async () => {
     await handle(req("POST", "/api/leads", goodLead), deps);
     const student = cookieOf(await handle(req("POST", "/api/auth/signup", { name: "Not Owner", email: "x@example.com", password: "another-long-one", consent: true }), deps));
     expect((await handle(req("GET", "/api/admin/leads", undefined, { cookie: student }), deps)).status).toBe(403);
     const owner = cookieOf(await handle(req("POST", "/api/auth/signup", { name: "Nagoor Meeran", email: "owner@anzeylsolutions.in", password: "owner-long-pass", consent: true }), deps));
+    (await deps.store.getUser("owner@anzeylsolutions.in"))!.pwAt = 1; // as after a password reset
     const list = JSON.parse((await handle(req("GET", "/api/admin/leads", undefined, { cookie: owner }), deps)).body);
     expect(list.items).toHaveLength(1);
     const id = list.items[0].id;

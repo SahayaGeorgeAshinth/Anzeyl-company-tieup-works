@@ -1,1 +1,55 @@
 /* student styles. Uses the tokens and radius/padding rules in globals.css. */
+/* Card headings are h2 where the page goes straight from h1 to the cards, at the h3 size the design uses. */
+.qcard h2,.ccard h2,.side h2,.empty h2,.score h2{font-size:clamp(22px,2vw,28px);letter-spacing:-.02em;line-height:1.15}
+.qcard h2{font-size:clamp(20px,1.8vw,24px);margin:12px 0 28px;line-height:1.35}
+.empty h2,.empty h3{color:var(--ink)}
+.qcard .explain b{color:var(--ink)}
+.qcheck{margin-top:20px}
+.quiz .btn[disabled]{cursor:not-allowed}
+.quiz fieldset[disabled] .opt{cursor:not-allowed}
+.quiz>.qcard{scroll-margin-top:152px}
+.qcard:focus-visible,.score:focus-visible,.empty:focus-visible,.explain:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.qcard:focus:not(:focus-visible),.score:focus:not(:focus-visible),.empty:focus:not(:focus-visible),.explain:focus:not(:focus-visible){outline:none}
+.qacts{display:flex;flex-wrap:wrap;gap:12px}
+.formerr.ask{background:#fff4ec;color:#a43c0c}
+.formerr a{text-underline-offset:3px}
+/* Mock test: start, time-up and save panels */
+.mstart{display:grid;gap:20px;justify-items:center;scroll-margin-top:100px}
+.mstart p{max-width:36em}
+.mstart .qacts{justify-content:center}
+.fine{font-size:14px}
+.sampleq{display:grid;gap:24px}
+.sampleq>h2,.sechead{font-size:clamp(26px,2.6vw,36px)}
+.sampleq details summary{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.sampleq details summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.sampleq ol{list-style:upper-alpha;display:grid;gap:8px;margin:0;padding-left:28px}
+/* Internships: stacked blocks with one gap, and a facts table that stays readable at 320px */
+.stackx{display:grid;gap:88px}
+.stackx>section>h2{margin-bottom:24px}
+.stackx .prose>:first-child{margin-top:0}
+.facts th{width:38%}
+.facts tr:first-child th,.facts tr:first-child td{border-top:0}
+.roles .ccard{min-height:0}
+/* Readiness check */
+.ready{scroll-margin-top:100px}
+.ready .pick .opts{margin-top:4px}
+.areas{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.areas li{display:grid;gap:4px;padding:20px 24px;border-radius:var(--r-m);background:var(--paper)}
+.areas li a{display:inline-flex;align-items:center;min-height:44px;justify-self:start;font-weight:600}
+.areas li.good{box-shadow:inset 4px 0 0 #12a150}
+.areas li.work{box-shadow:inset 4px 0 0 var(--or)}
+.areas p{color:var(--ink2)}
+.miss{display:grid;gap:16px}
+@media(max-width:640px){
+ .qcard h2,.ccard h2,.side h2,.empty h2,.score h2{font-size:20px}
+ .qcard h2{margin:8px 0 20px}
+ .qcheck,.qacts .btn,.mstart .btn{width:100%}
+ .quiz>.qcard{scroll-margin-top:132px}
+ .sampleq>h2,.sechead{font-size:24px}
+ .stackx{gap:56px}.stackx>section>h2{margin-bottom:16px}
+ .areas li{padding:16px 18px}
+}
+.tapl{display:inline-flex;align-items:center;min-height:44px;font-size:14px}
+.prose ol.steps-l{padding-left:22px;margin:0}.prose ol.steps-l li+li{margin-top:10px}
+.cfacts{display:grid;gap:8px;margin:0;padding:0;list-style:none;font-size:15px}
+.cfacts b{display:block;font-size:13px;color:var(--grey)}

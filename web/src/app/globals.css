@@ -60,11 +60,12 @@ nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.8);backdrop-fi
 nav .w{display:flex;align-items:center;gap:28px;height:68px}
 .logo{display:flex;align-items:center;gap:10px;font:700 20px/1 "Bricolage Grotesque Variable","Bricolage Grotesque",sans-serif;letter-spacing:-.03em;text-decoration:none}
 .logo svg{width:30px;height:30px;flex:none}
-nav ul{display:flex;gap:26px;list-style:none;margin:0 auto;padding:0}
+nav ul{display:flex;gap:26px;list-style:none;margin:0 auto;padding:0;white-space:nowrap}
+@media(max-width:980px){nav ul{gap:16px}}
 nav ul a{text-decoration:none;font-size:14px;font-weight:500;color:var(--ink2)}
 nav .btn{min-height:44px;font-size:14px;padding:0 20px}
 nav .btn i{width:34px;height:34px}
-@media(max-width:900px){nav ul{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;padding:12px 22px 24px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 30px 40px -30px rgba(26,20,16,.25)}nav ul.open{display:flex}nav ul a{display:block;padding:14px 4px;font-size:17px;border-bottom:1px solid var(--line)}nav .btn{margin-left:auto}.menu{display:grid}}
+@media(max-width:900px){nav ul{display:none;position:absolute;top:68px;left:0;right:0;max-height:calc(100dvh - 68px);overflow-y:auto;overscroll-behavior:contain;flex-direction:column;gap:0;padding:12px 22px 24px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 30px 40px -30px rgba(26,20,16,.25)}nav ul.open{display:flex}nav ul a{display:block;padding:14px 4px;font-size:17px;border-bottom:1px solid var(--line)}nav .btn{margin-left:auto}.menu{display:grid}}
 @media(max-width:360px){nav .btn{display:none}}
 /* hero */
 .hero{padding:28px 0 0}
@@ -209,18 +210,23 @@ input:focus,select:focus{border-color:var(--ink);background:#fff}
 .dark .note{color:#9d9086}
 /* footer */
 footer{background:var(--dk);color:#fff;padding:144px 0 48px;overflow:hidden}
-.fgrid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:56px;padding-bottom:104px;border-bottom:1px solid var(--dline)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.35fr) repeat(4,minmax(0,1fr));gap:40px;padding-bottom:72px;border-bottom:1px solid var(--dline)}
 .fgrid p{color:var(--dgrey);font-size:15px;margin-top:14px;max-width:22em}
-.fgrid h4{margin:0 0 18px;font:600 14px/1 "IBM Plex Sans",sans-serif;color:var(--dgrey)}
+.fgrid h2{margin:0 0 12px;font:600 14px/1.4 "IBM Plex Sans",sans-serif;letter-spacing:0;color:var(--dgrey)}
+.fgrid ul{list-style:none;margin:0;padding:0}
 .fgrid a{display:block;text-decoration:none;color:#fff;font-size:15px;padding:8px 0}
 .word{font:700 clamp(80px,19vw,280px)/.8 "Bricolage Grotesque Variable","Bricolage Grotesque",sans-serif;letter-spacing:-.07em;color:transparent;-webkit-text-stroke:1px #3a2f27;margin:72px 0 40px;white-space:nowrap}
-.legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--dgrey)}
-.legal a{color:var(--dgrey)}
+.legal{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 24px;padding-top:24px;font-size:13px;color:var(--dgrey)}
+.legal div{display:flex;gap:24px}
+.legal a{display:inline-flex;align-items:center;min-height:44px;color:var(--dgrey)}
 @media(hover:hover){nav ul a:hover{color:var(--ink)}.cell.cta:hover{background:#ff7d45}.fgrid a:hover{color:var(--or)}.card .go:hover{text-decoration-thickness:2.5px}nav ul a:hover{color:var(--ink)}.btn.pri:hover{background:#2d241e}.btn.or:hover{background:#ff7d45}}
 /* reveal */
 .js .hgrid>div:first-child>*{animation:rise .5s cubic-bezier(.2,0,0,1) both}
 .js .hgrid>div:first-child>*:nth-child(2){animation-delay:.1s}.js .hgrid>div:first-child>*:nth-child(3){animation-delay:.2s}.js .hgrid>div:first-child>*:nth-child(4){animation-delay:.3s}
 @keyframes rise{from{opacity:0;transform:translateY(12px);filter:blur(4px)}}
+/* The subtitle is the largest text on the first screen: it moves but never fades, so it can be read from first paint */
+.js .hgrid>div:first-child>.sub{animation-name:risey}
+@keyframes risey{from{transform:translateY(12px)}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 /* responsive */
 @media(max-width:980px){
@@ -234,6 +240,8 @@ footer{background:var(--dk);color:#fff;padding:144px 0 48px;overflow:hidden}
  .bento>*{grid-column:span 12}
  .steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:64px}
  .fgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .fgrid>:first-child{grid-column:1/-1}
+ .fgrid p{max-width:34em}
  .band .ctas{justify-content:flex-start}
 }
 @media(max-width:640px){
@@ -526,7 +534,7 @@ a.mut{min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:400px){.dots{gap:0}}
 /* Bigger hit areas for text links in the menu and footer, same look */
 nav ul a{display:inline-flex;align-items:center;min-height:44px}
-.fgrid a{padding:10px 0}
+.fgrid a{padding:10px 0;line-height:24px}
 @media(max-width:900px){nav ul a{display:flex}}
 /* Footer logo: keep the mark and name side by side (the footer link rule made it a block) */
 .fgrid a.logo{display:flex;padding:0;color:#fff}
@@ -684,7 +692,9 @@ nav ul .mcta{display:none}
  /* Header: logo and menu only; the button lives in the menu and the bottom bar */
  nav .w{height:64px;gap:12px}
  nav .btn{display:none}
- nav ul{top:64px}
+ nav ul{top:64px;max-height:calc(100dvh - 64px)}
+ /* The bottom bar would cover the last menu items; the open menu has its own button */
+ body:has(nav ul.open) .dock{display:none}
  nav ul .mcta{display:block;padding-top:16px;border:0}
  nav ul .mcta a{display:flex;justify-content:center;align-items:center;min-height:52px;border:0;border-radius:999px;background:var(--ink);color:#fff;font-weight:600}
  /* Hero */
@@ -749,14 +759,12 @@ nav ul .mcta{display:none}
  #lead{padding:24px 20px;gap:18px;border-radius:24px}
  /* Footer: brand line full width, nothing runs off the edge */
  footer{padding:72px 0 32px}
- .fgrid{gap:32px 20px;padding-bottom:40px}
- .fgrid>:first-child{grid-column:1/-1}
- .fgrid a{overflow-wrap:anywhere}
+ .fgrid{gap:40px 20px;padding-bottom:40px}
  .word{margin:40px 0 28px}
 }
 @media(max-width:640px){nav .menu{margin-left:auto}}
 @media(max-width:640px){.strip .w{position:relative}.strip p{padding-right:56px}.mq-pp{position:absolute;right:22px;top:-6px}}
-@media(max-width:640px){.strip p{max-width:none}.fgrid>:last-child{grid-column:1/-1}.fgrid a{overflow-wrap:normal}}
+@media(max-width:640px){.strip p{max-width:none}}
 @media(max-width:640px){.solver .k{display:inline-flex}.strip p{padding-right:0;margin-right:56px}}
 /* Students on phones (21 Dec 2026) */
 @media(max-width:640px){
@@ -920,6 +928,7 @@ nav{background:#fff}
 .guide .tldr{background:#fff;box-shadow:inset 0 0 0 1.5px var(--line);border-left:4px solid var(--or)}
 .guide .tl{font:600 13px/1 "IBM Plex Sans",sans-serif;color:var(--grey);text-transform:uppercase;letter-spacing:.06em;margin:0 0 14px}
 .guide .tldr ul,.guide .toc ol{margin:0;padding-left:20px}
+.guide .toc ol{padding-left:26px}
 .guide .toc a{text-decoration:none;color:var(--ink)}
 .guide .toc a:hover{text-decoration:underline;text-decoration-color:var(--or)}
 .guide h2{scroll-margin-top:96px}
@@ -936,3 +945,12 @@ nav{background:#fff}
 
 /* Dot logo: no caption, canvas fills the box, and it takes pointer/touch input (vertical swipes still scroll) */
 .wave canvas{height:100%!important;touch-action:pan-y;cursor:pointer}
+
+/* 404: two ways on, side by side, close enough to the heading to be seen without scrolling */
+#not-found{padding:72px 0 64px}
+.nf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.nf .card{min-height:0}.nf h2{font-size:clamp(24px,2.6vw,32px)}
+.nf .list a{background:#fff}
+.nf>p{grid-column:1/-1;margin-top:16px}
+.page:has(>.nf){padding-top:64px}
+@media(max-width:640px){#not-found{padding:48px 0 40px}.nf{grid-template-columns:minmax(0,1fr);gap:16px}.nf h2{font-size:24px}.page:has(>.nf){padding-top:32px}}

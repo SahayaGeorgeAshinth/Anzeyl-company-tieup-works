@@ -6,6 +6,7 @@ import { CopyBlock } from "./CopyBlock";
 import { Contact } from "./Contact";
 import { guidePath, relatedTo, type Block, type Guide } from "@/lib/guides";
 import { getCourse } from "@/lib/content";
+import { faqData } from "./Faq";
 import { site } from "@/site";
 
 function BlockView({ b }: { b: Block }) {
@@ -18,11 +19,13 @@ function BlockView({ b }: { b: Block }) {
     case "code": return <CopyBlock code text={b.x} label={b.caption ?? b.lang} />;
     case "copy": return <CopyBlock text={b.x} label={b.label} />;
     case "table": return (
-      <div className="gtable" tabIndex={0} role="region" aria-label={b.caption ?? "Table"}>
-        <table>{b.caption && <caption>{b.caption}</caption>}
+      <div className="gtable">
+        {/* The caption sits outside the scrolling part, so it stays whole when a wide table is scrolled on a phone. */}
+        {b.caption && <div className="cap" aria-hidden="true">{b.caption}</div>}
+        <div className="gts" tabIndex={0} role="region" aria-label={b.caption ?? "Table"}><table>
           <thead><tr>{b.head.map((h, i) => <th key={i} scope="col"><Rich text={h} /></th>)}</tr></thead>
           <tbody>{b.rows.map((r, i) => <tr key={i}>{r.map((c, j) => (j === 0 ? <th key={j} scope="row"><Rich text={c} /></th> : <td key={j}><Rich text={c} /></td>))}</tr>)}</tbody>
-        </table>
+        </table></div>
       </div>
     );
   }
@@ -50,6 +53,8 @@ export function Article({ g }: { g: Guide }) {
   const hub: [string, string] = biz ? ["Business guides", "/business-guides/"] : ["Study guides", "/guides/"];
   const path = guidePath(g), url = `${site.url}${path}`;
   const c = g.course ? getCourse(g.course) : undefined;
+  // Answers about Anzeyl itself stay on the page but out of the FAQ data, because they rest on facts it may not have confirmed.
+  const general = g.faq.filter((f) => !/anzeyl/i.test(f.join(" "))).map(([q, a]): [string, string] => [q, plain(a)]);
   return (
     <>
       <PageHead title={g.title} sub={`${g.minutes} min read · Updated ${fmtDate(g.updated)}`} crumbs={[hub, [g.title, path]]} />
@@ -79,7 +84,7 @@ export function Article({ g }: { g: Guide }) {
             <h2 id="sources">Sources</h2>
             <ul className="gsrc">{g.sources.map((s) => <li key={s.url}><a href={s.url} rel="noopener">{s.title}</a></li>)}</ul>
           </>}
-          <p className="gby">By {site.name}. AI helps us draft and check these guides. <Link href="/how-we-make-guides/">How we make them, and how to report a mistake</Link>.</p>
+          <p className="gby">By {site.name}. AI helps us write and check these guides. <Link href="/how-we-make-guides/">How we make them, and how to report a mistake</Link>.</p>
         </article>
         <aside className="side" aria-label="Go further">
           <span className="t">Go further</span>
@@ -112,12 +117,12 @@ export function Article({ g }: { g: Guide }) {
       </div></section>
       <JsonLd data={{
         "@context": "https://schema.org", "@type": "Article", headline: g.title, description: g.description,
-        datePublished: g.published, dateModified: g.updated, mainEntityOfPage: url, url, inLanguage: "en-IN", image: `${site.url}/og.png`,
+        datePublished: g.published, dateModified: g.updated, mainEntityOfPage: url, url, isPartOf: { "@id": `${site.url}/#website` }, inLanguage: "en-IN", image: `${site.url}/og.png`,
         author: { "@type": "Organization", "@id": `${site.url}/#org`, name: site.name, url: site.url },
         publisher: { "@type": "Organization", "@id": `${site.url}/#org`, name: site.name, url: site.url, logo: { "@type": "ImageObject", url: `${site.url}/logo.png` } },
         ...(g.sources.length ? { citation: g.sources.map((s) => s.url) } : {}),
       }} />
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: g.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: plain(a) } })) }} />
+      {general.length > 0 && <JsonLd data={faqData(general)} />}
     </>
   );
 }

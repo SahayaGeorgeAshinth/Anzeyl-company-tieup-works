@@ -20,6 +20,8 @@ jobs:
       - name: No mock test answers in the public site
         run: |
           if grep -rq "Recall measures how many real positives" web/out; then echo "answer key leaked into web/out"; exit 1; fi
+      - name: No pressure wording or impossible promises in the pages
+        run: node scripts/check-launch.mjs --words
       - run: npm audit --omit=dev --audit-level=high
   terraform:
     runs-on: ubuntu-latest

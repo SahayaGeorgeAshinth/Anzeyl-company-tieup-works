@@ -4,6 +4,17 @@ import { fact, has } from "@/lib/facts";
 import { services } from "@/lib/services";
 import { site, waLink } from "@/site";
 
+const STUDENTS: [string, string][] = [
+  ["Courses", "/courses/"], ["Study guides", "/guides/"], ["Study materials", "/study-materials/"], ["Practice questions", "/practice/"],
+  ["Mock tests", "/mock-tests/"], ["Internships", "/internships/"], ["Internship readiness check", "/tools/internship-readiness/"], ["Student login", "/login/"],
+];
+const BUSINESS: [string, string][] = [
+  ["Our work", "/work/learning-portal/"], ["Business guides", "/business-guides/"], ["Project brief builder", "/tools/project-brief/"], ["WhatsApp cost calculator", "/tools/whatsapp-cost-calculator/"],
+];
+const Group = ({ title, links, children }: { title: string; links: [string, string][]; children?: React.ReactNode }) => (
+  <div><h2>{title}</h2><ul>{links.map(([n, h]) => <li key={h}><Link href={h}>{n}</Link></li>)}{children}</ul></div>
+);
+
 export function Footer() {
   const founders = fact<string[]>("founders");
   return (
@@ -11,17 +22,22 @@ export function Footer() {
       <div className="w">
         <div className="fgrid">
           <div>
-            <Link className="logo" href="/" style={{ color: "#fff" }}><Logo light />anzeyl</Link>
+            <Link className="logo" href="/" aria-label="Anzeyl home"><Logo light />anzeyl</Link>
             <p>AI software for every business problem. Tell us the problem, we&apos;ll build the AI.</p>
             <p>{founders && <>Founded by {founders.join(" and ")}. </>}{has("udyamRegistered") && "Udyam-registered, "}HSR Layout, Bengaluru.</p>
           </div>
-          <div><h4>For business</h4><Link href="/services/">Services</Link>{services.map((s) => <Link key={s.slug} href={`/services/${s.slug}/`}>{s.name}</Link>)}<Link href="/tools/project-brief/">Project brief builder</Link><Link href="/tools/whatsapp-cost-calculator/">WhatsApp cost calculator</Link><Link href="/business-guides/">Business guides</Link></div>
-          <div><h4>Students</h4><Link href="/courses/">Courses</Link><Link href="/study-materials/">Study materials</Link><Link href="/guides/">Study guides</Link><Link href="/practice/">Practice questions</Link><Link href="/mock-tests/">Mock tests</Link><Link href="/internships/">Internships</Link><Link href="/tools/internship-readiness/">Internship readiness check</Link><Link href="/login/">Student login</Link></div>
-          <div><h4>Contact</h4><a href={`tel:${site.phone}`} data-ev="click_call">Call</a><a href={waLink()} data-ev="click_whatsapp" rel="noopener">WhatsApp</a><a href={`mailto:${site.email}`}>{site.email}</a><Link href="/contact/">Send an enquiry</Link><Link href="/about/">About us</Link><Link href="/work/learning-portal/">Our work</Link><Link href="/how-we-make-guides/">How we make guides</Link></div>
+          <Group title="Services" links={[["All services", "/services/"], ...services.map((s): [string, string] => [s.name, `/services/${s.slug}/`])]} />
+          <Group title="Students" links={STUDENTS} />
+          <Group title="For business" links={BUSINESS} />
+          <Group title="About and contact" links={[["About us", "/about/"], ["How we make guides", "/how-we-make-guides/"], ["Send an enquiry", "/contact/"]]}>
+            <li><a href={`tel:${site.phone}`} data-ev="click_call">Call us</a></li>
+            <li><a href={waLink()} data-ev="click_whatsapp" rel="noopener">WhatsApp us</a></li>
+            <li><a href={`mailto:${site.email}`}>Email us</a></li>
+          </Group>
         </div>
         <div className="legal">
           <span>© {new Date().getFullYear()} {site.name}. HSR Layout, Bengaluru.</span>
-          <span style={{ display: "flex", gap: 24 }}><Link href="/privacy/">Privacy policy</Link><Link href="/terms/">Terms</Link></span>
+          <div><Link href="/privacy/">Privacy policy</Link><Link href="/terms/">Terms</Link></div>
         </div>
       </div>
     </footer>

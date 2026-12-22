@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { courses, isFullLesson } from "@/lib/content";
-import { articles, guidePath } from "@/lib/guides";
+import { articles, businessGuides, guidePath, guides } from "@/lib/guides";
 import { services } from "@/lib/services";
 import { openRoles } from "@/lib/internships";
 import { site } from "@/site";
@@ -10,8 +10,8 @@ export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   const u = (p: string) => ({ url: `${site.url}${p}` });
   return [
-    ...["/", "/services/", "/services/whatsapp-chatbot/clinics/", "/work/learning-portal/", "/about/", "/contact/", "/business-guides/", "/tools/whatsapp-cost-calculator/", "/tools/project-brief/",
-      "/students/", "/internships/", "/courses/", "/guides/", "/study-materials/", "/practice/", "/mock-tests/", "/tools/internship-readiness/", "/how-we-make-guides/", "/privacy/", "/terms/"].map(u),
+    ...["/", "/services/", "/services/whatsapp-chatbot/clinics/", "/work/learning-portal/", "/about/", "/contact/", ...(businessGuides.length ? ["/business-guides/"] : []), "/tools/whatsapp-cost-calculator/", "/tools/project-brief/",
+      "/students/", "/internships/", "/courses/", ...(guides.length ? ["/guides/"] : []), "/study-materials/", "/practice/", "/mock-tests/", "/tools/internship-readiness/", "/how-we-make-guides/", "/privacy/", "/terms/"].map(u),
     ...services.map((s) => u(`/services/${s.slug}/`)),
     ...openRoles.map((r) => u(`/internships/${r.slug}/`)),
     ...articles.map((g) => ({ ...u(guidePath(g)), lastModified: g.updated })),

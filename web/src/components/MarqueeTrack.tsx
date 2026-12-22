@@ -9,7 +9,7 @@ export function MarqueeTrack({ items }: { items: string[] }) {
     <>
       <div className={`mq${paused ? " paused" : ""}`} aria-hidden="true"><div>{[...items, ...items].map((t, i) => <span key={i}>{t}</span>)}</div></div>
       <ul className="vh">{items.map((t) => <li key={t}>{t}</li>)}</ul>
-      <button type="button" className="mq-pp" aria-label={paused ? "Play the scrolling list" : "Pause the scrolling list"} aria-pressed={paused} onClick={() => setPaused((p) => !p)}>{paused ? "▶" : "❚❚"}</button>
+      <button type="button" className="mq-pp" aria-label={paused ? "Play the scrolling list" : "Pause the scrolling list"} onClick={() => setPaused((p) => !p)}>{paused ? "▶\uFE0E" : "❚❚"}</button>
     </>
   );
 }
