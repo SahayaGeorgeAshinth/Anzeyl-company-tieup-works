@@ -6,21 +6,17 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
-- **Who stopped:** Claude Code on George's Mac, near the plan's 5-hour usage limit
-- **When:** 22 Dec 2026, about 17:47 UTC (23:17 IST)
-- **Branch:** `claude-code`, draft pull request 15 to `main`. The build is finished and reviewed. 132 API and 63 web tests, types and the
-  production build pass on the combined site, new theme included. Don't merge until George says so.
+- **Who stopped:** Claude Code on George's Mac, handing the articles to the cloud Claude (Duet) at George's request
+- **When:** 22 Dec 2026, about 17:53 UTC (23:23 IST)
+- **Branch:** `claude-code`. The site build is finished and reviewed. 132 API and 63 web tests, types and the production build pass.
 - **Exact next steps:**
-  1. Finish fact-checking `content/drafts/` (27 files). A check was running on these nine when this was written, one article at a time, saved in
-     place: upi-payment-gateway-charges-website, shopify-vs-custom-ecommerce-india, app-or-website-for-business; whatsapp-chatbot-for-clinics,
-     clinic-management-software-price, indiamart-leads-to-crm-and-whatsapp; freelancer-vs-agency-software-project, ai-pilot-project-plan,
-     convert-excel-to-web-application. An article counts as checked only when it has moved to `content/articles/`; check the rest again.
-  2. Move each one that passes to `content/articles/`. Once there are more than 20, list every slug in `order` in `content/release.json`,
-     the 8 live ones first, or the launch check fails.
-  3. Write the remaining topics in `content/topics.json` (skip those marked `later`) and strengthen the 8 existing guides.
-  4. After any page change, run `npm run preview:page`.
+  1. **Cloud Claude, branch `claude-cloud`:** follow `docs/BLOG-PLAN.md`. Merge `origin/main` and `origin/claude-code` in first. It owns
+     `content/articles/`, `content/drafts/`, `content/topics.json` and `content/release.json` until the plan is finished. First job: fact-check the 18 drafts.
+  2. **Claude Code, branch `claude-code`:** does not edit those files. Watches the cloud pull request, answers "Needs code", and reviews a sample
+     and the full build when the pull request says ARTICLES FINISHED. After any page change, run `npm run preview:page`.
+- **Articles:** 9 of 200 checked (plus the 8 older guides, still to be strengthened), 0 on hold, 18 drafted and unchecked, 69 planned and not written, 96 still to be chosen.
 - **Known and left alone:** sign-up says when an email already has an account; login guesses sent at the same instant can pass the limit of 5;
-  old enquiries are never deleted automatically. Terraform and the deploy have never run on a real AWS account: try one enquiry, login and reset after the first deploy.
+  old enquiries are never deleted automatically. The deploy has never run on a real AWS account: try one enquiry, login and reset after the first one.
 - **Waits for Anzeyl:** the facts sheet in `docs/GROWTH.md` section 6, the real syllabus, how long to keep enquiries, and a lawyer's look at the
   privacy page (students under 18). WhatsApp rates must be rechecked before 21 Feb 2027. `scripts/check-launch.mjs` blocks the live deploy until the facts are done.
 
