@@ -3,7 +3,7 @@ import { useEffect, useRef } from "react";
 import { canvasLoop } from "./canvasLoop";
 
 // The dark section's sign-off: a rolling field of dots ("scattered data") that gathers into the Anzeyl mark,
-// a white "A" with the orange swoosh, as the section scrolls into view, then breathes gently. Once formed it's
+// a white "A" with the rose swoosh, as the section scrolls into view, then breathes gently. Once formed it's
 // interactive: dots scatter away from the cursor or finger and spring back, a tap or click sends a ripple
 // through the mark, and a soft light sweeps across it every few seconds.
 // Same outline as components/Logo.tsx (100 x 100 units).
@@ -78,7 +78,7 @@ export function DotWave() {
             // Dots with no place in the mark fade away as it forms.
             const a = a0 * (1 - local);
             if (a < 0.01) continue;
-            c.fillStyle = y > 0.55 && z > 0.5 ? `rgba(255,106,43,${a})` : `rgba(255,255,255,${a * 0.85})`;
+            c.fillStyle = y > 0.55 && z > 0.5 ? `rgba(242,128,167,${a})` : `rgba(255,255,255,${a * 0.85})`;
             c.fillRect(wx, wy, s0, s0);
             continue;
           }
@@ -104,7 +104,7 @@ export function DotWave() {
           const glow = Math.max(0, 1 - Math.abs((tg.x + (100 - tg.y) * 0.45) / 145 - sweep) / 0.09) * local;
           const sz = (s0 + (2.3 - s0) * local) * (1 + push * 0.7 + glow * 0.45), a = Math.min(1, a0 + (0.97 - a0) * local);
           const g = Math.round(116 + 30 * Math.sin(tg.x / 14) + 60 * Math.max(push, glow));
-          c.fillStyle = local > 0.5 ? (tg.sw ? `rgba(255,${Math.min(220, g)},${Math.round(43 + 90 * glow)},${a})` : `rgba(255,255,255,${a})`) : (y > 0.55 && z > 0.5 ? `rgba(255,106,43,${a})` : `rgba(255,255,255,${a * 0.85})`);
+          c.fillStyle = local > 0.5 ? (tg.sw ? `rgba(242,${Math.min(220, g)},${Math.round(150 + 60 * glow)},${a})` : `rgba(255,255,255,${a})`) : (y > 0.55 && z > 0.5 ? `rgba(242,128,167,${a})` : `rgba(255,255,255,${a * 0.85})`);
           c.fillRect(px + ox[k]! - sz / 2, py + oy[k]! - sz / 2, sz, sz);
         }
       }

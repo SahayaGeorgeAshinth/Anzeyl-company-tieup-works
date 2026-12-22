@@ -1,6 +1,6 @@
 /* forms styles. Uses the tokens and radius/padding rules in globals.css. */
 textarea{font:inherit;font-size:16px;line-height:1.5;width:100%;min-height:104px;padding:14px 18px;border-radius:var(--r-s);border:1.5px solid var(--line);background:var(--paper);color:var(--ink);resize:vertical}
-textarea:focus{border-color:var(--ink);background:#fff}
+textarea:focus{border-color:var(--ink);background:var(--sf)}
 textarea:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 #lead textarea::placeholder{color:var(--grey);opacity:1}
 /* Grid cells may shrink below their content, and a message under one field doesn't stretch the field beside it */
@@ -10,13 +10,14 @@ textarea:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 #lead .about{margin-top:-14px;font-size:14px;color:var(--grey);overflow-wrap:anywhere}
 #lead .about b{color:var(--ink)}
 #lead .fnote{font-size:13px;line-height:1.6}
-.hintl{font-size:13px;font-weight:500;line-height:1.5;color:#a43c0c}
+.hintl{font-size:13px;font-weight:500;line-height:1.5;color:#8a1846}
+#lead .btn{justify-content:center}
 #lead .btn[disabled]{cursor:not-allowed}
 /* Saving failed: the way out sits right beside the message */
 .rescue{display:grid;gap:12px}
 .rescue p{line-height:1.5}
-#lead .rescue .btn{margin:0;justify-content:center}
-.btn.wa{background:#15803d;color:#fff}
+#lead .rescue .btn{margin:0}
+.btn.wa{background:var(--vi);color:#fff}
 .formerr a:not(.btn){color:inherit}
 .formcard .formerr.ask,#lead .formerr.ask{line-height:1.5}
 /* After sending */
@@ -25,14 +26,14 @@ textarea:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 #lead.sentcard h3{margin-bottom:0}
 .sentcard .ref{font-size:20px;letter-spacing:.08em}
 .sentcard .acts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-#lead.sentcard .btn{justify-content:center;margin-top:0}
+#lead.sentcard .btn{margin-top:0}
 .more{display:grid;gap:20px;padding-top:24px;border-top:1px solid var(--line)}
 .more .mh{font-weight:600}
 .ok.more{display:block;padding:14px 16px;border-top:0}
 .nextl{font-size:15px}
 .nextl a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--ink);text-underline-offset:3px}
 /* Contact page: the business or student choice comes first */
-.who span{min-height:52px;padding:0 24px;font-size:15px;background:#fff}
+.who span{min-height:52px;padding:0 24px;font-size:15px;background:var(--sf)}
 @media(min-width:981px){
  .connect.sw{grid-template-rows:auto 1fr;row-gap:32px}
  .connect.sw .chead,.connect.sw .ways{grid-column:1;align-self:start}
@@ -43,7 +44,7 @@ textarea:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 @media(max-width:980px){.connect.sw{gap:32px}.connect.sw .lead{margin:16px 0 28px}}
 @media(max-width:640px){.who label{flex:1 1 auto}.who span{width:100%;justify-content:center;padding:0 16px}}
 /* White on the old WhatsApp green was 3.1:1. This is 5:1. */
-.dock a+a{background:#15803d}
+.dock a+a{background:var(--or)}
 /* Contact page: finding us, and what happens next */
 .cinfo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px 96px}
 .cinfo h2{font-size:clamp(26px,2.6vw,36px);margin-bottom:20px}
@@ -54,7 +55,7 @@ textarea:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 @media(max-width:980px){.cinfo{grid-template-columns:minmax(0,1fr);gap:48px}}
 @media(max-width:640px){.cinfo h2{font-size:24px}}
 /* Analytics choice: a small card that covers no content while it waits, above the call bar on phones */
-.gabar{position:fixed;left:24px;bottom:24px;z-index:55;display:grid;gap:14px;max-width:380px;padding:var(--pad-s);border-radius:var(--r-m);background:#fff;box-shadow:0 20px 40px -20px rgba(26,20,16,.45),0 0 0 1px var(--line);font-size:14px;line-height:1.5}
+.gabar{position:fixed;left:24px;bottom:24px;z-index:55;display:grid;gap:14px;max-width:380px;padding:var(--pad-s);border-radius:var(--r-m);background:var(--sf);box-shadow:0 20px 40px -20px rgba(36,16,28,.45),0 0 0 1px var(--line);font-size:14px;line-height:1.5}
 .gabtns{display:flex;flex-wrap:wrap;gap:8px}
 .gabtns .btn{flex:1 1 auto;min-height:44px;padding:0 20px;font-size:14px}
 .gabtns .btn[aria-pressed=true]{background:var(--ink);color:#fff}

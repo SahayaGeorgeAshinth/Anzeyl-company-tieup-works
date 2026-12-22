@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   icons: { icon: [{ url: "/favicon.svg", type: "image/svg+xml" }, { url: "/logo.png", type: "image/png", sizes: "256x256" }], apple: "/apple-touch-icon.png" },
   formatDetection: { telephone: false },
 };
-export const viewport: Viewport = { themeColor: "#1a1410", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#24101c", width: "device-width", initialScale: 1 };
 
 // One node each for the company and the site. Other pages point at them by @id instead of repeating them.
 const links = fact<string[]>("profileLinks"), founders = fact<string[]>("founders");

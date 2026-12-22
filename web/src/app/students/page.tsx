@@ -74,7 +74,7 @@ export default function Students() {
             <div className="courses">{courses.map((c) => <Link key={c.slug} href={`/courses/${c.slug}/`}>{c.title}<small>{has("courseDurations") ? plural(c.weeks, "week") : c.level}</small></Link>)}</div>
             <Link className="go" href="/courses/">See all courses</Link></div>
           <div className="card dk s5"><span className="t">Mock tests</span><h3>Timed. Scored. Reviewed, question by question.</h3>
-            <svg className="ring" style={{ top: "auto", bottom: 40, right: 40 }} viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="40" fill="none" stroke="#2d241e" strokeWidth="8" /><circle cx="48" cy="48" r="40" fill="none" stroke="#ff6a2b" strokeWidth="8" strokeLinecap="round" strokeDasharray="251" strokeDashoffset="43" transform="rotate(-90 48 48)" /></svg>
+            <svg className="ring" style={{ top: "auto", bottom: 40, right: 40 }} viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="40" fill="none" stroke="#3d1d31" strokeWidth="8" /><circle cx="48" cy="48" r="40" fill="none" stroke="var(--or)" strokeWidth="8" strokeLinecap="round" strokeDasharray="251" strokeDashoffset="43" transform="rotate(-90 48 48)" /></svg>
             <div className="big" style={{ marginTop: "auto" }} data-count="83">83%</div><p>Example score on a practice test</p>
             <Link className="go" href="/mock-tests/">Try a free test</Link></div>
         </div>

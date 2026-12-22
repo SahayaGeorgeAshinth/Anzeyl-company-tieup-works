@@ -1,138 +1,185 @@
 # Anzeyl Solutions website: deploy guide
 
-This guide puts the new anzeylsolutions.in live in Anzeyl's own accounts. Every live account belongs to Anzeyl. Follow the parts in order. Plan about half a day, plus waiting time for DNS (up to 48 hours, usually under 2).
+This guide puts the site live in Anzeyl's own accounts. Follow the parts in order. `example.com` stands for the site's
+real domain everywhere below.
 
-What you end up with: visitors reach the site through Amazon CloudFront. Pages come from your Hostinger server; if Hostinger is down or slow, CloudFront serves an identical copy from Amazon S3 on the very next request. The enquiry form, student login and mock tests run on AWS Lambda, so they keep working during a Hostinger outage. Expected extra cost on top of Hostinger: about ₹50 to ₹300 a month.
+**What you end up with.** Visitors reach the site through Amazon CloudFront. The pages sit in Amazon S3. The enquiry form,
+student login and mock tests run on AWS Lambda with a DynamoDB database, and emails go out through Amazon SES. You don't
+need Hostinger. If you want pages to come from a Hostinger server first, see "Optional: Hostinger" near the end.
+
+**Not tried yet.** The setup passes Terraform's own checks, but nobody has run it on a live AWS account. Read each plan
+before you type `yes`.
 
 ## Before you start
 
-Have these ready:
-
-- Login to the domain registrar where anzeylsolutions.in is registered.
-- Login to Hostinger (hPanel).
-- An email inbox for leads, for example info@anzeylsolutions.in.
-- A company card for a new AWS account (it stays within the free tier for most items; the budget alert in Part 4 warns you at $5 a month).
-- A GitHub account for Anzeyl (the code repository is transferred to it at handover).
-- The real phone and WhatsApp numbers for the site.
-
-Tools on one computer: Node.js 22, Git, Terraform 1.6 or newer, and the AWS CLI v2.
+- **The domain**, registered in Anzeyl's name, with a login that can change its nameservers.
+- **Email on that domain** that already works, for example info@example.com. AWS sends a confirmation to it.
+- **A second inbox on another email provider** for failure and cost alerts. When lead emails break, this one must still work.
+- **A company card** for a new AWS account. An alert goes out if the month is heading past $5.
+- **A GitHub organisation** owned by Anzeyl.
+- **Anzeyl's answers** to the facts sheet in `docs/GROWTH.md`, section 6. The deploy stops until these are in (Part 6).
+- **One computer** with Node.js 22, Git, Terraform 1.11 or newer, and the AWS CLI v2.
 
 ## Part 1. Create the AWS account safely
 
-1. Sign up at aws.amazon.com with an Anzeyl email and card.
-2. Turn on MFA for the root user (Account menu > Security credentials > Assign MFA). Store the root login offline and stop using it after this part.
-3. Open IAM Identity Center, enable it, and create an admin user for day-to-day work. If George is helping with setup, create a user for him too and delete it at handover.
-4. Sign in with the admin user and run `aws configure sso` on your computer so Terraform can use it.
-5. Choose the Mumbai region (ap-south-1) in the console.
+1. Sign up at aws.amazon.com with an Anzeyl email and card. If it asks for a plan, choose the paid one: AWS closes a free plan
+   account after six months, or sooner if its credits run out.
+2. Turn on MFA for the root user (Account menu > Security credentials). Store that login offline and stop using it after this part.
+3. Open IAM Identity Center, enable it, and create an admin user for daily work. If George is helping, create a user for
+   George too and delete it at handover.
+4. Run `aws configure sso` on your computer, sign in as the admin user, then `export AWS_PROFILE=<the profile name>`.
+5. Work in the Mumbai region (ap-south-1).
+6. In Service Quotas > AWS Lambda, look at "Concurrent executions". New accounts often start very low. Ask for 1,000.
+   The site works while you wait.
 
-## Part 2. Prepare Hostinger as the main host
+## Part 2. Move the code to Anzeyl's GitHub
 
-The site is plain files, so it works on any Hostinger plan.
+Do this before Part 4. AWS trusts one exact repository, and moving or renaming it later breaks the deploy.
 
-**Shared or Business hosting (hPanel)**
+1. Transfer the repository to Anzeyl's organisation.
+2. Settings > Environments: create `production`. Don't add required reviewers, or the daily deploy waits for a click every morning.
+3. Actions > **Show deploy identity** > Run workflow, on `main`. Copy the `github_subject` line it prints for Part 4.
 
-1. In hPanel go to Domains > Subdomains and create `origin.anzeylsolutions.in` pointing to the same folder as the main site (`public_html`).
-2. Go to Security > SSL and install the free SSL certificate for `origin.anzeylsolutions.in`.
-3. Note the server IP shown in Hosting > Details. You need it in Part 4.
-4. Create an FTP account (Files > FTP Accounts) for deployments. Note host, username and password.
+## Part 3. Write down the current DNS records
 
-**VPS (including one running Coolify)**
+Skip this only if the domain is new and has no email yet.
 
-1. Create the folder `/var/www/anzeyl` on the server.
-2. Copy `infra/hostinger/nginx-anzeyl.conf` to `/etc/nginx/sites-available/anzeyl`, link it into `sites-enabled`, then run `sudo nginx -t && sudo systemctl reload nginx`.
-3. Point `origin.anzeylsolutions.in` at the VPS IP (Part 4 does this for you if you give Terraform the IP), then run `sudo certbot --nginx -d origin.anzeylsolutions.in`.
-4. Create a deploy user with an SSH key that can write to `/var/www/anzeyl`. Keep the private key for GitHub (Part 6) and run `ssh-keyscan -p 22 <server-ip>` to get the known-hosts line.
+Moving DNS to Route 53 must not break email. From the current DNS page, copy every MX record and every TXT record
+(SPF, DKIM, DMARC). They go into `extra_dns_records` in Part 4.
 
-## Part 3. Copy your current DNS records
+- Use one entry for each name and type. If the bare domain has three TXT values, put all three in one `records` list.
+- Add `include:amazonses.com` to the existing SPF value. Don't create a second SPF record.
 
-Moving the domain's DNS to Route 53 must not break your email. In Hostinger (or your registrar's DNS page), write down every MX record and every TXT record for SPF, DKIM and DMARC. You will add them to `extra_dns_records` in the next part. Add `include:amazonses.com` to the SPF record so lead alerts from the site are delivered.
+## Part 4. Create the AWS setup with Terraform
 
-## Part 4. Create the AWS infrastructure with Terraform
+1. Clone the repository, then run `npm ci && npm run content && npm run build -w api`.
+2. `cd infra` and copy `terraform.tfvars.example` to `terraform.tfvars`. Fill in:
 
-1. Get the code: `git clone <your repository URL>` and `cd` into it.
-2. Build the API bundle: `npm ci && npm run build -w api` (run `npm run content` first if it complains).
-3. `cd infra`, copy `terraform.tfvars.example` to `terraform.tfvars`, and fill it in:
-   - `hostinger_ip`: the IP from Part 2.
-   - `lead_to_email`: the inbox that receives enquiries.
-   - `admin_emails`: the email(s) the owners will use to log in to the student portal; these accounts can open the leads dashboard.
-   - `github_repo`: for example `anzeyl/website`.
-   - `budget_email`: who gets cost and error alerts.
-   - `extra_dns_records`: the records from Part 3.
-4. Run `terraform init`, then `terraform plan`. Read the plan, then run `terraform apply` and type `yes`.
-5. The first apply waits for the SSL certificate. It can't finish until the domain points at Route 53, so do Part 5 step 1 as soon as the `nameservers` output appears (run `terraform output nameservers` in a second window). If it times out, finish Part 5 and run `terraform apply` again.
-6. Note the outputs: `nameservers`, `cloudfront_distribution_id`, `failover_bucket`, `deploy_role_arn`, `api_function_name`.
-7. Check your inboxes for two emails from AWS: confirm the SES verification for the lead inbox and the alert subscription.
-8. In the SES console, request production access (Account dashboard > Request production access) so alerts can go to any address. Until approved, they still reach the verified lead inbox.
+   | Setting | What to put |
+   | --- | --- |
+   | `domain` | The bare domain, without www |
+   | `lead_to_emails` | Inboxes that receive enquiries |
+   | `lead_to_students_emails` | Optional: a separate inbox for internships, courses and tests |
+   | `alert_email` | The second inbox. It can't be one of the lead inboxes |
+   | `admin_emails` | People who may open the leads dashboard |
+   | `github_subject` | The line from Part 2 |
+   | `extra_dns_records` | The records from Part 3 |
 
-Keep the `terraform.tfstate` file safe and private: it holds the secret header CloudFront uses. Better, turn on the S3 backend at the top of `versions.tf`.
+3. Turn on the S3 backend in `versions.tf` if you can. The state file holds a secret and is needed for every later change,
+   so don't keep the only copy on one laptop.
+4. Run `terraform init`.
+5. Create only the DNS zone and your copied records first:
+
+   ```bash
+   terraform apply -target=aws_route53_zone.site -target=aws_route53_record.extra
+   ```
+
+6. Run `terraform output nameservers` and go to Part 5. Come back here when the domain uses them.
+7. Run `terraform plan`, read it, then `terraform apply`. If AWS says the account must be verified before you can use
+   CloudFront, open a support case with that message, then apply again.
+8. Confirm the emails AWS sends: one to each lead and admin inbox, and one for the alerts. Nothing is delivered to an
+   inbox until its owner has clicked the link.
 
 ## Part 5. Point the domain at Route 53
 
-1. At your registrar, change the nameservers for anzeylsolutions.in to the four `nameservers` from Terraform. The domain stays registered where it is.
-2. Wait for DNS to update. Check with `dig NS anzeylsolutions.in` or an online DNS checker.
-3. Run `terraform apply` again if Part 4 timed out. It finishes once the certificate is issued.
-4. Send a test email to your inbox to confirm email still works.
-5. The site goes live with the first deploy in Part 6.
+**If an old website is live on this domain, it goes offline at step 1** and stays off until the first deploy. Choose a quiet time.
 
-## Part 6. Connect GitHub so every push deploys
+1. At the registrar, replace the nameservers with the four from Terraform. The domain stays registered where it is.
+2. Check with `dig NS example.com`. It often takes under two hours and can take 48.
+3. Send a test email to the domain and reply to it.
+4. Go back to Part 4, step 7.
 
-In the GitHub repository open Settings > Secrets and variables > Actions.
+## Part 6. Connect GitHub and deploy
 
-Variables (Variables tab):
+In the repository: Settings > Secrets and variables > Actions > Variables.
 
 | Name | Value |
 | --- | --- |
-| AWS_DEPLOY_ROLE_ARN | `deploy_role_arn` from Terraform |
 | AWS_REGION | ap-south-1 |
-| S3_BUCKET | `failover_bucket` |
-| CLOUDFRONT_DISTRIBUTION_ID | `cloudfront_distribution_id` |
-| LAMBDA_FUNCTION | `api_function_name` |
-| SITE_URL | https://anzeylsolutions.in |
-| PHONE | +91 and the 10-digit number, no spaces |
-| WHATSAPP | 91 and the 10-digit number, no plus |
-| EMAIL | info@anzeylsolutions.in |
-| GA_ID | the GA4 measurement ID (Part 7), can be added later |
-| HOSTINGER_MODE | `ftp` for shared hosting or `ssh` for a VPS |
-| HOSTINGER_PATH | `public_html` (shared) or `/var/www/anzeyl` (VPS) |
-| HOSTINGER_FTP_HOST, HOSTINGER_FTP_USER | from Part 2 (shared hosting) |
-| HOSTINGER_SSH_HOST, HOSTINGER_SSH_USER, HOSTINGER_SSH_PORT | from Part 2 (VPS) |
+| S3_BUCKET | `terraform output site_bucket` |
+| CLOUDFRONT_DISTRIBUTION_ID | `terraform output cloudfront_distribution_id` |
+| LAMBDA_FUNCTION | `terraform output api_function_name` |
+| SITE_URL | `https://example.com`, no www and no slash at the end |
+| PHONE | Like +919876543210 |
+| WHATSAPP | Like 919876543210, no plus |
+| EMAIL | The public inbox |
+| GA_ID | Optional, from Part 8 |
+| AWS_DEPLOY_ROLE_ARN | `terraform output deploy_role_arn`. **Add this one last:** it switches deploys on |
 
-Secrets (Secrets tab): `HOSTINGER_FTP_PASSWORD` for shared hosting, or `HOSTINGER_SSH_KEY` and `HOSTINGER_KNOWN_HOSTS` for a VPS.
+Terraform prints values in quote marks. Copy them without the quotes. Leave every `HOSTINGER_` name out.
 
-Then go to Settings > Environments, create `production`, and add yourself as a required reviewer if you want to approve each deploy.
+**The launch check.** Each deploy runs `scripts/check-launch.mjs` and stops before uploading anything if the site isn't ready.
+It wants Anzeyl's facts confirmed in `content/facts.json`, the real syllabus in `content/courses.json`, WhatsApp rates
+checked in the last 60 days, and `launchDate` in `content/release.json` set to the launch day (today or earlier). It lists
+everything that is missing.
 
-Run the first deploy from Actions > Deploy > Run workflow. It builds once, uploads the same files to Hostinger and S3, ships the API to Lambda, clears the CloudFront cache and checks the site answers. Then open https://anzeylsolutions.in and https://www.anzeylsolutions.in (www redirects to the bare domain). From now on every push to `main` deploys.
+1. Run Actions > Deploy > Run workflow. Fix what the launch check lists and run it again.
+2. Open the site with and without www. The www address should move to the bare domain.
+3. Add the variable `SITE_LIVE` = `true`. From now on a deploy fails if the live site doesn't answer properly, and a deploy
+   runs every morning at about 9:07 so that dated articles appear on time.
 
-## Part 7. Google: Search Console, Analytics, Business Profile
+After this, every push to `main` goes live.
 
-1. Google Search Console: add the domain property, verify with the TXT record (add it to `extra_dns_records` and apply), submit `https://anzeylsolutions.in/sitemap.xml`, and request indexing for the home, Students and course pages.
-2. Google Analytics 4: create a property and web stream, copy the measurement ID (starts with G-) into the `GA_ID` variable, and run the deploy again. In Admin > Events, mark `generate_lead`, `click_call` and `click_whatsapp` as key events.
-3. Link Search Console and GA4.
-4. Google Business Profile: verify the business at HSR Layout, choose the training institute and software company categories, add the website and WhatsApp links with UTM tags (for example `?utm_source=google&utm_medium=gbp`), and add photos.
+## Part 7. Email and the leads dashboard
 
-Every enquiry is saved with the page and source it came from, so the leads dashboard shows which ones came from Google.
+1. **Open the dashboard.** Each person in `admin_emails` signs up on the site with that address, then uses **Forgot password**
+   once and sets a new password from the email. Only then does `/admin/` open. This proves the inbox is really theirs.
+2. **Ask AWS to lift the email limit.** In Amazon SES (Mumbai) > Account dashboard, request production access. Until AWS
+   approves, SES sends only to the inboxes confirmed in Part 4. Lead emails still arrive, but **students can't reset a
+   forgotten password**, so don't promote student accounts before this is approved.
+3. After approval, you can set `confirm_emails = true`, `contact_phone` and `contact_email` to send visitors a short confirmation. Apply again.
+4. When the Lambda quota from Part 1 is raised, set `lambda_reserved_concurrency = 20` and apply again.
 
-## Part 8. Test before you announce it
+## Part 8. Google and Bing
 
-1. Send an enquiry from the home page and from the Students page. Check it arrives by email and in the leads dashboard.
-2. Create a student account, answer practice questions, take a mock test and check the dashboard.
-3. Log in with an admin email and open https://anzeylsolutions.in/admin/.
-4. Test failover: temporarily rename the Hostinger site folder (or stop nginx on the VPS), open the site in a private window and confirm it still loads. Restore Hostinger afterwards.
-5. Check the security headers at securityheaders.com and the page speed at pagespeed.web.dev.
+1. Search Console: add the domain property. Add its TXT value to the bare domain's TXT entry in `extra_dns_records` and apply.
+   Submit `https://example.com/sitemap.xml`.
+2. Bing Webmaster Tools: import the site from Search Console.
+3. Analytics (optional): create a GA4 property, put the ID (G-...) in `GA_ID`, and deploy. Visitors are asked first, and it
+   loads only if they allow it. Mark `generate_lead`, `click_call` and `click_whatsapp` as key events.
+4. Google Business Profile: only if the office has a sign and staff in stated hours. Use the exact registered name.
 
-## Day-to-day
+## Part 9. Test before you announce it
 
-- **Change text or courses:** edit the files listed in README.md and push to `main`. The site updates in about five minutes.
-- **Leads:** log in at /admin/ with an admin email. Update each lead's status as you call back. Download CSV for your records.
-- **Roll back a bad deploy:** revert the commit in GitHub and the deploy runs again.
-- **Costs:** the budget alert emails you if the month is heading past $5.
-- **Add an owner to the leads dashboard:** add their email to `admin_emails` in `terraform.tfvars` and run `terraform apply`.
+- [ ] `docs/dark-pattern-check.md` is filled in and signed.
+- [ ] A lawyer has read the privacy policy, terms and internship terms.
+- [ ] From a phone, send one business and one student enquiry. Both reach the inbox and the dashboard.
+- [ ] Tap Call and WhatsApp on a phone. The right number opens.
+- [ ] Take a mock test without an account. Then sign up and check that a score is saved.
+- [ ] Open `/admin/` as an owner, change a lead's status, and download the CSV.
+- [ ] Look at the site at securityheaders.com and pagespeed.web.dev.
+
+## Optional: Hostinger
+
+Pages come from Hostinger first, and CloudFront switches to S3 if Hostinger fails. This is more to look after, and the site
+doesn't need it. Finish the normal setup first.
+
+1. **Server.** Shared hosting: create the subdomain `origin.example.com` on the site's folder, install its SSL certificate,
+   create an FTP account, and note the server IP. VPS: create `/var/www/anzeyl` and a deploy user with an SSH key.
+2. **Terraform.** Set `hostinger_ip` and apply. Then run `terraform output -raw origin_secret`. Treat the result as a password.
+3. **VPS only.** Follow the notes at the top of `infra/hostinger/nginx-anzeyl.conf`.
+4. **GitHub.** Add the secret `ORIGIN_SECRET` and these:
+
+   | | Shared hosting | VPS |
+   | --- | --- | --- |
+   | Variables | HOSTINGER_MODE = `ftp`, HOSTINGER_FTP_HOST, HOSTINGER_FTP_USER, HOSTINGER_PATH = `public_html` | HOSTINGER_MODE = `ssh`, HOSTINGER_SSH_HOST, HOSTINGER_SSH_USER, HOSTINGER_SSH_PORT, HOSTINGER_PATH = `/var/www/anzeyl` |
+   | Secrets | HOSTINGER_FTP_PASSWORD | HOSTINGER_SSH_KEY, HOSTINGER_KNOWN_HOSTS (from `ssh-keyscan`) |
+
+   Set `ORIGIN_HOST` too if the hostname isn't `origin.` plus the domain.
+5. **Deploy, then test the backup.** Stop nginx or rename the site folder, open the site in a private window, and check that it
+   still loads. Then put it back.
+
+## Day to day
+
+- **Change text or courses:** see README.md, then push to `main`.
+- **Undo a bad deploy:** revert the commit on `main`. The deploy runs again.
+- **Add someone to the dashboard:** add them to `admin_emails`, apply, then they follow Part 7, step 1.
+- **An alert email arrives:** it says what failed and where to look.
+- **WhatsApp rates:** check them against Meta's rate card and update `web/src/lib/waRates.ts` at least every 60 days, or deploys stop.
 
 ## Handover checklist
 
-- [ ] Root login and MFA held by Anzeyl.
-- [ ] George's IAM Identity Center user removed.
-- [ ] GitHub repository transferred to Anzeyl's GitHub account.
-- [ ] Hostinger Access Manager access for George removed.
-- [ ] Terraform state stored in Anzeyl's S3 backend or a safe place.
-- [ ] Google properties owned by Anzeyl's Google account.
+- [ ] Anzeyl holds the AWS root login and its MFA device.
+- [ ] The domain, GitHub organisation, Google and Bing accounts are in Anzeyl's name.
+- [ ] Terraform state is in Anzeyl's S3 bucket or another safe place.
+- [ ] George's AWS user and any Hostinger access are removed.

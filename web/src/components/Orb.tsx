@@ -5,8 +5,8 @@ import { getName } from "@/lib/visitor";
 
 /** Hero particle orb from the v14 preview. Move through it and particles scatter; type a problem
  *  (an "anzeyl:stir" event) and it turns to chaos, then the "AI" pulls it back into order. */
-// Violet to orange (original hero look), worked out once: building 2,200 colour strings a frame kept phones busy.
-const SHADES = Array.from({ length: 321 }, (_, i) => { const m = i / 256 - 0.25; return `rgb(${Math.round(80 + 175 * m)},${Math.round(64 + 42 * m)},${Math.round(240 - 197 * m)})`; });
+// Plum to rose, worked out once: building 2,200 colour strings a frame kept phones busy.
+const SHADES = Array.from({ length: 321 }, (_, i) => { const m = i / 256 - 0.25; return `rgb(${Math.round(90 + 136 * m)},${Math.round(22 + 48 * m)},${Math.round(72 + 52 * m)})`; });
 export function Orb({ k = 1.25, caption = false, id, className = "orb", children }: { k?: number; caption?: boolean; id?: string; className?: string; children?: ReactNode }) {
   const cv = useRef<HTMLCanvasElement>(null);
   const cap = useRef<HTMLParagraphElement>(null);
@@ -64,7 +64,7 @@ export function Orb({ k = 1.25, caption = false, id, className = "orb", children
       c.clearRect(0, 0, w, h);
       const R = (Math.min(w, h) * 0.34) / 1.5 * k, cx = w / 2, cy = h / 2;
       const a = t * 0.25 + (W.__px ?? 0) * 0.8, ca = Math.cos(a), sa = Math.sin(a), tl = 0.35 + (W.__py ?? 0) * 0.5, ct = Math.cos(tl), st = Math.sin(tl);
-      if (pulse > 0) { c.beginPath(); c.arc(cx, cy, R * (1.1 + (1 - pulse) * 0.9), 0, Math.PI * 2); c.strokeStyle = `rgba(255,106,43,${pulse * 0.5})`; c.lineWidth = 2; c.stroke(); }
+      if (pulse > 0) { c.beginPath(); c.arc(cx, cy, R * (1.1 + (1 - pulse) * 0.9), 0, Math.PI * 2); c.strokeStyle = `rgba(156,28,80,${pulse * 0.5})`; c.lineWidth = 2; c.stroke(); }
       for (const q of P) {
         const p = q.b as [number, number, number], d = q.d as [number, number, number];
         const n = 1 + 0.11 * Math.sin(p[0] * 3 + t * 1.1) * Math.cos(p[1] * 4 - t * 0.8) + 0.08 * Math.sin(p[2] * 5 + t * 1.4);

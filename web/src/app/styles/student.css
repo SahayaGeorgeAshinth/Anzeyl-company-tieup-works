@@ -11,10 +11,10 @@
 .qcard:focus-visible,.score:focus-visible,.empty:focus-visible,.explain:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .qcard:focus:not(:focus-visible),.score:focus:not(:focus-visible),.empty:focus:not(:focus-visible),.explain:focus:not(:focus-visible){outline:none}
 .qacts{display:flex;flex-wrap:wrap;gap:12px}
-.formerr.ask{background:#fff4ec;color:#a43c0c}
+.formerr.ask{background:#fbe3eb;color:#8a1846}
 .formerr a{text-underline-offset:3px}
-/* Mock test: start, time-up and save panels. The call bar would cover the answers on a phone, so it waits for the result. */
-body:has(.timer) .dock{display:none}
+/* Mock test: start, time-up and save panels. The call bar and the analytics question would cover the answers on a phone, so they wait for the result. */
+body:has(.timer) :is(.dock,.gabar){display:none}
 .mstart{display:grid;gap:20px;justify-items:center;scroll-margin-top:100px}
 .mstart p{max-width:36em}
 .mstart .qacts{justify-content:center}

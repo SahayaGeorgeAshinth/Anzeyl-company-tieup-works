@@ -1,6 +1,6 @@
 /* Business tools: WhatsApp cost calculator (tl-) and project brief builder (bf-). Uses the tokens and radius/padding rules in globals.css. */
 .tl-page textarea{font:inherit;font-size:16px;line-height:1.6;width:100%;padding:14px 18px;border-radius:var(--r-s);border:1.5px solid var(--line);background:var(--paper);color:var(--ink);resize:vertical}
-.tl-page textarea:focus{border-color:var(--ink);background:#fff}
+.tl-page textarea:focus{border-color:var(--ink);background:var(--sf)}
 .tl-page textarea:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .tl-page [tabindex="-1"]{scroll-margin-top:110px;outline:none}
 .tl-page .linkbtn{min-height:44px}

@@ -11,12 +11,28 @@ it before you stop. The rules are in CLAUDE.md.
 - **Branch:** `claude-code`, draft pull request to `main`. Tests, types and the production build pass. Not reviewed end to end yet, so don't merge.
 - **Exact next steps:**
   1. Finish the build pass: work through `../anzeyl-research/build-list.md` (outside the repo) and tick off anything not done, then
-     review in a browser by lens (leads, security, layout, truth, SEO) and fix. Check all 160 questions in `content/courses.json` independently.
+     review in a browser by lens (leads, security, layout, truth, SEO) and fix. (The 160 questions are checked.)
   2. Fact-check the 27 drafts in `content/drafts/` (sources, sums, code) and move each to `content/articles/` when it passes.
      Run `node scripts/articles.mjs --dir content/drafts`. Drafts are never built into the site.
   3. Write the remaining topics in `content/topics.json` (skip those marked `later`), strengthen the 8 existing guides, then fill `order` in `content/release.json`.
-  4. Rebuild the one-page preview (`scripts/preview`), which doesn't know the new pages yet.
+  4. After any page change, run `npm run preview:page`.
 - **Waits for Anzeyl:** the facts sheet in `docs/GROWTH.md` section 6. `scripts/check-launch.mjs` blocks the live deploy until it's done.
+
+## Client changes, 22 Dec 2026 (night)
+
+Two Claude sessions were editing this folder on `claude-code` at the same time. This part is from the theme session.
+
+- **Theme.** Anzeyl asked for no gold, orange, blue or green, and not plain white. The site is now plum, burgundy, blush and rose.
+  Tokens are at the top of `globals.css`. `--or` is still the accent's name but is now burgundy (light rose on dark areas),
+  `--onor` is the text on it, `--orh` its hover, `--sf` replaces `#fff`. Logo, orb, dot logo, favicon, app icon and og.png match.
+  WhatsApp buttons are no longer green. Green stays only for correct answers and strong results. Anzeyl has not seen the colours or the recoloured logo yet.
+  Notes further down about orange, espresso, ivory or gold are history.
+- **Phone.** Calls and WhatsApp now use +91 84314 86891 (`web/src/site.ts`, `web/.env.example`), given by Anzeyl. The GitHub
+  variables `PHONE` and `WHATSAPP` override it, so use the same number there.
+- **Preview.** `npm run preview:page` builds the real pages into `preview/index.html` (`scripts/preview/build.mjs`). It replaces build.py and app.js.
+- **Questions.** All 160 checked: 58 recomputed by code, SQL or sums, 102 read. No wrong answers. A teacher should still read them.
+- **Docs.** `docs/DEPLOY.md` rewritten for AWS only, with no real domain in it. New `docs/dark-pattern-check.md`, which a named person must sign.
+  The Claude Doc copy of the deploy guide is out of date.
 
 ## Growth work, 22 Dec 2026
 
@@ -39,11 +55,10 @@ it before you stop. The rules are in CLAUDE.md.
   GitHub OIDC deploy role, budget and error alerts. `terraform validate` passes (also in CI).
 - GitHub Actions: CI (green) and Deploy (stays skipped until the AWS repository variables are set).
 - Deploy guide for Anzeyl: `docs/DEPLOY.md`, also a Claude Doc (https://claude.ai/artifact/76SiRWsZGsUG41inRGUtMy).
-- Working preview: `scripts/preview/build.py` + `scripts/preview/app.js` build one-page `preview/index.html`
+- Working preview: `scripts/preview/build.mjs` builds one-page `preview/index.html`
   (the preview host can't run the Next.js export: it reserves `_` paths and has no folder index pages).
 
-- Real contact details (from the 20 Dec 2026 agreement): phone and WhatsApp +91 90955 58355 (Nagoor Meeran),
-  full address L-194, Venkatapura, Santhosapuram, Sector 6, HSR Layout, Bengaluru 560102 (`web/src/site.ts`).
+- Real contact details (from the 20 Dec 2026 agreement): full address L-194, Venkatapura, Santhosapuram, Sector 6, HSR Layout, Bengaluru 560102 (`web/src/site.ts`).
 - Home and Students pass (Claude Code, 21 Dec): phone-width overflow from the marquee fixed (it widened the page and
   the call dock), seamless marquee loop, hydration warning on `<html>` fixed, tighter section spacing, compact hero orb
   on phones, hero-text failsafe, orange primary buttons, proof rows, end-of-section CTAs, FAQ sections with FAQPage
@@ -58,7 +73,7 @@ it before you stop. The rules are in CLAUDE.md.
   tap targets 44px. Verified with a 32-check API script, browser runs of every flow, a link crawl and a 3-width scan.
 - Logo (21 Dec): Anzeyl's mark (white "A", swoosh, rounded square; recoloured to the site navy and button orange at George's request) redrawn as a vector from the JPEG they
   sent; `web/public/logo.svg` (also favicon.svg), `logo.png` 256px for schema, `apple-touch-icon.png` full-square 180px,
-  inline in `components/Logo.tsx`; `scripts/make-og.py` puts it on og.png (needs fonttools + brotli). Orange buttons kept.
+  inline in `components/Logo.tsx`; `scripts/make-og.py` puts it on og.png (needs only Pillow).
 - Design pass (21 Dec, evening): warm palette (espresso ink, ivory, gold `--vi`, copper-orange `--or`) with the hero
   kept in its original lavender/peach with a violet-to-orange orb (George's choice). Research-based usability fixes
   (pause controls on moving content per WCAG 2.2.2, visible label on the hero input, optional fields marked, orange
@@ -105,8 +120,7 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Open items
 
-- Waiting on Anzeyl: confirmation of the FAQ answers on Home and Students, whether to keep Nagoor's personal
-  number on the site or use a business number, the old site's text (the old site and its archive could
+- Waiting on Anzeyl: confirmation of the FAQ answers on Home and Students, the old site's text (the old site and its archive could
   not be reached), course syllabus, real product list, legal review of privacy policy and terms.
 - Deploying to any live host or domain, or touching Anzeyl's Hostinger, AWS or DNS, waits for George's yes.
   Under the plan, Anzeyl deploys into its own accounts using `docs/DEPLOY.md`.

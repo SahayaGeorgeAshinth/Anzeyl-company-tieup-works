@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { has } from "@/lib/facts";
 import { waText, type Variant } from "@/lib/leadContext";
@@ -24,15 +24,18 @@ export function Contact({ variant = "business", heading, lead, area, topic, swit
   const path = usePathname() ?? "/";
   const [side, setSide] = useState<Variant>(variant);
   const student = side === "student";
+  // Keeps a side tapped before this script ran.
+  const who = useRef<HTMLFieldSetElement>(null);
+  useEffect(() => { const v = who.current?.querySelector<HTMLInputElement>(":checked")?.value as Variant | undefined; if (v && v !== variant) setSide(v); }, [variant]);
   const call = !phoneIsPlaceholder && <a key="call" href={`tel:${site.phone}`} data-ev="click_call"><Ic k="call" /><span>Call<small>{phoneDisplay}</small></span></a>;
-  const wa = !phoneIsPlaceholder && <a key="wa" href={waLink(waText(path, topic, student))} data-ev="click_whatsapp" rel="noopener"><Ic k="wa" bg="#15803d" /><span>WhatsApp<small>Chat with the team</small></span></a>;
+  const wa = !phoneIsPlaceholder && <a key="wa" href={waLink(waText(path, topic, student))} data-ev="click_whatsapp" rel="noopener"><Ic k="wa" bg="var(--or)" /><span>WhatsApp<small>Chat with the team</small></span></a>;
   const head = <><h2>{heading}</h2><p className="lead">{lead}</p></>;
   const ways = (
     <div className="ways" key="ways">
       {/* Owners tend to call. Students mostly prefer to write. */}
       {student ? [wa, call] : [call, wa]}
       <a href={`mailto:${site.email}`}><Ic k="mail" bg="var(--vi)" /><span>Email<small>{site.email}</small></span></a>
-      <div><Ic k="pin" bg="var(--or)" fg="var(--ink)" /><span>{has("officeVisits") ? "Visit" : "Address"}<small>{addressLine}</small></span></div>
+      <div><Ic k="pin" bg="var(--ink2)" /><span>{has("officeVisits") ? "Visit" : "Address"}<small>{addressLine}</small></span></div>
     </div>
   );
   const form = <LeadForm key="form" variant={side} defaultArea={area} topic={topic} onVariant={switchable ? setSide : undefined} />;
@@ -43,7 +46,7 @@ export function Contact({ variant = "business", heading, lead, area, topic, swit
           <div className="connect sw">
             <div className="chead">
               {head}
-              <fieldset className="pick who">
+              <fieldset className="pick who" ref={who}>
                 <legend>Which are you?</legend>
                 <div className="opts">{([["business", "I run a business"], ["student", "I am a student"]] as const).map(([v, label]) => (
                   <label key={v}><input type="radio" name="who" value={v} checked={side === v} onChange={() => setSide(v)} /><span>{label}</span></label>

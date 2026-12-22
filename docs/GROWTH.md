@@ -107,7 +107,7 @@ Answer in writing. Each answer goes into `content/facts.json`.
 7. Working hours, and how fast you will really reply.
 8. Do you sell mobile apps, SEO and sales forecasting today, and who does that work?
 9. Udyam number and the registered business name to show.
-10. The phone number for the site. It will be public and may ring all day.
+10. ~~The phone number for the site.~~ Answered 22 Dec 2026: +91 84314 86891 for calls and WhatsApp.
 11. Names, roles, short bios and photos of the people to show on the About page.
 
 ## 7. Handling the calls
