@@ -13,7 +13,8 @@
 .qacts{display:flex;flex-wrap:wrap;gap:12px}
 .formerr.ask{background:#fff4ec;color:#a43c0c}
 .formerr a{text-underline-offset:3px}
-/* Mock test: start, time-up and save panels */
+/* Mock test: start, time-up and save panels. The call bar would cover the answers on a phone, so it waits for the result. */
+body:has(.timer) .dock{display:none}
 .mstart{display:grid;gap:20px;justify-items:center;scroll-margin-top:100px}
 .mstart p{max-width:36em}
 .mstart .qacts{justify-content:center}
@@ -28,6 +29,7 @@
 .stackx>section>h2{margin-bottom:24px}
 .stackx .prose>:first-child{margin-top:0}
 .facts th{width:38%}
+.factnote{margin-top:16px}
 .facts tr:first-child th,.facts tr:first-child td{border-top:0}
 .roles .ccard{min-height:0}
 /* Readiness check */

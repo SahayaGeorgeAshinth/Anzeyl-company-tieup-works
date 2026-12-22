@@ -14,7 +14,8 @@ import { FactsTable } from "./FactsTable";
 
 roles.forEach(checkRole);
 // The description promises the fee and stipend only once the page really states them.
-const terms = fact("internshipFee") !== null && fact("internshipStipend") !== null;
+const missing = [fact("internshipFee") === null && "the fee to join", fact("internshipStipend") === null && "the stipend"].filter(Boolean).join(" or ");
+const terms = !missing;
 export const metadata = pageMeta({
   title: "Internships in Bengaluru for Students",
   description: terms
@@ -31,7 +32,8 @@ const TASKS: [string, string][] = [
 const FAQ: QA[] = [
   ["Do I need an account to apply?", "No. Fill in the form on this page, call or send a WhatsApp message. An account only saves your practice and mock test scores."],
   ["What should I write when I apply?", "Your year and course, the track you want, one project you have finished with a link to it, and when you can start. Four short lines are enough."],
-  ["Does a good readiness or mock test score get me selected?", "No. Those tools are for your own preparation. They do not guarantee selection."],
+  ["I am in first year. Can I apply?", "Ask us in the form. Write your year and any letter your college needs, and get the answer in writing before you agree to anything. The free lessons and practice questions are open to every year."],
+  ["Does an internship here promise me a job?", "No. We do not promise selection, a job or a salary. A good readiness or mock test score does not guarantee selection either. Those tools are for your own preparation."],
   ["What can I use if I am not selected?", "The study guides, lessons, practice questions, mock tests and the 4-week plan on this site are free, whether you are selected or not."],
   ["How do I check that an internship offer is real?", "Look up the company's registration, address and phone number yourself, and speak to someone who works there. Ask for every fee, the stipend and your tasks in writing before you agree. Be careful with anyone who asks for money quickly."],
 ];
@@ -47,12 +49,12 @@ export default function Internships() {
       <PageHead title="Internships at Anzeyl Solutions, Bengaluru" sub="What an internship here involves, which roles are open, and how to check us before you apply." crumbs={[["Internships", "/internships/"]]} />
       <section className="page"><div className="w two-col">
         <div className="stackx">
-          {rows.length > 0 && <section aria-labelledby="in-facts"><h2 className="sechead" id="in-facts">The facts first</h2><FactsTable rows={rows} label="Internship facts" /></section>}
+          {rows.length > 0 && <section aria-labelledby="in-facts"><h2 className="sechead" id="in-facts">The facts first</h2><FactsTable rows={rows} label="Internship facts" />{missing && <p className="mut factnote" data-placeholder>This page does not state {missing} yet. Ask us in writing before you agree to anything.</p>}</section>}
 
           <section aria-labelledby="in-roles"><h2 className="sechead" id="in-roles">Open roles</h2>
             {openRoles.length > 0
               ? <ul className="list">{openRoles.map((r) => <li key={r.slug}><Link href={`/internships/${r.slug}/`}>{r.title}<small>Apply by {fmtDate(r.validThrough)}</small></Link></li>)}</ul>
-              : <div className="prose"><p>No roles are open right now. Leave your details and we will tell you when one opens. Tick the box under the form so we may message you about it later.</p></div>}
+              : <div className="prose"><p>No roles are open right now. <a href="#contact">Leave your details</a> and we will tell you when one opens. Tick the box under the form so we may message you about it later.</p></div>}
           </section>
 
           <section aria-labelledby="in-how"><h2 className="sechead" id="in-how">How to apply</h2>

@@ -88,6 +88,7 @@ describe("readiness check", () => {
     expect(best.strong.length).toBe(worst.weak.length);
     expect(JSON.stringify([best, worst])).not.toMatch(/guarantee|selected|certificate/i);
   });
+  it("does not call a low quiz score close", () => expect(readiness(t, {}, all("Yes")).headline).toBe("Build a little more first."));
   it("counts 'Partly' as something to work on", () => expect(readiness(t, right, all("Partly")).weak).toHaveLength(SELF.length));
   it("has a 4-week plan", () => expect(plan(t)).toHaveLength(4));
 });

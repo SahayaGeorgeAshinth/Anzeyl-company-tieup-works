@@ -15,6 +15,7 @@ import { Dock } from "@/components/Dock";
 import { Effects } from "@/components/Effects";
 import { JsonLd } from "@/components/Text";
 import { fact, has } from "@/lib/facts";
+import { isLive } from "@/lib/guides";
 import { site, ogImage } from "@/site";
 
 export const metadata: Metadata = {
@@ -60,7 +61,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <a className="skip" href="#main">Skip to content</a>
-        <Nav />
+        {/* Nav runs in the browser, so it gets a yes or no and not the articles. */}
+        <Nav bizGuides={isLive("/business-guides/")} />
         <main id="main">{children}</main>
         <Footer />
         <Dock />

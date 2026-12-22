@@ -23,7 +23,7 @@ const STUDENT = [
 const STUDENT_AREA = /^\/(students|internships|courses|guides|study-materials|practice|mock-tests|tools\/internship-readiness|dashboard|login|signup|forgot-password|reset-password)\//;
 
 const noSub = () => () => {};
-export function Nav() {
+export function Nav({ bizGuides }: { bizGuides: boolean }) {
   const here = usePathname() ?? "/";
   // 404.html is one file served at any missing address, so the first render has to match what was built, not the address.
   const path = useSyncExternalStore(noSub, () => here, () => (typeof document !== "undefined" && document.getElementById("not-found") ? "/" : here));
@@ -39,7 +39,7 @@ export function Nav() {
     return () => document.removeEventListener("keydown", esc);
   }, [open]);
   const student = STUDENT_AREA.test(path);
-  const links = student ? STUDENT : BUSINESS;
+  const links = student ? STUDENT : BUSINESS.filter((l) => bizGuides || l.href !== "/business-guides/");
   const cta = student
     ? signedIn ? { href: "/dashboard/", label: "My dashboard" } : { href: "/login/", label: "Student login" }
     : { href: "/contact/", label: "Talk to us" };

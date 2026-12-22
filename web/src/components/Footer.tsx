@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Logo } from "./Logo";
 import { fact, has } from "@/lib/facts";
+import { isLive } from "@/lib/guides";
 import { services } from "@/lib/services";
 import { site, waLink } from "@/site";
 
@@ -28,7 +29,7 @@ export function Footer() {
           </div>
           <Group title="Services" links={[["All services", "/services/"], ...services.map((s): [string, string] => [s.name, `/services/${s.slug}/`])]} />
           <Group title="Students" links={STUDENTS} />
-          <Group title="For business" links={BUSINESS} />
+          <Group title="For business" links={BUSINESS.filter(([, h]) => isLive(h))} />
           <Group title="About and contact" links={[["About us", "/about/"], ["How we make guides", "/how-we-make-guides/"], ["Send an enquiry", "/contact/"]]}>
             <li><a href={`tel:${site.phone}`} data-ev="click_call">Call us</a></li>
             <li><a href={waLink()} data-ev="click_whatsapp" rel="noopener">WhatsApp us</a></li>

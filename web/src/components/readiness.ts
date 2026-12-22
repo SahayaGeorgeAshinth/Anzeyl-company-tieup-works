@@ -28,7 +28,7 @@ export function readiness(t: ReadyTrack, quiz: Record<string, number>, self: Rec
     ...SELF.map((s) => ({ name: s.area, good: self[s.id] === "Yes", text: self[s.id] === "Yes" ? s.good : s.next })),
   ];
   const strong = areas.filter((a) => a.good), weak = areas.filter((a) => !a.good);
-  const headline = weak.length === 0 ? "You have the basics to apply with." : weak.length <= 2 ? "You are close. Fix these first." : "Build a little more first.";
+  const headline = weak.length === 0 ? "You have the basics to apply with." : weak.length <= 2 && share >= 0.5 ? "You are close. Fix these first." : "Build a little more first.";
   return { right, total, strong, weak, missed, headline };
 }
 

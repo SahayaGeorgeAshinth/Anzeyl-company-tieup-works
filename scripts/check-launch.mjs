@@ -55,9 +55,13 @@ function content() {
   else if (daysSince(checked) > max) bad(`WhatsApp rates were last checked on ${checked}, more than ${max} days ago. Check Meta's rate card, then update web/src/lib/waRates.ts.`);
   else if (daysSince(checked) < -1) bad(`WhatsApp rates have a checkedOn date in the future (${checked}).`);
 
-  const { launchDate } = JSON.parse(read("content/release.json"));
+  const { launchDate, order, initial } = JSON.parse(read("content/release.json"));
   if (!isDay(launchDate)) bad("content/release.json: set launchDate (YYYY-MM-DD) to the day the site goes live, or articles never move past the first batch.");
   else if (daysSince(launchDate) < 0) bad(`content/release.json: launchDate ${launchDate} is still to come, so this deploy would publish no articles.`);
+  // Places in the queue decide the dates, so a gap or an article outside it would move the others, even live ones.
+  const written = existsSync(join(root, "content/articles")) ? readdirSync(join(root, "content/articles")).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)) : [];
+  if (written.length > initial) for (const s of written) if (!order.includes(s)) bad("content/release.json: add these articles to the end of order", s);
+  order.forEach((s, i) => { if (!written.includes(s) || order.indexOf(s) !== i) bad("content/release.json: order lists these twice, or before the article is written", s); });
 }
 
 const walk = (d) => readdirSync(d).flatMap((f) => { const p = join(d, f); return statSync(p).isDirectory() ? walk(p) : p.endsWith(".html") ? [p] : []; });

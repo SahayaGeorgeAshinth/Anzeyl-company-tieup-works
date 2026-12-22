@@ -29,7 +29,9 @@ export const guidesFor = (course: string) => guides.filter((g) => g.course === c
 export const guidesForService = (service: string) => businessGuides.filter((g) => g.service === service);
 
 const hidden = new Set((index as { slug: string; audience: string; released: boolean }[]).filter((a) => !a.released).map(guidePath));
-/** False for an article that is written but not live yet, so text that links to it shows as plain words until it is. */
+if (!businessGuides.length) hidden.add("/business-guides/");
+if (!guides.length) hidden.add("/guides/");
+/** False for an article that is not live yet, and for a guides page with nothing to list, so links to them show as plain words. */
 export const isLive = (href: string) => !hidden.has(href.split("#")[0]!);
 
 /** Groups in the order their first article appears. */

@@ -1,5 +1,5 @@
 {
-  "_note": "Articles go live in stages. Set launchDate (YYYY-MM-DD) to the day the site goes live. The first `initial` articles in `order` are live at launch, then `perWeek` more each week; the scheduled deploy picks them up. While launchDate is null only the first `initial` are built. RELEASE_ALL=1 builds every article for review. An article whose file has `hold` set is never published until that reason is cleared.",
+  "_note": "Articles go live in stages. Set launchDate (YYYY-MM-DD) to the day the site goes live. The first `initial` articles in `order` are live at launch, then `perWeek` more each week; the daily deploy picks them up. Put new articles at the end of `order` and leave the places of live ones alone, because the place sets the date. While launchDate is null only the first `initial` are built. RELEASE_ALL=1 builds every article for review. An article whose file has `hold` set is never published until that reason is cleared.",
   "launchDate": null,
   "initial": 20,
   "perWeek": 3,

@@ -11,7 +11,7 @@ type Phase = "ready" | "running" | "sending" | "timeup" | "done";
 const signedIn = () => { try { return localStorage.getItem("anz_li") === "1"; } catch { return false; } };
 
 /** `children` is the server-rendered part of the start screen (topics, sample questions). It hides once the test starts. */
-export function MockTest({ slug, minutes, questions, children }: { slug: string; minutes: number; questions: MockQuestion[]; children?: ReactNode }) {
+export function MockTest({ slug, course, minutes, questions, children }: { slug: string; course: string; minutes: number; questions: MockQuestion[]; children?: ReactNode }) {
   const [phase, setPhase] = useState<Phase>("ready");
   const [left, setLeft] = useState(minutes * 60);
   const [answers, setAnswers] = useState<Record<string, number>>({});
@@ -132,10 +132,10 @@ export function MockTest({ slug, minutes, questions, children }: { slug: string;
     <div className="quiz">
       <section className="empty mstart" ref={focusOn} tabIndex={-1} aria-labelledby="mstart-h">
         <h2 id="mstart-h">{questions.length} questions in {minutes} minutes</h2>
-        <p>No account needed. You see your score and the reason for every answer as soon as you submit. A free account is needed only if you want to save the score.</p>
+        <p>No account needed. You see your score and the reason for every answer as soon as you submit.</p>
         <button className="btn or" type="button" onClick={start}>Start the test</button>
         <noscript><p>The timed test needs JavaScript. The two questions below work without it.</p></noscript>
-        <p className="fine">The test submits itself when time runs out. If you open another page in this tab, your answers are kept but the clock keeps running.</p>
+        <p className="fine">The test submits itself when time runs out. If you open another page in this tab, your answers are kept but the clock keeps running. A free account is needed only to save your score.</p>
       </section>
       {children}
     </div>
@@ -174,6 +174,7 @@ export function MockTest({ slug, minutes, questions, children }: { slug: string;
         </section>
       )}
       <p className="qacts">{result.saved && <Link className="btn pri" href="/dashboard/">Go to my dashboard</Link>}<button className="btn gh" type="button" onClick={again}>Take the test again</button></p>
+      <p className="mut">Want help with this subject? <Link href={`/courses/${course}/`}>Ask about the course</Link> or <Link href="/internships/">see internships</Link>.</p>
     </div>
   );
 

@@ -84,12 +84,19 @@ export function loadArticles(dir = "content/articles") {
   });
 }
 
-/** Adds minutes, published and released. See content/release.json for the schedule. */
+/** Topics we mean to write (content/topics.json) that have no file yet. Articles may link to them; the link shows as words until then. */
+export function planned(articles) {
+  const have = new Set(articles.map((a) => a.slug));
+  return existsSync(join(root, "content/topics.json")) ? read("content/topics.json").filter((t) => !t.later && !have.has(t.slug)) : [];
+}
+
+/** Adds minutes, published and released. See content/release.json for the schedule. A held article keeps its place in
+ *  the queue, so setting or clearing a hold never moves the others or takes a live page down. */
 export function schedule(articles, rel = read("content/release.json"), today = new Date().toISOString().slice(0, 10), all = process.env.RELEASE_ALL === "1") {
   const pos = new Map(rel.order.map((s, i) => [s, i]));
-  const live = articles.filter((a) => !a.hold).sort((a, b) => (pos.get(a.slug) ?? 1e6) - (pos.get(b.slug) ?? 1e6) || a.slug.localeCompare(b.slug));
+  const queue = [...articles].sort((a, b) => (pos.get(a.slug) ?? 1e6) - (pos.get(b.slug) ?? 1e6) || a.slug.localeCompare(b.slug));
   const day = (d, n) => new Date(Date.parse(`${d}T00:00:00Z`) + n * 864e5).toISOString().slice(0, 10);
-  const at = new Map(live.map((a, i) => {
+  const at = new Map(queue.map((a, i) => {
     const wait = i < rel.initial ? 0 : 1 + Math.floor((i - rel.initial) / rel.perWeek);
     return [a.slug, rel.launchDate ? day(rel.launchDate, wait * 7) : wait === 0 ? a.updated : null];
   }));
@@ -106,8 +113,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const dir = i > 0 ? process.argv[i + 1] : "content/articles";
   const only = process.argv.slice(2).filter((x, k, l) => x !== "--dir" && l[k - 1] !== "--dir");
   const drafts = loadArticles(dir), have = loadArticles();
-  const map = existsSync(join(root, "content/topics.json")) ? read("content/topics.json").filter((t) => !t.later) : [];
-  const routes = knownRoutes([...have, ...drafts, ...map]);
+  const routes = knownRoutes([...have, ...drafts, ...planned([...have, ...drafts])]);
   const courses = new Set(read("content/courses.json").courses.map((c) => c.slug));
   let bad = 0;
   for (const a of drafts) {

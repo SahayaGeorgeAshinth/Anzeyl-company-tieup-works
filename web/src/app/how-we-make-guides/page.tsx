@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PageHead } from "@/components/PageHead";
+import { isLive } from "@/lib/guides";
 import { pageMeta } from "@/lib/meta";
 import { site } from "@/site";
 
@@ -32,7 +33,7 @@ export default function HowWeMakeGuides() {
         <p>{site.name} sells software and courses, so we gain if you hire us or join. Our guides for businesses say when a free or ready-made tool is enough. Our guides for students don&apos;t promise a job, marks or a rank.</p>
         <h2>Found a mistake?</h2>
         <p>Write to <a href={`mailto:${site.email}?subject=Mistake%20in%20a%20guide`}>{site.email}</a> with the page and the line that is wrong. A link to a better source helps. When we fix something that changes the advice, we also change the &quot;Updated&quot; date at the top of the guide.</p>
-        <p>Read the <Link href="/guides/">study guides</Link> or the <Link href="/business-guides/">guides for business owners</Link>.</p>
+        <p>Read the <Link href="/guides/">study guides</Link>{isLive("/business-guides/") && <> or the <Link href="/business-guides/">guides for business owners</Link></>}.</p>
       </article></div></section>
     </>
   );

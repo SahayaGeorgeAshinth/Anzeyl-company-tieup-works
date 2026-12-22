@@ -29,7 +29,7 @@ export default async function MockPage({ params }: P) {
     <>
       <PageHead title={c.mock.title} sub={`A free, timed test for the ${mid(c.title)} course, scored as soon as you submit.`} crumbs={[["Mock tests", "/mock-tests/"], [c.mock.title, `/mock-tests/${c.mock.slug}/`]]} />
       <section className="page"><div className="w" style={{ maxWidth: 900 }}>
-        <MockTest slug={c.mock.slug} minutes={c.mock.minutes} questions={c.mock.questions}>
+        <MockTest slug={c.mock.slug} course={c.slug} minutes={c.mock.minutes} questions={c.mock.questions}>
           {/* From the practice set, whose answers are public. The real test's answers never reach the page. */}
           <section className="sampleq" aria-labelledby="sq-h">
             <h2 id="sq-h">Try two questions first</h2>

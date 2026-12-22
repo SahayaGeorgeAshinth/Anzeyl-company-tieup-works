@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { isLive } from "@/lib/guides";
 import { waLink } from "@/site";
 
 export const metadata: Metadata = { title: "Page not found", robots: { index: false, follow: true } };
@@ -21,7 +22,7 @@ export default function NotFound() {
           <div className="card" key={g.id}>
             <h2 id={g.id}>{g.title}</h2>
             <p>{g.text}</p>
-            <ul className="list" aria-labelledby={g.id}>{g.links.map(([n, h]) => <li key={h}><Link href={h}>{n}</Link></li>)}</ul>
+            <ul className="list" aria-labelledby={g.id}>{g.links.filter(([, h]) => isLive(h)).map(([n, h]) => <li key={h}><Link href={h}>{n}</Link></li>)}</ul>
           </div>
         ))}
         <p><Link className="btn gh" href="/">Go to the home page</Link></p>
