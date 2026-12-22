@@ -35,6 +35,8 @@ import NotFound from "@/app/not-found";
 ${pages.map((p, i) => `import * as p${i} from ${JSON.stringify(p.file)};`).join("\n")}
 const PAGES = [${pages.map((p, i) => `[${JSON.stringify(p.route)}, p${i}]`).join(", ")}];
 const ANSWERS = ${JSON.stringify(answers)};
+// The online preview's frame blocks confirm() and answers no, which would make "start again" do nothing.
+if (window.top !== window) window.confirm = () => true;
 const realFetch = window.fetch.bind(window);
 window.fetch = (u, o) => u === "/demo-answers.json" ? Promise.resolve(new Response(JSON.stringify(ANSWERS))) : realFetch(u, o);
 
@@ -112,7 +114,7 @@ export const go = (to, replace) => {
   const n = new URL(to, u); if (!/\\/$|\\.\\w+$/.test(n.pathname)) n.pathname += "/";
   const same = n.href === u.href; u = n;
   const at = "#" + n.pathname + n.search + n.hash;
-  if (replace) window.history.replaceState(null, "", at); else if (!same) window.history.pushState(null, "", at);
+  try { if (replace) window.history.replaceState(null, "", at); else if (!same) window.history.pushState(null, "", at); } catch {} // some preview hosts refuse; the page still changes
   tell();
 };
 addEventListener("popstate", () => { const n = parse(); if (n.href !== u.href) { u = n; tell(); } });
@@ -121,7 +123,7 @@ export const loc = {
   get origin() { return u.origin; }, get href() { return u.href; }, set href(v) { go(v); },
   assign: (v) => go(v), replace: (v) => go(v, true), reload: () => tell(),
 };
-export const hist = { replaceState: (_s, _t, to) => { u = new URL(to, u); window.history.replaceState(null, "", "#" + u.pathname + u.search + u.hash); } };
+export const hist = { replaceState: (_s, _t, to) => { u = new URL(to, u); try { window.history.replaceState(null, "", "#" + u.pathname + u.search + u.hash); } catch {} } };
 `;
 
 const shims = {
@@ -166,6 +168,7 @@ const html = `<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Anzeyl website: working preview</title>
+<meta name="claude:search" content="A clickable preview of the Anzeyl Solutions website before launch: home, services, tools, business guides, internships and contact pages, plus a students area with courses, study materials, practice questions, timed mock tests, sign-up, a dashboard and an owner leads page. Plum and burgundy design with an animated particle orb. Accounts and enquiries stay in this browser.">
 <link rel="icon" href="${icon}">
 <style>${css}
 .pvbar{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:70;display:flex;align-items:center;gap:6px;padding:10px 6px 10px 16px;border-radius:999px;background:var(--ink);color:#fff;font:500 13px/1.3 "IBM Plex Sans",sans-serif;box-shadow:0 12px 30px -12px rgba(36,16,28,.5);width:max-content;max-width:calc(100% - 24px)}
