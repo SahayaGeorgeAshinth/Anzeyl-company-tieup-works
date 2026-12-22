@@ -11,3 +11,4 @@ infra/terraform.tfvars
 .env*
 !.env.example
 .DS_Store
+*.tsbuildinfo

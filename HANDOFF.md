@@ -6,17 +6,23 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
-- **Who stopped:** Claude Code on George's Mac, at the plan's 5-hour usage limit
-- **When:** 22 Dec 2026, about 12:45 UTC (18:15 IST)
-- **Branch:** `claude-code`, draft pull request to `main`. Tests, types and the production build pass. Not reviewed end to end yet, so don't merge.
+- **Who stopped:** Claude Code on George's Mac, near the plan's 5-hour usage limit
+- **When:** 22 Dec 2026, about 17:47 UTC (23:17 IST)
+- **Branch:** `claude-code`, draft pull request 15 to `main`. The build is finished and reviewed. 132 API and 63 web tests, types and the
+  production build pass on the combined site, new theme included. Don't merge until George says so.
 - **Exact next steps:**
-  1. Finish the build pass: work through `../anzeyl-research/build-list.md` (outside the repo) and tick off anything not done, then
-     review in a browser by lens (leads, security, layout, truth, SEO) and fix. (The 160 questions are checked.)
-  2. Fact-check the 27 drafts in `content/drafts/` (sources, sums, code) and move each to `content/articles/` when it passes.
-     Run `node scripts/articles.mjs --dir content/drafts`. Drafts are never built into the site.
-  3. Write the remaining topics in `content/topics.json` (skip those marked `later`), strengthen the 8 existing guides, then fill `order` in `content/release.json`.
+  1. Finish fact-checking `content/drafts/` (27 files). A check was running on these nine when this was written, one article at a time, saved in
+     place: upi-payment-gateway-charges-website, shopify-vs-custom-ecommerce-india, app-or-website-for-business; whatsapp-chatbot-for-clinics,
+     clinic-management-software-price, indiamart-leads-to-crm-and-whatsapp; freelancer-vs-agency-software-project, ai-pilot-project-plan,
+     convert-excel-to-web-application. An article counts as checked only when it has moved to `content/articles/`; check the rest again.
+  2. Move each one that passes to `content/articles/`. Once there are more than 20, list every slug in `order` in `content/release.json`,
+     the 8 live ones first, or the launch check fails.
+  3. Write the remaining topics in `content/topics.json` (skip those marked `later`) and strengthen the 8 existing guides.
   4. After any page change, run `npm run preview:page`.
-- **Waits for Anzeyl:** the facts sheet in `docs/GROWTH.md` section 6. `scripts/check-launch.mjs` blocks the live deploy until it's done.
+- **Known and left alone:** sign-up says when an email already has an account; login guesses sent at the same instant can pass the limit of 5;
+  old enquiries are never deleted automatically. Terraform and the deploy have never run on a real AWS account: try one enquiry, login and reset after the first deploy.
+- **Waits for Anzeyl:** the facts sheet in `docs/GROWTH.md` section 6, the real syllabus, how long to keep enquiries, and a lawyer's look at the
+  privacy page (students under 18). WhatsApp rates must be rechecked before 21 Feb 2027. `scripts/check-launch.mjs` blocks the live deploy until the facts are done.
 
 ## Client changes, 22 Dec 2026 (night)
 
