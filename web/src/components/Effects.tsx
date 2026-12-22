@@ -25,15 +25,16 @@ export function Effects() {
     document.querySelectorAll(".rv").forEach((el) => io.observe(el));
     offs.push(() => io.disconnect());
 
-    // Scroll animations: CSS scroll-driven animations (animation-timeline: view()) only run in recent
-    // Chrome, Edge and Safari. Elsewhere (Firefox, older Safari) none of the section animations played.
-    // Fallback: reveal the same elements with transitions when they scroll into view.
-    if (!RM && !CSS.supports("animation-timeline: view()")) {
-      document.documentElement.classList.add("io");
+    // Reveal once, independently of scroll speed. Never hide content already in the viewport.
+    if (!RM) {
       const sel = ".shead h2,.shead p,.band h2,.connect h2,.statement,.gridx>*,.bento .card,.rows div,.courses a,.step,.steps,.wave,.faq details";
-      const ro = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("seen"); ro.unobserve(e.target); } }), { threshold: 0.15, rootMargin: "0px 0px -8% 0px" });
-      document.querySelectorAll(sel).forEach((el) => ro.observe(el));
-      offs.push(() => ro.disconnect());
+      const ro = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("seen"); ro.unobserve(e.target); } }), { threshold: 0, rootMargin: "0px 0px 36px 0px" });
+      const targets = Array.from(document.querySelectorAll(sel));
+      const onscreen = targets.filter(el => el.getBoundingClientRect().top < innerHeight);
+      onscreen.forEach(el => el.classList.add("seen"));
+      document.documentElement.classList.add("io");
+      targets.forEach(el => { if (!el.classList.contains("seen")) ro.observe(el); });
+      offs.push(() => { ro.disconnect(); document.documentElement.classList.remove("io"); });
     }
 
     // Count-up numbers.
@@ -44,26 +45,40 @@ export function Effects() {
         if (!es[0]?.isIntersecting) return;
         o.disconnect();
         const t0 = performance.now();
-        const f = (n: number) => { const p = Math.min((n - t0) / 1200, 1); el.textContent = `${Math.round(to * (1 - Math.pow(1 - p, 3)))}%`; if (p < 1) requestAnimationFrame(f); };
-        requestAnimationFrame(f);
+        let id = 0;
+        const f = (n: number) => {
+          const p = Math.min((n - t0) / 900, 1);
+          const text = `${Math.round(to * (1 - Math.pow(1 - p, 3)))}%`;
+          if (text !== el.textContent) el.textContent = text;
+          if (p < 1) id = requestAnimationFrame(f);
+        };
+        id = requestAnimationFrame(f);
+        offs.push(() => cancelAnimationFrame(id));
       }, { threshold: 0.5 });
       o.observe(el);
       offs.push(() => o.disconnect());
     });
 
-    if (hover) {
+    if (hover && !RM) {
       // Glow that follows the pointer on dark tiles.
       document.querySelectorAll<HTMLElement>(".card.dk,.chat").forEach((el) => {
-        const m = (e: PointerEvent) => { const r = el.getBoundingClientRect(); el.style.setProperty("--x", `${e.clientX - r.left}px`); el.style.setProperty("--y", `${e.clientY - r.top}px`); };
+        let frame = 0, x = 0, y = 0;
+        const m = (e: PointerEvent) => {
+          x = e.clientX; y = e.clientY;
+          if (!frame) frame = requestAnimationFrame(() => {
+            frame = 0;
+            const r = el.getBoundingClientRect();
+            el.style.setProperty("--x", `${x - r.left}px`);
+            el.style.setProperty("--y", `${y - r.top}px`);
+          });
+        };
         el.addEventListener("pointermove", m, { passive: true });
-        offs.push(() => el.removeEventListener("pointermove", m));
+        offs.push(() => { cancelAnimationFrame(frame); el.removeEventListener("pointermove", m); });
       });
       // The hero orb leans toward the pointer.
-      if (!RM) {
-        const m = (e: PointerEvent) => { const w = window as unknown as { __px: number; __py: number }; w.__px = e.clientX / innerWidth - 0.5; w.__py = e.clientY / innerHeight - 0.5; };
-        addEventListener("pointermove", m, { passive: true });
-        offs.push(() => removeEventListener("pointermove", m));
-      }
+      const m = (e: PointerEvent) => { const w = window as unknown as { __px: number; __py: number }; w.__px = e.clientX / innerWidth - 0.5; w.__py = e.clientY / innerHeight - 0.5; };
+      addEventListener("pointermove", m, { passive: true });
+      offs.push(() => removeEventListener("pointermove", m));
     }
     return () => offs.forEach((f) => f());
   }, [path]);

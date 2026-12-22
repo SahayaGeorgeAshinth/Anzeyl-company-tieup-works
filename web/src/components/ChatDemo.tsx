@@ -1,4 +1,5 @@
 "use client";
+import { useVisible } from "./useVisible";
 import { useEffect, useRef, useState } from "react";
 
 const MSGS: [string, string][] = [
@@ -13,15 +14,12 @@ export function ChatDemo({ status = "Demo conversation" }: { status?: string }) 
   const ref = useRef<HTMLDivElement>(null);
   const [n, setN] = useState(0);
   const [paused, setPaused] = useState(false);
-  const [seen, setSeen] = useState(false);
+  const seen = useVisible(ref);
   const k = useRef(0);
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
     if (matchMedia("(prefers-reduced-motion: reduce)").matches) { setN(MSGS.length); setPaused(true); return; }
-    const io = new IntersectionObserver((es) => { if (es[0]?.isIntersecting) { setSeen(true); io.disconnect(); } });
-    io.observe(el);
-    return () => io.disconnect();
   }, []);
   useEffect(() => {
     if (!seen || paused) return;

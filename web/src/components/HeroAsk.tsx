@@ -1,4 +1,5 @@
 "use client";
+import { useVisible } from "./useVisible";
 import { useEffect, useRef } from "react";
 
 // The hero's "describe your problem" box. It stirs the orb while typing and carries the text
@@ -6,11 +7,13 @@ import { useEffect, useRef } from "react";
 export const PREFILL = "anzeyl_prefill";
 export function HeroAsk() {
   const input = useRef<HTMLInputElement>(null);
+  const visible = useVisible(input);
   useEffect(() => {
+    if (!visible) return;
     const ai = input.current;
     if (!ai || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const ex = ["e.g. Invoices typed in by hand", "e.g. Same customer questions all day", "e.g. Stock keeps running out", "e.g. Too many resumes to screen", "e.g. Reports take a whole day"];
-    let k = 0, c = 0, del = false, tm = 0;
+    let k = 0, c = ex[0]!.length, del = true, tm = 0;
     const tick = () => {
       if (document.activeElement === ai || ai.value) { tm = window.setTimeout(tick, 800); return; }
       const t = ex[k]!;
@@ -18,9 +21,10 @@ export function HeroAsk() {
       else { c--; ai.placeholder = t.slice(0, Math.max(c, 5)); if (c <= 5) { del = false; k = (k + 1) % ex.length; } }
       tm = window.setTimeout(tick, del ? 22 : 45);
     };
-    tm = window.setTimeout(tick, 1600);
+    ai.placeholder = ex[0]!;
+    tm = window.setTimeout(tick, 2400);
     return () => clearTimeout(tm);
-  }, []);
+  }, [visible]);
   // The cycling examples stay, but with a visible label above the box (a placeholder alone is not a label).
   return (
     <>
