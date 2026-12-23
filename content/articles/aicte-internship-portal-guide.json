@@ -1,0 +1,291 @@
+{
+  "slug": "aicte-internship-portal-guide",
+  "audience": "student",
+  "cluster": "Internship and job scam checks",
+  "title": "AICTE internship portal: is it real, and how to check listings",
+  "seo": "AICTE Internship Portal: Real or Fake?",
+  "description": "The AICTE internship portal is real and free for students. See the official address, a five-minute listing check, and what to do if you are asked to pay.",
+  "query": "aicte internship portal real or fake",
+  "course": null,
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "Yes, the AICTE internship portal is real. Its official address is [internship.aicte-india.org](https://internship.aicte-india.org/). It is run by the All India Council for Technical Education (AICTE) under the Ministry of Education, and it is free for students.",
+    "A real portal can still carry a listing that does not suit you, and scammers can copy a real name. So check the address first, then check the listing. The second check takes about five minutes."
+  ],
+  "takeaways": [
+    "The address must end in .aicte-india.org before the first single slash.",
+    "Companies on the portal must never charge you for applying, selection or placement.",
+    "A \"Verified\" label is about the company. It does not guarantee the work or the stipend.",
+    "Read the terms at the bottom of the listing, not only the stipend at the top.",
+    "If someone asks for money, do not pay. Save proof and report it."
+  ],
+  "sections": [
+    {
+      "h": "Check that you are on the real site",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Type the address yourself, or go to [aicte.gov.in](https://www.aicte.gov.in/) and use its link to the internship portal. Do not start from a link in a WhatsApp group."
+        },
+        {
+          "t": "table",
+          "head": [
+            "What you see",
+            "Real or not?"
+          ],
+          "rows": [
+            [
+              "internship.aicte-india.org/internships",
+              "Real. The part before the first single slash ends in .aicte-india.org"
+            ],
+            [
+              "aicte-internship.example/apply",
+              "Not the portal. The name \"aicte\" is there, but the ending is different"
+            ],
+            [
+              "internship.aicte-india.org.example/login",
+              "Not the portal. The real name is only at the front. The true ending is .example"
+            ],
+            [
+              "A Google Form or WhatsApp number \"for AICTE registration\"",
+              "Do not use it. You register and apply on the portal itself"
+            ]
+          ],
+          "caption": "The .example addresses are made up to show the pattern."
+        },
+        {
+          "t": "p",
+          "x": "For email, look at the part after the @ sign. In a [2021 notice](https://aicte.gov.in/sites/default/files/CyberAICTE.pdf), AICTE told institutions to respond only to messages from aicte-india.org or gov.in addresses. The portal's own support address is internship@aicte-india.org."
+        }
+      ]
+    },
+    {
+      "h": "What \"Verified\" does and does not tell you",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "AICTE says it [checks every employer](https://internship.aicte-india.org/about) before it can post. But the [portal's terms](https://internship.aicte-india.org/terms-and-conditions) also say that the internship is an arrangement between you and the company, that AICTE is not a party to it, and that applying does not guarantee an internship, a stipend or a job."
+        },
+        {
+          "t": "p",
+          "x": "The portal's pages do not always agree with each other. On 23 December 2026, the search page said every posting had a guaranteed stipend. On the same day we saw three things on live listings:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Some listings were marked both \"Verified\" and \"Unpaid internship\".",
+            "One showed ₹10,000 a month at the top. Its own terms said a stipend would be paid only if the official internship communication mentioned it.",
+            "One showed ₹15,000 a month at the top. Its own text said the stipend depended on performance, with ₹15,000 as the maximum. It was marked \"Onsite\", but the text said work from home."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "This does not mean those companies are dishonest. It means you should read the whole listing and get the stipend confirmed in your offer letter. If the two amounts differ, you have a fair point to raise: the portal's home page says the stipend on the listing is part of the employer's commitment."
+        }
+      ]
+    },
+    {
+      "h": "The five-minute listing check",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "**Find it on the portal yourself (30 seconds).** If someone sent you a link, search for the company name on the portal instead. If it is not there, it may have closed, or it may never have been listed. Ask the sender for the listing name and check again.",
+            "**Read the top box (30 seconds).** Note the stipend, duration, start date, last date to apply, and whether it is remote or in an office.",
+            "**Read the work and the terms (90 seconds).** Look for real tasks under \"About this internship\" and \"What you'll actually do\", which is sometimes blank. Then read \"Terms and other details\" lower down. If the page speaks only of training, classes and certificates, it may be a course.",
+            "**Search the page for money words (30 seconds).** Use \"Find in page\" in your browser. Try fee, deposit, charge, kit, training and stipend. The portal prints \"no fee at any stage\" on listing pages, so look for what the company itself has written.",
+            "**Check the company outside the portal (2 minutes).** Find its own website. Compare the name, address, phone and email with the listing. A free email address is not proof of fraud, but it is a reason to call the number on the company's website."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Copy this note for each listing and fill it in."
+        },
+        {
+          "t": "copy",
+          "label": "Listing check note",
+          "x": "Company name on the listing:\nListing address (link):\nStipend per month:\nDuration and start date:\nLast date to apply:\nMy main task, in one line:\nWho will guide me:\nAny fee, deposit or kit cost mentioned:\nDo the terms change the stipend:\nCompany website, and do the details match:\n\nDecision: apply / ask first / skip"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Check",
+            "Sample listing: Example Company A",
+            "Decision"
+          ],
+          "rows": [
+            [
+              "Stipend",
+              "₹8,000 a month at the top. Terms say \"as decided later\"",
+              "Ask first"
+            ],
+            [
+              "Work",
+              "\"Test our billing app and write bug reports\"",
+              "Clear task"
+            ],
+            [
+              "Money words",
+              "\"₹1,500 for ID card and kit\"",
+              "Stop. Do not pay"
+            ],
+            [
+              "Company website",
+              "Exists, but shows a different phone number",
+              "Call the number on the website"
+            ]
+          ],
+          "caption": "An invented example. The request for money alone is enough reason to stop and report it."
+        },
+        {
+          "t": "p",
+          "x": "For a deeper look at the company, including its registration, use our [company check](/guides/how-to-check-company-is-real-india/)."
+        }
+      ]
+    },
+    {
+      "h": "The rule on fees",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Section 5 of the [portal's terms](https://internship.aicte-india.org/terms-and-conditions), last updated on 15 September 2026, tells organisations never to charge students any fee for applying, selection or placement. The [home page](https://internship.aicte-india.org/) adds that registration, applications, shortlisting and the completion certificate cost a student ₹0. It calls any request to pay to apply through the portal a scam."
+        },
+        {
+          "t": "p",
+          "x": "A company may say, \"This is not a selection fee, it is a training fee.\" The portal covers this too. Its [About page](https://internship.aicte-india.org/about) asks you to write to the portal if anyone wants a fee in the name of mentorship, training or skilling. The terms also say that organisations must not use the portal to advertise anything other than internships. So do not pay, and report it."
+        },
+        {
+          "t": "p",
+          "x": "Some companies also claim a link with AICTE to sell programmes. In December 2024, AICTE issued a public notice about education companies misusing its logo and charging fees, as [reported by TeamLease RegTech](https://teamleaseregtech.com/updates/article/37877/aicte-issued-a-caution-notice-regarding-fraudulent-edu-tech-companiesi/). It advised people to check such claims against the list of official agreements on AICTE's website."
+        },
+        {
+          "t": "p",
+          "x": "Our guide on [whether to pay for an internship](/guides/should-you-pay-for-an-internship/) explains how to tell a course fee from a fee for a place, and compares the rules of other portals."
+        }
+      ]
+    },
+    {
+      "h": "If a listed company asks you for money",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Stop replying on the phone and move to writing. You can send this."
+        },
+        {
+          "t": "copy",
+          "label": "Reply to the company",
+          "x": "Hello,\n\nI applied for [role] through the AICTE National Internship Portal. The portal's terms say that organisations must not charge students any fee for applying, selection or placement.\n\nPlease confirm in writing that there is no fee, deposit, training charge or kit charge for this internship.\n\nThank you,\n[Your name]"
+        },
+        {
+          "t": "p",
+          "x": "Then report it. You can do this even if you did not pay."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Save screenshots of the listing, the chat, the phone number, and the UPI ID or bank account.",
+            "Open the listing and use \"Report this posting\".",
+            "Email internship@aicte-india.org with the message below. The portal says it replies within 48 hours. You can also call 011-29581423, Monday to Friday, 9 am to 6 pm.",
+            "Tell your college internship coordinator, so that other students are warned."
+          ]
+        },
+        {
+          "t": "copy",
+          "label": "Email to the AICTE portal",
+          "x": "To: internship@aicte-india.org\nSubject: Company asking for a fee on a portal listing\n\nHello,\n\nA company on the National Internship Portal has asked me for money.\n\nCompany name on the listing:\nRole and listing link:\nAmount asked, and the reason given:\nDate and how they asked (call, WhatsApp, email):\nPhone number, UPI ID or account they gave:\nHave I paid: Yes / No\n\nScreenshots are attached. Please check this listing and tell me what action is taken.\n\nName:\nCollege:\nPhone:"
+        },
+        {
+          "t": "p",
+          "x": "**If you have already paid and it looks like fraud,** call 1930 now. Signs are that the contact has gone silent, or the company says it never asked you for money. 1930 is the government helpline for online financial fraud. It can help with quick reporting and, [where possible, freezing the transaction](https://pib.gov.in/PressReleasePage.aspx?PRID=2176146). Also file a report at [cybercrime.gov.in](https://cybercrime.gov.in/) and tell your bank. A refund is not certain, but reporting early gives a better chance of stopping the money. If the company is real and still in contact, ask for a refund in writing and report the fee to the portal."
+        }
+      ]
+    },
+    {
+      "h": "Protect your details when you apply",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**Aadhaar:** the [privacy policy](https://internship.aicte-india.org/privacy-policy) says companies you apply to can see and download your profile, including your Aadhaar number if you have given it. If the form lets you continue without it, leave it blank.",
+            "**OTP and password:** never share these with a company, an agent or a \"portal officer\".",
+            "**Bank details:** give an account number for a stipend only after you have an offer letter. Nobody needs your PIN or an OTP to pay you.",
+            "**Certificates:** anyone can check a portal certificate free, without logging in, on the [verify page](https://internship.aicte-india.org/certificates/verify)."
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is the AICTE internship portal free?",
+      "Yes. Its terms say that registration and use are free for students. If someone charges you to register, they are not acting for the portal."
+    ],
+    [
+      "Are all internships on the AICTE portal paid?",
+      "Do not assume so. Listings show the stipend, and we saw some marked \"Unpaid internship\" on 23 December 2026. Read each listing and check that your offer letter shows the same amount."
+    ],
+    [
+      "Will my college accept an internship from the portal?",
+      "The portal says AICTE-approved institutions must recognise it. Still, ask your internship coordinator before you accept, because dates, length and credits can differ. VTU students should also read our [VTU internship guide](/guides/vtu-internship-rules/)."
+    ],
+    [
+      "How many internships can I apply for at once?",
+      "The portal says up to ten live applications at a time. If you withdraw one, you can use that place for another."
+    ],
+    [
+      "I got an AICTE offer letter but I never applied. Is it real?",
+      "Treat it as fake until you have checked. Log in by typing the address yourself and look for the offer in your dashboard. Then follow our [offer letter check](/guides/fake-internship-offer-letter-check/)."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "National Internship Portal home page and questions, AICTE (checked 23 Dec 2026)",
+      "url": "https://internship.aicte-india.org/"
+    },
+    {
+      "title": "Terms and Conditions, National Internship Portal, last updated 15 September 2026 (checked 23 Dec 2026)",
+      "url": "https://internship.aicte-india.org/terms-and-conditions"
+    },
+    {
+      "title": "Privacy Policy, National Internship Portal (checked 23 Dec 2026)",
+      "url": "https://internship.aicte-india.org/privacy-policy"
+    },
+    {
+      "title": "Browse Internships, National Internship Portal (checked 23 Dec 2026)",
+      "url": "https://internship.aicte-india.org/internships"
+    },
+    {
+      "title": "About the National Internship Portal, AICTE (checked 23 Dec 2026)",
+      "url": "https://internship.aicte-india.org/about"
+    },
+    {
+      "title": "Verify Internship Certificate, National Internship Portal (checked 23 Dec 2026)",
+      "url": "https://internship.aicte-india.org/certificates/verify"
+    },
+    {
+      "title": "AICTE website, with a link to the internship portal (checked 23 Dec 2026)",
+      "url": "https://www.aicte.gov.in/"
+    },
+    {
+      "title": "Beware of fake communication, AICTE notice of 9 February 2021 (checked 23 Dec 2026)",
+      "url": "https://aicte.gov.in/sites/default/files/CyberAICTE.pdf"
+    },
+    {
+      "title": "Report on AICTE's caution notice of 18 December 2024, TeamLease RegTech (checked 23 Dec 2026)",
+      "url": "https://teamleaseregtech.com/updates/article/37877/aicte-issued-a-caution-notice-regarding-fraudulent-edu-tech-companiesi/"
+    },
+    {
+      "title": "Backgrounder on cyber fraud and the 1930 helpline, Press Information Bureau (checked 23 Dec 2026)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2176146"
+    }
+  ],
+  "related": [
+    "should-you-pay-for-an-internship",
+    "fake-internship-offer-letter-check",
+    "how-to-check-company-is-real-india",
+    "how-to-get-an-internship"
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "slug": "should-you-pay-for-an-internship",
+  "audience": "student",
+  "cluster": "Internship and job scam checks",
+  "title": "Should you pay for an internship? How to decide",
+  "seo": "Should You Pay for an Internship? How to Decide",
+  "description": "When an internship fee is a warning, when it is really a course fee, what the AICTE, Internshala and VTU portals allow, and the refund questions to ask.",
+  "query": "should i pay for an internship",
+  "course": null,
+  "service": null,
+  "topic": null,
+  "hold": "Anzeyl must confirm in writing, before this is public: (1) the fee for its internship, or that there is no fee; (2) the stipend, or that there is none; (3) whether a paid course must be taken to get the internship; (4) the refund terms if any fee is charged. Then replace the section 'Ask Anzeyl the same questions' with those terms. Advice on internship fees from a company that offers internships would mislead if its own terms were missing.",
+  "updated": "2026-12-23",
+  "intro": [
+    "No, do not pay to apply, to be selected, to get an offer letter or to hold an internship place. You may choose to pay for training, but then you are buying a course. Judge it as a course, and get the refund terms in writing before you pay.",
+    "One case needs extra care. Visvesvaraya Technological University (VTU) allows fee-based internships on its own portal, with strict rules on how the money is paid. The table below shows what three portals allow."
+  ],
+  "takeaways": [
+    "Ask what the money buys. Teaching can have a price. Selection should not.",
+    "The AICTE portal and Internshala both bar companies from charging students for a place.",
+    "On VTU's portal, \"Paid\" means that you pay. To find ones that pay you, filter by \"Stipend\".",
+    "Add up the stipend, fee, deposit and travel before you compare offers.",
+    "Get the refund rule in writing first. A promise on a call is hard to prove."
+  ],
+  "sections": [
+    {
+      "h": "Is it training or an internship?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Many offers mix the two words. Read the offer against this table and see which column it fits."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "Training course",
+            "Internship"
+          ],
+          "rows": [
+            [
+              "What do you do all day?",
+              "Attend classes, do exercises set for every student",
+              "Do tasks the company needs, with someone checking them"
+            ],
+            [
+              "Who gains from your work?",
+              "Mostly you",
+              "You and the company"
+            ],
+            [
+              "How do you get in?",
+              "You enrol and pay",
+              "You are selected, usually after a talk or a small task"
+            ],
+            [
+              "What do you get at the end?",
+              "A course certificate",
+              "A completion letter that names your work and your supervisor"
+            ],
+            [
+              "Can a fee be fair?",
+              "Yes, if the syllabus, teacher, hours and refund rule are written down",
+              "Not for applying, selection, an offer letter or a deposit"
+            ]
+          ],
+          "caption": "A quick test. If the answers fall in the left column, call it a course, whatever the poster says."
+        },
+        {
+          "t": "p",
+          "x": "A programme can honestly include both: a paid course first, then an internship. Ask for the two parts to be written separately, with the fee shown against the course. Then ask: \"Can I apply for the internship without buying the course?\" If the answer is no, the fee is the price of the place."
+        }
+      ]
+    },
+    {
+      "h": "What the AICTE, Internshala and VTU portals say about fees",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Portal",
+            "Can a company charge you?",
+            "What to do if one asks"
+          ],
+          "rows": [
+            [
+              "AICTE National Internship Portal",
+              "No fee for applying, selection or placement ([terms, section 5](https://internship.aicte-india.org/terms-and-conditions)). The portal also asks students to report any fee asked for mentorship, training or skilling ([About page](https://internship.aicte-india.org/about))",
+              "Do not pay. Use \"Report this posting\" on the listing and write to internship@aicte-india.org"
+            ],
+            [
+              "Internshala",
+              "No charge in any form for a job or internship, including test fees, security deposits and documentation fees. Employers also cannot post training that needs a deposit or admission fee. [Terms](https://internshala.com/terms/)",
+              "Write to complaints@internshala.com"
+            ],
+            [
+              "VTU Internship Portal",
+              "Fee-based internships are allowed, but the fee must be paid through the portal, never to the company. [Terms, sections 3 and 4](https://vtu.internyet.in/terms-and-conditions)",
+              "Do not pay outside the portal. Tell your college internship coordinator and write to internships@vtu.ac.in"
+            ]
+          ],
+          "caption": "Rules read on 23 December 2026. AICTE's terms were last updated on 15 September 2026 and VTU's on 3 September 2025."
+        },
+        {
+          "t": "p",
+          "x": "Internshala also sells its own courses. That is separate from an employer asking you for money."
+        },
+        {
+          "t": "h3",
+          "x": "If you study under VTU"
+        },
+        {
+          "t": "p",
+          "x": "On most sites, \"paid internship\" means you receive money. On [VTU's listings page](https://vtu.internyet.in/internships), a \"Paid\" listing shows a \"Fees\" line, so it means you pay. When we opened that page on 23 December 2026, 10 of the first 18 listings were marked \"Paid\", with fees from ₹2,999 to ₹8,000. All 10 came from one company, so this is a snapshot, not the usual price. The other 8 were marked \"Free\"."
+        },
+        {
+          "t": "p",
+          "x": "To see internships that pay you, open \"Filters\", set \"Type\" to \"Stipend\" and tap \"Apply Filters\". You do not need to log in. On the same day, the first page of results showed stipends from ₹3,500 to ₹20,000 a month. Check the \"Apply by\" date too, because some listings on the main page had already closed."
+        },
+        {
+          "t": "p",
+          "x": "VTU keeps 25% of the fee and passes 75% to the company. On a ₹8,000 fee, that is ₹2,000 to VTU and ₹6,000 to the company."
+        },
+        {
+          "t": "p",
+          "x": "Read the [refund policy](https://vtu.internyet.in/refund-policy) before you accept. If you withdraw after your status changes to \"Offer Accepted\" or \"Ongoing\", the fee is not refunded. If the company cancels before the start, the policy says 100% is refunded. If it does not deliver the promised duration or work, you may get part of the fee back after VTU reviews the case. You must raise a refund request on the portal within 15 days of the problem."
+        },
+        {
+          "t": "p",
+          "x": "A fee on the portal tells you that the payment route is allowed. It does not tell you that the internship is worth the price. Look at the \"Stipend\" and \"Free\" listings first. Our [VTU internship guide](/guides/vtu-internship-rules/) covers the rest of the process."
+        }
+      ]
+    },
+    {
+      "h": "Work out what the offer really costs",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Do one sum for each offer: total stipend, minus the fee or deposit, minus travel. These four example offers all run for two months."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Example offer",
+            "Stipend",
+            "Fee or deposit",
+            "Travel",
+            "What you are left with"
+          ],
+          "rows": [
+            [
+              "A: ₹8,000 a month, no fee, in an office",
+              "₹16,000",
+              "₹0",
+              "₹3,000",
+              "₹13,000"
+            ],
+            [
+              "B: unpaid, no fee, from home",
+              "₹0",
+              "₹0",
+              "₹0",
+              "₹0"
+            ],
+            [
+              "C: \"internship\" with a ₹6,000 training fee, from home",
+              "₹0",
+              "₹6,000",
+              "₹0",
+              "You spend ₹6,000"
+            ],
+            [
+              "D: ₹5,000 a month, ₹12,000 \"refundable\" deposit, in an office",
+              "₹10,000",
+              "₹12,000",
+              "₹3,000",
+              "₹7,000 if the deposit comes back. You spend ₹5,000 if it does not"
+            ]
+          ],
+          "caption": "Invented examples. Travel is assumed at ₹1,500 a month for the office offers. Change it to your own cost."
+        },
+        {
+          "t": "p",
+          "x": "Offer D looks better than B because it has a stipend. But your ₹12,000 deposit is more than the ₹10,000 stipend, so for two months the company is holding more of your money than it pays you. Say no to the deposit, even if it is called refundable."
+        },
+        {
+          "t": "p",
+          "x": "For offer C, compare the ₹6,000 with other courses on the same subject, including free ones. If you would not buy it as a course, do not buy it as an internship."
+        }
+      ]
+    },
+    {
+      "h": "Send these questions before you pay for training",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Send them by email or chat so that you have the answers in writing."
+        },
+        {
+          "t": "copy",
+          "label": "Message to the company or institute",
+          "x": "Hello,\n\nThank you for the details of [programme name]. Before I decide, please reply in writing to these questions:\n\n1. What is the total fee, including any GST, exam, certificate or platform charge?\n2. What exactly does the fee pay for? Please share the syllabus, class hours and teacher's name.\n3. Is the internship separate from the course? Can I apply for it without buying the course?\n4. What work will I do as an intern, and who will check it?\n5. Is there a stipend? How much, and on what date each month?\n6. If I stop before the start date, or after one week, how much do I get back and by when?\n7. If you cancel, or change the dates, teacher or content, how much do I get back?\n8. Will I get a bill, and are the bill and the bank account in the company's name?\n9. If my college does not accept the certificate, is the fee refunded?\n\nI will decide after I read your reply.\n\nThank you,\n[Your name]"
+        },
+        {
+          "t": "p",
+          "x": "Good signs: clear answers, a bill in the company's name, and time to think. Bad signs: \"pay today or lose the seat\", no bill, or \"refund as per company policy\" with no policy attached. If you are told to pay a person's UPI ID, ask why. A one-owner firm may use the owner's account, but it should still give you a bill in the firm's name."
+        },
+        {
+          "t": "p",
+          "x": "Show the reply to your college internship coordinator before you pay. Ask one thing: \"Will this count for my credits?\" Get that answer in writing too."
+        },
+        {
+          "t": "p",
+          "x": "Not sure the company exists? Use our [company check](/guides/how-to-check-company-is-real-india/). Already have a letter? Use the [offer letter check](/guides/fake-internship-offer-letter-check/)."
+        }
+      ]
+    },
+    {
+      "h": "Ask Anzeyl the same questions",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Anzeyl is a software and training company, so we have an interest in this subject. Ask every company the questions above, including us: the fee, the stipend, whether a course is required, and the refund rule. Do not pay anyone, including us, until you have the answers in writing."
+        }
+      ]
+    },
+    {
+      "h": "If you have already paid",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "**Save everything.** Keep the advert, chats, payment receipt, UPI ID or account number, and any letter.",
+            "**If it looks like fraud, call 1930 now.** This is the government helpline for online financial fraud. The government says it helps with quick reporting and, [where possible, freezing the transaction](https://pib.gov.in/PressReleasePage.aspx?PRID=2176146). Also report it at [cybercrime.gov.in](https://cybercrime.gov.in/) and tell your bank.",
+            "**If the company is real but broke its terms,** ask for the refund in writing and give a date. For a fee paid on the VTU portal, raise the request on the portal within 15 days.",
+            "**If they do not reply,** you can register a complaint with the [National Consumer Helpline](https://consumerhelpline.gov.in/public/) on 1915, from 8 am to 8 pm. It tries to settle complaints before a case is filed. Ask whether it can take up a training or internship fee.",
+            "**Do not pay again to get money back.** Refuse any \"refund processing fee\"."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "None of these steps guarantees a refund, but acting early helps. Ask a parent, friend or your college coordinator to sit with you while you report."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is a refundable security deposit for an internship okay?",
+      "Say no. Internshala's terms bar employers from taking security deposits, and you carry all the risk while the company holds your money. If a laptop is the reason, ask to use your own or to sign for the equipment."
+    ],
+    [
+      "Is an unpaid internship better than one I pay for?",
+      "Often, if the work is real, someone reviews it and you can afford the time. An unpaid internship costs you time. A paid-for one costs you time and money."
+    ],
+    [
+      "Should I pay for the internship certificate?",
+      "Not as a surprise at the end. Ask before you join whether the certificate is free. On the AICTE portal, the completion certificate costs a student nothing."
+    ],
+    [
+      "My college needs an internship and I cannot find one. Should I just pay?",
+      "Ask your coordinator first which options count. VTU, for example, accepts Skill Enhancement Courses from its own online platform in place of an internship. Check the cost on the course page. You can also use our [guide to getting an internship](/guides/how-to-get-an-internship/)."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Terms and Conditions, National Internship Portal, AICTE, last updated 15 September 2026 (checked 23 Dec 2026)",
+      "url": "https://internship.aicte-india.org/terms-and-conditions"
+    },
+    {
+      "title": "National Internship Portal home page and questions, AICTE (checked 23 Dec 2026)",
+      "url": "https://internship.aicte-india.org/"
+    },
+    {
+      "title": "About the National Internship Portal, AICTE (checked 23 Dec 2026)",
+      "url": "https://internship.aicte-india.org/about"
+    },
+    {
+      "title": "Terms and Conditions, Internshala (checked 23 Dec 2026)",
+      "url": "https://internshala.com/terms/"
+    },
+    {
+      "title": "8 things to take care of while applying, Internshala blog (checked 23 Dec 2026)",
+      "url": "https://internshala.com/blog/8-things-to-take-care-of-while-applying-to-internships-and-jobs-on-internshala/"
+    },
+    {
+      "title": "Terms and Conditions, VTU Internship Portal, last updated 3 September 2025 (checked 23 Dec 2026)",
+      "url": "https://vtu.internyet.in/terms-and-conditions"
+    },
+    {
+      "title": "Refund Policy, VTU Internship Portal, last updated 3 September 2025 (checked 23 Dec 2026)",
+      "url": "https://vtu.internyet.in/refund-policy"
+    },
+    {
+      "title": "Browse Internships, VTU Internship Portal (checked 23 Dec 2026)",
+      "url": "https://vtu.internyet.in/internships"
+    },
+    {
+      "title": "Frequently Asked Questions, VTU Internship Portal (checked 23 Dec 2026)",
+      "url": "https://vtu.internyet.in/faqs"
+    },
+    {
+      "title": "Backgrounder on cyber fraud and the 1930 helpline, Press Information Bureau (checked 23 Dec 2026)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2176146"
+    },
+    {
+      "title": "National Consumer Helpline, Department of Consumer Affairs (checked 23 Dec 2026)",
+      "url": "https://consumerhelpline.gov.in/public/"
+    },
+    {
+      "title": "About the National Consumer Helpline portal, Department of Consumer Affairs (checked 23 Dec 2026)",
+      "url": "https://consumerhelpline.gov.in/public/about"
+    }
+  ],
+  "related": [
+    "aicte-internship-portal-guide",
+    "fake-internship-offer-letter-check",
+    "how-to-check-company-is-real-india",
+    "vtu-internship-rules"
+  ]
+}
