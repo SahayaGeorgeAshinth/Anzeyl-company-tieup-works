@@ -37,8 +37,9 @@ Two Claude sessions were editing this folder on `claude-code` at the same time. 
 - **Questions.** All 160 checked: 58 recomputed by code, SQL or sums, 102 read. No wrong answers. A teacher should still read them.
 - **Public GitHub Pages copy** (branch `pages-preview`), 23 Dec 2026. George asked to update it. f934ea8 merges main in and keeps that branch's
   smoother motion. `scripts/pages-preview.py` there adapts and checks the build: no accounts or scored tests, and the enquiry form opens WhatsApp.
-  Pushed and built, but **not live**: the `github-pages` environment only allows `main`, so GitHub refused run 51227589831.
-  The old orange copy with the old number is still up. Next step, with George's yes: allow `pages-preview` in that environment, then re-run it.
+  **Live** since 23 Dec 2026 and checked: https://sahayageorgeashinth.github.io/Anzeyl-company-tieup-works/ (noindex). George approved adding
+  `pages-preview` to the branches the `github-pages` environment allows. To update it: merge main into `pages-preview` and push.
+  The smoother motion and preloaded fonts are only on that branch, not in main.
 - **Docs.** `docs/DEPLOY.md` rewritten for AWS only, with no real domain in it. New `docs/dark-pattern-check.md`, which a named person must sign.
   The Claude Doc copy of the deploy guide is out of date.
 
