@@ -77,6 +77,9 @@ export function found(l: Lead, q: string) {
 const when = (iso: string) => new Date(iso).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
 const errorText = (r: { error: string; errors?: Record<string, string> }) => Object.values(r.errors ?? {})[0] ?? r.error;
 
+/** What is still unsaved once `sent` has been saved: anything typed while the save was running. */
+export const unsaved = (now: Patch, sent: Patch): Patch => Object.fromEntries(Object.entries(now).filter(([k, v]) => sent[k as keyof Patch] !== v));
+
 function Row({ l, now, target, save }: { l: Lead; now: number; target: string | null; save: (id: string, p: Patch) => Promise<string | null> }) {
   const [draft, setDraft] = useState<Patch>({});
   const [busy, setBusy] = useState(false);
@@ -119,7 +122,7 @@ function Row({ l, now, target, save }: { l: Lead; now: number; target: string | 
       </div>
       <details className="al-more">
         <summary>{l.owner ? `With ${l.owner}` : "No owner yet"}{l.nextFollowUp && `, next follow-up ${l.nextFollowUp}`}{l.notes ? ", has notes" : ""}</summary>
-        <form onSubmit={async (e) => { e.preventDefault(); if (await send(draft, "Saved.")) setDraft({}); }}>
+        <form onSubmit={async (e) => { e.preventDefault(); const sent = draft; if (await send(sent, "Saved.")) setDraft((d) => unsaved(d, sent)); }}>
           <label>Owner<input value={val("owner")} onChange={set("owner")} maxLength={60} autoComplete="off" /></label>
           <label>Next follow-up<input type="date" value={val("nextFollowUp")} onChange={set("nextFollowUp")} /></label>
           <label className="al-notes">Notes<textarea rows={3} value={val("notes")} onChange={set("notes")} maxLength={1000} /></label>

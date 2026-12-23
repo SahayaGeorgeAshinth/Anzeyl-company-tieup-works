@@ -24,7 +24,7 @@ export function MockTest({ slug, course, minutes, questions, children }: { slug:
   const focusOn = useRef<HTMLElement>(null);
   const next = encodeURIComponent(`/mock-tests/${slug}/`);
   const keep = useCallback((a: Attempt) => { attempt.current = a; saveAttempt(slug, a); }, [slug]);
-  const send = useCallback((a: Attempt) => api<Result>(`/mock/${slug}/submit`, { body: { answers: a.answers, seconds: a.seconds } }), [slug]);
+  const send = useCallback((a: Attempt) => api<Result>(`/mock/${slug}/submit`, { body: { answers: a.answers, seconds: a.seconds, started: a.started } }), [slug]);
 
   const submit = useCallback(async () => {
     if (busy.current) return;

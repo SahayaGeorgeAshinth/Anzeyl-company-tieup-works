@@ -32,7 +32,7 @@ export function Footer() {
           <Group title="For business" links={BUSINESS.filter(([, h]) => isLive(h))} />
           <Group title="About and contact" links={[["About us", "/about/"], ["How we make guides", "/how-we-make-guides/"], ["Send an enquiry", "/contact/"]]}>
             <li><a href={`tel:${site.phone}`} data-ev="click_call">Call us</a></li>
-            <li><a href={waLink()} data-ev="click_whatsapp" rel="noopener">WhatsApp us</a></li>
+            <li><a href={waLink()} data-ev="click_whatsapp" data-wa-page="" rel="noopener">WhatsApp us</a></li>
             <li><a href={`mailto:${site.email}`}>Email us</a></li>
           </Group>
         </div>

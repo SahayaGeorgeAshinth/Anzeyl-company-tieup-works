@@ -5,7 +5,7 @@ import { api } from "@/lib/api";
 import { courses } from "@/lib/content";
 
 type Me = { name: string; email: string; admin: boolean };
-type Prog = { practice: Record<string, { answered: number; correct: number }>; attempts: { slug: string; course: string; at: string; score: number; total: number; seconds: number }[] };
+type Prog = { practice: Record<string, { answered: number; correct: number }>; attempts: { slug: string; course: string; at: string; score: number; total: number; seconds: number }[]; taken: number; best: number };
 
 export function Dashboard() {
   const [me, setMe] = useState<Me | null>(null);
@@ -43,7 +43,6 @@ export function Dashboard() {
   if (state === "loading") return <p className="mut" role="status">Loading your dashboard.</p>;
   if (state === "error" || !me) return <div className="empty" role="alert"><h2>We couldn&apos;t load your dashboard</h2><p style={{ margin: "16px 0 28px" }}>Nothing is lost. Check your connection and try again.</p><button className="btn pri" type="button" onClick={() => void load()}>Try again</button></div>;
   const answered = Object.values(prog?.practice ?? {}).reduce((s, p) => s + p.answered, 0);
-  const best = (prog?.attempts ?? []).reduce((b, a) => Math.max(b, Math.round((a.score / a.total) * 100)), 0);
   const titleOf = (slug: string) => courses.find((c) => c.mock.slug === slug)?.mock.title ?? slug;
   return (
     <div style={{ display: "grid", gap: 96 }}>
@@ -59,8 +58,8 @@ export function Dashboard() {
         <div className="empty" role="alert"><h3>We couldn&apos;t load your progress</h3><p style={{ margin: "16px 0 28px" }}>Your saved scores are safe. This page just can&apos;t reach them right now.</p><button className="btn pri" type="button" onClick={() => void loadProg()}>Try again</button></div>
       ) : <div className="stats">
         <div className="stat"><span>Questions practised</span><b>{answered}</b></div>
-        <div className="stat"><span>Mock tests taken</span><b>{prog?.attempts.length ?? 0}</b></div>
-        <div className="stat"><span>Best mock score</span><b>{prog?.attempts.length ? `${best}%` : "None yet"}</b></div>
+        <div className="stat"><span>Mock tests taken</span><b>{prog?.taken ?? 0}</b></div>
+        <div className="stat"><span>Best mock score</span><b>{prog?.taken ? `${prog.best}%` : "None yet"}</b></div>
       </div>}
       <div>
         <h3 style={{ marginBottom: 32 }}>Your courses</h3>

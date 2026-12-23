@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { SESSION_ENDED } from "@/lib/api";
 import { Logo } from "./Logo";
 
 const BUSINESS = [
@@ -29,7 +30,13 @@ export function Nav({ bizGuides }: { bizGuides: boolean }) {
   const path = useSyncExternalStore(noSub, () => here, () => (typeof document !== "undefined" && document.getElementById("not-found") ? "/" : here));
   const [open, setOpen] = useState(false);
   const [signedIn, setSignedIn] = useState(false);
-  useEffect(() => { try { setSignedIn(localStorage.getItem("anz_li") === "1"); } catch {} }, [path]);
+  // Read again when the session ends on this page, and when another tab logs in or out.
+  useEffect(() => {
+    const read = () => { try { setSignedIn(localStorage.getItem("anz_li") === "1"); } catch {} };
+    read();
+    window.addEventListener(SESSION_ENDED, read); window.addEventListener("storage", read);
+    return () => { window.removeEventListener(SESSION_ENDED, read); window.removeEventListener("storage", read); };
+  }, [path]);
   useEffect(() => setOpen(false), [path]);
   const menu = useRef<HTMLButtonElement>(null);
   useEffect(() => {
