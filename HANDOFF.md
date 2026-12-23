@@ -15,7 +15,8 @@ it before you stop. The rules are in CLAUDE.md.
      The 18 drafts of step 1 are being fact-checked by Claude Code on the Mac (claimed 23 Dec 2026, 02:20 UTC, 07:50 IST).
   2. **Claude Code, branch `claude-code`:** does not edit those files. Watches the cloud pull request, answers "Needs code", and reviews a sample
      and the full build when the pull request says ARTICLES FINISHED. After any page change, run `npm run preview:page`.
-- **Articles:** 9 of 200 checked (plus the 8 older guides, still to be strengthened), 0 on hold, 18 drafted and unchecked, 69 planned and not written, 96 still to be chosen.
+- **Articles:** 18 of 200 checked (plus the 8 older guides, still to be strengthened), 0 on hold, 9 drafted and being checked on the Mac, 69 planned and not written, 96 still to be chosen.
+  `order` in `content/release.json` is now set for these 26. Duet adds new ones at the end.
 - **Known and left alone:** sign-up says when an email already has an account; login guesses sent at the same instant can pass the limit of 5;
   old enquiries are never deleted automatically. The deploy has never run on a real AWS account: try one enquiry, login and reset after the first one.
 - **Waits for Anzeyl:** the facts sheet in `docs/GROWTH.md` section 6, the real syllabus, how long to keep enquiries, and a lawyer's look at the

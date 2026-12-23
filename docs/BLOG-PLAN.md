@@ -12,12 +12,12 @@ Read first: `CLAUDE.md`, `HANDOFF.md`, `docs/ARTICLES.md` (format and quality ba
 | Group | Articles | Work left |
 |---|---|---|
 | Live guides in `content/articles/` from before | 8 | Strengthen and re-check |
-| New, checked and moved to `content/articles/` on 22 Dec | 9 | None |
-| Drafts in `content/drafts/` | 18 | Independent fact-check, then move |
+| New, checked and moved to `content/articles/` by 23 Dec | 18 | None |
+| Drafts in `content/drafts/` | 9 | Independent fact-check, then move |
 | In `content/topics.json`, not written (skip `later`) | 69 (14 business, 55 student) | Write and check |
 | New topics | 96 | Research, choose, write and check |
 
-8 + 9 + 18 + 69 + 96 = 200.
+8 + 18 + 9 + 69 + 96 = 200.
 
 ## Who edits what
 

@@ -8,9 +8,9 @@
   "query": "how to use ai in small business india",
   "course": null,
   "service": "workflow-automation",
-  "topic": "Choosing a first AI task",
+  "topic": "choosing a first AI task",
   "hold": null,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": [
     "Start with one task that takes hours every week, where the information is already written down and a person can check the result before a customer sees it. For many small businesses that is drafting replies to common enquiries. You can try it this week with a free chat tool.",
     "Below are ten common tasks scored the same way, a rule for choosing between a free tool, a paid tool and custom work, and a one-page worksheet with a filled example."
@@ -55,10 +55,10 @@
           "rows": [
             [
               "Draft replies to common enquiries",
-              "4",
+              "5",
               "4",
               "2",
-              "6",
+              "7",
               "**Free tool.** AI writes, a person sends"
             ],
             [
@@ -152,8 +152,8 @@
           "t": "ul",
           "items": [
             "**GSTR-2B:** TallyPrime can [download or import the data and compare it with your books](https://help.tallysolutions.com/gstr-2b-reconciliation/), including mismatches in value, period and document number.",
-            "**Bank statements:** TallyPrime can [import statements in Excel or CSV and reconcile them](https://help.tallysolutions.com/bank-reconciliation-tally/).",
-            "**Purchase bills:** Tally's [Docs by Ira](https://help.tallysolutions.com/docs-by-ira/) uses AI to turn PDF or image bills into vouchers. It needs registration and has an import quota, so check the current terms. Our guide to [purchase invoice automation](/business-guides/purchase-invoice-to-tally-automation/) compares the choices.",
+            "**Bank statements:** TallyPrime can [import statements from many banks in Excel, CSV or MT940 format and match them with your books](https://help.tallysolutions.com/bank-reconciliation-tally/). Automatic matching needs Release 6.0 or later.",
+            "**Purchase bills:** Tally's [Docs by Ira](https://help.tallysolutions.com/docs-by-ira/) uses AI to turn PDF or image bills into vouchers. You must register, and it is sold in one-year packs, one of them limited to 500 pages. It doesn't support handwritten bills or languages other than English. The help page gives no price, so ask Tally. Our guide to [purchase invoice automation](/business-guides/purchase-invoice-to-tally-automation/) compares the choices.",
             "**WhatsApp:** the [WhatsApp Business app](https://whatsappbusiness.com/products/business-app-features/) has greeting messages, away messages and saved replies. In May 2026 Meta also announced [Business AI inside the app](https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/) for eligible Indian businesses. The announcement gives no price, so check before you turn it on."
           ]
         }
@@ -173,7 +173,7 @@
             [
               "Free tool",
               "One or two people, no customer details, and copy-paste is fine",
-              "Limits can change, and chats may be used for training unless you switch that off"
+              "Limits can change, and [ChatGPT uses personal chats for training](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt) unless you switch that off"
             ],
             [
               "Paid tool",
@@ -189,7 +189,7 @@
         },
         {
           "t": "p",
-          "x": "For a sense of cost, Google lists [Workspace Starter at Rs 270 per user a month](https://workspace.google.com/pricing?hl=en_in) before tax on a one-year commitment, with the Gemini chat app and AI in Gmail. OpenAI lists a standard [ChatGPT Business seat at Rs 2,250 a month](https://openai.com/business/pricing/), or Rs 1,800 a month if you pay for a year. Both prices were checked on 22 December 2026."
+          "x": "For a sense of cost, Google lists [Workspace Starter at Rs 270 per user a month](https://workspace.google.com/pricing?hl=en_in) before tax on a one-year commitment, with Gemini chat and AI in Gmail. Its cheaper Base plan, Rs 99 on the same terms, has Gemini chat but not AI in Gmail. OpenAI lists a standard [ChatGPT Business seat at Rs 2,250 a month](https://openai.com/business/pricing/), or Rs 1,800 a month on yearly billing. These prices were checked on 23 December 2026."
         },
         {
           "t": "p",
@@ -237,7 +237,7 @@
             ],
             [
               "Value of those hours",
-              "27.1 x Rs 106 = about Rs 2,865 a month"
+              "27 x Rs 106 = about Rs 2,860 a month"
             ],
             [
               "Tool cost",
@@ -245,7 +245,7 @@
             ],
             [
               "Left after tool cost",
-              "Free tool: Rs 2,865. Business seat: about Rs 615"
+              "Free tool: about Rs 2,860. Business seat: about Rs 610"
             ],
             [
               "Where are the facts?",
@@ -316,7 +316,7 @@
         },
         {
           "t": "p",
-          "x": "If no task scores 3 or more, skip AI for now. Putting prices, customers or stock into one clean sheet will help you more, and it makes a later AI project cheaper to attempt."
+          "x": "If no task scores 3 or more, skip AI for now. Putting prices, customers or stock into one clean sheet will help you more, and it makes a later AI project easier to try."
         }
       ]
     }
@@ -337,43 +337,43 @@
   ],
   "sources": [
     {
-      "title": "Reconcile GSTR-2B, TallyHelp (checked 22 Dec 2026)",
+      "title": "Reconcile GSTR-2B, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/gstr-2b-reconciliation/"
     },
     {
-      "title": "Bank Reconciliation, TallyHelp (checked 22 Dec 2026)",
+      "title": "Bank Reconciliation, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/bank-reconciliation-tally/"
     },
     {
-      "title": "Docs by Ira in TallyPrime, TallyHelp (checked 22 Dec 2026)",
+      "title": "Docs by Ira in TallyPrime, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/docs-by-ira/"
     },
     {
-      "title": "WhatsApp Business app features, WhatsApp (checked 22 Dec 2026)",
+      "title": "WhatsApp Business app features, WhatsApp (checked 23 Dec 2026)",
       "url": "https://whatsappbusiness.com/products/business-app-features/"
     },
     {
-      "title": "Introducing Business AI on WhatsApp for Small Businesses in India, Meta (checked 22 Dec 2026)",
+      "title": "Introducing Business AI on WhatsApp for Small Businesses in India, Meta (checked 23 Dec 2026)",
       "url": "https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/"
     },
     {
-      "title": "Google Workspace pricing for India, Google (checked 22 Dec 2026)",
+      "title": "Google Workspace pricing for India, Google (checked 23 Dec 2026)",
       "url": "https://workspace.google.com/pricing?hl=en_in"
     },
     {
-      "title": "ChatGPT Business pricing, OpenAI (checked 22 Dec 2026)",
+      "title": "ChatGPT Business pricing, OpenAI (checked 23 Dec 2026)",
       "url": "https://openai.com/business/pricing/"
     },
     {
-      "title": "ChatGPT Free Tier FAQ, OpenAI (checked 22 Dec 2026)",
+      "title": "ChatGPT Free Tier FAQ, OpenAI (checked 23 Dec 2026)",
       "url": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq"
     },
     {
-      "title": "Data controls in ChatGPT, OpenAI (checked 22 Dec 2026)",
+      "title": "Data controls in ChatGPT, OpenAI (checked 23 Dec 2026)",
       "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt"
     },
     {
-      "title": "A step-by-step roadmap for SME AI adoption, Zoho (checked 22 Dec 2026)",
+      "title": "A step-by-step roadmap for SME AI adoption, Zoho (checked 23 Dec 2026)",
       "url": "https://www.zoho.com/the-long-game/sme-ai-adoption.html"
     }
   ],
