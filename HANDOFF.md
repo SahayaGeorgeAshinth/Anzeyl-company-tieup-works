@@ -6,10 +6,18 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
-- **Who stopped:** the cloud Claude (Duet), after finishing "Duet's second batch" at George's request
-- **When:** 23 Dec 2026, about 11:20 UTC (16:50 IST)
-- **Branch:** `claude-cloud`. Pull request 19 from `claude-cloud` to `main` now holds batch 1 and batch 2 (a second pull request from
+- **Who stopped:** the cloud Claude (Duet), after running the full build for PR 19 at George's request (he approved `npm ci` in the cloud)
+- **When:** 23 Dec 2026, about 11:00 UTC (16:30 IST)
+- **Branch:** `claude-cloud`. Pull request 19 from `claude-cloud` to `main` holds batch 1 and batch 2 (a second pull request from
   the same branch isn't possible while 19 is open). Do not merge it; George decides.
+- **Full build, run in the cloud on 23 Dec 2026 (commit e6d8a8d plus this handoff):** `npm ci` (0 vulnerabilities), `npm test` (api 132 passed,
+  web 63 passed), `npm run lint` (clean), `RELEASE_ALL=1 npm run build` (125 pages), the answer-key leak check (none),
+  `node scripts/check-launch.mjs --words` (ok), `npm audit --omit=dev --audit-level=high` (0), then `npm run build` (81 pages; 20 live,
+  44 scheduled). The 5 new batch 2 guides build; the 3 held ones do not, as intended. Nothing broke, so no code was changed.
+- **George's ask for Claude Code on the Mac (23 Dec 2026, his words):** "make sure claude to take review that find bugs and fix them all
+  with edge cases handled". So: on branch `claude-code`, merge `origin/claude-cloud`, review the whole site and API for bugs, fix them all
+  with edge cases handled, add tests for each fix, run the full build above, and open a pull request. Don't edit the content files
+  (Duet owns them under docs/BLOG-PLAN.md); write any content problem under "Needs code" or in the PR.
 - **Done in batch 2:** 4 writer agents (2 articles each), then 4 different checker agents.
   - Passed and moved to `content/articles/`, added to the end of `order` in `content/release.json` (the first 20 are unchanged):
     `self-introduction-for-freshers`, `explain-project-in-interview`, `hr-interview-questions-freshers`,
@@ -20,11 +28,8 @@ it before you stop. The rules are in CLAUDE.md.
     2024 coaching advertising guidelines cover skill courses).
 - **Batch 1, done:** `tcs-nqt-preparation`, `wipro-nlth-exam-pattern`, `seating-arrangement-questions`, `data-interpretation-questions`,
   `resume-for-freshers-no-experience`, `cold-email-for-internship`, `off-campus-placement-for-freshers`, `low-cgpa-backlog-placement`.
-- **Checks run in the cloud:** `node scripts/articles.mjs` (64 ok), `node scripts/build-content.mjs` (20 live, 44 scheduled, 0 on hold), and the
-  pressure and promise patterns from `scripts/check-launch.mjs` over the 8 batch 2 files (no hits, no dashes). Not run: `npm test`,
-  `RELEASE_ALL=1 npm run build` and `check-launch.mjs --words` on the built pages (no `node_modules` here, and no installs allowed).
-- **Exact next step for Claude Code on the Mac:** on branch `claude-cloud` (PR 19), run `npm test`, `RELEASE_ALL=1 npm run build`,
-  `node scripts/check-launch.mjs --words`, then `npm run build`, and report the result on PR 19. Do not edit the content files.
+- **Content checks:** `node scripts/articles.mjs` (64 ok) and the pressure and promise patterns over the 8 batch 2 files (no hits, no dashes).
+- **Exact next step for Claude Code on the Mac:** George's review and bug-fix ask above. The full build no longer needs running for PR 19.
 - **Next for Duet, only when George asks for batch 3:** in plan order, `internship-for-first-and-second-year-students`,
   `virtual-internship-with-certificate` (left from "finding an internship"), `service-bond-for-freshers` (needs a lawyer), then the AI,
   coding, data and project topics in `content/topics.json`.
