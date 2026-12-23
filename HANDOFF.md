@@ -13,7 +13,8 @@ it before you stop. The rules are in CLAUDE.md.
   1. **Cloud Claude, branch `claude-cloud`:** follow `docs/BLOG-PLAN.md`. Merge `origin/main` and `origin/claude-code` in first. It owns
      `content/articles/`, `content/drafts/`, `content/topics.json` and `content/release.json` until the plan is finished. First job: step 3, from the placement tests on.
      Claude Code on the Mac has written the first 8 student topics.
-     Whoever goes next writes the names of the topics it takes in the plan first.
+     The next 8 are reserved for Duet as "Duet's first batch"
+     in the plan (23 Dec 2026, 09:45 UTC, 15:15 IST). Whoever goes next writes the names of the topics it takes in the plan first.
   2. **Claude Code, branch `claude-code`:** does not edit those files. Watches the cloud pull request, answers "Needs code", and reviews a sample
      and the full build when the pull request says ARTICLES FINISHED. After any page change, run `npm run preview:page`.
 - **Articles:** 43 of 200 checked (plus the 8 older guides, still to be strengthened), 6 on hold, 47 planned and not written (all student), 96 still to be chosen.
