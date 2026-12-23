@@ -9,7 +9,7 @@ it before you stop. The rules are in CLAUDE.md.
 - **Who stopped:** the cloud Claude (Duet), after running the full build for PR 19 at George's request (he approved `npm ci` in the cloud)
 - **When:** 23 Dec 2026, about 11:00 UTC (16:30 IST)
 - **Branch:** `claude-cloud`. Pull request 19 from `claude-cloud` to `main` holds batch 1 and batch 2 (a second pull request from
-  the same branch isn't possible while 19 is open). Do not merge it; George decides.
+  the same branch isn't possible while 19 is open). **Merged on 23 Dec 2026 as c0ead91, on George's yes to all 16 articles; the 3 holds stay in `content/drafts/`.**
 - **Full build, run in the cloud on 23 Dec 2026 (commit e6d8a8d plus this handoff):** `npm ci` (0 vulnerabilities), `npm test` (api 132 passed,
   web 63 passed), `npm run lint` (clean), `RELEASE_ALL=1 npm run build` (125 pages), the answer-key leak check (none),
   `node scripts/check-launch.mjs --words` (ok), `npm audit --omit=dev --audit-level=high` (0), then `npm run build` (81 pages; 20 live,
@@ -75,7 +75,7 @@ Two Claude sessions were editing this folder on `claude-code` at the same time. 
 - **Smoother motion** (23 Dec 2026, George's request) is now on `claude-code` too, in PR 16. Sections fade in once instead of moving with
   the scroll, there is no blur, and animations stop when out of view. Fonts load through `next/font` in `layout.tsx`: use `var(--font-display)`
   and `var(--font-body)` in CSS, never the font names. The rupee sign is in the two `-ext` files.
-- **Merged on 23 Dec 2026:** PRs 16, 17 and 18. George approves each batch of articles separately.
+- **Merged on 23 Dec 2026:** PRs 16, 17, 18 and 19. George approves each batch of articles separately.
 - **Docs.** `docs/DEPLOY.md` rewritten for AWS only, with no real domain in it. New `docs/dark-pattern-check.md`, which a named person must sign.
   The Claude Doc copy of the deploy guide is out of date.
 
