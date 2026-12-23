@@ -31,9 +31,7 @@ Read first: `CLAUDE.md`, `HANDOFF.md`, `docs/ARTICLES.md` (format and quality ba
 
 1. **Check the remaining drafts.** Done on 23 Dec 2026 by Claude Code on the Mac: 26 passed, 1 is on hold.
 2. **Write the 14 business topics.** They are the closest to a project enquiry. Start with the cost articles and the WhatsApp ones.
-   Claude Code on the Mac wrote these six on 23 Dec 2026, so Duet leaves them: `custom-software-development-cost-india`,
-   `website-development-cost-small-business-india`, `how-to-choose-software-company-bangalore`, `whatsapp-business-api-charges-india`,
-   `ai-chatbot-cost-india`, `software-agreement-source-code-ownership-india`. Duet takes the other 8.
+   Claude Code on the Mac took all 14 (six written, the last eight claimed on 23 Dec 2026), so Duet starts at step 3.
 3. **Write the 55 student topics**, in this order: scam checks, finding an internship, placement tests, resume and job search,
    interviews, course fees and offers, then the AI, coding, data and project ones.
 4. **Strengthen the 8 older guides** to the same bar.
