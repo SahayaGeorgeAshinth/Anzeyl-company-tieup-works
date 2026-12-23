@@ -26,8 +26,7 @@ Held: none new (the 6 earlier holds are unchanged)
 Sources that could not be opened: none cited. Many official pages (tcs.com, Wipro, Accenture, Infosys, Greenhouse, EY) opened only as
   stored copies through the fetch tool, and the source titles say so where it matters. LinkedIn help pages and the I4C site were not
   reachable, so the articles make no claims from them.
-Needs code: optional. resume-for-freshers-no-experience gives its template as plain text to paste into Word, because the site serves no .docx.
-  If George wants a real Word file, add one under web/public and the article can link to it.
+Needs code: none. The resume template stays as plain text to paste into Word (George, 23 Dec 2026); no .docx is needed.
 ```
 
 - **Dates to recheck:** `tcs-nqt-preparation` uses the 2026 drive page (registration closed 20 Mar 2026); recheck when the next drive opens.
