@@ -10,7 +10,7 @@
   "service": "workflow-automation",
   "topic": "property portal leads",
   "hold": null,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": [
     "Send the leads to your CRM first, then let the CRM send the WhatsApp message. The usual way is a webhook: a private web address, created by your CRM, that the portal sends each new enquiry to. You normally can't switch it on yourself. **Your 99acres or MagicBricks account manager has to confirm that your account can have it, and then turn it on.**",
     "While you wait, read the lead-alert emails automatically and check a downloaded lead list every day. Plan for two problems from the start: leads that stop arriving without any error, and one buyer being called by two of your agents."
@@ -48,7 +48,7 @@
               "Depends on the timer",
               "The portal password changes, or a run fails",
               "The CRM can email someone, if you name that person",
-              "Main route if your CRM offers it, or a backup"
+              "Main route if the portal won't turn on a webhook"
             ],
             [
               "**Email parsing:** software reads the lead-alert email",
@@ -76,9 +76,9 @@
           "items": [
             "Pabbly says [99acres does not let users add webhooks directly](https://www.pabbly.com/how-to-send-automated-messages-when-a-lead-is-received-via-99acres-using-pabbly-connect/). The account manager adds it.",
             "Brixi says MagicBricks also [turns on delivery from its own side](https://brixi-docs.pages.dev/integrations/lead-providers/magic-bricks), and usually asks for your CRM's name, the web address and your MagicBricks login ID.",
-            "Privyr tells users to expect activation [within a week](https://help.privyr.com/?p=3647) after the request, for both portals.",
-            "LeadSquared offers both a webhook and a timed sync for 99acres. The sync runs [every 15 minutes by default](https://help.leadsquared.com/?p=16500) and needs your 99acres username and password.",
-            "Zoho CRM users can look at a [marketplace extension by another company](https://marketplace.zoho.com/app/crm/acres99-extension-for-zoho-crm) that collects enquiries from 99acres, MagicBricks and Housing.com."
+            "Privyr tells users to expect activation [within a week](https://help.privyr.com/knowledge-base/99acres-integration/) after the request, for both portals.",
+            "LeadSquared offers both a webhook and a timed sync for 99acres. The sync runs [every 15 minutes by default](https://help.leadsquared.com/integrate-99acres-with-leadsquared/) and needs your 99acres username and password. The connector is a paid add-on, and it uses one method at a time, so the sync can't back up the webhook.",
+            "Zoho CRM users can look at a paid [marketplace extension by another company](https://marketplace.zoho.com/app/crm/india-property-listing-for-zoho-crm) that collects enquiries from 99acres, MagicBricks and Housing.com."
           ]
         },
         {
@@ -151,7 +151,7 @@
         },
         {
           "t": "p",
-          "x": "Look closely at your CRM's own duplicate setting. In LeadSquared, for example, you choose [one search field and a second one to try](https://help.leadsquared.com/?p=16722) if the first fails. If the second is email, test what happens when two family members share an email address."
+          "x": "Look closely at your CRM's own duplicate setting. In LeadSquared, for example, you choose [one search field and a second one to try](https://help.leadsquared.com/integrate-magicbricks-with-leadsquared/) if the first fails. If the second is email, test what happens when two family members share an email address."
         }
       ]
     },
@@ -308,7 +308,7 @@
     ],
     [
       "Can I bring in old leads?",
-      "Often, through a CSV or a manual sync. LeadSquared's 99acres sync covers up to seven days and 4,000 leads at a time. Import old leads without sending an automatic WhatsApp message to them."
+      "Often, through a CSV or a manual sync. In LeadSquared, a manual 99acres sync covers up to seven days and 4,000 leads at a time, and works only if you chose the timed sync and not the webhook. Import old leads without sending an automatic WhatsApp message to them."
     ],
     [
       "Should I give a CRM my portal password?",
@@ -317,47 +317,47 @@
   ],
   "sources": [
     {
-      "title": "Integrate 99acres with LeadSquared, LeadSquared Help (checked 22 Dec 2026)",
-      "url": "https://help.leadsquared.com/?p=16500"
+      "title": "Integrate 99acres with LeadSquared, LeadSquared Help (checked 23 Dec 2026)",
+      "url": "https://help.leadsquared.com/integrate-99acres-with-leadsquared/"
     },
     {
-      "title": "Integrate MagicBricks with LeadSquared, LeadSquared Help (checked 22 Dec 2026)",
-      "url": "https://help.leadsquared.com/?p=16722"
+      "title": "Integrate MagicBricks with LeadSquared, LeadSquared Help (checked 23 Dec 2026)",
+      "url": "https://help.leadsquared.com/integrate-magicbricks-with-leadsquared/"
     },
     {
-      "title": "Pull Magic Bricks Leads into Brixi, Brixi Knowledge Base (checked 22 Dec 2026)",
+      "title": "Pull Magic Bricks Leads into Brixi, Brixi Knowledge Base (checked 23 Dec 2026)",
       "url": "https://brixi-docs.pages.dev/integrations/lead-providers/magic-bricks"
     },
     {
-      "title": "Pull 99acres Leads into Brixi, Brixi Knowledge Base (checked 22 Dec 2026)",
+      "title": "Pull 99acres Leads into Brixi, Brixi Knowledge Base (checked 23 Dec 2026)",
       "url": "https://brixi-docs.pages.dev/integrations/lead-providers/99acres"
     },
     {
-      "title": "Connecting to 99acres, Privyr Help (checked 22 Dec 2026)",
-      "url": "https://help.privyr.com/?p=3647"
+      "title": "Connecting to 99acres, Privyr Help (checked 23 Dec 2026)",
+      "url": "https://help.privyr.com/knowledge-base/99acres-integration/"
     },
     {
-      "title": "Connecting to MagicBricks, Privyr Help (checked 22 Dec 2026)",
-      "url": "https://help.privyr.com/?p=3656"
+      "title": "Connecting to MagicBricks, Privyr Help (checked 23 Dec 2026)",
+      "url": "https://help.privyr.com/knowledge-base/magicbricks-integration/"
     },
     {
-      "title": "Automated messages for 99acres leads, Pabbly (checked 22 Dec 2026)",
+      "title": "Automated messages for 99acres leads, Pabbly (checked 23 Dec 2026)",
       "url": "https://www.pabbly.com/how-to-send-automated-messages-when-a-lead-is-received-via-99acres-using-pabbly-connect/"
     },
     {
-      "title": "99acres and MagicBricks leads on WhatsApp, RichAutomate (checked 22 Dec 2026)",
+      "title": "99acres and MagicBricks leads on WhatsApp, RichAutomate (checked 23 Dec 2026)",
       "url": "https://richautomate.in/blog/99acres-magicbricks-leads-whatsapp-auto-reply-india-2026"
     },
     {
-      "title": "India Property Listing for Zoho CRM, Zoho Marketplace (checked 22 Dec 2026)",
-      "url": "https://marketplace.zoho.com/app/crm/acres99-extension-for-zoho-crm"
+      "title": "India Property Listing for Zoho CRM, Zoho Marketplace (checked 23 Dec 2026)",
+      "url": "https://marketplace.zoho.com/app/crm/india-property-listing-for-zoho-crm"
     },
     {
-      "title": "Send messages: customer service windows, Meta for Developers (checked 22 Dec 2026)",
+      "title": "Send messages: customer service windows, Meta for Developers (checked 23 Dec 2026)",
       "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/send-messages"
     },
     {
-      "title": "Get opt-in for WhatsApp, Meta for Developers (checked 22 Dec 2026)",
+      "title": "Get opt-in for WhatsApp, Meta for Developers (checked 23 Dec 2026)",
       "url": "https://developers.facebook.com/docs/whatsapp/overview/getting-opt-in"
     }
   ],

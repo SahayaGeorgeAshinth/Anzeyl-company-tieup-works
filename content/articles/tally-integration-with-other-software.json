@@ -3,7 +3,7 @@
   "cluster": "Tally, accounts and document work",
   "course": null,
   "hold": null,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "slug": "tally-integration-with-other-software",
   "title": "Tally integration with other software: the options that work",
   "seo": "Tally Integration With Other Software: Options",
@@ -83,9 +83,9 @@
         {
           "t": "ul",
           "items": [
-            "**A few entries a week:** use Excel import. Tally provides sample files, or you can map the columns of your own sheet.",
+            "**A few entries a week:** use Excel import. Tally provides sample files, or you can map the columns of your own sheet. It also offers ready mapping templates for online sellers.",
             "**Popular software such as Zoho or Shopify:** look for a ready connector first. Ask for a trial on a copy of your company.",
-            "**Only reports in Excel:** use ODBC. You do not need a sync.",
+            "**Only reports in Excel:** export the report from Tally by hand, or use ODBC if you need it often. You do not need a sync. By default ODBC shows main lists such as ledgers. Voucher details may need a small add-on.",
             "**Your own software, or rules no connector handles:** this is where [custom integration work](/services/workflow-automation/) makes sense."
           ]
         },
@@ -100,7 +100,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "A sync matches names exactly as they are written. If one customer has three ledgers, it will pick the wrong one or fail."
+          "x": "Entries sent to Tally point to ledgers and items by name. If one customer has three ledgers, or a different spelling in each system, the entry can go to the wrong ledger or be rejected."
         },
         {
           "t": "copy",
@@ -109,12 +109,12 @@
         },
         {
           "t": "p",
-          "x": "Exported your ledger names? This Python script finds likely duplicates. It needs nothing else installed."
+          "x": "This Python script finds likely duplicates. Paste in the customer names from Tally and from the other software together. It needs only Python."
         },
         {
           "t": "code",
           "lang": "python",
-          "x": "import re\nfrom collections import defaultdict\nfrom difflib import SequenceMatcher\n\n# Paste your ledger names between the quotes, one per line. These are made up.\nNAMES = \"\"\"\nAsha Traders\nASHA TRADERS.\nM/s Asha Traders\nBharat Steel Pvt Ltd\nBharat Steel Private Limited\nBharath Steels\nChitra Hardware - Hosur\nChitra Hardware - Peenya\nDeepa Enterprises\n\"\"\".strip().splitlines()\n\ndef key(name):\n    s = re.sub(r\"\\bm/s\\b\", \" \", name.lower())\n    s = s.replace(\"private\", \"pvt\").replace(\"limited\", \"ltd\")\n    return re.sub(r\"[^a-z0-9]\", \"\", s)\n\ngroups = defaultdict(list)\nfor n in NAMES:\n    groups[key(n)].append(n.strip())\n\nprint(\"SAME NAME, WRITTEN DIFFERENTLY\")\nfor g in groups.values():\n    if len(g) > 1:\n        print(\"  \" + \" | \".join(g))\n\nprint(\"SIMILAR, A PERSON MUST DECIDE\")\nkeys = sorted(groups)\nfor i, a in enumerate(keys):\n    for b in keys[i + 1:]:\n        x, y = a.replace(\"pvtltd\", \"\"), b.replace(\"pvtltd\", \"\")\n        if SequenceMatcher(None, x, y).ratio() >= 0.75:\n            print(f\"  {groups[a][0]} | {groups[b][0]}\")",
+          "x": "import re\nfrom collections import defaultdict\nfrom difflib import SequenceMatcher\n\n# Paste names from both systems between the quotes, one per line. These are made up.\nNAMES = \"\"\"\nAsha Traders\nASHA TRADERS.\nM/s Asha Traders\nBharat Steel Pvt Ltd\nBharat Steel Private Limited\nBharath Steels\nChitra Hardware - Hosur\nChitra Hardware - Peenya\nDeepa Enterprises\n\"\"\".strip().splitlines()\n\ndef key(name):\n    s = re.sub(r\"\\bm/s\\b\", \" \", name.lower())\n    s = s.replace(\"private\", \"pvt\").replace(\"limited\", \"ltd\")\n    return re.sub(r\"[^a-z0-9]\", \"\", s)\n\ngroups = defaultdict(list)\nfor n in NAMES:\n    groups[key(n)].append(n.strip())\n\nprint(\"SAME NAME, WRITTEN DIFFERENTLY\")\nfor g in groups.values():\n    if len(g) > 1:\n        print(\"  \" + \" | \".join(g))\n\nprint(\"SIMILAR, A PERSON MUST DECIDE\")\nkeys = sorted(groups)\nfor i, a in enumerate(keys):\n    for b in keys[i + 1:]:\n        x, y = a.replace(\"pvtltd\", \"\"), b.replace(\"pvtltd\", \"\")\n        if SequenceMatcher(None, x, y).ratio() >= 0.75:\n            print(f\"  {groups[a][0]} | {groups[b][0]}\")",
           "caption": "Finds ledger names that look like the same party"
         },
         {
@@ -149,7 +149,7 @@
         },
         {
           "t": "p",
-          "x": "If you use bills with GST, ask your accountant to approve the test entries before going live."
+          "x": "If you charge GST, ask your accountant to approve the test entries before going live."
         }
       ]
     },
@@ -190,7 +190,7 @@
             [
               "Unknown",
               "Sent, but no clear reply",
-              "Search Tally for the ID. Found: mark Created. Not found: return to Waiting"
+              "Wait until Tally is free, then search it for the ID. Found: mark Created. Not found: return to Waiting"
             ]
           ],
           "caption": "A simple status list for a one-way sync"
@@ -240,59 +240,59 @@
   ],
   "sources": [
     {
-      "title": "Pre-requisites for Integrations, TallyHelp (checked 22 Dec 2026)",
+      "title": "Pre-requisites for Integrations, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/pre-requisites-for-integrations/"
     },
     {
-      "title": "Integration Methods and Technologies, TallyHelp (checked 22 Dec 2026)",
+      "title": "Integration Methods and Technologies, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/integration-methods-and-technologies/"
     },
     {
-      "title": "Integration Initiated From TPAs, TallyHelp (checked 22 Dec 2026)",
+      "title": "Integration Initiated From TPAs, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/integration-initiated-from-tpas/"
     },
     {
-      "title": "Integration Initiated from Tally, TallyHelp (checked 22 Dec 2026)",
+      "title": "Integration Initiated from Tally, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/integration-initiated-from-tally/"
     },
     {
-      "title": "How to Integrate with TallyPrime Using JSON, TallyHelp (checked 22 Dec 2026)",
+      "title": "How to Integrate with TallyPrime Using JSON, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/tally-prime-integration-using-json-1/"
     },
     {
-      "title": "Building Tunnel-Based Connectivity, TallyHelp (checked 22 Dec 2026)",
+      "title": "Building Tunnel-Based Connectivity, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/building-tunnel-based-connectivity-for-tallyprime-integrations/"
     },
     {
-      "title": "Secure WebSocket Bridge for TallyPrime, TallyHelp (checked 22 Dec 2026)",
+      "title": "Secure WebSocket Bridge for TallyPrime, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/secure-websocket-integration-with-tallyprime/"
     },
     {
-      "title": "Integration using ODBC Interface, TallyHelp (checked 22 Dec 2026)",
+      "title": "Integration using ODBC Interface, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/odbc-integrations/"
     },
     {
-      "title": "Integration Capabilities: ODBC Interface (Read Only), Tally Developer Reference (checked 22 Dec 2026)",
+      "title": "Integration Capabilities: ODBC Interface (Read Only), Tally Developer Reference (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/docs/td9rel54/integration-capabilities/introduction.htm"
     },
     {
-      "title": "Data Source Name not Found (ODBC port), TallyHelp (checked 22 Dec 2026)",
+      "title": "Data Source Name not Found (ODBC port), TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/data-source-name-not-found/"
     },
     {
-      "title": "Sample XML and error replies, TallyHelp (checked 22 Dec 2026)",
+      "title": "Sample XML and error replies, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/sample-xml/"
     },
     {
-      "title": "Import Data from JSON or XML, TallyHelp (checked 22 Dec 2026)",
+      "title": "Import Data from JSON or XML, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/import-data-from-xml-or-json/"
     },
     {
-      "title": "Import Data using Any Excel File, TallyHelp (checked 22 Dec 2026)",
+      "title": "Import Data using Any Excel File, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/import-data/import-data-using-any-excel-file/"
     },
     {
-      "title": "Set Up Unique Values in Mapping Templates, TallyHelp (checked 22 Dec 2026)",
+      "title": "Set Up Unique Values in Mapping Templates, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/set-up-unique-values-in-mapping-templates/"
     }
   ],

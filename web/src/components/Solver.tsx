@@ -1,4 +1,5 @@
 "use client";
+import { useVisible } from "./useVisible";
 import { useEffect, useRef, useState } from "react";
 
 const SC: [string, string, string][] = [
@@ -16,9 +17,12 @@ const sizer = (c: 0 | 1 | 2) => SC.map((s, j) => <span key={j} className="vs" ar
 // "Your problem in. Working AI out." The problem types itself, then the AI and the result light up.
 export function Solver() {
   const [i, setI] = useState(0);
-  const [typed, setTyped] = useState(SC[0]![0]);
+  const typed = useRef<HTMLSpanElement>(null);
+  const last = useRef(0);
   const [stage, setStage] = useState(2);
   const [shown, setShown] = useState(0);
+  const root = useRef<HTMLDivElement>(null);
+  const visible = useVisible(root);
   const auto = useRef(0);
   const RM = useRef(false);
   // WCAG 2.2.2 and Baymard: auto-rotation gets a pause control, pauses while the pointer or focus is on it,
@@ -29,31 +33,42 @@ export function Solver() {
   useEffect(() => {
     RM.current = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const s = SC[i]!;
-    if (RM.current) { setTyped(s[0]); setShown(i); setStage(2); return; }
-    setStage(0); setTyped("");
+    const text = typed.current;
+    if (!text) return;
+    const changed = last.current !== i;
+    last.current = i;
+    if (!visible || !playing || RM.current || !changed) {
+      text.textContent = s[0]; setShown(i); setStage(2); return;
+    }
+    setStage(0);
+    text.textContent = "";
     let n = 0;
-    const typer = window.setInterval(() => { n++; setTyped(s[0].slice(0, n)); if (n >= s[0].length) clearInterval(typer); }, 26);
-    const d = s[0].length * 26 + 250;
+    // Only the text node changes. The example cards and controls stay mounted.
+    const typer = window.setInterval(() => {
+      text.textContent = s[0].slice(0, ++n);
+      if (n >= s[0].length) clearInterval(typer);
+    }, 32);
+    const d = s[0].length * 32 + 250;
     const a = window.setTimeout(() => { setShown(i); setStage(1); }, d);
     const b = window.setTimeout(() => setStage(2), d + 900);
     return () => { clearInterval(typer); clearTimeout(a); clearTimeout(b); };
-  }, [i]);
+  }, [i, visible, playing]);
 
   useEffect(() => {
     if (matchMedia("(prefers-reduced-motion: reduce)").matches) { setPlaying(false); return; }
-    if (!playing) return;
+    if (!playing || !visible) return;
     const tick = () => { if (!held.current && !document.hidden) setI((x) => (x + 1) % SC.length); };
     auto.current = window.setInterval(tick, 7000);
     return () => clearInterval(auto.current);
-  }, [playing]);
+  }, [playing, visible]);
 
   const pick = (j: number) => { setPlaying(false); setI(j); };
   const hold = (v: boolean) => () => { held.current = v; };
   const cur = SC[shown]!;
   return (
     <>
-      <div className={`solver${stage >= 1 ? " s1" : ""}${stage >= 2 ? " s2" : ""}`} aria-live={playing ? "off" : "polite"} onPointerEnter={hold(true)} onPointerLeave={hold(false)} onFocus={hold(true)} onBlur={hold(false)}>
-        <div className="ask"><div className="k">Your problem</div><div className="v"><span className="vt">{typed}</span>{sizer(0)}</div></div>
+      <div ref={root} className={`solver${stage >= 1 ? " s1" : ""}${stage >= 2 ? " s2" : ""}`} aria-live={playing ? "off" : "polite"} onPointerEnter={hold(true)} onPointerLeave={hold(false)} onFocus={hold(true)} onBlur={hold(false)}>
+        <div className="ask"><div className="k">Your problem</div><div className="v"><span className="vt" ref={typed}>{SC[0]![0]}</span>{sizer(0)}</div></div>
         <div className="arr" aria-hidden="true"><span>→</span></div>
         <div className="ai"><div className="k">AI we build</div><div className="v"><span className="vt">{cur[1]}</span>{sizer(1)}</div></div>
         <div className="arr" aria-hidden="true"><span>→</span></div>

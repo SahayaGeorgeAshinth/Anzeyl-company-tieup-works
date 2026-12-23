@@ -10,7 +10,7 @@
   "service": "custom-software",
   "topic": "fixed price or hourly contract",
   "hold": null,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": [
     "Choose a fixed price when you can write down exactly what \"finished\" means and don't expect it to change. Choose time and material, where you pay for hours worked, when the work can't be described well yet and you can check progress every week. For most first systems in a small business, a mix is safer: a short paid planning stage, a fixed price for the clear part, and capped hours for the uncertain part.",
     "The real question is who pays when the work takes longer than expected. Below, one example project is costed all three ways so you can see it."
@@ -20,7 +20,7 @@
     "Hourly puts that risk on you, but you keep the saving if the work goes quickly.",
     "Neither one covers a change of mind. New work costs extra in every model.",
     "Divide the fixed quote by the hourly rate. That is how many hours the job must take before fixed price saves you money.",
-    "Never sign an hourly contract without an upper limit and a weekly report."
+    "Ask for an upper limit and a weekly report in any hourly contract."
   ],
   "sections": [
     {
@@ -72,7 +72,7 @@
               "Steady, but lighter"
             ]
           ],
-          "caption": "\"Then the builder\" holds only if the contract says capped work must be finished without extra payment."
+          "caption": "In the mixed column, the cap covers only the hourly part. The fixed part works like a fixed price. \"Then the builder\" holds only if the contract says capped work must be finished without extra payment."
         },
         {
           "t": "p",
@@ -141,7 +141,7 @@
               "Rs 5,44,000"
             ]
           ],
-          "caption": "Example only, before GST. These are not market rates or Anzeyl prices. In the 520-hour case, the screens take 290 hours and the accounts link 190."
+          "caption": "Example only, before GST. These are not market rates or Anzeyl prices. Planning takes 40 hours in every row. The accounts link takes 90 hours in the 340-hour case and 190 in the 520-hour and 600-hour cases, so the 160-hour cap applies there."
         },
         {
           "t": "p",
@@ -180,7 +180,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Two studies published in 2017, one of small outsourced jobs and one of Norwegian public projects, [linked fixed-price contracts with a higher risk of failure](https://nva.sikt.no/registration/019e68a8c06e-8e5ec5a3-6b59-4127-81ee-ce4975180efe). In the Norwegian study, the authors point to how the supplier was chosen and how involved the client stayed, among other things."
+          "x": "A 2017 paper with two studies, one of small outsourced jobs and one of Norwegian projects for public clients, [linked fixed-price contracts with a higher risk of failure](https://nva.sikt.no/registration/019e68a8c06e-8e5ec5a3-6b59-4127-81ee-ce4975180efe). In the Norwegian study, the authors suggest the difference comes from how the supplier was chosen and how the client was involved, among other things."
         },
         {
           "t": "p",
@@ -351,7 +351,7 @@
         },
         {
           "t": "p",
-          "x": "That one change adds 20%. The government manual says extras on a fixed-price consultancy contract should in general stay within 10 to 15%. If your changes pass that, stop and agree the scope again rather than adding more forms."
+          "x": "That one change adds 20%. The government manual says change requests on IT projects should generally stay within 15% of the value. If your changes together pass that, stop and agree the scope again rather than adding more forms."
         }
       ]
     },
@@ -362,7 +362,7 @@
           "t": "ul",
           "items": [
             "**A cap.** Work stops at the agreed total until you approve more in writing.",
-            "**Warnings at 50% and 80%.** At each point the builder tells you what is done and what is left. The government manual uses the same two marks.",
+            "**Warnings at 50% and 80%.** At each point the builder tells you what is done and what is left. The government manual gives the same two marks as examples.",
             "**A weekly report.** Hours by task and by person, next to a link where you can see the result.",
             "**Named people and rates.** You should know if a junior is billed at a senior's rate.",
             "**A stop option.** You can end after any week with short notice, pay for work done, and receive the code."
@@ -408,15 +408,15 @@
   ],
   "sources": [
     {
-      "title": "Manual for Procurement of Consultancy Services, Second Edition 2025, Ministry of Finance, copy hosted by the Delhi Finance Department: paras 4.1.1, 4.1.2 and Chapter 10 (checked 22 Dec 2026)",
+      "title": "Manual for Procurement of Consultancy Services, Second Edition 2025, Ministry of Finance, copy hosted by the Delhi Finance Department: paras 4.1.1, 4.1.2 and Chapter 10, including 10.2.4 (checked 23 Dec 2026)",
       "url": "https://finance.delhi.gov.in/sites/default/files/Finance/generic_multiple_files/mfpocs_2025_0.pdf"
     },
     {
-      "title": "Direct and indirect connections between type of contract and software project outcome, Jørgensen, Mohagheghi and Grimstad, 2017, abstract, Norwegian research archive (checked 22 Dec 2026)",
+      "title": "Direct and indirect connections between type of contract and software project outcome, Jørgensen, Mohagheghi and Grimstad, 2017, abstract, Norwegian research archive (checked 23 Dec 2026)",
       "url": "https://nva.sikt.no/registration/019e68a8c06e-8e5ec5a3-6b59-4127-81ee-ce4975180efe"
     },
     {
-      "title": "A field experiment on trialsourcing and the effect of contract types on outsourced software development, Jørgensen and Grov, 2021, abstract, Norwegian research archive (checked 22 Dec 2026)",
+      "title": "A field experiment on trialsourcing and the effect of contract types on outsourced software development, Jørgensen and Grov, 2021, abstract, Norwegian research archive (checked 23 Dec 2026)",
       "url": "https://nva.sikt.no/registration/019e690c87cd-a7af229e-4666-4c05-983d-b1bb443734f8"
     }
   ],

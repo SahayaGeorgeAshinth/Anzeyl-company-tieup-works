@@ -16,7 +16,7 @@ export function Greeting({ line }: { line: string }) {
     paint();
     window.addEventListener("anzeyl:name", paint);
     if (matchMedia("(prefers-reduced-motion: reduce)").matches) { setStage(3); return () => window.removeEventListener("anzeyl:name", paint); }
-    const t = [window.setTimeout(() => setStage(1), 1100), window.setTimeout(() => setStage(2), 1700), window.setTimeout(() => setStage(3), 2900)];
+    const t = [window.setTimeout(() => setStage(1), 450), window.setTimeout(() => setStage(2), 780), window.setTimeout(() => setStage(3), 1400)];
     return () => { t.forEach(clearTimeout); window.removeEventListener("anzeyl:name", paint); };
   }, []);
   const typing = <p className="gb gtyping" aria-label="Typing"><i /><i /><i /></p>;
@@ -24,13 +24,12 @@ export function Greeting({ line }: { line: string }) {
     <div className="gchat" aria-live="polite" data-line={line}>
       <div className="ghead" aria-hidden="true"><span className="gav" /><b>Anzeyl AI</b><small>just now</small></div>
       <div className="gmsgs">
-        {hello && (stage === 0 ? typing : (
-          <p className="gb">
-            {hello.name ? <>{hello.part}, {hello.name}.<button type="button" onClick={forgetName}>Not you?</button></> : `${hello.part}.`}
-          </p>
-        ))}
-        {hello && stage === 2 && typing}
-        {hello && stage >= 3 && <p className="gb">{line}</p>}
+        {/* Keep both rows in the initial layout so the orb never jumps as the chat types. */}
+        <p className="gb" aria-hidden={stage < 1} style={{visibility: stage < 1 ? "hidden" : "visible"}}>
+          {hello?.name ? <>{hello.part}, {hello.name}.<button type="button" onClick={forgetName}>Not you?</button></> : `${hello?.part ?? "Good afternoon"}.`}
+        </p>
+        <p className="gb" aria-hidden={stage < 3} style={{visibility: stage < 3 ? "hidden" : "visible"}}>{line}</p>
+        {hello && (stage === 0 || stage === 2) && <div className="typing-slot" style={{gridRow: stage === 0 ? 1 : 2}}>{typing}</div>}
       </div>
     </div>
   );

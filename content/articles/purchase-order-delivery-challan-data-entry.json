@@ -3,7 +3,7 @@
   "cluster": "Tally, accounts and document work",
   "course": null,
   "hold": null,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "slug": "purchase-order-delivery-challan-data-entry",
   "title": "Automate purchase order and delivery challan data entry",
   "seo": "Automate Purchase Order and Challan Data Entry",
@@ -12,8 +12,8 @@
   "service": "document-ai",
   "topic": "Reading purchase orders and challans",
   "intro": [
-    "You can automate it in four steps: software reads the paper, turns it into fields, compares it with the order, and sends anything that does not match to a person. The comparison matters most. In our test, a blurred photo made the software misread the order number and two rates, while reporting full confidence in each.",
-    "Many invoice tools stop at the bill. This guide covers the papers before it: the purchase order (PO) and the delivery challan that comes with the goods. It follows one made-up order from photo to approval."
+    "You can automate it in four steps: software reads the paper, turns it into fields, compares it with the order, and sends anything that does not match to a person. The comparison matters most. In our small test, a badly blurred image made the software misread the order number and two rates, while reporting full confidence in each.",
+    "This guide covers the papers that come before the bill: the purchase order (PO) and the delivery challan that comes with the goods. It follows one made-up order from photo to approval."
   ],
   "takeaways": [
     "Do not trust the confidence score alone. Check each challan against the order.",
@@ -94,7 +94,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "On 22 December 2026 we made both papers on a computer and read them with Apple's Vision text reader, which is built into macOS. The challan used a handwriting-style font, tilted, on cream paper. We then blurred it to copy a poor phone photo."
+          "x": "On 22 December 2026 we made both papers on a computer and read them with Apple's Vision text reader, which is built into macOS. The challan used a handwriting-style font, tilted, on cream paper. We then blurred and darkened it at four levels to copy poor phone photos. The table shows two of the four. At the worst level, it read none of the quantities. We ran the same images again on 23 December and got the same results."
         },
         {
           "t": "table",
@@ -110,7 +110,7 @@
               "Missed one serial number"
             ],
             [
-              "Challan, clear photo",
+              "Challan, clear image",
               "All correct",
               "W10F read as W1OF, with the letter O"
             ],
@@ -129,7 +129,7 @@
         },
         {
           "t": "p",
-          "x": "The reader gave its highest confidence score, 1.0, to the wrong PO number and to both wrong rates. A rule like \"send low-confidence fields to a person\" would have let them through."
+          "x": "On the badly blurred challan, the reader gave its highest confidence score, 1.0, to the wrong PO number and to both wrong rates. A rule like \"send low-confidence fields to a person\" would have let them through."
         },
         {
           "t": "p",
@@ -172,7 +172,7 @@
         },
         {
           "t": "p",
-          "x": "Not every challan will show the same details. GST [Rule 55](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule55_v1.00.html) lists what a challan used in place of an invoice must contain, including number, date, both parties, HSN code, description, quantity and taxable value. It applies to certain movements, such as goods sent for job work. Ask your accountant which of your challans it covers."
+          "x": "Not every challan will show the same details. GST Rule 55 lists what a challan used in place of an invoice must contain. [This GST Council leaflet](https://gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Tax_Invoice_and_other_new.pdf) gives the full list, including number, date, both parties, HSN code, description, quantity and taxable value. It applies to certain movements, such as goods sent for job work. Ask your accountant which of your challans it covers."
         }
       ]
     },
@@ -226,7 +226,7 @@
         },
         {
           "t": "p",
-          "x": "The script below applies these rules to the lines read from the clear photo. It runs in Python with nothing else to install."
+          "x": "The script below applies these rules to the lines read from the clear image. It runs in Python with nothing else to install."
         },
         {
           "t": "code",
@@ -351,7 +351,7 @@
   "faq": [
     [
       "Can software read handwritten delivery challans?",
-      "Often, but not reliably enough to skip checking. In our small test with a handwriting-style font, clear photos gave correct quantities while a badly blurred one lost a quantity and changed two rates. Real handwriting can be worse."
+      "Often, but not reliably enough to skip checking. In our small test with a handwriting-style font, a clear image gave correct quantities, while a badly blurred one lost a quantity and changed two rates. Real handwriting can be worse."
     ],
     [
       "Is a delivery challan the same as an invoice?",
@@ -368,15 +368,15 @@
   ],
   "sources": [
     {
-      "title": "Rule 55, CGST Rules: transportation of goods without issue of invoice, CBIC (checked 22 Dec 2026)",
-      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule55_v1.00.html"
+      "title": "Tax invoice and other such instruments in GST, leaflet by the national customs and GST academy, GST Council (checked 23 Dec 2026)",
+      "url": "https://gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Tax_Invoice_and_other_new.pdf"
     },
     {
-      "title": "Receipt Notes in TallyPrime, TallyHelp (checked 22 Dec 2026)",
+      "title": "Receipt Notes in TallyPrime, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/receipt-notes/"
     },
     {
-      "title": "Purchase Orders in TallyPrime, TallyHelp (checked 22 Dec 2026)",
+      "title": "Purchase Orders in TallyPrime, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/purchase-orders-2/"
     }
   ],

@@ -10,7 +10,7 @@
   "service": "mobile-app-development",
   "topic": "Coaching institute app",
   "hold": null,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": [
     "For most coaching institutes, a platform such as Classplus, Graphy or Learnyst is the better first choice. It is usually live sooner and costs less while you are small. Build your own app when the platform's share of your fees has grown large, when you need something it cannot do, or when losing the app would badly hurt you.",
     "Price is only half the decision. The other half is what you keep if you leave. This guide has an ownership test, an email to send your vendor, and a cost sheet for your own student count."
@@ -88,7 +88,7 @@
               "The contract and a login to the code"
             ]
           ],
-          "caption": "Count your \"renting\" answers."
+          "caption": "Count your \"renting\" answers. The score bands below are our own rough guide."
         },
         {
           "t": "ul",
@@ -104,7 +104,7 @@
         },
         {
           "t": "p",
-          "x": "On 22 December 2026 we opened three coaching apps listed under [one developer name, Education World Media](https://play.google.com/store/apps/developer?id=Education+World+Media&hl=en_IN). Each has an institute's own name and icon. In all three, \"About the developer\" names Bunch Microtechnologies, the company behind Classplus, and gives a Classplus support email. That does not prove every Classplus app works this way, so check yours."
+          "x": "On 23 December 2026 we opened four apps listed under [one developer name, Education World Media](https://play.google.com/store/apps/developer?id=Education+World+Media&hl=en_IN). Each has an institute's own name and icon. In all four, \"About the developer\" names Bunch Microtechnologies, the company behind Classplus, and gives a Classplus support email. That does not prove every Classplus app works this way, so check yours."
         },
         {
           "t": "p",
@@ -135,7 +135,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "We found no public price list on Classplus's site on 22 December 2026, so ask for a written quote. Two rivals do publish prices, which lets us show how each pricing style behaves. [Graphy](https://graphy.com/pricing/) charges a yearly fee plus a share of every sale. [Learnyst's](https://www.learnyst.com/pricing) larger plans charge a flat fee."
+          "x": "We found no public price list on Classplus's site on 23 December 2026, so ask for a written quote. Two rivals do publish prices, which lets us show how each pricing style behaves. [Graphy](https://graphy.com/pricing/) charges a yearly fee plus a share of every sale. [Learnyst's](https://www.learnyst.com/pricing) larger plans charge a flat fee."
         },
         {
           "t": "table",
@@ -171,7 +171,7 @@
               "₹4,40,000"
             ]
           ],
-          "caption": "Before GST. Example fee: ₹6,000 per student a year, all paid through the platform. Published plan prices checked 22 December 2026. The Learnyst plan includes a branded Android app on a yearly commitment. Payment gateway fees, extra charges and usage limits are not included."
+          "caption": "Before GST. Example fee: ₹6,000 per student a year, all paid through the platform. Published plan prices checked 23 December 2026. The Learnyst plan includes a branded Android app on a yearly commitment. We multiplied its monthly price by 12. Its page also shows a 10% saving for yearly billing, so the real figure may be lower. Payment gateway fees, extra charges and usage limits are not included."
         },
         {
           "t": "p",
@@ -217,7 +217,7 @@
           "rows": [
             [
               "Buys recorded courses or test series inside the app",
-              "Google's billing is required. Fee: 15% on the first US$1 million a year, for enrolled developers",
+              "Google's billing is required. In India you may offer another payment option beside it. Fee: 15% on the first US$1 million a year, for enrolled developers, and 4 points less when the student uses the other option",
               "Apple's in-app purchase is required"
             ],
             [
@@ -236,7 +236,7 @@
               "Allowed in some cases. Read rule 3.1.3 first"
             ]
           ],
-          "caption": "From the store rules, checked 22 December 2026."
+          "caption": "From the store rules, checked 23 December 2026. Google is changing its fees by region. Its [schedule](https://support.google.com/googleplay/android-developer/answer/16954621) does not name India, and gives 30 September 2027 for the rest of the world, so check again before you build."
         },
         {
           "t": "p",
@@ -288,7 +288,7 @@
         },
         {
           "t": "p",
-          "x": "Many of your students may be under 18. India's [2025 data protection rules](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf) treat them as children, and the main duties start in mid-May 2027. Ask your lawyer what parent consent you will need, whichever route you take."
+          "x": "Many of your students may be under 18. India's data protection law treats them as children. The [2025 rules](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf) on parent consent start in mid-May 2027. Ask your lawyer what parent consent you will need, whichever route you take."
         }
       ]
     }
@@ -313,51 +313,55 @@
   ],
   "sources": [
     {
-      "title": "Developer page \"Education World Media\" and three app listings, Google Play (checked 22 Dec 2026)",
+      "title": "Developer page \"Education World Media\" and four app listings, Google Play (checked 23 Dec 2026)",
       "url": "https://play.google.com/store/apps/developer?id=Education+World+Media&hl=en_IN"
     },
     {
-      "title": "Terms of Service, Classplus (checked 22 Dec 2026)",
+      "title": "Terms of Service, Classplus (checked 23 Dec 2026)",
       "url": "https://classplusapp.com/terms"
     },
     {
-      "title": "Privacy Policy, Classplus (checked 22 Dec 2026)",
+      "title": "Privacy Policy, Classplus (checked 23 Dec 2026)",
       "url": "https://classplusapp.com/privacyPolicy"
     },
     {
-      "title": "Pricing, Graphy (checked 22 Dec 2026)",
+      "title": "Pricing, Graphy (checked 23 Dec 2026)",
       "url": "https://graphy.com/pricing/"
     },
     {
-      "title": "Pricing, Learnyst (checked 22 Dec 2026)",
+      "title": "Pricing, Learnyst (checked 23 Dec 2026)",
       "url": "https://www.learnyst.com/pricing"
     },
     {
-      "title": "Transfer apps to a different developer account, Google Play (checked 22 Dec 2026)",
+      "title": "Transfer apps to a different developer account, Google Play (checked 23 Dec 2026)",
       "url": "https://support.google.com/googleplay/android-developer/answer/6230247"
     },
     {
-      "title": "Service fees, Google Play (checked 22 Dec 2026)",
+      "title": "Service fees, Google Play (checked 23 Dec 2026)",
       "url": "https://support.google.com/googleplay/android-developer/answer/112622?hl=en"
     },
     {
-      "title": "Understanding Google Play's Payments policy (checked 22 Dec 2026)",
+      "title": "Service fee rollout dates by region, Google Play (checked 23 Dec 2026)",
+      "url": "https://support.google.com/googleplay/android-developer/answer/16954621"
+    },
+    {
+      "title": "Understanding Google Play's Payments policy (checked 23 Dec 2026)",
       "url": "https://support.google.com/googleplay/android-developer/answer/10281818?hl=en"
     },
     {
-      "title": "App Review Guidelines, Apple (checked 22 Dec 2026)",
+      "title": "App Review Guidelines, Apple (checked 23 Dec 2026)",
       "url": "https://developer.apple.com/app-store/review/guidelines/"
     },
     {
-      "title": "Apple Developer Program: what is included (checked 22 Dec 2026)",
+      "title": "Apple Developer Program: what is included (checked 23 Dec 2026)",
       "url": "https://developer.apple.com/programs/whats-included/"
     },
     {
-      "title": "Overview of app transfer, Apple (checked 22 Dec 2026)",
+      "title": "Overview of app transfer, Apple (checked 23 Dec 2026)",
       "url": "https://developer.apple.com/help/app-store-connect/transfer-an-app/overview-of-app-transfer/"
     },
     {
-      "title": "Digital Personal Data Protection Rules, 2025, Gazette of India (checked 22 Dec 2026)",
+      "title": "Digital Personal Data Protection Rules, 2025, Gazette of India (checked 23 Dec 2026)",
       "url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
     }
   ],

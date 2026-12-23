@@ -28,7 +28,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "We used prices published by three providers. Many others show a price only after a sales call. The clinics are examples."
+          "x": "We used prices published by three providers. The clinics are examples."
         },
         {
           "t": "table",
@@ -43,13 +43,13 @@
               "1 doctor, 2 staff (3 users)",
               "₹3,588",
               "₹20,059 (Doc Plus)",
-              "₹35,400 (Starter, up to 10 users)"
+              "₹42,480 (Professional, up to 10 users)"
             ],
             [
               "2 doctors, 4 staff (6 users)",
               "₹4,188",
               "₹40,118 for two Doc Plus plans. Ask if both doctors can share patient records",
-              "₹35,400, plus any charge for the second doctor"
+              "₹42,480, plus any charge for the second doctor"
             ],
             [
               "5 doctors, 15 staff (20 users)",
@@ -62,11 +62,11 @@
         },
         {
           "t": "p",
-          "x": "The sources are the [e-Sushrut Clinic FAQ](https://ehmis-lite.in/AHIMSG5/hissso/faqLogin), the [Eka Care price page](https://www.eka.care/practice-management/plan-pricing) and the [Healthray price page](https://healthray.com/pricing/). These plans do not contain the same features, so the lowest number is not automatically the best buy."
+          "x": "The sources are the [e-Sushrut Clinic FAQ](https://ehmis-lite.in/AHIMSG5/hissso/faqLogin), the [Eka Care price page](https://www.eka.care/practice-management/plan-pricing) and the [Healthray price page](https://healthray.com/pricing/). These plans do not contain the same features. Healthray also has a ₹30,000 Starter plan (₹35,400 with GST), but its feature table shows no prescriptions or doctor's notes in it, so we used the next plan up."
         },
         {
           "t": "p",
-          "x": "[Techjockey's small-clinic list](https://www.techjockey.com/category/clinic-management-software/small-business) shows monthly starting prices from ₹499 to ₹17,988. Other products there are priced by the year or by licence, so convert each one to a yearly total first."
+          "x": "[Techjockey's small-clinic list](https://www.techjockey.com/category/clinic-management-software/small-business) mixes monthly prices (₹499 and ₹1,999), yearly prices (₹5,999 to ₹12,000) and licence prices (₹3,000 and ₹12,500). Convert each one to a yearly total before you compare."
         },
         {
           "t": "h3",
@@ -76,9 +76,9 @@
           "t": "ul",
           "items": [
             "**Messages.** Eka Care lists ₹1 per WhatsApp message. Example: 25 patients a day, 26 days a month and 2 messages each is 1,300 messages. That is ₹1,300 a month, or ₹15,600 a year.",
-            "**Another doctor.** Healthray says an additional provider costs extra, with or without a login.",
-            "**Which price applies.** Healthray shows ₹499 per user per month beside ₹30,000 per centre per year. For 10 users the first works out to ₹59,880. Ask which one your invoice will follow.",
-            "**Renewal.** Healthray says yearly charges can be revised for inflation. Ask every vendor for the year 2 price in writing.",
+            "**Another doctor or login.** Healthray says an additional provider costs extra, with or without a login. Eka Care lists an extra seat on Doc Plus at ₹16,999 (premium) or ₹8,000 (basic) a year.",
+            "**Which price applies.** Healthray shows ₹699 per user per month beside ₹36,000 per centre per year. For 10 users the first works out to ₹83,880 a year. Ask which one your invoice will follow.",
+            "**Renewal.** Healthray says yearly charges can be revised for inflation. Eka Care shows ₹16,999 as a discount on ₹19,999. Ask every vendor for the year 2 price in writing.",
             "**Add-ons.** Eka Care lists pharmacy from ₹10,999 a year and messages from your own business account from ₹24,999 a year."
           ]
         }
@@ -93,7 +93,7 @@
         },
         {
           "t": "p",
-          "x": "**Price.** The official FAQ says ₹299 a month for up to 5 users and ₹50 for each extra user, with 18% GST included. News reports of the June 2026 launch explain that the price is ₹499 with a ₹200 subsidy, and that [the first three months are free](https://www.dailyexcelsior.com/nadda-launches-esushrutclinic-hospital-management-information-system/). We found no end date for the subsidy, so ask."
+          "x": "**Price.** The official FAQ says ₹299 a month for up to 5 users and ₹50 for each extra user, with 18% GST included. News reports of the June 2026 launch explain that the price is ₹499 with a ₹200 subsidy, and that [the first three months are free](https://www.dailyexcelsior.com/nadda-launches-esushrutclinic-hospital-management-information-system/). We found no end date for the subsidy. Another answer in the same FAQ still says the system is on a free trial. Ask the help desk what you will pay, and from which month."
         },
         {
           "t": "note",
@@ -118,7 +118,7 @@
         },
         {
           "t": "p",
-          "x": "Check every line before you submit. The FAQ says facility details cannot be edited afterwards. Receptionists and other non-medical staff do not need an HPR ID."
+          "x": "Check every line before you submit. The FAQ says facility details cannot be edited afterwards. Nurses need an HPR ID too. Receptionists and other non-medical staff do not."
         },
         {
           "t": "table",
@@ -133,7 +133,7 @@
             ],
             [
               "Is there a mobile app?",
-              "No. You use it in a web browser"
+              "No. It opens in a phone's browser, but a computer is recommended"
             ],
             [
               "Video consultation?",
@@ -160,7 +160,7 @@
         },
         {
           "t": "p",
-          "x": "The help desk is 1800-111-661, Monday to Saturday, 9 am to 6 pm. Ask it for the name of a clinic near you that uses the system every day. A [government note of 6 July 2026](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202676912801.pdf) counts more than 2,200 facilities signed up but only a little over 1,633 health records created. Signing up is not the same as daily use."
+          "x": "The help desk is 1800-111-661, Monday to Saturday, 9 am to 6 pm. Ask it for the name of a clinic near you that uses the system every day. A [government note of 6 July 2026](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202676912801.pdf) counts more than 2,200 facilities signed up and just over 1,633 health records created. That was soon after launch, but it shows that signing up is not the same as daily use."
         }
       ]
     },
@@ -316,7 +316,7 @@
         },
         {
           "t": "p",
-          "x": "Example: a private plan costs ₹16,471 a year more than e-Sushrut Clinic (₹20,059 minus ₹3,588). At a ₹500 consultation fee, that is 33 visits a year. If reminders bring back three extra patients a month, the plan covers its price difference, before message charges."
+          "x": "Example: a private plan costs ₹16,471 a year more than e-Sushrut Clinic (₹20,059 minus ₹3,588). At a ₹500 consultation fee, that is 33 visits a year. So three extra visits a month would cover the price difference, before message charges. Whether you get them is something to measure, not assume."
         },
         {
           "t": "p",
@@ -329,7 +329,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "For one small clinic, usually never. A ready product costs less and already has prescriptions, billing and backups."
+          "x": "For one small clinic, almost never. A ready product costs less and already has prescriptions and billing."
         },
         {
           "t": "p",
@@ -341,7 +341,7 @@
   "faq": [
     [
       "Is there free clinic software in India?",
-      "e-Sushrut Clinic has a free trial, reported as three months at its launch, and then costs ₹299 a month for up to 5 users. Some private products are free at first. Before entering patients, ask for the price after the free period and see the full export work."
+      "e-Sushrut Clinic has a free trial, reported as three months at its launch, and then costs ₹299 a month for up to 5 users. Healthray offers a free trial. Before you enter patients anywhere, ask for the price after the free period and see the full export work."
     ],
     [
       "Who can use e-Sushrut Clinic?",

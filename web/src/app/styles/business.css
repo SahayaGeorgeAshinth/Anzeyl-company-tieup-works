@@ -44,7 +44,7 @@
 .blog .bub{flex:none;margin:0;font-size:15px}
 .blog .bub.t{font-size:13px}
 .brep{display:flex;flex-wrap:wrap;gap:8px;min-height:96px;align-content:flex-start;padding-top:16px;border-top:1px solid var(--dline)}
-.brep button{min-height:44px;padding:8px 16px;border-radius:999px;border:0;background:var(--sf);color:var(--ink);font:600 14px/1.3 "IBM Plex Sans",sans-serif;cursor:pointer;text-align:left}
+.brep button{min-height:44px;padding:8px 16px;border-radius:999px;border:0;background:var(--sf);color:var(--ink);font:600 14px/1.3 var(--font-body),sans-serif;cursor:pointer;text-align:left}
 .brep button:focus-visible,.botd .replay:focus-visible{outline-color:var(--or)}
 /* What typing by hand costs */
 .tcost{display:grid;gap:24px;max-width:56rem;padding:var(--pad-l);border-radius:var(--r-l);background:var(--paper)}
@@ -56,8 +56,8 @@
 .tcout{padding-top:24px;border-top:1px solid var(--line)}
 .tcout dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;margin:0 0 20px}
 .tcout dt{font-size:14px;font-weight:600;color:var(--grey)}
-.tcout dd{margin:6px 0 0;font:600 clamp(26px,3vw,40px)/1.1 "Bricolage Grotesque Variable","Bricolage Grotesque",sans-serif;letter-spacing:-.03em;overflow-wrap:anywhere}
-.tcout dd small{display:block;margin-top:6px;font:500 15px/1.4 "IBM Plex Sans",sans-serif;letter-spacing:0;color:var(--ink2)}
+.tcout dd{margin:6px 0 0;font:600 clamp(26px,3vw,40px)/1.1 var(--font-display),sans-serif;letter-spacing:-.03em;overflow-wrap:anywhere}
+.tcout dd small{display:block;margin-top:6px;font:500 15px/1.4 var(--font-body),sans-serif;letter-spacing:0;color:var(--ink2)}
 .tcout p{font-size:15px;line-height:1.6;color:var(--ink2)}.tcout p+p{margin-top:8px}
 .tcost .btn{justify-self:start}
 /* Proof, service cards, next links */

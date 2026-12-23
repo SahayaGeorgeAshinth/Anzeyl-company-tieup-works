@@ -1,8 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import "@fontsource-variable/bricolage-grotesque/opsz.css";
-import "@fontsource/ibm-plex-sans/400.css";
-import "@fontsource/ibm-plex-sans/500.css";
-import "@fontsource/ibm-plex-sans/600.css";
+import localFont from "next/font/local";
 import "./globals.css";
 import "./styles/articles.css";
 import "./styles/forms.css";
@@ -17,6 +14,36 @@ import { JsonLd } from "@/components/Text";
 import { fact, has } from "@/lib/facts";
 import { isLive } from "@/lib/guides";
 import { site, ogImage } from "@/site";
+
+// Local files through Next, so the two main fonts are preloaded and the fallback font has matching sizes.
+// scripts/preview/build.mjs loads the same fonts for the one-page preview.
+const display = localFont({
+  src: "../../../node_modules/@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-opsz-normal.woff2",
+  weight: "200 800", display: "swap", variable: "--font-display-latin",
+});
+const body = localFont({
+  src: [
+    { path: "../../../node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2", weight: "400" },
+    { path: "../../../node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff2", weight: "500" },
+    { path: "../../../node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-600-normal.woff2", weight: "600" },
+  ],
+  display: "swap", variable: "--font-body-latin",
+});
+// The rupee sign and accented letters are in separate files, fetched only by pages that use them. globals.css joins them up.
+const displayExt = localFont({
+  src: "../../../node_modules/@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-ext-opsz-normal.woff2",
+  weight: "200 800", display: "swap", preload: false, adjustFontFallback: false, variable: "--font-display-ext",
+  declarations: [{ prop: "unicode-range", value: "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20AB, U+20AD-20C0, U+2113" }],
+});
+const bodyExt = localFont({
+  src: [
+    { path: "../../../node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-ext-400-normal.woff2", weight: "400" },
+    { path: "../../../node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-ext-500-normal.woff2", weight: "500" },
+    { path: "../../../node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-ext-600-normal.woff2", weight: "600" },
+  ],
+  display: "swap", preload: false, adjustFontFallback: false, variable: "--font-body-ext",
+  declarations: [{ prop: "unicode-range", value: "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20AB, U+20AD-20C0, U+2113" }],
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -52,7 +79,7 @@ const graph = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-IN" suppressHydrationWarning>
+    <html lang="en-IN" className={[display, body, displayExt, bodyExt].map((f) => f.variable).join(" ")} data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         {/* Marks JS as available so entrance animations run; content stays visible without it. */}
         <script dangerouslySetInnerHTML={{ __html: 'document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("done")},2600)' }} />

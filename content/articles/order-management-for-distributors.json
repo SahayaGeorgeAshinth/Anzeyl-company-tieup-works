@@ -10,7 +10,7 @@
   "service": "custom-software",
   "topic": "Distributor order software",
   "hold": null,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": [
     "Order management software for a distributor should turn each WhatsApp message, call or salesman visit into one numbered order. It should then check stock, scheme and credit before anything leaves the godown, and update the shop's dues after delivery.",
     "Your customers can keep using WhatsApp. What changes is the step after the message arrives. Below, one order goes through six screens with every sum shown. You also get eight test orders to try on any product before you pay."
@@ -315,8 +315,8 @@
         {
           "t": "ul",
           "items": [
-            "**Free goods.** A [2019 GST circular](https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-92.pdf) says a buy one, get one offer is \"not an individual supply of free goods\". It treats it as two or more goods sold for one price. Free samples are treated differently, so do not record both the same way.",
-            "**Discounts after the sale.** The rule changed on 1 November 2026. [A law firm's summary](https://www.lkslaw.com/insights/updates/indirect-tax-update/cgst-act-2017-amendments-by-sections-153-to-155-of-the-finance-act-2026-effective-from-1-november-2026) says a prior agreement is no longer needed to reduce the taxable value. You must issue a credit note, and the buyer must reverse the related tax credit. Check that the software can link year-end discounts to credit notes."
+            "**Free goods.** A [2019 GST circular](https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-92.pdf) says a buy one, get one offer is \"not an individual supply of free goods\". It treats it as two or more goods sold for one price, and the supplier keeps the input tax credit. For free samples, the supplier generally cannot take that credit. So do not record both the same way, and ask your accountant to confirm how your 10+1 bill should look.",
+            "**Discounts after the sale.** The rule changed on 1 November 2026. [A law firm's summary](https://www.lkslaw.com/insights/updates/indirect-tax-update/cgst-act-2017-amendments-by-sections-153-to-155-of-the-finance-act-2026-effective-from-1-november-2026) says a prior agreement is no longer needed to reduce the taxable value. You must issue a credit note, and the buyer must reverse the related tax credit. Ask your accountant about sales made before that date. Check that the software can link year-end discounts to credit notes."
           ]
         }
       ]
@@ -462,12 +462,12 @@
             [
               "[SalesOn](https://saleson.co.in/pricing.html)",
               "₹2,500 per user a year (Pro) or ₹4,000 (Enterprise), minimum 2 users, GST extra",
-              "Godown stock is in Enterprise only. Automatic Tally sync costs extra. The price page does not mention schemes, credit limits or offline use"
+              "Godown stock is in Enterprise only. Pro has a 7-day free trial. Automatic Tally sync costs extra. The price page does not mention schemes, credit limits or offline use"
             ],
             [
               "[Distributo](https://www.techjockey.com/detail/distributo)",
               "₹9,000 a year (1 full user, 1 app user) or ₹18,000 (1 full user, 2 app users), GST extra",
-              "Schemes are listed under the higher plan. Ask about offline use"
+              "Schemes and inventory management are listed under the ₹18,000 plan, and credit limit control is a listed feature. Ask which plan has it, and about offline use"
             ],
             [
               "[Gofrugal](https://www.gofrugal.com/distribution/)",
@@ -480,15 +480,15 @@
               "[For a sales order over the credit limit](https://help.tallysolutions.com/sales-order-tally/), it shows a warning and staff can press Enter to save. Decide if a warning is enough"
             ]
           ],
-          "caption": "Checked 22 December 2026. This is not a ranking, and we have not tested these products."
+          "caption": "Checked 23 December 2026. This is not a ranking, and we have not tested these products."
         },
         {
           "t": "p",
-          "x": "Stay with a shared sheet and Tally if one person handles all orders, you rarely run schemes and dues are under control. Fix item codes and order numbers first. That costs nothing."
+          "x": "Stay with a shared sheet and Tally if one person handles all orders, you rarely run schemes and dues are under control. Fix item codes and order numbers first. You need no new software for that."
         },
         {
           "t": "p",
-          "x": "[Custom software](/services/custom-software/) is worth pricing when ready products fail the test orders that matter to you. Common reasons are unusual scheme rules, several companies sharing one godown, or a brand's claim format. If accounts stay in Tally, read [how Tally connects with other software](/business-guides/tally-integration-with-other-software/). To compare quotes fairly, write your rules in a [project brief](/tools/project-brief/) and attach the eight tests."
+          "x": "[Custom software](/services/custom-software/) is worth pricing when ready products fail the test orders that matter to you. Examples are unusual scheme rules, several companies sharing one godown, or a brand's claim format. If accounts stay in Tally, read [how Tally connects with other software](/business-guides/tally-integration-with-other-software/). To compare quotes fairly, write your rules in a [project brief](/tools/project-brief/) and attach the eight tests."
         }
       ]
     }
@@ -509,27 +509,27 @@
   ],
   "sources": [
     {
-      "title": "Circular No. 92/11/2019-GST on sales promotion schemes, CBIC (checked 22 Dec 2026)",
+      "title": "Circular No. 92/11/2019-GST on sales promotion schemes, CBIC (checked 23 Dec 2026)",
       "url": "https://gstcouncil.gov.in/sites/default/files/2024-06/circular-cgst-92.pdf"
     },
     {
-      "title": "CGST amendments effective 1 November 2026, Lakshmikumaran and Sridharan (checked 22 Dec 2026)",
+      "title": "CGST amendments effective 1 November 2026, Lakshmikumaran and Sridharan (checked 23 Dec 2026)",
       "url": "https://www.lkslaw.com/insights/updates/indirect-tax-update/cgst-act-2017-amendments-by-sections-153-to-155-of-the-finance-act-2026-effective-from-1-november-2026"
     },
     {
-      "title": "How to record a sales order in TallyPrime, TallyHelp (checked 22 Dec 2026)",
+      "title": "How to record a sales order in TallyPrime, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/sales-order-tally/"
     },
     {
-      "title": "Pricing, SalesOn (checked 22 Dec 2026)",
+      "title": "Pricing, SalesOn (checked 23 Dec 2026)",
       "url": "https://saleson.co.in/pricing.html"
     },
     {
-      "title": "Distributo price and features, Techjockey (checked 22 Dec 2026)",
+      "title": "Distributo price and features, Techjockey (checked 23 Dec 2026)",
       "url": "https://www.techjockey.com/detail/distributo"
     },
     {
-      "title": "Distribution management software, Gofrugal (checked 22 Dec 2026)",
+      "title": "Distribution management software, Gofrugal (checked 23 Dec 2026)",
       "url": "https://www.gofrugal.com/distribution/"
     }
   ],

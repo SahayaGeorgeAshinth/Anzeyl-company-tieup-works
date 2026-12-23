@@ -1,0 +1,368 @@
+{
+  "slug": "website-development-cost-small-business-india",
+  "audience": "business",
+  "cluster": "What software and AI cost in India",
+  "title": "Website development cost in India for a small business",
+  "seo": "Website Development Cost in India: Small Business",
+  "description": "Build and yearly costs for a website that gets calls, takes bookings or sells online, 12 things cheap quotes leave out, and what an AMC must say.",
+  "query": "website development cost in india for small business",
+  "course": null,
+  "service": "website-development",
+  "topic": "cost of a small business website",
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "A small business website is published at about ₹10,000 to ₹1.2 lakh to build, and an online store at about ₹25,000 to ₹4 lakh. From the second year, expect roughly ₹13,000 to ₹41,000 a year before GST for the domain, hosting, email and upkeep in our three examples.",
+    "The right budget depends on what the website must do: get calls, take bookings or sell online. If you only need to be found on Google Maps and get calls, start with a free Google Business Profile. You may not need to pay a developer yet."
+  ],
+  "takeaways": [
+    "Choose one goal first. Each step, from calls to bookings to online sales, raises both the build price and the yearly cost.",
+    "Compare renewal prices, not first-year offers. One Hostinger plan goes from ₹69 to ₹289 a month when it renews.",
+    "Keep the domain, hosting and email accounts in your business's name, whoever builds the site.",
+    "Ask what the quote leaves out. Text, photos, email set-up and restoring a backup are common gaps.",
+    "An AMC without a number of hours and a response time is only a promise to pick up the phone."
+  ],
+  "sections": [
+    {
+      "h": "Cost by goal",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Cost",
+            "Get calls",
+            "Take bookings",
+            "Sell online"
+          ],
+          "rows": [
+            [
+              "What you get",
+              "5 to 15 pages, call and WhatsApp buttons, enquiry form",
+              "The same, plus a page to choose a time",
+              "Products, cart, payment, delivery rules, order emails"
+            ],
+            [
+              "Published build price",
+              "₹10,000 to ₹80,000 (Hostinger). ₹15,000 to ₹30,000 for 5 fixed pages, or ₹40,000 to ₹1.2 lakh for a small business site (Foduu)",
+              "The same, plus ₹5,000 to ₹50,000 for the booking feature (Hostinger)",
+              "₹25,000 to ₹1 lakh from a freelancer, or ₹1.5 lakh to ₹4 lakh or more from an agency (Hostinger). ₹75,000 to ₹2 lakh on Shopify or WooCommerce (Foduu)"
+            ],
+            [
+              "**Example build, one time**",
+              "**₹40,000**",
+              "**₹60,000**",
+              "**₹1,00,000**"
+            ],
+            [
+              "Domain, .in, a year",
+              "₹899",
+              "₹899",
+              "₹899"
+            ],
+            [
+              "Hosting at renewal price, a year",
+              "₹3,468",
+              "₹5,388",
+              "₹7,788"
+            ],
+            [
+              "Email, 2 people, a year",
+              "₹2,376",
+              "₹2,376",
+              "₹2,376"
+            ],
+            [
+              "Paid plugins, a year",
+              "₹0",
+              "₹0",
+              "₹2,000 to ₹10,000"
+            ],
+            [
+              "Upkeep, a year",
+              "₹6,000 to ₹8,000",
+              "₹9,000 to ₹12,000",
+              "₹15,000 to ₹20,000"
+            ],
+            [
+              "**Total each year**",
+              "**₹12,743 to ₹14,743**",
+              "**₹17,663 to ₹20,663**",
+              "**₹28,063 to ₹41,063**"
+            ]
+          ],
+          "caption": "Before 18% GST. Published prices read on 23 December 2026. The example builds are our picks from inside those ranges, not quotes or Anzeyl prices."
+        },
+        {
+          "t": "p",
+          "x": "The build prices come from [Hostinger](https://www.hostinger.com/in/tutorials/website-cost) and [Foduu](https://www.foduu.com/blog/how-much-does-website-development-cost-in-india). Both sell websites or hosting, and neither says if these build prices include GST, so ask. Their ranges are wide: Hostinger's own page also puts an agency-built small business site at ₹50,000 to ₹1.5 lakh. Here is how we got the yearly figures, so you can change them:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Domain and hosting:** Hostinger's India price list, using renewal prices of ₹289, ₹449 and ₹649 a month. GST is extra.",
+            "**Email:** [Google Workspace Base](https://workspace.google.com/intl/en_in/pricing) at ₹99 per person a month, before tax. Zoho Mail also has a [free plan for up to 5 people](https://www.zoho.com/mail/zohomail-pricing.html), but it isn't offered from every data centre, and you can't add it to apps such as Outlook.",
+            "**Upkeep:** 15% to 20% of the build price, the share Foduu publishes.",
+            "**Not counted:** payment fees, ads and new features. At 2% plus GST, a gateway keeps ₹2,360 of every ₹1,00,000 you sell. See [payment gateway charges](/business-guides/upi-payment-gateway-charges-website/)."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "The first-year price is not the real price",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Many quotes say \"free domain and hosting for one year\". Ask what happens after that. On [Hostinger's price page](https://www.hostinger.com/in/pricing), the smallest plan shows ₹69 a month if you pay ₹3,312 for four years at once. It then renews at ₹289 a month, so the fifth year alone costs ₹3,468, more than the first four together."
+        },
+        {
+          "t": "p",
+          "x": "Domains work the same way. A .in name is shown at ₹1 for the first year with a three-year term, and [₹899 a year after that](https://www.hostinger.com/in/domain-name-search). These are fair offers when you know the second price. The trouble starts when a web person buys them, you never see the renewal date, and the site goes off."
+        },
+        {
+          "t": "note",
+          "x": "Don't pay extra for a basic SSL certificate, the part that shows https in the address. [Let's Encrypt](https://letsencrypt.org/) gives them free, and most hosting plans include one."
+        }
+      ]
+    },
+    {
+      "h": "When you don't need a developer",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "You need",
+            "Try this first",
+            "Cost"
+          ],
+          "rows": [
+            [
+              "Calls and directions from people nearby",
+              "[Google Business Profile](https://business.google.com/in/business-profile/) with photos, timings and reviews",
+              "Free"
+            ],
+            [
+              "A simple page to share on WhatsApp",
+              "A website builder",
+              "₹2,000 to ₹6,000 a year, by Hostinger's estimate"
+            ],
+            [
+              "Appointments for one person",
+              "[Zoho Bookings](https://www.zoho.com/bookings/pricing.html) or a [Google Calendar booking page](https://support.google.com/calendar/answer/10729749?hl=en), linked from your profile",
+              "Free for one user. Some features need a paid plan"
+            ],
+            [
+              "A shop with standard products and delivery",
+              "Shopify's Basic plan",
+              "₹1,499 a month paid yearly, plus fees on each order"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Pay for a build when you have outgrown these: you need several service or area pages, your own design, two languages, or a form that feeds your CRM. For a store, first read our [Shopify and custom store comparison](/business-guides/shopify-vs-custom-ecommerce-india/). If you are thinking of an app, check [app or website](/business-guides/app-or-website-for-business/)."
+        }
+      ]
+    },
+    {
+      "h": "12 things a cheap quote often leaves out",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A low quote isn't bad if you know what is missing. Send this list and ask for \"included\", \"extra, with price\" or \"you do it\" against each line."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Item",
+            "Ask for this in writing"
+          ],
+          "rows": [
+            [
+              "1. Page text",
+              "Who writes it, for how many pages, in which languages"
+            ],
+            [
+              "2. Photos",
+              "Your own photos, or stock photos with a licence you can show"
+            ],
+            [
+              "3. Domain ownership",
+              "Registered with your business email. You hold the login"
+            ],
+            [
+              "4. Renewal prices",
+              "Domain, hosting, theme and plugins: price and date from year 2"
+            ],
+            [
+              "5. Business email",
+              "Mailboxes set up, with SPF and DKIM so mail doesn't land in spam"
+            ],
+            [
+              "6. Enquiry delivery",
+              "Every form is emailed to two people and also saved in a list"
+            ],
+            [
+              "7. Phone testing",
+              "Checked on a low-cost Android phone and an iPhone, on mobile data"
+            ],
+            [
+              "8. Google set-up",
+              "Titles, sitemap and Search Console, in your Google account"
+            ],
+            [
+              "9. Old links",
+              "Old page addresses sent to the new ones, if you are replacing a site"
+            ],
+            [
+              "10. Privacy notice",
+              "What the form collects and why, and how someone can ask you to delete it"
+            ],
+            [
+              "11. Backups",
+              "Kept outside the hosting account, and restored once in front of you"
+            ],
+            [
+              "12. Changes and fixes",
+              "Rounds of design changes, days of free fixes after launch, and an hourly rate after that"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Items 3, 6 and 11 hurt most when they are missing. You can lose the name, the enquiries or the whole site. For item 6, our guide to [websites that get no leads](/business-guides/why-website-not-getting-leads/) has a test you can do in a few minutes. For item 10, use the [privacy checklist for small websites](/business-guides/dpdp-checklist-small-business-website/)."
+        }
+      ]
+    },
+    {
+      "h": "What an AMC quote must contain",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "AMC means annual maintenance contract. Published prices are far apart because the work is different. Hostinger puts outsourced support for a small site at ₹1,500 to ₹10,000 a year. [Codingclave's smallest yearly plan](https://codingclave.com/services/website-maintenance) is ₹51,000 with GST, and it states 2 hours of changes a month and work starting within 4 office hours of a breakdown."
+        },
+        {
+          "t": "p",
+          "x": "Neither price tells you much alone. Compare the hours, the response time and what is excluded. Ask the seller to fill this in:"
+        },
+        {
+          "t": "copy",
+          "label": "AMC quote form",
+          "x": "WEBSITE AMC QUOTE              From ________ to ________\nWebsite: ____________\nPrice per year: Rs ______   GST: Rs ______   Total: Rs ______\n\n1. ROUTINE WORK\n[ ] Software and plugin updates, every ____ days\n[ ] Backup every ____ days, kept at ____________\n[ ] Backup restored as a test every ____ months\n[ ] Contact form tested every ____ days\n[ ] Alert if the site goes down, sent to ____________\n\n2. CHANGES YOU ASK FOR\nHours included per month: ____   Unused hours: [ ] carry over  [ ] lapse\nExtra hours: Rs ____ each, only after we approve\n\n3. WHEN IT BREAKS\nSite down: work starts within ____ hours\nSmall fault: work starts within ____ days\nSundays and holidays: [ ] yes  [ ] no\nHacked site cleaned: [ ] included  [ ] extra Rs ____\n\n4. NOT INCLUDED (with yearly price)\nDomain Rs ____   Hosting Rs ____   Email Rs ____\nPaid theme and plugins Rs ____   Other ____________\n\n5. LEAVING\nNotice period: ____ days   Unused months refunded: [ ] yes  [ ] no\nOn the last day we receive: full backup, all logins, list of plugins"
+        },
+        {
+          "t": "p",
+          "x": "Do you need one? A five-page site that rarely changes can manage without a contract if someone in your office knows how to update it and check the backup. WordPress [applies small security updates by itself](https://wordpress.org/documentation/article/updating-wordpress/) on most sites, but plugins, the form and the backup still need a person. A store that takes payments every day should have a named person and a response time."
+        }
+      ]
+    },
+    {
+      "h": "How to keep the cost down",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Write your page text before you ask for quotes. Five honest pages beat 15 thin ones.",
+            "Take 20 clear photos of your shop, work and team on a good phone, in daylight.",
+            "Ask for a ready theme with your colours and photos. Pay for custom design later, if the site brings business.",
+            "Start with calls. Add bookings or payments when customers ask for them.",
+            "Buy the domain, hosting and email yourself, then give your web person access."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Then get two or three quotes for the same written list. The [project brief tool](/tools/project-brief/) can put it on one page. If the site also needs logins, dealer prices or stock from other software, it is closer to [custom software](/business-guides/custom-software-development-cost-india/), and the prices on this page won't apply. To get a quote from us, see [website development](/services/website-development/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can I get a website for ₹5,000?",
+      "Hostinger puts the lowest price for a site of 1 to 5 pages at ₹5,000. Expect a ready template with your name, text and photos. That can be enough for a small local business. Check who owns the domain and what year 2 costs, because at that price little time is left for writing, testing or support."
+    ],
+    [
+      "How long does a small business website take?",
+      "It depends on how soon the text and photos are ready, so ask for a date that counts from the day you hand them over. Agree the number of design changes too."
+    ],
+    [
+      "Is GST charged on website development?",
+      "If the seller is GST-registered, expect 18% on top of the price unless the quote says it is included. A seller who isn't GST-registered [can't collect it](https://www.knowyourgst.com/gstlaw/cgst-act/32-prohibition-of-unauthorised-collection-of-tax-32/). Ask for the final amount you will pay."
+    ],
+    [
+      "Should I pay monthly or once?",
+      "Monthly plans are easier on cash, but ask what you keep if you stop paying. With some plans the site disappears. If you pay once, you should receive the site files and all logins."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "How much does a website cost in India, Hostinger (checked 23 Dec 2026)",
+      "url": "https://www.hostinger.com/in/tutorials/website-cost"
+    },
+    {
+      "title": "How much does website development cost in India, Foduu (checked 23 Dec 2026)",
+      "url": "https://www.foduu.com/blog/how-much-does-website-development-cost-in-india"
+    },
+    {
+      "title": "Hosting pricing, India, Hostinger (checked 23 Dec 2026)",
+      "url": "https://www.hostinger.com/in/pricing"
+    },
+    {
+      "title": "Domain name prices, India, Hostinger (checked 23 Dec 2026)",
+      "url": "https://www.hostinger.com/in/domain-name-search"
+    },
+    {
+      "title": "Google Workspace pricing, India (checked 23 Dec 2026)",
+      "url": "https://workspace.google.com/intl/en_in/pricing"
+    },
+    {
+      "title": "Zoho Mail pricing (checked 23 Dec 2026)",
+      "url": "https://www.zoho.com/mail/zohomail-pricing.html"
+    },
+    {
+      "title": "Zoho Bookings pricing (checked 23 Dec 2026)",
+      "url": "https://www.zoho.com/bookings/pricing.html"
+    },
+    {
+      "title": "Create an appointment schedule, Google Calendar Help (checked 23 Dec 2026)",
+      "url": "https://support.google.com/calendar/answer/10729749?hl=en"
+    },
+    {
+      "title": "Business Profile, Google (checked 23 Dec 2026)",
+      "url": "https://business.google.com/in/business-profile/"
+    },
+    {
+      "title": "Shopify pricing, India (checked 22 Dec 2026)",
+      "url": "https://www.shopify.com/in/pricing"
+    },
+    {
+      "title": "Pricing, Razorpay (checked 23 Dec 2026)",
+      "url": "https://razorpay.com/pricing/"
+    },
+    {
+      "title": "Website maintenance packages, Codingclave (checked 23 Dec 2026)",
+      "url": "https://codingclave.com/services/website-maintenance"
+    },
+    {
+      "title": "Let's Encrypt, free certificates (checked 23 Dec 2026)",
+      "url": "https://letsencrypt.org/"
+    },
+    {
+      "title": "Updating WordPress, WordPress documentation (checked 23 Dec 2026)",
+      "url": "https://wordpress.org/documentation/article/updating-wordpress/"
+    },
+    {
+      "title": "SAC code 998314, software development, Busy (checked 23 Dec 2026)",
+      "url": "https://busy.in/sac-code-998314/"
+    },
+    {
+      "title": "Section 32 of the CGST Act, who may not collect GST, KnowYourGST (checked 23 Dec 2026)",
+      "url": "https://www.knowyourgst.com/gstlaw/cgst-act/32-prohibition-of-unauthorised-collection-of-tax-32/"
+    }
+  ],
+  "related": [
+    "app-or-website-for-business",
+    "shopify-vs-custom-ecommerce-india",
+    "why-website-not-getting-leads",
+    "custom-software-development-cost-india"
+  ]
+}

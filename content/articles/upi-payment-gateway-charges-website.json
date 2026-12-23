@@ -12,8 +12,8 @@
   "hold": null,
   "updated": "2026-12-22",
   "intro": [
-    "Most gateways in India list about 2% per payment plus 18% GST on that fee. That is ₹2.36 out of every ₹100. Connecting one to your website costs nothing if you share payment links, about ₹5,000 to ₹15,000 with a ready WooCommerce plugin, and about ₹15,000 to ₹75,000 for custom code, going by prices other firms publish.",
-    "The new 0.4% UPI merchant fee has no start date yet, though many pages say it began on 15 October 2026. On 13 October, NPCI, which runs UPI, [moved it to after Diwali](https://www.npci.org.in/uploads/FA_Qs_Merchant_Discount_Rate_MDR_on_Select_UPI_P2_M_Transactions_Updated_15_October_2026_a1f433513f.pdf) on a date to be announced. We found no date when we checked on 22 December 2026."
+    "The four gateways we checked list about 2% per payment, and 18% GST is added to that fee. That is ₹2.36 out of every ₹100. Connecting one to your website costs nothing if you share payment links, about ₹5,000 to ₹15,000 with a ready WooCommerce plugin, and about ₹15,000 to ₹75,000 for custom code, going by prices other firms publish.",
+    "The new 0.4% UPI merchant fee has no start date yet, though some pages still give 15 October 2026. On 13 October, NPCI, which runs UPI, [moved it to after Diwali](https://www.npci.org.in/uploads/FA_Qs_Merchant_Discount_Rate_MDR_on_Select_UPI_P2_M_Transactions_Updated_15_October_2026_a1f433513f.pdf) on a date to be announced. We found no date when we checked on 22 December 2026."
   ],
   "takeaways": [
     "At 2% plus GST, the gateway keeps ₹11.80 of a ₹500 order and ₹2,360 of a ₹1,00,000 order.",
@@ -169,7 +169,7 @@
             [
               "Cashfree",
               "1.95%",
-              "Page says charges follow the law. Ask for the rate",
+              "UPI is shown beside the 1.95% fee, but the page also says UPI charges follow the law. Ask for the rate",
               "₹0 setup. Yearly charge only for premium services"
             ],
             [
@@ -189,7 +189,7 @@
         },
         {
           "t": "p",
-          "x": "The government has barred banks and payment system providers from charging for UPI payments up to ₹2,000. Some gateways still list a platform fee on UPI. Razorpay says its fee pays for the dashboard, reports and secure systems. Ask how your small UPI orders will be billed."
+          "x": "In a notification dated 14 September 2026, the government [barred banks and payment system providers](https://www.scconline.com/blog/post/2026/09/15/centre-specifies-rupay-and-upi-transactions-under-payment-systems-act/) from charging for UPI payments up to ₹2,000 and for RuPay debit card payments. Some gateways still list a platform fee on UPI. Razorpay says its fee pays for the dashboard, reports and secure systems. Ask how your small UPI orders and RuPay debit card orders will be billed."
         },
         {
           "t": "p",
@@ -234,12 +234,12 @@
             [
               "Custom website, one gateway",
               "Bookings, special pricing, your own order system",
-              "₹15,000 to ₹40,000 at one firm, ₹25,000 to ₹75,000 at another"
+              "₹15,000 to ₹40,000, ₹25,000 to ₹75,000 and ₹30,000 to ₹60,000 at three firms"
             ],
             [
               "Subscriptions or repeat billing",
               "Memberships, monthly fees",
-              "₹40,000 to ₹1,20,000"
+              "₹40,000 to ₹1,20,000 at one firm, ₹50,000 to ₹1,50,000 at another"
             ]
           ],
           "caption": "Asking prices from Webomedia, JK Tech Hub and CodingClave. They are not Anzeyl's prices or a market average."
@@ -300,7 +300,7 @@
         {
           "t": "copy",
           "label": "Fee formulas for Google Sheets or Excel",
-          "x": "A2 = order amount\nB2 = gateway rate, for example 2%\nC2 = yes if the UPI fee has started and the customer pays by UPI, otherwise no\n\nD2, gateway fee with 18% GST:\n=ROUND(A2*B2*1.18,2)\n\nE2, UPI fee before any GST:\n=IF(AND(C2=\"yes\",A2>2000),MIN(ROUND(A2*0.004,2),300),0)\n\nF2, what you receive:\n=A2-D2-E2"
+          "x": "A2 = order amount\nB2 = gateway rate, for example 2%\nC2 = yes if the UPI fee has started and the customer pays by UPI, otherwise no\n\nD2, gateway fee with 18% GST:\n=ROUND(A2*B2*1.18,2)\n\nE2, UPI fee before any GST:\n=IF(AND(C2=\"yes\",A2>2000),MIN(ROUND(A2*0.004,2),300),0)\n\nF2, what you receive, before any GST on the UPI fee:\n=A2-D2-E2"
         },
         {
           "t": "p",
@@ -362,6 +362,10 @@
     {
       "title": "No charges on UPI payments up to Rs 2,000, Entrackr, 15 September 2026 (checked 22 Dec 2026)",
       "url": "https://entrackr.com/news/govt-specifies-no-charges-on-upi-rupay-debit-card-payments-up-to-rs-2000-12533397"
+    },
+    {
+      "title": "No fees on RuPay debit card and UPI payments up to ₹2,000, SCC Online, 15 September 2026 (checked 22 Dec 2026)",
+      "url": "https://www.scconline.com/blog/post/2026/09/15/centre-specifies-rupay-and-upi-transactions-under-payment-systems-act/"
     },
     {
       "title": "Pricing, Razorpay (checked 22 Dec 2026)",

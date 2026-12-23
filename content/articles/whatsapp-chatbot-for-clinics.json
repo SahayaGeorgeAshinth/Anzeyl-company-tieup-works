@@ -19,8 +19,8 @@
     "Use buttons for booking. Let staff handle anything a patient types that the bot does not recognise.",
     "A message can mix a booking and an emergency. The bot must check for danger words first.",
     "Keep the doctor's speciality and the reason for the visit out of reminders. Family members may see the phone.",
-    "In our example, 600 visits a month cost about ₹437 in Meta message charges, before GST and vendor fees.",
-    "Count missed visits for four weeks before you switch the bot on. You cannot do it later."
+    "In our example, 600 visits a month cost about ₹575 in Meta message charges, before GST and vendor fees.",
+    "Count missed visits for four weeks before you switch the bot on. It is hard to work out later."
   ],
   "sections": [
     {
@@ -28,7 +28,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "If one receptionist answers every message on time, stay with the free WhatsApp Business app and a shared calendar. Set a greeting, an away message and a few saved replies. Our [guide to the app and the API](/business-guides/whatsapp-business-app-vs-api/) explains the difference."
+          "x": "If one receptionist answers every message on time, stay with the free WhatsApp Business app and a shared calendar. Set a greeting, an away message and a few saved replies. If you already have clinic software, check whether it can send reminders. That may be all you need. Our [guide to the app and the API](/business-guides/whatsapp-business-app-vs-api/) explains the difference."
         },
         {
           "t": "p",
@@ -72,7 +72,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "When a patient writes to you, a 24-hour window opens. Inside it the bot can send ordinary replies. Outside it, [WhatsApp's policy](https://whatsappbusiness.com/policy/) allows only approved message templates. So R1, R2, D1 and M1 need approval before launch. The policy also asks for the person's permission before you message them, and a clear way to reach a human."
+          "x": "When a patient writes to you, a 24-hour window opens. Inside it the bot can send ordinary replies. Outside it, [WhatsApp's policy](https://whatsappbusiness.com/policy/) allows only approved message templates. So R1, R2, D1 and M1 need approval before launch. The policy also asks for the person's permission before you message them, and a clear way to reach a human. It restricts the sale of medicines and healthcare products too, so keep pharmacy orders out of the bot."
         },
         {
           "t": "p",
@@ -84,7 +84,7 @@
         },
         {
           "t": "p",
-          "x": "From 1 October 2026 Meta also charges for ordinary replies, after 1,000 free ones a month for each number. The rates below are from [Meta's rupee rate card](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing)."
+          "x": "From 1 October 2026 Meta also charges for ordinary replies, after 1,000 free ones a month for each number. The rates below are from the rupee rate card linked on [Meta's pricing page](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing). Keep a payment method on the account. Without one, Meta stops delivering your replies once the free ones are used."
         },
         {
           "t": "table",
@@ -95,9 +95,9 @@
           ],
           "rows": [
             [
-              "Ordinary replies, 6 for each booking",
-              "3,600, of which 1,000 are free",
-              "2,600 x ₹0.115 = ₹299"
+              "Ordinary replies, 8 for each booking (B1 to B8)",
+              "4,800, of which 1,000 are free",
+              "3,800 x ₹0.115 = ₹437"
             ],
             [
               "Templates, up to 2 for each visit",
@@ -106,11 +106,11 @@
             ],
             [
               "Total to Meta",
-              "4,800",
-              "₹437 before GST"
+              "6,000",
+              "₹575 before GST"
             ]
           ],
-          "caption": "Invented clinic. A vendor's monthly fee and the build cost are extra."
+          "caption": "Invented clinic. Changes, questions and staff replies sent through the same number add to the count. A vendor's monthly fee and the build cost are extra."
         },
         {
           "t": "p",
@@ -276,14 +276,14 @@
             ],
             [
               "Erase when no longer needed",
-              "Set a number of days for chats. Records that another law makes you keep are separate"
+              "Set a deletion date for chats. The Rules also say data and logs must be kept for at least one year for certain official purposes, so ask a lawyer before you choose a shorter time"
             ],
             [
               "Children under 18",
               "A parent's consent is the general rule. Clinics have an exemption, limited to what is needed for the child's health services"
             ]
           ],
-          "caption": "A plain summary, not legal advice. Ask a lawyer before you fix how long you keep data."
+          "caption": "A plain summary, not legal advice."
         },
         {
           "t": "p",
@@ -296,7 +296,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Some vendor guides promise 30% to 40% fewer missed visits. Look at what was measured. In a [2014 to 2015 trial at a NIMHANS community clinic near Bengaluru](https://pmc.ncbi.nlm.nih.gov/articles/PMC5461836), 62% of patients who got one text reminder came on time, against 45% of those who got none. It had 214 patients, all at a mental health clinic. Yours may be different, so count."
+          "x": "Do not rely on a percentage in a sales pitch. Look at what was measured. In a [2014 to 2015 trial at a NIMHANS community clinic near Bengaluru](https://pmc.ncbi.nlm.nih.gov/articles/PMC5461836), 62% of patients who got one text reminder came on time, against 45% of those who got none. It had 214 patients, all at a mental health clinic. Yours may be different, so count."
         },
         {
           "t": "copy",
@@ -339,7 +339,7 @@
         },
         {
           "t": "p",
-          "x": "The drop is the same in both rows, but the smaller clinic needs about four more weeks on each side to show it. Do not change fees, timings or doctors during the count, and avoid comparing a festival month with a normal one."
+          "x": "The drop is the same in both rows, but the smaller clinic has too few visits to be sure. Eight weeks on each side would give it the same count as the bigger one. Do not change fees, timings or doctors during the count, and avoid comparing a festival month with a normal one."
         }
       ]
     }

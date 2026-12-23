@@ -28,7 +28,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Example: an invented Bengaluru parts distributor gets 60 support emails a day. One person reads each one and forwards it to the right colleague. The owner wants to know if AI can do the sorting."
+          "x": "Example: an invented Bengaluru parts distributor gets 60 support emails a day and works 26 days a month, so 1,560 emails. One person reads each one and forwards it to the right colleague. The owner wants to know if AI can do the sorting."
         },
         {
           "t": "table",
@@ -106,7 +106,7 @@
           "t": "ol",
           "items": [
             "**Measure your own staff first.** Compare the 50 emails that two people labelled. If they agree on only 44, your groups are unclear. Fix the group definitions before you blame the AI.",
-            "**Try a simple rule.** Many mailboxes can filter by words such as \"invoice\". If filters sort the test emails well enough, you do not need AI.",
+            "**Try a simple rule.** Many mailboxes can filter by words such as \"invoice\", at no extra cost. If filters sort the test emails well enough, you do not need AI.",
             "**Name the worst mistake.** Give it its own limit. An invoice request in the wrong folder is a small delay. A missed complaint can lose a customer.",
             "**Leave a gap between pass and fail.** Without it, people argue over 89% and 90%."
           ]
@@ -166,7 +166,7 @@
         },
         {
           "t": "p",
-          "x": "Rare cases need special care. If only 3 of your 200 emails are urgent, the test says almost nothing about urgent ones. Add older urgent emails until you have about 40. Even then, zero missed out of 40 can still hide a true miss rate of up to about 7%, so keep a person watching that group after launch."
+          "x": "Rare cases need special care. If only 3 of your 200 emails are urgent, the test says almost nothing about urgent ones. Add older urgent emails until you have about 40. Even then, zero missed out of 40 can still hide a true miss rate of up to about 9%, so keep a person watching that group after launch. Adding extra urgent emails also makes the test mix different from a normal day, so read the score for each group, not only the total."
         },
         {
           "t": "note",
@@ -233,7 +233,7 @@
         },
         {
           "t": "p",
-          "x": "Prices are from [Anthropic's price list](https://platform.claude.com/docs/en/about-claude/pricing). Other companies sell models in a similar range, so test two before you choose."
+          "x": "Prices are from [Anthropic's price list](https://platform.claude.com/docs/en/about-claude/pricing). Other companies charge differently, so test two models before you choose."
         },
         {
           "t": "p",
@@ -241,7 +241,7 @@
         },
         {
           "t": "p",
-          "x": "Setup depends on who does it. A pilot can be a spreadsheet and a chat tool on a paid business plan, at almost no extra cost. If you hire someone, ask for a fixed price for the pilot alone, with the test sheet as the finish line. Our guide to [fixed price or time and material](/business-guides/fixed-price-vs-time-and-material/) explains the difference."
+          "x": "Setup depends on who does it. A pilot can be a spreadsheet and a chat tool, at almost no extra cost if you already pay for a business plan. If you hire someone, ask for a fixed price for the pilot alone, with the test sheet as the finish line. Our guide to [fixed price or time and material](/business-guides/fixed-price-vs-time-and-material/) explains the difference."
         },
         {
           "t": "h3",
@@ -251,7 +251,7 @@
           "t": "ol",
           "items": [
             "Time spent now: 1,560 emails x 1.5 minutes = 39 hours a month.",
-            "Time spent fixing mistakes later: 10% wrong x 4 minutes = 10.4 hours.",
+            "Time spent fixing mistakes later: 156 wrong (10%) x 4 minutes, our assumption = 10.4 hours.",
             "Time saved: 28.6 hours x ₹250 = ₹7,150 a month.",
             "Less running cost, assumed at ₹1,500 for hosting and usage: ₹5,650 a month.",
             "Over 12 months: ₹67,800."
@@ -259,7 +259,7 @@
         },
         {
           "t": "p",
-          "x": "So the pilot and the full build together must cost less than about ₹67,800 to pay back in a year. A pilot at ₹15,000 fits. A build quoted at ₹3 lakh does not, however good the demo is. At this volume a ready-made help desk feature is probably the better buy. With 600 emails a day, the answer changes."
+          "x": "So the pilot, the staff time and the full build together must cost less than about ₹67,800 to pay back in a year. This counts only if the saved hours go to other useful work. A pilot at ₹15,000 leaves room for a small build. A build quoted at ₹3 lakh does not, however good the demo is. At this volume a ready-made help desk feature is probably the better buy. With 600 emails a day, the answer may change."
         }
       ]
     },
@@ -268,7 +268,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Accounting firm RCGT suggests [six to twelve weeks and about five people](https://www.rcgt.com/en/insights/expert-advice/Why-do-so-Many-AI-Pilot-Projects-Fail/) for a mid-sized company. One narrow task in a small firm can be shorter."
+          "x": "RCGT, a Canadian accounting firm, suggests [six to twelve weeks and a team of about five to ten people](https://www.rcgt.com/en/insights/expert-advice/Why-do-so-Many-AI-Pilot-Projects-Fail/) for a mid-sized company. One narrow task in a small firm can be shorter."
         },
         {
           "t": "table",
@@ -291,7 +291,7 @@
             [
               "3",
               "Run the AI beside the normal process. Staff still sort every email themselves.",
-              "Ten working days are logged, into week 4."
+              "Ten working days are logged, into week 4. With a six-day week and 26 January off, that is 18 to 29 January."
             ],
             [
               "4",
@@ -312,7 +312,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "The IGC, a research centre that publishes an AI playbook, also advises agreeing [go, fix and stop rules before the pilot begins](https://aiplaybook.theigc.org/step-4). For a small firm, these are enough:"
+          "x": "The International Growth Centre's AI playbook also advises agreeing [go, fix and stop rules before the pilot begins](https://aiplaybook.theigc.org/step-4). For a small firm, these are enough:"
         },
         {
           "t": "table",
@@ -342,7 +342,7 @@
         },
         {
           "t": "p",
-          "x": "Stopping is a useful result. You spent a small amount to avoid a large mistake."
+          "x": "Stopping is a useful result. You learned it before paying for the full build."
         },
         {
           "t": "p",
@@ -358,7 +358,7 @@
     ],
     [
       "How long should an AI pilot run?",
-      "Four weeks is enough for one narrow task with examples you already have. Larger companies often need six to twelve weeks. Fix the end date before you start."
+      "Four weeks is enough for one narrow task with examples you already have. One accounting firm suggests six to twelve weeks for a mid-sized company. Fix the end date before you start."
     ],
     [
       "What accuracy is good enough?",

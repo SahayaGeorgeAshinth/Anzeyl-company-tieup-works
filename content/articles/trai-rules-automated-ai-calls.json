@@ -10,7 +10,7 @@
   "service": "ai-chatbot",
   "topic": "AI calling rules",
   "hold": null,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": [
     "A business in India can use AI or automated calls. But it must first tell its telecom operator, and list the numbers the calls will come from. An automated call from an undeclared number is treated as spam. The rule makes no exception for customers who agreed to be called.",
     "This is regulation 4 of TRAI's spam rules, as [changed in September 2026](https://egazette.gov.in/WriteReadData/2026/276548.pdf). By either way of counting the dates, it was in force before the end of November 2026. If a customer only sent you an enquiry, you also have just seven days to call them about it."
@@ -87,7 +87,7 @@
             "Wait",
             "From 18 Sept",
             "From 28 Sept",
-            "On 22 Dec 2026"
+            "On 23 Dec 2026"
           ],
           "rows": [
             [
@@ -109,7 +109,7 @@
               "90 days",
               "About 17 Dec",
               "About 27 Dec",
-              "In force on one count only"
+              "In force on one count, and on both from about 27 Dec"
             ],
             [
               "Charge of up to 5 paise a minute between operators",
@@ -170,7 +170,7 @@
             [
               "1601",
               "Service and transactional calls. Offers are banned",
-              "Utilities, logistics and couriers since August 2026. Since 27 November 2026, also shops, e-commerce, hospitals, labs, travel agencies and some others, mostly with yearly turnover of ₹500 crore or more"
+              "Utilities, logistics and couriers since August 2026. Since 27 November 2026, also companies in e-commerce, retail chains, hospitals, labs, travel agencies and some other sectors, mostly only with yearly turnover of ₹500 crore or more"
             ],
             [
               "Ordinary 10-digit number",
@@ -178,11 +178,11 @@
               "Not applicable"
             ]
           ],
-          "caption": "From TRAI's September and November 2026 documents and its February 2025 press note."
+          "caption": "From TRAI's August, September and November 2026 documents and its February 2025 press note."
         },
         {
           "t": "p",
-          "x": "This leaves a gap for a small clinic, shop or coaching centre. It can't get a 1601 number, and 1600 is not for its sector. TRAI's rules also mention the 140 level for service calls, so ask your operator which series it will give you for reminders. Get the answer in writing."
+          "x": "This leaves a gap for a small clinic, shop or coaching centre. It is too small for a 1601 number under the November list, and 1600 is not for its sector. TRAI's rules also mention the 140 level for service calls, so ask your operator which series it will give you for reminders. Get the answer in writing."
         }
       ]
     },
@@ -325,14 +325,15 @@
       "blocks": [
         {
           "t": "p",
-          "x": "For a sender that is not registered, five complaints from different people in ten days lead to a block and an investigation. Under the new rules, three are enough if an operator's AI system has also flagged the number."
+          "x": "For a sender that is not registered, five complaints from different people in ten days lead to a block and an investigation. Under the new rules, three are enough if an operator's AI system has also flagged one of the sender's numbers. The operator must send you a notice, and you get five business days to answer it."
         },
         {
           "t": "ul",
           "items": [
             "**First violation:** outgoing calls stop on all your numbers, at every operator, for 15 days. A separate number for campaigns does not protect your main line.",
             "**Next violation:** all your numbers are disconnected for a year, you are blacklisted, and the devices used are blocked.",
-            "**Getting back:** you can appeal to the operator and then to TRAI. If TRAI allows it, restoring numbers can cost ₹5,000 each, up to ₹5 lakh in total."
+            "**No complaint at all:** if operators' AI systems flag five or more of your numbers within ten days, the operator must check your KYC again. If that keeps happening, the 15-day stop can follow.",
+            "**Getting back:** you can appeal to the operator, and then to TRAI within 60 days of the action. If TRAI allows it, restoring numbers can cost ₹5,000 each, up to ₹5 lakh in total."
           ]
         }
       ]
@@ -381,35 +382,39 @@
   ],
   "sources": [
     {
-      "title": "TCCCPR (Third Amendment) Regulations, 2026, Gazette of India No. 561 (checked 22 Dec 2026)",
+      "title": "TCCCPR (Third Amendment) Regulations, 2026, Gazette of India No. 561 (checked 23 Dec 2026)",
       "url": "https://egazette.gov.in/WriteReadData/2026/276548.pdf"
     },
     {
-      "title": "The same regulations with TRAI's explanatory note, TRAI (checked 22 Dec 2026)",
+      "title": "The same regulations with TRAI's explanatory note, TRAI (checked 23 Dec 2026)",
       "url": "https://www.trai.gov.in/sites/default/files/2026-09/Regulation_18092026.pdf"
     },
     {
-      "title": "TCCCPR 2018 with all changes, November 2026, TRAI (checked 22 Dec 2026)",
+      "title": "TCCCPR 2018 with all changes, November 2026, TRAI (checked 23 Dec 2026)",
       "url": "https://www.trai.gov.in/sites/default/files/2026-11/CR_10112026.pdf"
     },
     {
-      "title": "TCCCPR (Fourth Amendment) Regulations, 2026, TRAI (checked 22 Dec 2026)",
+      "title": "TCCCPR (Fourth Amendment) Regulations, 2026, TRAI (checked 23 Dec 2026)",
       "url": "https://www.trai.gov.in/sites/default/files/2026-11/Regulation_TCCCPR_04112026.pdf"
     },
     {
-      "title": "Press Release 119/2026 on the Third Amendment, TRAI (checked 22 Dec 2026)",
+      "title": "Press Release 119/2026 on the Third Amendment, TRAI (checked 23 Dec 2026)",
       "url": "https://www.trai.gov.in/sites/default/files/2026-09/PR_No119of2026.pdf"
     },
     {
-      "title": "Direction on the 1601 series, Phase II, 27 November 2026, TRAI (checked 22 Dec 2026)",
+      "title": "Letter on the 1601 series, Phase I, 10 August 2026, TRAI (checked 23 Dec 2026)",
+      "url": "https://www.trai.gov.in/sites/default/files/2026-08/Direction_10082026.pdf"
+    },
+    {
+      "title": "Direction on the 1601 series, Phase II, 27 November 2026, TRAI (checked 23 Dec 2026)",
       "url": "https://www.trai.gov.in/sites/default/files/2026-11/Direction_27112026.pdf"
     },
     {
-      "title": "Press Release 11/2025 on the Second Amendment, TRAI (checked 22 Dec 2026)",
+      "title": "Press Release 11/2025 on the Second Amendment, TRAI (checked 23 Dec 2026)",
       "url": "https://www.trai.gov.in/sites/default/files/2025-02/PR_No.11of2025.pdf"
     },
     {
-      "title": "Circular on calling name presentation, 13 October 2026, Department of Telecommunications (checked 22 Dec 2026)",
+      "title": "Circular on calling name presentation, 13 October 2026, Department of Telecommunications (checked 23 Dec 2026)",
       "url": "https://www.dot.gov.in/static/uploads/2026/10/d86da4092d50f052becd6113de83d37e.pdf"
     }
   ],

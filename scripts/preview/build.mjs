@@ -15,7 +15,9 @@ const pages = walk(app).filter((f) => f.endsWith(`${sep}page.tsx`)).map((f) => {
   const dir = relative(app, dirname(f)).split(sep).join("/");
   return { file: f, route: dir ? `/${dir}/` : "/" };
 }).sort((a, b) => a.route.split("[").length - b.route.split("[").length); // fixed addresses before [slug] ones
-const styles = [...readFileSync(join(app, "layout.tsx"), "utf8").matchAll(/^import "([^"]+\.css)";/gm)].map((m) => m[1]);
+// The site loads its fonts through next/font (layout.tsx). Here they come from the same packages' own CSS.
+const fonts = ["@fontsource-variable/bricolage-grotesque/opsz.css", ...[400, 500, 600].map((w) => `@fontsource/ibm-plex-sans/${w}.css`)];
+const styles = [...fonts, ...[...readFileSync(join(app, "layout.tsx"), "utf8").matchAll(/^import "([^"]+\.css)";/gm)].map((m) => m[1])];
 
 // Mock test answers never ship with the real site; the preview has no server, so it carries them.
 const { courses } = JSON.parse(readFileSync(join(root, "content/courses.json"), "utf8"));
@@ -158,7 +160,8 @@ const r = await build({
   define: { "process.env.NODE_ENV": '"production"', "process.env.NEXT_PUBLIC_DEMO": '"1"', "process.env": "{}" },
 });
 const js = r.outputFiles.find((f) => f.path.endsWith(".js")).text.replace(/<\/script/gi, "<\\/script").replace(/<!--/g, "<\\!--");
-const css = r.outputFiles.find((f) => f.path.endsWith(".css")).text.replace(/<\/style/gi, "<\\/style");
+const css = r.outputFiles.find((f) => f.path.endsWith(".css")).text.replace(/<\/style/gi, "<\\/style")
+  + `:root{--font-display:"Bricolage Grotesque Variable";--font-body:"IBM Plex Sans"}`;
 const icon = "data:image/svg+xml;base64," + readFileSync(join(root, "web/public/favicon.svg")).toString("base64");
 
 const html = `<!DOCTYPE html>
