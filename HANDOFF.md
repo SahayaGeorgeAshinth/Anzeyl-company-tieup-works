@@ -29,6 +29,7 @@ it before you stop. The rules are in CLAUDE.md.
 - **Batch 1, done:** `tcs-nqt-preparation`, `wipro-nlth-exam-pattern`, `seating-arrangement-questions`, `data-interpretation-questions`,
   `resume-for-freshers-no-experience`, `cold-email-for-internship`, `off-campus-placement-for-freshers`, `low-cgpa-backlog-placement`.
 - **Content checks:** `node scripts/articles.mjs` (64 ok) and the pressure and promise patterns over the 8 batch 2 files (no hits, no dashes).
+- **In progress:** Claude Code on the Mac started George's bug review on `claude-code` (23 Dec 2026, 15:10 UTC, 20:40 IST). PR 19 is merged (c0ead91).
 - **Exact next step for Claude Code on the Mac:** George's review and bug-fix ask above. The full build no longer needs running for PR 19.
 - **Next for Duet, only when George asks for batch 3:** in plan order, `internship-for-first-and-second-year-students`,
   `virtual-internship-with-certificate` (left from "finding an internship"), `service-bond-for-freshers` (needs a lawyer), then the AI,
