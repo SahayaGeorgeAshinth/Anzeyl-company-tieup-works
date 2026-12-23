@@ -1,7 +1,6 @@
 "use client";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { BUDGETS, DEADLINES, EMPTY, LIMITS, OFTEN, STEPS, briefRows, briefText, leadMessage, openRows, readSaved, type Brief } from "@/lib/brief";
-import { PREFILL } from "@/lib/leadContext";
 import { LeadForm } from "./LeadForm";
 import { useToolUsed } from "./useToolUsed";
 
@@ -40,7 +39,6 @@ export function BriefBuilder() {
   if (step >= STEPS.length) {
     const open = openRows(b);
     const copy = async () => { try { await navigator.clipboard.writeText(briefText(b)); setCopied("Brief copied."); } catch { setCopied("Copying is blocked here. Select the text and copy it."); } };
-    const send = () => { try { sessionStorage.setItem(PREFILL, leadMessage(b)); } catch {} setSending(true); };
     const restart = () => { if (confirm("Clear this brief and start again?")) { setB(EMPTY); go(0); } };
     return (
       <div className="bf-done">
@@ -52,7 +50,7 @@ export function BriefBuilder() {
         <div className="bf-acts noprint">
           <button className="btn or" type="button" onClick={copy}>Copy the brief</button>
           <button className="btn gh" type="button" onClick={() => window.print()}>Print or save as PDF</button>
-          {!sending && <button className="btn gh" type="button" onClick={send}>Send this to Anzeyl</button>}
+          {!sending && <button className="btn gh" type="button" onClick={() => setSending(true)}>Send this to Anzeyl</button>}
         </div>
         <p className="mut noprint" role="status">{copied || "This brief is only in your browser. Send it to any vendor you like."}</p>
         <p className="bf-links noprint">
@@ -63,7 +61,7 @@ export function BriefBuilder() {
           <section className="bf-send noprint" aria-labelledby="bf-send-h">
             <h2 id="bf-send-h" ref={formHead} tabIndex={-1}>Send this to Anzeyl</h2>
             <p className="mut">Your brief is in the message box. Read it, add your details and press send. Nothing goes to us before that.</p>
-            <LeadForm variant="business" topic="Project brief" />
+            <LeadForm variant="business" topic="Project brief" message={leadMessage(b)} />
           </section>
         )}
       </div>

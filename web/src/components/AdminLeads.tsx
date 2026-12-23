@@ -77,15 +77,20 @@ export function found(l: Lead, q: string) {
 const when = (iso: string) => new Date(iso).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
 const errorText = (r: { error: string; errors?: Record<string, string> }) => Object.values(r.errors ?? {})[0] ?? r.error;
 
+/** What a check for new enquiries brought, without the ones changed here since it began: the copy on the page is newer. */
+export const notStale = (items: Lead[], saves: Map<string, number>, began: number) => items.filter((l) => !((saves.get(l.id) ?? -1) >= began));
+
 /** What is still unsaved once `sent` has been saved: anything typed while the save was running. */
 export const unsaved = (now: Patch, sent: Patch): Patch => Object.fromEntries(Object.entries(now).filter(([k, v]) => sent[k as keyof Patch] !== v));
 
-function Row({ l, now, target, save }: { l: Lead; now: number; target: string | null; save: (id: string, p: Patch) => Promise<string | null> }) {
+function Row({ l, now, target, away, hold, save }: { l: Lead; now: number; target: string | null; /** Kept but not shown. */ away: boolean; hold: (id: string, on: boolean) => void; save: (id: string, p: Patch) => Promise<string | null> }) {
   const [draft, setDraft] = useState<Patch>({});
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ bad: boolean; text: string } | null>(null);
+  const inUse = busy || !!msg?.bad || Object.keys(draft).length > 0;
+  useEffect(() => hold(l.id, inUse), [hold, l.id, inUse]);
   const send = async (p: Patch, done: string) => {
-    setBusy(true); setMsg(null);
+    hold(l.id, true); setBusy(true); setMsg(null);
     const err = await save(l.id, p);
     setBusy(false); setMsg(err ? { bad: true, text: err } : done ? { bad: false, text: done } : null);
     return !err;
@@ -96,7 +101,7 @@ function Row({ l, now, target, save }: { l: Lead; now: number; target: string | 
   // Landlines that can be told apart from mobiles get no WhatsApp button, as in the alert email.
   const digits = /^\+91[1-5]/.test(l.phone) ? "" : l.phone.replace(/\D/g, "");
   return (
-    <li className="al-row">
+    <li className="al-row" style={{ overflowWrap: "anywhere", display: away ? "none" : undefined }}>
       <div className="al-when">
         <b>{when(l.createdAt)}</b>
         <span className="mut">Ref {refOf(l)}</span>
@@ -167,6 +172,14 @@ export function AdminLeads({ replyTarget = null }: { replyTarget?: string | null
   // A ref, not state: a double click lands before React re-renders the disabled button.
   const working = useRef(false);
   const list = useRef<Lead[]>([]);
+  // When each enquiry was last saved here. Infinity while a save is running.
+  const saves = useRef(new Map<string, number>());
+  // Rows with unsaved text, a save running or a save that failed, and the filter they were in. They stay on the page, or that would be lost.
+  const [held, setHeld] = useState<ReadonlyMap<string, Filter>>(new Map());
+  const view = useRef(filter);
+  view.current = filter;
+  const hold = useCallback((id: string, on: boolean) => { const f = view.current; setHeld((h) => { if (on ? h.get(id) === f : !h.has(id)) return h; const n = new Map(h); if (on) n.set(id, f); else n.delete(id); return n; }); }, []);
+  const period = useRef<7 | 30>(7);
   const keep = useCallback((l: Lead[]) => { list.current = l; setLeads(l); }, []);
 
   const get = useCallback((limit: number, c?: string) => api<{ items: Lead[]; cursor?: string }>(`/admin/leads?limit=${limit}${c ? `&cursor=${encodeURIComponent(c)}` : ""}`), []);
@@ -177,7 +190,7 @@ export function AdminLeads({ replyTarget = null }: { replyTarget?: string | null
   }, []);
 
   const refresh = useCallback(() => run("refresh", async () => {
-    const r = await get(PAGE);
+    const began = performance.now(), r = await get(PAGE);
     if (!r.ok) {
       if (r.status === 401) { location.replace("/login/?next=/admin/"); return; }
       if (list.current.length) setErr("We couldn't check for new enquiries. The ones below are still from your last load.");
@@ -186,17 +199,25 @@ export function AdminLeads({ replyTarget = null }: { replyTarget?: string | null
     }
     // If nothing overlaps, more than a page arrived since the last load. Start again from the top so no enquiry is skipped.
     const known = new Set(list.current.map((l) => l.id));
-    if (r.data.items.some((l) => known.has(l.id))) keep(mergeLeads(list.current, r.data.items));
+    if (r.data.items.some((l) => known.has(l.id))) keep(mergeLeads(list.current, notStale(r.data.items, saves.current, began)));
     else { keep(mergeLeads([], r.data.items)); setCursor(r.data.cursor); }
     setNow(Date.now()); setState("ok");
   }), [get, keep, run]);
 
   const loadStats = useCallback(async (d: 7 | 30) => {
+    period.current = d;
     const r = await api<Stats>(`/admin/stats?days=${d}`);
+    if (period.current !== d) return; // the other period was picked meanwhile
     if (r.ok) setStats(r.data);
     setStatsErr(!r.ok);
   }, []);
   useEffect(() => { void refresh(); }, [refresh]);
+  // Back can bring this page out of the browser's memory after a logout, with the enquiries still on it. Load it afresh instead.
+  useEffect(() => {
+    const on = (e: PageTransitionEvent) => { if (e.persisted) { document.documentElement.hidden = true; location.reload(); } };
+    addEventListener("pageshow", on);
+    return () => removeEventListener("pageshow", on);
+  }, []);
   useEffect(() => { if (state === "ok") void loadStats(days); }, [state, days, loadStats]);
   useEffect(() => { const t = setInterval(() => setNow(Date.now()), 6e4); return () => clearInterval(t); }, []);
   useEffect(() => setVisible(PAGE), [tab, filter, q]);
@@ -209,18 +230,22 @@ export function AdminLeads({ replyTarget = null }: { replyTarget?: string | null
 
   const matches = useCallback((l: Lead) => {
     if (tabOf(l) !== tab) return false;
+    // A changed status mustn't take the row away with an unsaved note or an error on it.
+    if (held.get(l.id) === filter) return found(l, q);
     if (filter === "late" ? !isLate(l, now, replyTarget) : filter === "due" ? !isDue(l, now) : filter !== "all" && l.status !== filter) return false;
     return found(l, q);
-  }, [tab, filter, q, now, replyTarget]);
+  }, [tab, filter, q, now, replyTarget, held]);
   const shown = useMemo(() => leads.filter(matches), [leads, matches]);
+  const page = new Set(shown.slice(0, visible)), rows = leads.filter((l) => page.has(l) || held.has(l.id));
   const counts = useMemo(() => { const c = { business: 0, student: 0, check: 0 }; for (const l of leads) c[tabOf(l)]++; return c; }, [leads]);
 
   const save = async (id: string, p: Patch): Promise<string | null> => {
     const before = list.current.find((l) => l.id === id);
     if (!before) return "This enquiry is no longer on the page. Check for new ones and try again.";
     const put = (v: Partial<Lead>) => keep(list.current.map((l) => (l.id === id ? { ...l, ...v } : l)));
-    put(p);
+    put(p); saves.current.set(id, Infinity);
     const r = await api<{ contactedAt?: string }>(`/admin/leads/${id}`, { method: "PATCH", body: p });
+    if (r.ok) saves.current.set(id, performance.now()); else saves.current.delete(id);
     if (r.ok) { if (r.data.contactedAt) put({ contactedAt: r.data.contactedAt }); return null; }
     // Put back only what this change touched, on this enquiry. Other edits made meanwhile stay.
     put(Object.fromEntries((Object.keys(p) as (keyof Patch)[]).map((k) => [k, before[k]])));
@@ -286,7 +311,8 @@ export function AdminLeads({ replyTarget = null }: { replyTarget?: string | null
         </div>
         <p className="mut al-note" role="status">{shown.length.toLocaleString("en-IN")} {shown.length === 1 ? "match" : "matches"} in the {leads.length.toLocaleString("en-IN")} loaded.{cursor ? " Older enquiries are not loaded yet. The CSV files include them." : " That is every enquiry."}</p>
         {err && <p className="al-warn" role="alert">{err}</p>}
-        {shown.length ? <ul className="al-list">{shown.slice(0, visible).map((l) => <Row key={l.id} l={l} now={now} target={replyTarget} save={save} />)}</ul> : <div className="empty">No enquiries match.</div>}
+        {rows.length > 0 && <ul className="al-list" style={shown.length ? undefined : { display: "none" }}>{rows.map((l) => <Row key={l.id} l={l} now={now} target={replyTarget} away={!page.has(l)} hold={hold} save={save} />)}</ul>}
+        {!shown.length && <div className="empty">No enquiries match.</div>}
         <div className="al-foot">
           {shown.length > visible ? <button className="btn gh" type="button" onClick={() => setVisible((v) => v + PAGE)}>Show more</button>
             : cursor && <button className="btn gh" type="button" disabled={!!busy} onClick={() => void older()}>{busy === "older" ? "Loading" : "Load older enquiries"}</button>}

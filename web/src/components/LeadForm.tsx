@@ -1,6 +1,8 @@
 "use client";
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import { usePathname } from "next/navigation";
+import { setAddress } from "@/lib/address";
+import { afterPress } from "@/lib/afterPress";
 import { api } from "@/lib/api";
 import { AREAS, PREFILL, UPDATES_TEXT, cleanTopic, leadContext, rescueText, topicHome, type Variant } from "@/lib/leadContext";
 import { LEAD_FIELDS, PHONE_MAX, PROBLEM_MAX, checkLead, type LeadField, type LeadValues } from "@/lib/rules";
@@ -16,9 +18,10 @@ export interface LeadFormProps {
   variant?: Variant; title?: string;
   /** Preselects a choice. Leave it out on general pages, so the answer is really the visitor's. */ defaultArea?: string;
   /** Sent with the enquiry: a service, a course title, a role. */ topic?: string;
+  /** Already written for the visitor, such as a brief. Goes in the message box. */ message?: string;
   /** Set by Contact when the page has the business or student switch. */ onVariant?: (v: Variant) => void;
 }
-export function LeadForm({ variant = "business", title, defaultArea = "", topic = "", onVariant }: LeadFormProps) {
+export function LeadForm({ variant = "business", title, defaultArea = "", topic = "", message, onVariant }: LeadFormProps) {
   const form = useRef<HTMLFormElement>(null);
   const ready = useReady();
   const uid = useId();
@@ -46,7 +49,7 @@ export function LeadForm({ variant = "business", title, defaultArea = "", topic 
     const box = form.current?.elements.namedItem("problem") as HTMLTextAreaElement | null;
     try {
       const q = sessionStorage.getItem(PREFILL);
-      if (q && box) { box.value = q.slice(0, PROBLEM_MAX); sessionStorage.removeItem(PREFILL); }
+      if (q && box && !message) { box.value = q.slice(0, PROBLEM_MAX); sessionStorage.removeItem(PREFILL); }
     } catch {}
     // A choice tapped before this script ran is still ticked on the page, but React doesn't know about it yet.
     const early = form.current?.querySelector<HTMLInputElement>("[name=area]:checked")?.value;
@@ -60,7 +63,7 @@ export function LeadForm({ variant = "business", title, defaultArea = "", topic 
     if (v !== variant) onVariant?.(v);
     if (t) setLinked({ topic: t, v: onVariant ? v : variant, area: at?.area ?? "" });
     ["for", "topic", "q"].forEach((k) => u.searchParams.delete(k));
-    history.replaceState(null, "", u.pathname + u.search + u.hash);
+    setAddress(u.pathname + u.search + u.hash);
     // eslint-disable-next-line react-hooks/exhaustive-deps -- once, on arrival
   }, []);
   // The other side of the switch has its own rules, so old messages no longer apply.
@@ -72,10 +75,15 @@ export function LeadForm({ variant = "business", title, defaultArea = "", topic 
   };
   // On leaving a field: check it, and clear or refresh messages already showing. Empty fields wait until they press send.
   const recheck = (name: LeadField) => {
+    if (!form.current) return;
     const v = values(), r = checkLead(v, student);
     setErrors((p) => Object.fromEntries(LEAD_FIELDS.filter((k) => r.errors[k] && (p[k] || (k === name && v[k]))).map((k) => [k, r.errors[k]])));
     setHint(r.hint);
   };
+  // A message that comes or goes moves the send button, so a field left by pressing it is checked once the click is through.
+  const latest = useRef(recheck), press = useRef<ReturnType<typeof afterPress> | null>(null);
+  latest.current = recheck;
+  useEffect(() => { const p = press.current = afterPress(window); return () => p.stop(); }, []);
 
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -113,7 +121,7 @@ export function LeadForm({ variant = "business", title, defaultArea = "", topic 
   const field = (name: LeadField, hinted = false) => ({
     name, "aria-invalid": errors[name] ? true : undefined,
     "aria-describedby": errors[name] ? `${uid}${name}` : hinted && hint ? `${uid}hint` : undefined,
-    onBlur: () => recheck(name),
+    onBlur: () => press.current?.run(() => latest.current(name)),
   });
   const err = (n: LeadField) => errors[n] && <span className="err" id={`${uid}${n}`} role="alert" style={{ display: "block" }}>{errors[n]}</span>;
   const opt = (t: string) => <span className="opt-l">({t})</span>;
@@ -139,7 +147,7 @@ export function LeadForm({ variant = "business", title, defaultArea = "", topic 
         {!student && <label key="company"><span>Company {opt("optional")}</span><input {...field("company")} autoComplete="organization" maxLength={120} />{err("company")}</label>}
       </div>
       <label><span>{student ? "Anything we should know?" : "The problem, in a line or more"} {opt("optional")}</span>
-        <textarea {...field("problem")} rows={3} maxLength={PROBLEM_MAX} placeholder={student ? "e.g. Final-year CSE student" : "e.g. We type every invoice in by hand"} />{err("problem")}</label>
+        <textarea {...field("problem")} defaultValue={message} rows={3} maxLength={PROBLEM_MAX} placeholder={student ? "e.g. Final-year CSE student" : "e.g. We type every invoice in by hand"} />{err("problem")}</label>
       <label className="check"><input type="checkbox" name="consentUpdates" /> <span>{UPDATES_TEXT}</span></label>
       <label className="remember"><input type="checkbox" name="remember" /> Remember my first name on this device so the site can greet me</label>
       <label className="hp" aria-hidden="true">Leave this empty<input name="contact_ref" tabIndex={-1} autoComplete="off" /></label>

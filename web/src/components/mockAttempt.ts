@@ -25,6 +25,9 @@ export function parseAttempt(raw: string | null, questions: MockQuestion[], now 
   return { started: a.started, answers, ...(typeof a.seconds === "number" ? { seconds: a.seconds } : {}), ...(known ? { result: r } : {}) };
 }
 
+/** A signed-in student whose result came back unsaved gets a retry, not an offer to create an account. */
+export const saveState = (r: Result, signedIn: boolean): "" | "failed" => (signedIn && !r.saved ? "failed" : "");
+
 export const secondsLeft = (started: number, minutes: number, now = Date.now()) =>
   Math.min(minutes * 60, Math.max(0, minutes * 60 - Math.floor((now - started) / 1000)));
 

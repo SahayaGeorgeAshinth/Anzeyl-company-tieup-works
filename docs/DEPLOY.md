@@ -44,8 +44,10 @@ Do this before Part 4. AWS trusts one exact repository, and moving or renaming i
 
 Skip this only if the domain is new and has no email yet.
 
-Moving DNS to Route 53 must not break email. From the current DNS page, copy every MX record and every TXT record
-(SPF, DKIM, DMARC). They go into `extra_dns_records` in Part 4.
+Moving DNS to Route 53 must not break email. From the current DNS page, copy every record except NS, SOA and the old
+website's own A, AAAA and www records. That includes MX, TXT (SPF, DKIM, DMARC) and CNAME: some mail hosts, Hostinger Email among them,
+publish DKIM as CNAME records. They go into `extra_dns_records` in Part 4. Paste a long TXT value, such as a DKIM key, whole and without
+quotes: Terraform splits it for Route 53. After the switch, send a test email to a Gmail address and check that "Show original" says DKIM: PASS.
 
 - Use one entry for each name and type. If the bare domain has three TXT values, put all three in one `records` list.
 - Add `include:amazonses.com` to the existing SPF value. Don't create a second SPF record.

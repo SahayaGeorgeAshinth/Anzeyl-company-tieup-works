@@ -16,7 +16,10 @@ import { found, mailLink, unsaved, type Lead } from "../src/components/AdminLead
 import sitemap from "../src/app/sitemap";
 import { site } from "../src/site";
 import { check, schedule, slugify, SERVICES } from "../../scripts/articles.mjs";
-import { slugify as pageSlug } from "../src/components/Rich";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { Rich, plain, slugify as pageSlug } from "../src/components/Rich";
+import { Article } from "../src/components/Article";
 
 describe("form rules (mirror of the API)", () => {
   it("accepts Indian mobile numbers in common formats", () => {
@@ -98,6 +101,29 @@ describe("articles", () => {
     const bad = (...hs: string[]) => check(a(...hs), { routes: new Set(), courses: new Set() });
     expect(bad("One", "Two", "Three")).toEqual([]);
     for (const h of ["one!", "???", "FAQ", "Sources", "Contact"]) expect(bad("One", "Two", h), h).toHaveLength(1);
+  });
+  it("show links and code inside bold, and bold inside links", () => {
+    const html = (text: string) => renderToStaticMarkup(createElement(Rich, { text }));
+    expect(html("**[A b](https://x.in/2027/):** closed")).toBe('<strong><a href="https://x.in/2027/" rel="noopener">A b</a>:</strong> closed');
+    expect(html("**Use `x`**")).toBe("<strong>Use <code>x</code></strong>");
+    expect(html("[**A** b](https://x.in/)")).toBe('<a href="https://x.in/" rel="noopener"><strong>A</strong> b</a>');
+    expect(html("`**kwargs`")).toBe("<code>**kwargs</code>");
+    expect(plain("**[A b](https://x.in/):** closed")).toBe("A b: closed");
+  });
+  it("never show link markup, in captions or anywhere else on the page", () => {
+    const g = articles.find((a) => a.sections.length > 1)!;
+    const table = { t: "table" as const, head: ["A", "B"], rows: [["1", "2"]], caption: "From [the price page](https://x.in/p/), which says **more**." };
+    const html = renderToStaticMarkup(createElement(Article, { g: { ...g, sections: [{ h: "Prices", blocks: [table] }] } }));
+    expect(html).toContain('<div class="cap">From <a href="https://x.in/p/" rel="noopener">the price page</a>, which says <strong>more</strong>.</div>');
+    expect(html).toContain('aria-label="From the price page, which says more."');
+    for (const a of articles) expect(renderToStaticMarkup(createElement(Article, { g: a })).replace(/<pre[\s\S]*?<\/pre>/g, "").match(/\]\((?:https?:|\/)[^)]*\)/), a.slug).toBeNull();
+  });
+  it("need a real date", () => {
+    const ok = { slug: "a-b", audience: "student", cluster: "C", title: "T", seo: "S", description: "d".repeat(80), query: "q", course: null, service: null, hold: null,
+      intro: ["x"], takeaways: ["a", "b", "c"], sections: ["One", "Two", "Three"].map((h) => ({ h, blocks: [{ t: "p", x: "Text." }] })), faq: [["q", "a"], ["r", "b"]], sources: [], related: [] };
+    const bad = (updated: string) => check({ ...ok, updated }, { routes: new Set(), courses: new Set() });
+    for (const d of ["2026-12-22", "2028-02-29"]) expect(bad(d), d).toEqual([]);
+    for (const d of ["2027-13-45", "2027-02-31", "2027-02-29", "2027-00-10", "22-12-2026"]) expect(bad(d), d).toHaveLength(1);
   });
   it("show a link to an article that is not live as words, whatever follows the address", () => {
     const path = (a: { slug: string; audience: string }) => `/${a.audience === "business" ? "business-guides" : "guides"}/${a.slug}/`;

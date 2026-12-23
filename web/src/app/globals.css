@@ -10,6 +10,7 @@
 .cell.cta{--or:#9c1c50;--onor:#fff;--orh:#b32660;--ink:#fff}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(max-width:640px){html{scroll-padding-bottom:calc(92px + env(safe-area-inset-bottom))}} /* the Call and WhatsApp bar */
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--font-body),system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3,.disp{font-family:var(--font-display),system-ui,sans-serif;font-weight:600;letter-spacing:-.035em;line-height:1.02;margin:0;text-wrap:balance}
 h1{font-size:clamp(40px,4.8vw,68px);line-height:1.04}
@@ -35,6 +36,7 @@ a{color:inherit}
 .dark .btn.gh{color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
 .btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .dark :focus-visible,footer :focus-visible,.band :focus-visible,.card.dk :focus-visible,.btn.pri:focus-visible{outline-color:var(--or)}
+.dark .cell.cta:focus-visible{outline-color:#f280a7} /* the tile has its own --or, too dark for the ring */
 /* a11y */
 .skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:600}
 .skip:focus{top:12px}
@@ -42,7 +44,7 @@ a{color:inherit}
 .err{display:none;font-size:13px;font-weight:500;color:#b42318}
 [aria-invalid=true]{border-color:#b42318!important;background:#fff5f4!important}
 [aria-invalid=true]+.err{display:block}
-.menu{display:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--paper);cursor:pointer;place-items:center;flex:none}
+.menu{display:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--paper);cursor:pointer;place-items:center;flex:none;order:1}
 .menu span,.menu span:before,.menu span:after{display:block;width:16px;height:2px;background:var(--ink);border-radius:2px;position:relative;transition:transform .25s}
 .menu span:before,.menu span:after{content:"";position:absolute;left:0}
 .menu span:before{top:-5px}.menu span:after{top:5px}
@@ -118,7 +120,7 @@ nav .btn i{width:34px;height:34px}
 .strip p{flex:none;font-size:13px;font-weight:600;color:var(--grey);max-width:11em;line-height:1.35}
 .mq{flex:1;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .mq div{display:flex;gap:44px;width:max-content;animation:mq 34s linear infinite}
-.mq span{font:600 22px/1 var(--font-display),sans-serif;letter-spacing:-.02em;color:#a68496;white-space:nowrap;display:flex;align-items:center;gap:44px}
+.mq span{font:600 22px/1 var(--font-display),sans-serif;letter-spacing:-.02em;color:#7f5d70;white-space:nowrap;display:flex;align-items:center;gap:44px}
 .mq span:after{content:"✦";font-size:13px;color:var(--or)}
 @keyframes mq{to{transform:translateX(-50%)}}
 /* sections */
@@ -147,8 +149,8 @@ nav .btn i{width:34px;height:34px}
 .chat .hd{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;margin-bottom:10px}
 .chat .hd b{width:32px;height:32px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#e3a9c9,var(--vi));}
 .chat .hd small{display:block;color:#f280a7;font-weight:500;font-size:12px}
-.bub{max-width:88%;padding:11px 14px;border-radius:18px;font-size:14px;line-height:1.45;opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s}
-.bub.in{opacity:1;transform:none}
+.bub{max-width:88%;padding:11px 14px;border-radius:18px;font-size:14px;line-height:1.45;transition:opacity .4s,transform .4s}
+.js .bub:not(.in){opacity:0;transform:translateY(8px)}
 .bub.u{align-self:flex-end;background:var(--sf);color:var(--ink);border-bottom-right-radius:6px}
 .bub.a{align-self:flex-start;background:#3d1d31;border-bottom-left-radius:6px}
 .bub.t{font-size:12px;color:var(--dgrey);background:none;padding:0 4px}
@@ -207,6 +209,7 @@ nav .btn i{width:34px;height:34px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 label{display:grid;gap:10px;font-size:13px;font-weight:600;color:var(--ink2)}
 input,select{font:inherit;font-size:16px;min-height:54px;padding:0 18px;border-radius:14px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink)}
+::placeholder{color:var(--grey);opacity:1}
 input:focus,select:focus{border-color:var(--ink);background:var(--sf)}
 #lead .btn{justify-content:space-between;width:100%;margin-top:6px}
 .ok{display:none;padding:14px 16px;border-radius:14px;background:var(--lav);color:var(--ink);font-size:14px;font-weight:600}
@@ -441,7 +444,6 @@ nav ul a[aria-current=page]{color:var(--ink);text-decoration:underline;text-deco
 .gridx{gap:64px 96px;margin-top:96px}
 .wave{height:260px;margin-top:40px}
 /* Primary actions in the accent colour (isolation effect): one colour means "do this" on every page. */
-.btn.or:focus-visible{outline-color:var(--ink)}
 .askbox .btn.or{color:var(--onor)}
 /* Proof row under hero actions */
 .trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin:28px 0 0;padding:0;list-style:none;font-size:14px;font-weight:500;color:var(--ink2)}
@@ -938,3 +940,32 @@ nav{background:var(--sf)}
 .nf>p{grid-column:1/-1;margin-top:16px}
 .page:has(>.nf){padding-top:64px}
 @media(max-width:640px){#not-found{padding:48px 0 40px}.nf{grid-template-columns:minmax(0,1fr);gap:16px}.nf h2{font-size:24px}.page:has(>.nf){padding-top:32px}}
+
+/* The open menu also covers the analytics question, which would sit on top of the last links */
+@media(max-width:900px){body:has(nav ul.open) .gabar{display:none}}
+/* Reduced motion: the industry strip shows every item once, wrapped, with nothing to pause */
+@media(prefers-reduced-motion:reduce){
+ .mq{mask-image:none;-webkit-mask-image:none}
+ .mq div{flex-wrap:wrap;width:auto;gap:14px 32px}
+ .mq span{padding:0}
+ .mq .again,.mq span:after,.mq-pp{display:none}
+}
+/* No JavaScript: the menu links show under the logo, and demo controls that can't work are left out */
+html:not(.js) :is(.menu,.dots,.replay,.gchat){display:none}
+@media(max-width:900px){
+ html:not(.js) nav{position:static}
+ html:not(.js) nav .w{flex-wrap:wrap;height:auto;padding-block:10px;row-gap:0}
+ html:not(.js) nav ul{display:flex;position:static;order:1;flex:1 0 100%;flex-flow:row wrap;gap:0 20px;padding:0;border:0;box-shadow:none}
+ html:not(.js) nav ul a{padding:0;border:0;font-size:15px}
+ html:not(.js) nav ul .mcta{padding:0}
+ html:not(.js) nav ul .mcta a{padding:0 20px}
+}
+/* Forced colours (Windows high contrast) drop backgrounds and shadows, so parts drawn only with them get system colours */
+@media(forced-colors:active){
+ .btn,.menu,.dock a,.askbox input{border:1px solid ButtonText}
+ .askbox input:focus{outline:3px solid Highlight}
+ .menu span,.menu span:before,.menu span:after,.dots i{background:ButtonText}
+ .dots [aria-current=true] i{background:Highlight}
+ .meterbar{border:1px solid CanvasText}.meterbar i{background:Highlight}
+ .pick input:checked+span,.al-seg button[aria-pressed=true],.gabtns .btn[aria-pressed=true]{forced-color-adjust:none;background:Highlight!important;border-color:Highlight!important;color:HighlightText!important}
+}

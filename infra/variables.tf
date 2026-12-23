@@ -89,7 +89,7 @@ variable "monthly_budget_usd" {
   default     = 5
 }
 variable "extra_dns_records" {
-  description = "Records that must move to Route 53 with the domain, such as email MX, SPF and DKIM. Copy them from the current DNS page before switching nameservers."
+  description = "Records that must move to Route 53 with the domain, such as email MX, SPF and DKIM (TXT or CNAME, depending on the mail host). Copy every record except NS, SOA and the old website's own A, AAAA and www before switching nameservers. Paste long TXT values whole, without quotes."
   type = list(object({
     name    = string # "" for the apex, or a label such as "mail"
     type    = string

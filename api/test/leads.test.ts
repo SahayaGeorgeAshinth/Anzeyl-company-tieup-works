@@ -27,8 +27,10 @@ const down = async (): Promise<never> => { throw new Error("database down"); };
 const breakStore = () => { for (const k of Object.keys(deps.store) as (keyof typeof deps.store)[]) (deps.store as unknown as Record<string, unknown>)[k] = down; };
 const breakMail = () => { deps.mailer = { async send() { throw new Error("mail down"); } }; };
 const adminCookie = async () => {
-  const r = await call("POST", "/api/auth/signup", { name: "Owner", email: "owner@example.test", password: "owner-long-pass", consent: true });
-  (await deps.store.getUser("owner@example.test"))!.pwAt = 1; // as after a password reset
+  const login = { email: "owner@example.test", password: "owner-long-pass" };
+  await call("POST", "/api/auth/signup", { ...login, name: "Owner", consent: true });
+  await deps.store.setPassword(login.email, (await deps.store.getUser(login.email))!.hash, 1); // as after a password reset
+  const r = await call("POST", "/api/auth/login", login);
   return r.cookies![0]!.split(";")[0]!;
 };
 

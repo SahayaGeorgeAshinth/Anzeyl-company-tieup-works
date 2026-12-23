@@ -1,6 +1,6 @@
 import type { LeadDetails, LeadPatch, LeadStatus } from "./validate.js";
 export type { LeadDetails, LeadPatch, LeadStatus };
-export interface User { email: string; name: string; phone: string; hash: string; createdAt: string; /** ms epoch of the last password change; older sessions stop working */ pwAt?: number }
+export interface User { email: string; name: string; phone: string; hash: string; createdAt: string; /** ms epoch of the last password change; sessions opened with an older one stop working */ pwAt?: number }
 export type LeadFlag = "spam" | "volume" | "repeat";
 export interface Lead {
   id: string; createdAt: string; status: LeadStatus;
@@ -31,8 +31,9 @@ export interface Store {
   getUser(email: string): Promise<User | null>;
   /** Returns false when the email is already registered. */
   createUser(u: User): Promise<boolean>;
-  putSession(hash: string, email: string, expiresAt: number): Promise<void>;
-  getSession(hash: string): Promise<{ email: string; expiresAt: number } | null>;
+  /** pwAt is the user's own at login, so the session ends when the password changes. */
+  putSession(hash: string, email: string, expiresAt: number, pwAt?: number): Promise<void>;
+  getSession(hash: string): Promise<{ email: string; expiresAt: number; pwAt?: number } | null>;
   deleteSession(hash: string): Promise<void>;
   /** Returns false, changing nothing, when a lead with this id is already saved. */
   putLead(l: Lead): Promise<boolean>;
@@ -51,13 +52,13 @@ export interface Store {
   getProgress(email: string): Promise<Progress>;
   /** One-time password reset tokens, stored hashed. */
   putReset(hash: string, email: string, expiresAt: number): Promise<void>;
-  /** Returns and deletes the reset in one step, so a link works once. */
+  /** Returns the reset and uses it up in one step, so a link works once. */
   takeReset(hash: string): Promise<{ email: string; expiresAt: number } | null>;
   setPassword(email: string, hash: string, pwAt: number): Promise<boolean>;
 }
 
 export function memoryStore(): Store & { _dump(): unknown } {
-  const rate = new Map<string, number>(), users = new Map<string, User>(), sessions = new Map<string, { email: string; expiresAt: number }>();
+  const rate = new Map<string, number>(), users = new Map<string, User>(), sessions = new Map<string, { email: string; expiresAt: number; pwAt?: number }>();
   const resets = new Map<string, { email: string; expiresAt: number }>();
   const counts = new Map<string, Map<string, Count>>();
   const windowKey = (key: string, sec: number) => `${key}#${Math.floor(Date.now() / 1000 / sec)}`;
@@ -66,9 +67,9 @@ export function memoryStore(): Store & { _dump(): unknown } {
     async rateHit(key, windowSec) { const w = windowKey(key, windowSec); const n = (rate.get(w) ?? 0) + 1; rate.set(w, n); return n; },
     async rateCount(key, windowSec) { return rate.get(windowKey(key, windowSec)) ?? 0; },
     async ping() {},
-    async getUser(e) { return users.get(e) ?? null; },
+    async getUser(e) { const u = users.get(e); return u ? { ...u } : null; }, // a copy, like DynamoDB, so a later change doesn't show in it
     async createUser(u) { if (users.has(u.email)) return false; users.set(u.email, u); return true; },
-    async putSession(h, email, expiresAt) { sessions.set(h, { email, expiresAt }); },
+    async putSession(h, email, expiresAt, pwAt) { sessions.set(h, { email, expiresAt, pwAt }); },
     async getSession(h) { return sessions.get(h) ?? null; },
     async deleteSession(h) { sessions.delete(h); },
     async putLead(l) { if (leads.has(l.id)) return false; leads.set(l.id, structuredClone(l)); return true; },

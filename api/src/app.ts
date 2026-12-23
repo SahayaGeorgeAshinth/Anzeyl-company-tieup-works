@@ -105,9 +105,10 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
     if (!token || token.length > 100) return null;
     const s = await store.getSession(sha256(token));
     if (!s || s.expiresAt < Date.now()) return null;
-    // Sessions from before a password reset stop working (createdAt = expiresAt - session length).
+    // A session belongs to the password it was opened with, so a reset ends the older ones. Comparing times would miss
+    // a login that was still being checked when the password changed.
     const u = await store.getUser(s.email);
-    if (!u || (u.pwAt && s.expiresAt - SESSION_DAYS * 864e5 <= u.pwAt)) return null;
+    if (!u || s.pwAt !== u.pwAt) return null;
     return { email: s.email, hash: sha256(token), user: u };
   };
   // Sign-up doesn't prove who owns an email, so a listed address is not enough: pwAt is only set by finishing an
@@ -115,9 +116,9 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
   const isAdmin = (u: User) => config.adminEmails.includes(u.email) && !!u.pwAt;
 
   /** For just after an account or password is saved. If only the session fails, that is still a success: they log in by hand. */
-  const openSession = async (email: string, expiresAt: number) => {
+  const openSession = async (email: string, pwAt?: number) => {
     const token = newToken();
-    try { await store.putSession(sha256(token), email, expiresAt); } catch (e) { log("session.save_failed", { err: errText(e) }); return undefined; }
+    try { await store.putSession(sha256(token), email, Date.now() + SESSION_DAYS * 864e5, pwAt); } catch (e) { log("session.save_failed", { err: errText(e) }); return undefined; }
     return [sessionCookie(token, SESSION_DAYS * 86400)];
   };
 
@@ -210,7 +211,7 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
     if (!created) return json(409, { errors: { email: "An account with this email already exists. Try logging in." } });
     await hit(`signup-ok#${ipKey}`, 3600);
     log("user.signup", {});
-    return json(201, { name: v.value.name }, await openSession(v.value.email, Date.now() + SESSION_DAYS * 864e5));
+    return json(201, { name: v.value.name }, await openSession(v.value.email));
   }
 
   if (method === "POST" && path === "/api/auth/login") {
@@ -230,7 +231,7 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
     if (fails.some(([, max], i) => (user && ok ? after[i]! >= max : after[i]! > max))) return tooMany("login");
     if (!user || !ok) return json(401, { error: "That email and password don't match." });
     const token = newToken();
-    await store.putSession(sha256(token), user.email, Date.now() + SESSION_DAYS * 864e5);
+    await store.putSession(sha256(token), user.email, Date.now() + SESSION_DAYS * 864e5, user.pwAt);
     return json(200, { name: user.name }, [sessionCookie(token, SESSION_DAYS * 86400)]);
   }
 
@@ -274,7 +275,7 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
     const now = Date.now();
     if (!(await store.setPassword(r.email, await hashPassword(body.password as string), now))) return json(400, { error: "This reset link isn't valid. Ask for a new one." });
     log("reset.done", {});
-    return json(200, { name: before?.name ?? "" }, await openSession(r.email, now + 1 + SESSION_DAYS * 864e5)); // created just after pwAt
+    return json(200, { name: before?.name ?? "" }, await openSession(r.email, now));
   }
 
   if (method === "POST" && path === "/api/auth/logout") {

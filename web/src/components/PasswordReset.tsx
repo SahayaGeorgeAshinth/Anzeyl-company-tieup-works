@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
+import { setAddress } from "@/lib/address";
 import { api } from "@/lib/api";
 import { checkField } from "@/lib/rules";
 import { NoScript, useReady } from "./FormParts";
@@ -66,7 +67,7 @@ export function ResetForm() {
       if (!t) return;
       setErr(""); setMsg("");
       // Take the token out of the address bar and history once read.
-      history.replaceState(null, "", location.pathname);
+      setAddress(location.pathname);
     };
     read();
     // A newer link opened in this same tab changes only the part after #, so the page doesn't load again.

@@ -6,12 +6,20 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
+- **Second review, 23 Dec 2026 (15:35 UTC, 21:05 IST), Claude Code on the Mac, branch `claude-code`:** four reviewers and four separate fixers went over
+  the API, forms, learning pages and interface, on top of PR 21. The fixes are in a new pull request to `main`. 169 API and 94 web tests, lint, both builds,
+  the wording check and `npm audit` pass. Not run: Terraform (CI does fmt and validate), a real AWS account, Safari, Firefox, a real phone.
+  - **Before the DNS move:** find out who hosts Anzeyl's mailboxes and copy the CNAME records too (docs/DEPLOY.md Part 3). Read the plan for the DKIM record.
+  - **Left for the content writer:** an article added after the release queue has run out goes live at once with an early date. Fix idea: an optional
+    `from` date in the article file, used by `schedule()` in `scripts/articles.mjs`. It can't happen before launch.
+  - **Left for George:** the practice bar shows the share of right answers. Showing how much of a set is done needs the question id stored by the API.
+
 - **Who stopped:** Claude Code on George's Mac, after the review and bug-fix pass George asked for. **The pass is finished.**
 - **When:** 23 Dec 2026, 15:14 UTC (20:44 IST)
 - **Goal:** review the whole site and API, find the bugs and fix them with edge cases handled. No merge, no deploy.
 - **Branch:** `claude-code`, pull request 21 to `main`. It holds the Mac's fixes (9d4bedb, 83d2cb3) and the cloud's (d8528dd), merged together.
 - **Two reviews ran at once.** The cloud took the same ask because the Mac looked offline. The fixes were mostly different, so both are kept.
-  Pull request 20 (`claude-cloud`) is fully inside 21: merge only 21. Cloud: merge main into `claude-cloud` after that, before new work.
+  Pull request 20 (`claude-cloud`) is fully inside 21: only 21 needed merging.
 - **Fixed in the API:** emails go out as UTF-8 (Indian-language names and the rupee sign broke before); logout always clears the cookie;
   password guesses sent all at once are now limited; a mock test sent twice is saved once; test count and best score cover every attempt,
   not the newest 20; sign-up and password reset succeed even if only the login session could not be saved; HEAD works on `/api/health`;
@@ -24,7 +32,9 @@ it before you stop. The rules are in CLAUDE.md.
 - **Checked:** 238 tests on the combined code (api 164, web 74), lint, `RELEASE_ALL=1` build (125 pages), answer-key leak check, wording check, audit (0), normal
   build (81 pages), a crawl of every built page for broken links and ids, the real API and forms on localhost, and a layout sweep
   of 76 addresses at 320, 375, 768 and 1280px. Not run here: `terraform validate` (no Terraform on this Mac; CI runs it, and `infra/` is unchanged).
-- **Exact next step:** George reviews and merges pull request 21. Nothing else is waiting on Claude Code.
+- **Merged:** pull request 21 went into main as 831bdba on 23 Dec 2026, on George's yes. Pull request 20 closed with it. The Deploy run was
+  skipped, because the AWS settings don't exist yet.
+- **Exact next step:** none from this review. Both Claudes: merge main into your branch before new work.
 - **Open questions for George:** none from this pass. Needs code: none. No content file was changed.
 
 ## Review and bug fixes, 23 Dec 2026 (cloud, branch `claude-cloud`)
