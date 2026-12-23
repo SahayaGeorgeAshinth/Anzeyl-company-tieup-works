@@ -41,7 +41,8 @@ export const normPhone = (v: string): string | null => {
 export const NAME_MAX = 80;
 export const HAS_LETTER = /\p{L}/u;
 export const okName = (v: string) => v.length >= 1 && v.length <= NAME_MAX && HAS_LETTER.test(v);
-export const EMAIL = /^[A-Za-z0-9.!#$%&'*+\/=?^_`{|}~-]{1,64}@(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+(?:[A-Za-z]{2,63}|xn--[A-Za-z0-9-]{1,59})$/;
+// No dot first, last or twice in a row before the @: mail servers refuse those, and "name.@gmail.com" is a common slip.
+export const EMAIL = /^(?!\.)(?!.*\.[.@])[A-Za-z0-9.!#$%&'*+\/=?^_`{|}~-]{1,64}@(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+(?:[A-Za-z]{2,63}|xn--[A-Za-z0-9-]{1,59})$/;
 export const normEmail = (v: string): string | null => {
   const e = v.trim().toLowerCase();
   return e.length <= 254 && EMAIL.test(e) ? e : null;

@@ -20,7 +20,9 @@ const deps = {
 const types: Record<string, string> = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".json": "application/json", ".txt": "text/plain", ".xml": "application/xml", ".woff2": "font/woff2", ".png": "image/png", ".ico": "image/x-icon" };
 
 createServer(async (req, res) => {
-  const url = new URL(req.url ?? "/", origin);
+  // An address like //x or /%E0 can't be read. Answer it, so one bad request doesn't stop the preview.
+  let url: URL, p: string;
+  try { url = new URL(req.url ?? "/", origin); p = decodeURIComponent(url.pathname); } catch { res.writeHead(400); return res.end("Bad address"); }
   if (url.pathname.startsWith("/api/")) {
     const chunks: Buffer[] = [];
     for await (const c of req) chunks.push(c as Buffer);
@@ -39,7 +41,6 @@ createServer(async (req, res) => {
     res.writeHead(r.status, { ...r.headers, ...(cookies ? { "set-cookie": cookies } : {}) });
     return res.end(r.body);
   }
-  let p = decodeURIComponent(url.pathname);
   if (p.endsWith("/")) p += "index.html";
   const file = normalize(join(root, p));
   if (!file.startsWith(root)) { res.writeHead(400); return res.end(); }

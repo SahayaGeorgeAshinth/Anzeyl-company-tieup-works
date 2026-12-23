@@ -71,6 +71,16 @@ describe("dynamo store", () => {
     const b = setup((s) => ({ Items: [{ ...c, count: 2 }], LastEvaluatedKey: s.input.ExclusiveStartKey ? undefined : { pk: "x" } }));
     expect(await b.store.listCounts(["2026-12-22"])).toEqual([{ ...c, count: 2 }, { ...c, count: 2 }]);
   });
+  it("reads every page of a student's attempts, newest first", async () => {
+    const row = (n: number, score: number) => ({ pk: "USER#a", sk: `ATTEMPT#${n}#m`, slug: "m", course: "c", at: String(n), score, total: 4, seconds: 1 });
+    const a = setup((s) => s.input.ExpressionAttributeValues[":s"] === "PRACTICE#" ? { Items: [{ sk: "PRACTICE#c", answered: 2, correct: 1 }] }
+      : s.input.ExclusiveStartKey ? { Items: [row(1, 3)] } : { Items: Array.from({ length: 20 }, (_, i) => row(30 - i, 1)), LastEvaluatedKey: { pk: "x" } });
+    const p = await a.store.getProgress("a");
+    a.sent.forEach(consistent);
+    expect([p.attempts.length, p.taken, p.best, p.attempts[0]!.at]).toEqual([20, 21, 75, "30"]);
+    expect(p.practice).toEqual({ c: { answered: 2, correct: 1 } });
+    expect(a.sent.every((s) => s.input.ScanIndexForward === false)).toBe(true);
+  });
   it("ignores a made-up cursor and uses a real one", async () => {
     const a = setup();
     const enc = (v: unknown) => Buffer.from(JSON.stringify(v)).toString("base64url");
