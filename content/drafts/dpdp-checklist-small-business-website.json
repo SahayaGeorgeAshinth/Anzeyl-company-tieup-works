@@ -1,0 +1,333 @@
+{
+  "slug": "dpdp-checklist-small-business-website",
+  "audience": "business",
+  "cluster": "Rules, payments and compliance",
+  "title": "DPDP Act checklist for a small business website or app",
+  "seo": "DPDP Act Checklist for Small Business Websites",
+  "description": "One enquiry form rewritten with notice and consent wording, a data list to copy, and deletion and breach steps, before the rules start in May 2027.",
+  "query": "dpdp act compliance checklist for small business website",
+  "course": null,
+  "service": "website-development",
+  "topic": "DPDP changes to a website or app",
+  "hold": "A lawyer who works on Indian data protection must review the form wording, the reading of section 7(a) and Rule 8(3), the points on children's data, and the breach steps before this is public.",
+  "updated": "2026-12-23",
+  "intro": [
+    "By mid-May 2027 your website or app needs six things: shorter forms, a clear notice beside each form, separate consent for offers, a list of the data you hold, a way for people to get their data deleted, and a plan for a data leak. The [Digital Personal Data Protection Act](https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf) has no general exemption for small businesses. If you collect a name and phone number online for business, it will cover you.",
+    "Most of this is wording and housekeeping that you can do yourself. Below is one form rewritten, with templates to copy. This is general information, not legal advice. Ask a lawyer to check your final wording."
+  ],
+  "takeaways": [
+    "The main duties start on 13 May 2027. Some law firms count it as 14 May.",
+    "Replying to an enquiry and sending offers are two different uses. Ask for offers separately, with an empty box.",
+    "Deleting is not always instant. The Rules also make you keep data and logs for at least one year.",
+    "A data leak must be reported to CERT-In within 6 hours. That rule already applies.",
+    "You do not need to buy a consent platform, or appoint a Data Protection Officer unless the government classes you as significant."
+  ],
+  "sections": [
+    {
+      "h": "What starts when",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Date",
+            "What applies"
+          ],
+          "rows": [
+            [
+              "Now",
+              "Reporting cyber incidents and data leaks to CERT-In within 6 hours. Older IT Act duties on sensitive data also continue"
+            ],
+            [
+              "13 November 2026",
+              "Registration of consent managers, a special kind of company. Not your website"
+            ],
+            [
+              "13 May 2027",
+              "Notice, consent, security, deletion, breach reports, children's data and the Board's power to fine"
+            ]
+          ],
+          "caption": "The Rules were published on 13 November 2025, and the main ones start 18 months later (Rule 1)."
+        },
+        {
+          "t": "p",
+          "x": "The [official notification](https://dpbi.gov.in/wp-content/uploads/2026/11/Enforcement-Timeline-for-the-DPDP-Act.pdf) lists the sections that start 18 months after 13 November 2025, and [Taxmann also counts that as 13 May 2027](https://www.taxmann.com/post/blog/dpdp-act-compliance-checklist-for-businesses). An [order of October 2026](https://dpbi.gov.in/wp-content/uploads/2026/11/1791395303509.pdf) corrected the wording of two sections, on children's data and on audits of large firms. It did not change the dates. The Data Protection Board will handle complaints from May 2027. Its website, [dpbi.gov.in](https://dpbi.gov.in/), now deals only with consent managers, and [no members were known to be appointed](https://www.dpdpa.com/data-protection-board-of-india.html) as of 21 December 2026. That does not move the start date."
+        },
+        {
+          "t": "p",
+          "x": "The government may exempt some classes of business, including recognised startups, from parts of the Act (section 17). We found no such notice as of 23 December 2026. A sole proprietorship is not a \"startup\" under that section."
+        }
+      ]
+    },
+    {
+      "h": "One enquiry form, before and after",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example Interiors is an invented firm. It wants enquiries for home interiors, and it also likes to send festival offers."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Part of the form",
+            "Before",
+            "After",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Contact",
+              "Name, phone and email, all required",
+              "Name, and phone or email",
+              "Ask only for what you need to reply"
+            ],
+            [
+              "Home address",
+              "Full address required",
+              "Area or PIN code",
+              "Enough for a first quote. Ask for the address when a visit is booked"
+            ],
+            [
+              "Date of birth",
+              "Required, \"for birthday offers\"",
+              "Removed",
+              "Not needed for an enquiry"
+            ],
+            [
+              "Notice",
+              "\"By submitting you accept our privacy policy\"",
+              "A short notice above the button",
+              "It must make sense by itself, without opening another page (Rule 3)"
+            ],
+            [
+              "Offers",
+              "One pre-ticked box: \"updates from us and our partners\"",
+              "A separate empty box, naming one business and one use",
+              "Consent needs a clear action and one stated purpose (section 6)"
+            ],
+            [
+              "Button",
+              "Submit",
+              "Send my enquiry",
+              "The person knows what the click does"
+            ]
+          ]
+        },
+        {
+          "t": "copy",
+          "label": "Notice and consent wording for an enquiry form",
+          "x": "Change the parts in [brackets]. Put this directly above the button.\n\nHOW WE USE YOUR DETAILS\n[Example Interiors] collects your name, your phone number or email, your area and your message.\nWe use them only to reply to this enquiry and prepare a quotation for [home interior work].\nOur website host and email provider store them for us.\nWe delete them [1 year] after our last contact if you do not place an order, unless the law makes us keep them longer.\n\nTo see, correct or delete your details, or to withdraw your consent: [link to a short form], or write to [name] at [email or phone].\nIf we do not solve your complaint, you can complain to the Data Protection Board of India: [Board's complaint link, once it opens].\nRead this in [Kannada] [Hindi] [other languages]\n\n[ ] Yes, send me offers from [Example Interiors] on [WhatsApp], up to [2] a month. I can stop at any time by replying STOP.\n(Leave this box empty. The form must work without it.)\n\n[Send my enquiry]"
+        },
+        {
+          "t": "p",
+          "x": "**Why there is no \"I agree\" box for the enquiry itself.** Section 7 of the Act lets you use details that a person gives you for a purpose they asked for. Its own example is a person messaging a property broker for a place to rent. When they say they no longer need help, the broker must stop. The Act requires a notice when you ask for consent (section 5), as the offers box does. We suggest one notice for the whole form, because it also records what the details were given for. Offers are a different purpose, so they need consent. Ask your lawyer to confirm this reading for your forms. If they prefer consent for everything, add a second empty box."
+        },
+        {
+          "t": "p",
+          "x": "**Languages.** People must have the option to read the notice in English or any language in the Eighth Schedule of the Constitution, which includes Kannada, Hindi and Tamil. Start with the ones your customers read, and ask your lawyer how to cover the rest."
+        },
+        {
+          "t": "p",
+          "x": "**Proof.** If there is a dispute, you must show that notice and consent were given. Save five things with every form: date and time, page, which boxes were ticked, the version of the wording, and the phone or email. For WhatsApp wording, see [the WhatsApp chatbot rules](/business-guides/whatsapp-ai-chatbot-rules/)."
+        }
+      ]
+    },
+    {
+      "h": "A data list you can fill in yourself",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "You cannot delete or protect what you have forgotten. Paste this into cell A1 of Excel or Google Sheets. The rows are for the same invented firm, so replace them with your own."
+        },
+        {
+          "t": "copy",
+          "label": "Data inventory for Excel or Google Sheets",
+          "x": "Data\tWhere it comes in\tWhy we need it\tReason in law (lawyer to confirm)\tWhere it is stored\tWho can open it\tOutside companies\tDelete when\nName, phone, area, message\tWebsite enquiry form\tTo reply and quote\tGiven for this purpose\tWebsite database, email inbox\tOwner, 1 sales person\tHosting company, email provider\t[1 year] after last contact if no order\nPhone, tick, date, wording\tWebsite form, offers box\tTo send offers\tConsent\tOffers sheet\tOwner\tWhatsApp or SMS provider\tStop at once on request; keep proof [1 year]\nName, address, GSTIN, amount\tOrder and invoice\tTo deliver and bill\tGiven for this purpose; tax law\tTally\tOwner, accountant\tCA, courier\t[Ask your CA]\nCV, phone, email\tCareers email\tTo fill a job\tGiven for this purpose\tEmail inbox\tOwner\tEmail provider\t[1 year] after the post is filled\nVisitor and device data\tAnalytics on the website\tTo see which pages work\tConsent\tAnalytics account\tOwner, web developer\tAnalytics company\t[Set in the tool]"
+        },
+        {
+          "t": "p",
+          "x": "People often forget WhatsApp chats on staff phones, old Excel exports, form entries saved inside the website, CCTV, and accounts of staff who have left. If you find data with no reason to keep it, that is your first deletion job."
+        },
+        {
+          "t": "p",
+          "x": "For each outside company, check two things: do you have a contract that covers data safety, and will they delete when you ask? You stay responsible for what they do with your customers' data (section 8). If staff paste customer details into AI tools, use our [ChatGPT staff policy](/business-guides/customer-data-in-chatgpt-staff-policy/)."
+        }
+      ]
+    },
+    {
+      "h": "When someone asks you to delete their data",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "**Check it is them.** Reply to the phone or email you already hold. Do not ask for Aadhaar.",
+            "**Stop using it.** Take them off offers and call lists the same day. Tell your WhatsApp, email and CRM companies to stop too.",
+            "**Delete what nothing requires you to keep,** including old exports and staff phones.",
+            "**Move what you must keep** to a place only the owner can open. Invoices stay for as long as tax law says. Ask your CA for the period.",
+            "**Reply in writing** with what was deleted, what was kept and why, and the name of your contact person.",
+            "**Set a date** to delete the rest, and note the request in a log."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**The one-year rule that is easy to miss.** [Rule 8(3)](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf) says a business must keep personal data and processing logs for at least one year from the date of processing, for certain government purposes. One example is an e-book shop that must keep order details for a year even if the buyer deletes the account. Another applies the same minimum to the cloud company that hosts your records. After that, the data must go unless another law needs it. How this fits a simple enquiry form is not clear, so ask your lawyer. Until then, do not promise \"we delete everything immediately\"."
+        },
+        {
+          "t": "copy",
+          "label": "Reply to a deletion request",
+          "x": "Hello [name],\n\nWe got your request on [date] to delete your details.\n\nDone today: we removed you from [offers and call lists] and told [WhatsApp provider] to do the same.\nDeleted: [your enquiry messages, your email address].\nKept: [invoice 118] because [tax law requires it], and [order record and logs] until [date] because the data protection rules require it. Only [the owner] can open these, and we will not use them to contact you.\n\nQuestions or a complaint: [name], [phone or email].\n\n[Business name]"
+        },
+        {
+          "t": "p",
+          "x": "You must publish how long you take to answer complaints, and it cannot be more than 90 days (Rule 14). For a small list, 7 days is a fair target to set yourself. People can also ask for a summary of their data and who received it, ask for corrections, and name someone to act for them after death or incapacity (sections 11 to 14). The same contact person can handle these."
+        }
+      ]
+    },
+    {
+      "h": "If customer data leaks",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A leak is not only hacking. A lost phone with customer chats, or a customer sheet sent to the wrong person, can also be a personal data breach under the Act."
+        },
+        {
+          "t": "table",
+          "head": [
+            "When",
+            "What to do",
+            "Applies from"
+          ],
+          "rows": [
+            [
+              "First hour",
+              "Change passwords, sign out all devices, remove the shared link, call your developer or host. Save the logs before anyone cleans up",
+              "Good practice"
+            ],
+            [
+              "Within 6 hours of noticing",
+              "Report to CERT-In at incident@cert-in.org.in or 1800-11-4949. Send what you know and add the rest later",
+              "[Already in force](https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf)"
+            ],
+            [
+              "Without delay",
+              "Tell each affected person. Give the Data Protection Board a first description: what, how much, when, where and the likely effect",
+              "13 May 2027"
+            ],
+            [
+              "Within 72 hours",
+              "Send the Board the full report: cause, what you fixed, who did it if known, and how you told people. You can ask the Board in writing for more time",
+              "13 May 2027"
+            ]
+          ],
+          "caption": "CERT-In's own FAQ says its rule covers data breaches and that \"body corporate\" includes a sole proprietorship."
+        },
+        {
+          "t": "copy",
+          "label": "Message to affected customers",
+          "x": "Subject: Your details were exposed on [date]\n\nHello [name],\n\nWhat happened: on [date], [a file with customer names and phone numbers was open to the public for 2 days].\nYour details in it: [name, phone number, area]. It did not include [payment details or passwords].\nWhat this could mean for you: [you may get fake calls or messages using our name].\nWhat we have done: [closed the file, changed passwords, reported it to CERT-In and the Data Protection Board].\nWhat you can do: [do not share an OTP or pay anyone who contacts you in our name. Call us to check].\nContact: [name], [phone], [email].\n\n[Business name]"
+        }
+      ]
+    },
+    {
+      "h": "The full checklist",
+      "blocks": [
+        {
+          "t": "copy",
+          "label": "DPDP checklist for a website or app",
+          "x": "DPDP CHECKLIST\nBusiness: [name]   Owner of this list: [name]   Target date: [31 March 2027]\n\nDO THIS WEEK (no developer)\n[ ] Fill in the data list\n[ ] Remove fields you do not need from every form\n[ ] Remove pre-ticked boxes and \"our partners\" wording\n[ ] Separate login for each person. Remove staff who left\n[ ] Turn on two-step login for email, hosting, domain and WhatsApp\n[ ] Print the CERT-In email and phone number, and keep them near your desk\n\nON THE WEBSITE OR APP (you or your developer)\n[ ] Notice beside every form, chat, booking and sign-up\n[ ] Empty box for offers, saved with date and wording version\n[ ] Page with contact person, how to make a request, and days to answer\n[ ] Stopping offers is as easy as joining\n[ ] HTTPS on every page. Form entries not open to the public\n[ ] Backups, and one test restore\n[ ] Access logs kept for one year\n[ ] Advertising and analytics scripts load only after a yes\n[ ] App asks only for phone permissions it needs. No contact list access for a booking app\n[ ] Account deletion works, with a date for data you must keep\n\nCHILDREN (under 18)\n[ ] Could someone under 18 fill in our forms or use our app? If yes, ask the lawyer how to get verifiable parent consent first\n[ ] No tracking of children and no ads aimed at them\n\nVENDORS\n[ ] Written contract with each company that holds our data\n[ ] It covers security, telling us about a leak at once, and deletion\n\nLAWYER\n[ ] Notice and consent wording\n[ ] Which uses need consent and which do not\n[ ] What to keep for one year, and where\n[ ] Notice to existing customers after the start date\n[ ] Children's data, health data or data sent outside India, if any"
+        },
+        {
+          "t": "p",
+          "x": "Two points on that list surprise people. First, the Act and Rules never use the word \"cookie\". But visitor data that can identify a person is personal data, so asking before you load advertising scripts is the careful choice. Second, if you relied on consent before the start date, you must still send those people a notice as soon as you reasonably can (section 5)."
+        },
+        {
+          "t": "p",
+          "x": "Schools and clinics have limited exceptions to the rules on children (Fourth Schedule of the Rules). A clinic's covers health services to the child. A school's covers tracking for its educational activities or for safety. Neither covers advertising, so ask your lawyer if your use fits."
+        }
+      ]
+    },
+    {
+      "h": "What you do not need to buy",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**A Data Protection Officer.** Only for businesses the government names as Significant Data Fiduciaries. You need a named contact person.",
+            "**A consent manager.** The Act lets people use one. It does not tell a small business to buy one.",
+            "**A DPDP certificate.** We found nothing in the Act or Rules that asks an ordinary small business for one.",
+            "**A new website.** Most form builders let you change fields, add text and add an empty box."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "You may need a developer if entries are stored somewhere you cannot see, if the app has no way to delete an account, or if you cannot turn off a script. Ask for those changes by name, not for \"DPDP compliance\"."
+        },
+        {
+          "t": "p",
+          "x": "Sellers often quote the ₹250 crore fine. That is the upper limit, for failing to take reasonable security steps. Not reporting a breach can go up to ₹200 crore, breaking the rules on children also up to ₹200 crore, and most other failures up to ₹50 crore. The Board can fine only when it finds the breach significant, and it must weigh how serious it was, what you did to limit it, and what the fine would do to you (section 33). Keep dated records of what you did."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Does the DPDP Act apply to a small shop or sole proprietor?",
+      "Yes, if you hold personal data in digital form for business. That includes paper records you later type into a computer. Personal and family use is outside the Act."
+    ],
+    [
+      "Is a privacy policy page enough?",
+      "No. The notice must make sense by itself at the point where you collect data. Keep the policy page for details, contacts and how to make a request."
+    ],
+    [
+      "Can I keep messaging my old customer list?",
+      "For orders in progress, yes. For offers, check whether you can show that each person agreed. If you cannot, ask your lawyer before May 2027 how to get a fresh yes, and stop messaging anyone who asks."
+    ],
+    [
+      "Can I store customer data on servers outside India?",
+      "The Rules allow it, subject to any conditions the government sets by order (Rule 15). The government can also restrict transfers to countries it names (section 16). Write down which vendors do this."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Digital Personal Data Protection Act, 2023, MeitY (checked 23 Dec 2026)",
+      "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf"
+    },
+    {
+      "title": "Digital Personal Data Protection Rules, 2025, MeitY (checked 23 Dec 2026)",
+      "url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
+    },
+    {
+      "title": "Notification G.S.R. 843(E) on the start dates of the Act, 13 November 2025, MeitY (checked 23 Dec 2026)",
+      "url": "https://dpbi.gov.in/wp-content/uploads/2026/11/Enforcement-Timeline-for-the-DPDP-Act.pdf"
+    },
+    {
+      "title": "DPDP (Removal of Difficulties) Order, 2026, S.O. 5458(E), 5 October 2026, MeitY (checked 23 Dec 2026)",
+      "url": "https://dpbi.gov.in/wp-content/uploads/2026/11/1791395303509.pdf"
+    },
+    {
+      "title": "DPDP compliance checklist and start dates, Taxmann (checked 23 Dec 2026)",
+      "url": "https://www.taxmann.com/post/blog/dpdp-act-compliance-checklist-for-businesses"
+    },
+    {
+      "title": "Directions on reporting cyber incidents, 28 April 2022, CERT-In (checked 23 Dec 2026)",
+      "url": "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf"
+    },
+    {
+      "title": "FAQs on the Cyber Security Directions, CERT-In (checked 23 Dec 2026)",
+      "url": "https://www.cert-in.org.in/PDF/FAQs_on_CyberSecurityDirections_May2022.pdf"
+    },
+    {
+      "title": "Data Protection Board of India, status as of 21 December 2026, DPDPA.com (checked 23 Dec 2026)",
+      "url": "https://www.dpdpa.com/data-protection-board-of-india.html"
+    },
+    {
+      "title": "Data Protection Board of India portal, MeitY (checked 23 Dec 2026)",
+      "url": "https://dpbi.gov.in/"
+    }
+  ],
+  "related": [
+    "whatsapp-ai-chatbot-rules",
+    "customer-data-in-chatgpt-staff-policy",
+    "trai-rules-automated-ai-calls",
+    "whatsapp-chatbot-for-clinics"
+  ]
+}

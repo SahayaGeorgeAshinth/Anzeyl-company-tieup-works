@@ -154,7 +154,7 @@
             "**GSTR-2B:** TallyPrime can [download or import the data and compare it with your books](https://help.tallysolutions.com/gstr-2b-reconciliation/), including mismatches in value, period and document number.",
             "**Bank statements:** TallyPrime can [import statements from many banks in Excel, CSV or MT940 format and match them with your books](https://help.tallysolutions.com/bank-reconciliation-tally/). Automatic matching needs Release 6.0 or later.",
             "**Purchase bills:** Tally's [Docs by Ira](https://help.tallysolutions.com/docs-by-ira/) uses AI to turn PDF or image bills into vouchers. You must register, and it is sold in one-year packs, one of them limited to 500 pages. It doesn't support handwritten bills or languages other than English. The help page gives no price, so ask Tally. Our guide to [purchase invoice automation](/business-guides/purchase-invoice-to-tally-automation/) compares the choices.",
-            "**WhatsApp:** the [WhatsApp Business app](https://whatsappbusiness.com/products/business-app-features/) has greeting messages, away messages and saved replies. In May 2026 Meta also announced [Business AI inside the app](https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/) for eligible Indian businesses. The announcement gives no price, so check before you turn it on."
+            "**WhatsApp:** the [WhatsApp Business app](https://whatsappbusiness.com/products/business-app-features/) has greeting messages, away messages and saved replies. In May 2026 Meta also announced [Business AI inside the app](https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/) for eligible Indian businesses. Meta says it is [free each month up to an included allowance](https://whatsappbusiness.com/products/business-app-meta-one/), but the page does not give the number, so check before you turn it on."
           ]
         }
       ]
@@ -355,6 +355,10 @@
     {
       "title": "Introducing Business AI on WhatsApp for Small Businesses in India, Meta (checked 23 Dec 2026)",
       "url": "https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/"
+    },
+    {
+      "title": "Meta One on the WhatsApp Business app, WhatsApp (checked 23 Dec 2026)",
+      "url": "https://whatsappbusiness.com/products/business-app-meta-one/"
     },
     {
       "title": "Google Workspace pricing for India, Google (checked 23 Dec 2026)",

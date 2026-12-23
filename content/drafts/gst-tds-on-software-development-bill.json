@@ -1,0 +1,474 @@
+{
+  "slug": "gst-tds-on-software-development-bill",
+  "audience": "business",
+  "cluster": "Rules, payments and compliance",
+  "title": "GST and TDS on a software development bill, line by line",
+  "seo": "GST and TDS on Software Development Services",
+  "description": "A sample software bill with SAC code, 18% GST, TDS and net payable, for a GST-registered vendor and an unregistered freelancer.",
+  "query": "gst and tds on software development services",
+  "course": null,
+  "service": "custom-software",
+  "topic": "a software project quote and how it will be billed",
+  "hold": "A chartered accountant must confirm the section numbers, rates, thresholds, due dates, the 2% or 10% classification, the GST exclusion under the 2025 Act, the treatment of supplied developers as contract work and the unregistered-vendor position before this is published.",
+  "updated": "2026-12-23",
+  "intro": [
+    "A GST-registered software vendor adds 18% GST to the fee. If you have to deduct TDS, you normally take 2% of the fee before GST and pay the vendor the rest. On a ₹2,00,000 fee, the bill is ₹2,36,000, the TDS is ₹4,000 and you pay ₹2,32,000.",
+    "The 2% treats the work as a technical service. Some software bills can fall under 10%, so ask your chartered accountant (CA) to confirm the type of work once, before the first payment. This is general information for payments to vendors in India, as on 23 December 2026. It is not tax advice."
+  ],
+  "takeaways": [
+    "The old section 194J is now section 393(1), Table Sl. No. 6(iii), for amounts paid or credited from 1 April 2026.",
+    "Work out TDS on the fee, not on the GST, when GST is shown separately.",
+    "A vendor without GST registration can't charge GST. TDS can still apply.",
+    "Many small proprietors don't have to deduct TDS at all. Check last year's turnover.",
+    "No valid PAN usually means 20% TDS, so collect it with the quote."
+  ],
+  "sections": [
+    {
+      "h": "The sample bill, line by line",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example: both vendors and all amounts are invented. The buyer is a company in Bengaluru, paying for one stage of an order management system. Vendor A is registered for GST in Karnataka. Vendor B is a freelancer below the registration limit."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line on the bill",
+            "Vendor A, registered",
+            "Vendor B, not registered",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "Document",
+              "Tax invoice, number and date",
+              "Invoice or bill, number and date",
+              "Only a registered vendor can issue a tax invoice"
+            ],
+            [
+              "Vendor",
+              "Name, address, GSTIN, PAN",
+              "Name, address, PAN",
+              "Look up the GSTIN on the GST portal. The name should match"
+            ],
+            [
+              "Buyer",
+              "Your legal name, address, GSTIN",
+              "Your legal name and address",
+              "A wrong GSTIN can cost you the credit"
+            ],
+            [
+              "Description",
+              "Order management system, stage 2: billing screens, accepted 10 Dec 2026",
+              "Same",
+              "Name the work. \"Software charges\" makes the TDS type hard to decide"
+            ],
+            [
+              "SAC code",
+              "998314",
+              "Not needed",
+              "See the note below"
+            ],
+            [
+              "Fee (taxable value)",
+              "₹2,00,000",
+              "₹2,00,000",
+              "**This is the TDS base**"
+            ],
+            [
+              "CGST 9%",
+              "₹18,000",
+              "None",
+              "Same state: CGST plus SGST"
+            ],
+            [
+              "SGST 9%",
+              "₹18,000",
+              "None",
+              "Different state: one line, IGST 18%, ₹36,000"
+            ],
+            [
+              "**Bill total**",
+              "**₹2,36,000**",
+              "**₹2,00,000**",
+              ""
+            ],
+            [
+              "Less TDS at 2%",
+              "₹4,000",
+              "₹4,000",
+              "You deduct this. It is not a discount"
+            ],
+            [
+              "**You pay the vendor**",
+              "**₹2,32,000**",
+              "**₹1,96,000**",
+              "Pay the TDS to the government separately"
+            ]
+          ],
+          "caption": "The TDS lines are your calculation. They don't have to appear on the vendor's bill."
+        },
+        {
+          "t": "p",
+          "x": "The official GST guide for the IT sector gives [18% as the rate on IT services](https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-faq-it-ite.pdf) and treats custom development as a service. SAC 998314 is the code for [IT design and development services](https://www.indiafilings.com/learn/sac-code-gst-rate-it-services), and [Busy's rate page](https://busy.in/sac-code-998314/) shows it still at 18% after the September 2025 rate changes. A vendor with turnover up to ₹5 crore needs [only four digits](https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-78-central-tax-english-2020.pdf) on a business invoice, so \"9983\" alone is not a mistake. [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html) lists everything a tax invoice must show."
+        },
+        {
+          "t": "p",
+          "x": "If you have to deduct TDS, both vendors get the same treatment on the same fee. The GST line is the only difference."
+        }
+      ]
+    },
+    {
+      "h": "Do you have to deduct TDS?",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Who is paying",
+            "Deduct TDS on a software bill?"
+          ],
+          "rows": [
+            [
+              "Company, LLP, partnership firm, trust or society",
+              "Yes, once the vendor's fees cross ₹50,000 in the tax year (April to March)"
+            ],
+            [
+              "Proprietor or HUF with **last year's** turnover above ₹1 crore in business, or receipts above ₹50 lakh in a profession",
+              "Yes, same limit"
+            ],
+            [
+              "Smaller proprietor or HUF",
+              "Usually no. A separate 2% rule starts when contract work or professional fees to one person cross ₹50 lakh in a year"
+            ],
+            [
+              "An individual paying purely for personal use",
+              "No, below the same ₹50 lakh limit"
+            ]
+          ],
+          "caption": "From section 393 and the definition of \"specified person\" in section 402 of the Income-tax Act, 2025."
+        },
+        {
+          "t": "p",
+          "x": "The limits are in [section 393(1), Table Sl. No. 6](https://eztax.in/income-tax-act-2025/section-393), and the turnover test is in [section 402(37)](https://www.aubsp.com/income-tax-act-2025-section-402/). The income tax portal says [rates and thresholds did not change](https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20tds%20compliance-faq?mobile-app=1) when the new Act began, only the section numbers."
+        },
+        {
+          "t": "p",
+          "x": "Deduct when you record the bill or when you pay it, whichever comes first. So an advance counts. If you already know the project will cross ₹50,000 this year, ask your CA about deducting from the first payment, even if that one is small."
+        }
+      ]
+    },
+    {
+      "h": "2% or 10%? Decide the type of work first",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The rate depends on what you are buying, not on what the vendor calls itself. Your accounting software will ask for one of these:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "What the bill is for",
+            "Likely entry",
+            "Rate",
+            "Old section",
+            "Code"
+          ],
+          "rows": [
+            [
+              "Building, changing or testing software for you",
+              "Technical services, 6(iii)",
+              "2%",
+              "194J",
+              "1026"
+            ],
+            [
+              "Advice, audit or expert opinion from a professional",
+              "Professional services, 6(iii)",
+              "10%",
+              "194J",
+              "1027"
+            ],
+            [
+              "Developers supplied by a firm, who work under your supervision",
+              "Contractor (supply of manpower), 6(i)",
+              "1% if the vendor is an individual or HUF, otherwise 2%",
+              "194C or 194J",
+              "1023 or 1024"
+            ],
+            [
+              "Routine work under a contract, such as data entry",
+              "Contractor, 6(i)",
+              "1% if the vendor is an individual or HUF, otherwise 2%",
+              "194C",
+              "1023 or 1024"
+            ],
+            [
+              "Paying for the right to use someone's software or code",
+              "May be royalty, 6(iii)",
+              "10%",
+              "194J",
+              "Ask your CA"
+            ]
+          ],
+          "caption": "Our reading, for discussion with your CA. The \"old section\" column is only for matching past records. The contractor entry has its own limits: ₹30,000 for one payment or ₹1,00,000 in a year."
+        },
+        {
+          "t": "p",
+          "x": "The row on supplied developers changed in 2026. The Finance Act, 2026 [added supply of manpower to contract work](https://taxguru.in/chartered-accountant/finance-act-2026-56-key-amendments-related-icnome-tax.html) from 1 April 2026. The [Finance Bill](https://www.indiabudget.gov.in/doc/finance_bill.pdf) worded it as people who work under your supervision, control or direction. A firm that builds and delivers the system with its own team is a different case."
+        },
+        {
+          "t": "p",
+          "x": "The codes come from [RazorpayX Payroll's list](https://razorpay.com/payroll/new-tds-tcs-section-codes-india-2026/). Tax guides commonly place [software development under technical services](https://busy.in/tds/section-393-tds-on-professional-and-technical-fees-rates-threshold-due-dates-and-compliance-guide-for-tax-year-2026-27/) at 2%. There is one catch. The 2% rate excludes anything that is a \"professional service\". That term covers professions notified for [section 402 or section 62](https://www.aubsp.com/income-tax-act-2025-section-402/), and section 62 now [names information technology](https://www.aubsp.com/income-tax-act-2025-section-62/) as a profession. The question is not new: the tax department [notified information technology as a profession in 2001](https://taxguru.in/income-tax/notification-no385e-income-tax-dated-452001.html), for a rule that section 194J also used. So a tax officer could argue for 10%, and the risk looks higher when you pay an individual developer for personal expertise."
+        },
+        {
+          "t": "note",
+          "x": "On a ₹2,00,000 fee, the gap between 2% and 10% is ₹16,000. If you deduct too little, you can owe the shortfall with interest. Get your CA's view in writing once for each vendor, and keep it with the agreement."
+        },
+        {
+          "t": "p",
+          "x": "If one bill mixes development, advice and a licence, ask the vendor to show each on its own line. Your CA can then apply a rate to each."
+        }
+      ]
+    },
+    {
+      "h": "What you pay at each rate",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "TDS rate",
+            "TDS on ₹2,00,000",
+            "Pay vendor A (with GST)",
+            "Pay vendor B (no GST)"
+          ],
+          "rows": [
+            [
+              "2%, technical",
+              "₹4,000",
+              "₹2,32,000",
+              "₹1,96,000"
+            ],
+            [
+              "10%, professional",
+              "₹20,000",
+              "₹2,16,000",
+              "₹1,80,000"
+            ],
+            [
+              "20%, no valid PAN",
+              "₹40,000",
+              "₹1,96,000",
+              "₹1,60,000"
+            ]
+          ],
+          "caption": "Vendor A's bill is ₹2,36,000 and vendor B's is ₹2,00,000."
+        },
+        {
+          "t": "p",
+          "x": "For your own bill:"
+        },
+        {
+          "t": "copy",
+          "label": "Net payable formula for Excel or Google Sheets",
+          "x": "A2 = fee before GST          (200000)\nB2 = GST rate on the bill    (18% or 0%)\nC2 = TDS rate from your CA   (2%, 10% or 0%)\n\nTDS to deposit:      =ROUND(A2*C2,0)\nPay the vendor:      =ROUND(A2*(1+B2),0)-ROUND(A2*C2,0)"
+        },
+        {
+          "t": "p",
+          "x": "A common mistake is taking 2% of ₹2,36,000, which gives ₹4,720 instead of ₹4,000. The tax department's [Circular 23 of 2017](https://itatonline.org/info/wp-content/uploads/2017/07/CBDT-Circular-23-TDS-GST.pdf) says to leave GST out when the agreement or contract shows it separately. It was issued under the old Act. Old circulars [continue unless they conflict with the new one](https://www.taxmann.com/post/blog/section-536-repeal-and-savings-income-tax-act-2025). So write \"₹2,00,000 plus GST at 18%\" in the agreement as well as on the bill, not \"₹2,36,000 all inclusive\"."
+        }
+      ]
+    },
+    {
+      "h": "GST: when it is a real cost to you",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**You are GST-registered and use the software for taxable business.** You can usually claim the ₹36,000 as input tax credit. Your real cost is then ₹2,00,000.",
+            "**You are not registered.** You can't claim it. Your real cost is ₹2,36,000, so compare quotes with GST included.",
+            "**Your vendor is not registered.** Suppliers must register once yearly turnover crosses [₹20 lakh](https://tallysolutions.com/gst/gst-limit-registration-threshold-india/), or ₹10 lakh in some special category states. Below that, no GST on the bill is normal."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "To claim the credit, you need a proper tax invoice, you must have received the service, and the vendor must have paid the tax ([section 16, CGST Act](https://cbic-gst.gov.in/pdf/CGST-Act-Updated-31082021.pdf)). The bill should also [show in your GSTR-2B](https://tallysolutions.com/gst/section-16-cgst-act-itc-eligibility/), the monthly credit statement on the GST portal. You also have to pay the vendor, including the GST, within 180 days of the invoice date, or add the credit back with interest."
+        },
+        {
+          "t": "p",
+          "x": "If a vendor without a GSTIN adds \"GST 18%\", don't pay that line. [Section 32](https://cbic-gst.gov.in/pdf/CGST-Act-Updated-31082021.pdf) says an unregistered person can't collect tax. A vendor on the composition scheme can't show GST either. It gives a bill of supply, and you get no credit."
+        },
+        {
+          "t": "p",
+          "x": "You may also read that you must pay GST yourself when the vendor is unregistered. An older [official guide](https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-faq-it-ite.pdf) still says so. The law was later changed to cover only [notified buyers and purchases, mainly real estate promoters](https://taxguru.in/goods-and-service-tax/gst-reverse-charge-section-9-4-abeyance-amendment-revival.html). Ask your CA to confirm this for your business."
+        }
+      ]
+    },
+    {
+      "h": "After you deduct: dates and papers",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "What",
+            "When"
+          ],
+          "rows": [
+            [
+              "Deposit the TDS",
+              "By the 7th of the next month. For March, by 30 April"
+            ],
+            [
+              "File Form 140 (was 26Q)",
+              "31 July, 31 October, 31 January and 31 May"
+            ],
+            [
+              "Give the vendor Form 131 (was 16A)",
+              "15 August, 15 November, 15 February and 15 June"
+            ]
+          ],
+          "caption": "For ordinary deductors paying vendors in India. Proprietors under the ₹50 lakh rule use Form 141 instead."
+        },
+        {
+          "t": "p",
+          "x": "The dates are from guides by [CAclubIndia](https://www.caclubindia.com/articles/194j-tds-with-new-updates-in-fy-202627-55177.asp) and [Busy](https://busy.in/tds/section-393-tds-on-professional-and-technical-fees-rates-threshold-due-dates-and-compliance-guide-for-tax-year-2026-27/). The tax portal has a guide to [Form 141](https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/form-141-challan-cum-statement-deduction-tax-us-3931-UM). You need a tax deduction number (TAN) before you deposit. [Section 397](https://www.aaptaxlaw.com/income-tax-act-2025/section-397-income-tax-act-2025-tds-tcs-compliance-reporting-tan-pan.html) exempts proprietors who deduct only under the ₹50 lakh rule. The same section sets the 20% rate for a missing or invalid PAN."
+        },
+        {
+          "t": "p",
+          "x": "Skipping TDS costs more than doing it. The [income tax portal](https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20tds%20compliance-faq?mobile-app=1) lists interest of 1% a month for not deducting and 1.5% a month for deducting but not depositing. It also gives an example where 30% of a ₹5 lakh fee, or ₹1,50,000, is disallowed as a business expense."
+        }
+      ]
+    },
+    {
+      "h": "Checklist before you approve the payment",
+      "blocks": [
+        {
+          "t": "copy",
+          "label": "Software bill check",
+          "x": "SOFTWARE BILL CHECK\nVendor: ____________   Bill no.: ________   Date: ________\n\nBILL\n[ ] Names the project and the stage we accepted\n[ ] Our legal name and GSTIN are correct\n[ ] Fee and GST are on separate lines\n[ ] GSTIN checked on the GST portal (if GST is charged)\n[ ] No GSTIN? Then no GST on the bill\n[ ] CGST + SGST if same state, IGST if different state\n[ ] SAC starts with 9983\n\nTDS\n[ ] Do we have to deduct? yes / no (last year's turnover: ________)\n[ ] Total fees to this vendor since 1 April: ________\n[ ] Type agreed with our CA: technical 2% / professional 10% / other ____\n[ ] Vendor's PAN on file, and it is valid\n[ ] TDS worked out on the fee, not on fee + GST\n\nPAYMENT\nFee ________ + GST ________ - TDS ________ = pay ________\n[ ] TDS deposited on: ________\n[ ] Form 131 sent to vendor on: ________"
+        },
+        {
+          "t": "p",
+          "x": "You don't need custom software for this. Accounting packages can record the GST and TDS on a vendor bill, and a small firm can use the formula above. For the price itself, see [what custom software costs in India](/business-guides/custom-software-development-cost-india/). To tie each bill to finished work, see [fixed price or hourly contracts](/business-guides/fixed-price-vs-time-and-material/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Our vendor's bill still says section 194J. Is it invalid?",
+      "The section on the vendor's bill doesn't decide your TDS. For amounts paid or credited from 1 April 2026, use section 393(1) and the new code in your own challan and return. For a bill you recorded by 31 March 2026, the old Act still applies."
+    ],
+    [
+      "Does TDS reduce what the vendor earns?",
+      "No. It is tax paid in advance under the vendor's PAN. The vendor sets it off when filing its return, so send Form 131 on time."
+    ],
+    [
+      "What about GST TDS?",
+      "That is a different deduction, under section 51 of the CGST Act. It is for government bodies and other notified buyers. An ordinary private business doesn't deduct it."
+    ],
+    [
+      "Do these rates apply to a developer outside India?",
+      "No. Payments to non-residents have separate TDS rules and rates, and GST may be payable by you. Speak to a CA before you send the money."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Income-tax Act 2025, section 393 text, EZTax (checked 23 Dec 2026)",
+      "url": "https://eztax.in/income-tax-act-2025/section-393"
+    },
+    {
+      "title": "Income-tax Act 2025, section 402 text, AUBSP (checked 23 Dec 2026)",
+      "url": "https://www.aubsp.com/income-tax-act-2025-section-402/"
+    },
+    {
+      "title": "Income-tax Act 2025, section 62 text, AUBSP (checked 23 Dec 2026)",
+      "url": "https://www.aubsp.com/income-tax-act-2025-section-62/"
+    },
+    {
+      "title": "Income-tax Act 2025, section 397 explained, AAP Tax Law (checked 23 Dec 2026)",
+      "url": "https://www.aaptaxlaw.com/income-tax-act-2025/section-397-income-tax-act-2025-tds-tcs-compliance-reporting-tan-pan.html"
+    },
+    {
+      "title": "TDS compliance FAQs, Income Tax Department e-filing portal (checked 23 Dec 2026)",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20tds%20compliance-faq?mobile-app=1"
+    },
+    {
+      "title": "CBDT Circular 23 of 2017, copy on itatonline.org (checked 23 Dec 2026)",
+      "url": "https://itatonline.org/info/wp-content/uploads/2017/07/CBDT-Circular-23-TDS-GST.pdf"
+    },
+    {
+      "title": "Section 536, repeal and savings, Taxmann (checked 23 Dec 2026)",
+      "url": "https://www.taxmann.com/post/blog/section-536-repeal-and-savings-income-tax-act-2025"
+    },
+    {
+      "title": "TDS on professional and technical fees, 2026-27, Busy (checked 23 Dec 2026)",
+      "url": "https://busy.in/tds/section-393-tds-on-professional-and-technical-fees-rates-threshold-due-dates-and-compliance-guide-for-tax-year-2026-27/"
+    },
+    {
+      "title": "194J TDS updates for 2026-27, CAclubIndia (checked 23 Dec 2026)",
+      "url": "https://www.caclubindia.com/articles/194j-tds-with-new-updates-in-fy-202627-55177.asp"
+    },
+    {
+      "title": "New TDS codes from 1 April 2026, RazorpayX Payroll (checked 23 Dec 2026)",
+      "url": "https://razorpay.com/payroll/new-tds-tcs-section-codes-india-2026/"
+    },
+    {
+      "title": "GST FAQ for IT and ITES, GST Council (checked 23 Dec 2026)",
+      "url": "https://gstcouncil.gov.in/sites/default/files/2024-02/sectoral-faq-it-ite.pdf"
+    },
+    {
+      "title": "CGST Act 2017, CBIC copy updated to 31 August 2021 (checked 23 Dec 2026)",
+      "url": "https://cbic-gst.gov.in/pdf/CGST-Act-Updated-31082021.pdf"
+    },
+    {
+      "title": "CGST Rule 46, tax invoice, CBIC (checked 23 Dec 2026)",
+      "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html"
+    },
+    {
+      "title": "Notification 78/2020, HSN digits, GST Council (checked 23 Dec 2026)",
+      "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-78-central-tax-english-2020.pdf"
+    },
+    {
+      "title": "SAC code 998314, Busy (checked 23 Dec 2026)",
+      "url": "https://busy.in/sac-code-998314/"
+    },
+    {
+      "title": "GST registration limits, Tally Solutions (checked 23 Dec 2026)",
+      "url": "https://tallysolutions.com/gst/gst-limit-registration-threshold-india/"
+    },
+    {
+      "title": "Reverse charge under section 9(4), TaxGuru (checked 23 Dec 2026)",
+      "url": "https://taxguru.in/goods-and-service-tax/gst-reverse-charge-section-9-4-abeyance-amendment-revival.html"
+    },
+    {
+      "title": "Finance Act 2026, key income tax amendments, TaxGuru (checked 23 Dec 2026)",
+      "url": "https://taxguru.in/chartered-accountant/finance-act-2026-56-key-amendments-related-icnome-tax.html"
+    },
+    {
+      "title": "Finance Bill 2026, clause on the definition of work, Ministry of Finance (checked 23 Dec 2026)",
+      "url": "https://www.indiabudget.gov.in/doc/finance_bill.pdf"
+    },
+    {
+      "title": "Notification 385(E) of 2001, information technology, copy on TaxGuru (checked 23 Dec 2026)",
+      "url": "https://taxguru.in/income-tax/notification-no385e-income-tax-dated-452001.html"
+    },
+    {
+      "title": "Form 141 guide, Income Tax Department e-filing portal (checked 23 Dec 2026)",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/form-141-challan-cum-statement-deduction-tax-us-3931-UM"
+    },
+    {
+      "title": "SAC codes for IT services, IndiaFilings (checked 23 Dec 2026)",
+      "url": "https://www.indiafilings.com/learn/sac-code-gst-rate-it-services"
+    },
+    {
+      "title": "Section 16 and input tax credit, Tally Solutions (checked 23 Dec 2026)",
+      "url": "https://tallysolutions.com/gst/section-16-cgst-act-itc-eligibility/"
+    }
+  ],
+  "related": [
+    "custom-software-development-cost-india",
+    "fixed-price-vs-time-and-material",
+    "software-agreement-source-code-ownership-india",
+    "freelancer-vs-agency-software-project"
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "slug": "custom-whatsapp-chatbot-vs-wati-aisensy-interakt",
+  "audience": "business",
+  "cluster": "WhatsApp for business",
+  "title": "Custom WhatsApp chatbot or WATI, AiSensy and Interakt?",
+  "seo": "Custom WhatsApp chatbot vs WATI, AiSensy, Interakt",
+  "description": "One month's messages priced on Interakt, WATI, AiSensy and a custom bot, with Meta's charge shown apart, and a table for choosing by staff and software.",
+  "query": "custom chatbot vs wati vs aisensy vs interakt",
+  "course": null,
+  "service": "whatsapp-chatbot",
+  "topic": "Custom WhatsApp chatbot or a ready tool",
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "Most small businesses should buy a ready tool. For the same 10,000 messages and three staff, Interakt comes to ₹5,644 a month, WATI to ₹7,059 and AiSensy to ₹7,195, before GST. A custom bot costs about ₹7,861 a month to run on our example figures, and you pay to build it first. Go custom only when the bot must work with software the tools cannot connect to, or follow rules they cannot handle.",
+    "Please read this knowing that Anzeyl sells the custom option. We do not sell these three tools. Their prices are from their own pages, read on 23 December 2026. We compared published prices and features, and did not test the tools."
+  ],
+  "takeaways": [
+    "Meta's charge is the same ₹2,531 in every column of our example. The plan, extra logins and add-ons make the difference.",
+    "Staff count changes the answer. With 10 staff, WATI goes from ₹7,059 to ₹15,968 a month. Interakt stays at ₹5,644.",
+    "Check which plan can read data from your own software. It is often not the cheapest one.",
+    "There is a middle way: keep the ready tool and pay a developer only for the one missing connection.",
+    "Under Meta's new account rules, you can change provider without moving your number."
+  ],
+  "sections": [
+    {
+      "h": "The same month, priced four ways",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The example is an invented shop with one number and three staff. In a month it sends 2,000 offers, 1,500 order updates, 500 OTPs and 6,000 ordinary replies. The bot greets 1,500 chats. It is a simple bot with buttons, without AI."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Before GST",
+            "Interakt Growth",
+            "WATI Growth",
+            "AiSensy Basic",
+            "Custom bot"
+          ],
+          "rows": [
+            [
+              "Meta's charge",
+              "₹2,531.20",
+              "₹2,531.20",
+              "₹2,531.20",
+              "₹2,531.20"
+            ],
+            [
+              "Provider's markup on messages",
+              "₹313.80",
+              "₹529.20",
+              "₹663.80",
+              "None"
+            ],
+            [
+              "Monthly plan",
+              "₹2,799",
+              "₹2,999",
+              "₹1,500",
+              "None"
+            ],
+            [
+              "Bot extras",
+              "None",
+              "₹1,000",
+              "₹2,500",
+              "None"
+            ],
+            [
+              "Hosting and technical care",
+              "In the plan",
+              "In the plan",
+              "In the plan",
+              "₹5,330"
+            ],
+            [
+              "**Total, 3 staff**",
+              "**₹5,644.00**",
+              "**₹7,059.40**",
+              "**₹7,195.00**",
+              "**₹7,861.20**"
+            ],
+            [
+              "With 18% GST",
+              "₹6,659.92",
+              "₹8,330.09",
+              "₹8,490.10",
+              "₹9,276.22"
+            ],
+            [
+              "**Total, 10 staff**",
+              "**₹5,644.00**",
+              "**₹15,968.20** (on Pro)",
+              "**₹10,195.00**",
+              "**₹7,861.20**"
+            ],
+            [
+              "Build cost",
+              "None",
+              "None",
+              "None",
+              "Extra, paid first"
+            ]
+          ],
+          "caption": "From the [Interakt](https://www.interakt.shop/pricing/), [WATI](https://www.wati.io/en/pricing/) and [AiSensy](https://aisensy.com/pricing) price pages, WATI's [rate card](https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf) dated 1 October 2026, and [Meta's rupee rates](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing). All read on 23 December 2026, at monthly billing. Interakt's page says \"+taxes\". The other two do not say whether GST is included, so we added it."
+        },
+        {
+          "t": "p",
+          "x": "What sits behind the numbers:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**The first 1,000 replies are free** on each number, with all of them. We charge the other 5,000.",
+            "**WATI counts bot starts.** Growth includes 1,000 automation triggers a month, and 1,000 more cost ₹1,000. We assume one trigger for each chat. A bot with several rules can use more.",
+            "**WATI Growth stops at 3 staff.** For 10 you need Pro at ₹6,499 with 5 logins, plus 5 more at ₹1,299 each. Pro has cheaper marketing messages (₹0.9926) and 2,000 triggers.",
+            "**AiSensy sells the button bot separately,** at ₹2,500 a month for up to 5 flows. Basic includes 6 logins. More cost ₹750 each.",
+            "**Custom means a direct link to Meta.** ₹1,330 is hosting. ₹4,000 is four hours of technical care at an example ₹1,000 an hour. Both come from our [chatbot cost guide](/business-guides/ai-chatbot-cost-india/). They are not Anzeyl's prices. An inbox for staff is not included."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "WATI and Interakt show quarterly prices first, which look lower. AI replies have their own limits and prices. The same cost guide covers them."
+        }
+      ]
+    },
+    {
+      "h": "Put in your own numbers",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Paste this into cell A1 of Excel or Google Sheets. Change only column B. \"Not possible\" means the plan does not sell that many logins."
+        },
+        {
+          "t": "copy",
+          "label": "WhatsApp tool comparison sheet",
+          "x": "Line\tYour number\tInterakt Growth\tInterakt Advanced\tWati Growth\tWati Pro\tAiSensy Basic + flows\tCustom (Meta's rates)\nMarketing messages\t2000\t0.958\t0.949\t1.0357\t0.9926\t1.09\t0.8631\nUtility messages\t1500\t0.15\t0.14\t0.1495\t0.1495\t0.145\t0.115\nAuthentication (OTP)\t500\t0.128\t0.127\t0.1495\t0.1495\t0.145\t0.115\nService (ordinary replies)\t6000\t0.128\t0.127\t0.138\t0.138\t0.145\t0.115\nChats started with the bot; free ones in the plan\t1500\t9999999\t9999999\t1000\t2000\t9999999\t9999999\nStaff logins; logins in the plan\t3\t999\t999\t3\t5\t6\t999\nPrice of one more login\t\t0\t0\tnot sold\t1299\t750\t0\nPlan and bot add-on, billed monthly\t\t2799\t3799\t2999\t6499\t4000\t0\nHosting and technical care\t\t0\t0\t0\t0\t0\t5330\n\nMeta's charge\t\t=$B2*$H2+$B3*$H3+$B4*$H4+MAX(0,$B5-1000)*$H5\t=$B2*$H2+$B3*$H3+$B4*$H4+MAX(0,$B5-1000)*$H5\t=$B2*$H2+$B3*$H3+$B4*$H4+MAX(0,$B5-1000)*$H5\t=$B2*$H2+$B3*$H3+$B4*$H4+MAX(0,$B5-1000)*$H5\t=$B2*$H2+$B3*$H3+$B4*$H4+MAX(0,$B5-1000)*$H5\t=$B2*$H2+$B3*$H3+$B4*$H4+MAX(0,$B5-1000)*$H5\nProvider's markup\t\t=$B2*C2+$B3*C3+$B4*C4+MAX(0,$B5-1000)*C5-C12\t=$B2*D2+$B3*D3+$B4*D4+MAX(0,$B5-1000)*D5-D12\t=$B2*E2+$B3*E3+$B4*E4+MAX(0,$B5-1000)*E5-E12\t=$B2*F2+$B3*F3+$B4*F4+MAX(0,$B5-1000)*F5-F12\t=$B2*G2+$B3*G3+$B4*G4+MAX(0,$B5-1000)*G5-G12\t=$B2*H2+$B3*H3+$B4*H4+MAX(0,$B5-1000)*H5-H12\nExtra bot triggers\t\t=ROUNDUP(MAX(0,$B6-C6)/1000,0)*1000\t=ROUNDUP(MAX(0,$B6-D6)/1000,0)*1000\t=ROUNDUP(MAX(0,$B6-E6)/1000,0)*1000\t=ROUNDUP(MAX(0,$B6-F6)/1000,0)*1000\t=ROUNDUP(MAX(0,$B6-G6)/1000,0)*1000\t=ROUNDUP(MAX(0,$B6-H6)/1000,0)*1000\nExtra logins\t\t=IF($B7<=C7,0,IF(ISNUMBER(C8),($B7-C7)*C8,\"no\"))\t=IF($B7<=D7,0,IF(ISNUMBER(D8),($B7-D7)*D8,\"no\"))\t=IF($B7<=E7,0,IF(ISNUMBER(E8),($B7-E7)*E8,\"no\"))\t=IF($B7<=F7,0,IF(ISNUMBER(F8),($B7-F7)*F8,\"no\"))\t=IF($B7<=G7,0,IF(ISNUMBER(G8),($B7-G7)*G8,\"no\"))\t=IF($B7<=H7,0,IF(ISNUMBER(H8),($B7-H7)*H8,\"no\"))\nTotal before GST\t\t=IFERROR(C9+C10+C12+C13+C14+C15,\"Not possible\")\t=IFERROR(D9+D10+D12+D13+D14+D15,\"Not possible\")\t=IFERROR(E9+E10+E12+E13+E14+E15,\"Not possible\")\t=IFERROR(F9+F10+F12+F13+F14+F15,\"Not possible\")\t=IFERROR(G9+G10+G12+G13+G14+G15,\"Not possible\")\t=IFERROR(H9+H10+H12+H13+H14+H15,\"Not possible\")\nTotal with 18% GST\t\t=IFERROR(C16*1.18,\"Not possible\")\t=IFERROR(D16*1.18,\"Not possible\")\t=IFERROR(E16*1.18,\"Not possible\")\t=IFERROR(F16*1.18,\"Not possible\")\t=IFERROR(G16*1.18,\"Not possible\")\t=IFERROR(H16*1.18,\"Not possible\")"
+        },
+        {
+          "t": "p",
+          "x": "Send mostly offers? Then the message rate matters most. Have many staff? Then look at logins first."
+        }
+      ]
+    },
+    {
+      "h": "Choose by software and staff",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Your situation",
+            "Best start",
+            "Why"
+          ],
+          "rows": [
+            [
+              "One or two people, a few chats a day, nothing to connect",
+              "The free WhatsApp Business app",
+              "No plan to pay. See [app or API](/business-guides/whatsapp-business-app-vs-api/)"
+            ],
+            [
+              "Up to 5 staff. Offers, menus and a shared inbox",
+              "Any of the three tools",
+              "This is what they are made for"
+            ],
+            [
+              "6 or more staff, simple questions",
+              "Interakt first, then price the others",
+              "No charge for extra logins"
+            ],
+            [
+              "Shopify, WooCommerce, Google Sheets, Zoho or HubSpot",
+              "The tool with a ready connection on the plan you will buy",
+              "Someone else keeps it working"
+            ],
+            [
+              "Your own software, and it can share data through an API",
+              "A tool, plus a small connection built by a developer",
+              "You keep the inbox and pay for one piece"
+            ],
+            [
+              "Software with no way in, such as a program on one office PC",
+              "A small custom link first, then decide",
+              "No bot can answer until the data can be reached"
+            ],
+            [
+              "The bot must change records, follow many rules, or use several systems",
+              "Custom",
+              "Tool flows become hard to test and repair"
+            ]
+          ]
+        },
+        {
+          "t": "h3",
+          "x": "Which plan can read your software?"
+        },
+        {
+          "t": "p",
+          "x": "Many buyers find this out after paying. A bot that says \"your order left today\" must fetch that fact during the chat."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Plan, billed monthly",
+            "Your software can send messages through it",
+            "The bot can fetch data during a chat"
+          ],
+          "rows": [
+            [
+              "Interakt Growth, ₹2,799",
+              "Yes",
+              "Not listed. Simple flows only"
+            ],
+            [
+              "Interakt Advanced, ₹3,799",
+              "Yes",
+              "Yes, API calls inside the flow"
+            ],
+            [
+              "WATI Growth, ₹2,999",
+              "Yes, 10,000 calls a month",
+              "No webhooks. 2 ready connections"
+            ],
+            [
+              "WATI Pro, ₹6,499",
+              "Yes, 2 lakh calls a month",
+              "Yes, through webhooks. 5 ready connections"
+            ],
+            [
+              "AiSensy Basic, ₹1,500",
+              "Yes, for templates",
+              "Its AI agent add-on (₹1,350 a month) lists API connections. For button flows, ask"
+            ]
+          ],
+          "caption": "An API lets two programs talk. A webhook sends news from one program to another as it happens. From the same price pages, 23 December 2026."
+        },
+        {
+          "t": "p",
+          "x": "So a fair rival to a custom bot is often Interakt Advanced. On our example it comes to ₹6,605.50 a month before GST."
+        }
+      ]
+    },
+    {
+      "h": "When does custom pay back?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "One software company, [Codingclave](https://codingclave.com/blog/ai-chatbot-development-cost-india-2026), lists a simple bot with fixed answers at ₹35,000 to ₹1.25 lakh, and a WhatsApp AI bot at ₹2 lakh to ₹5.5 lakh, with GST extra. It also sells a WhatsApp product. We use the top of the first range and the bottom of the second. An AI bot also has AI charges each month, which are not counted here."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Compared with",
+            "Custom saves each month",
+            "₹1.25 lakh comes back in",
+            "₹2 lakh comes back in"
+          ],
+          "rows": [
+            [
+              "Interakt Growth, any staff count",
+              "Nothing. It costs ₹2,217 more",
+              "Never",
+              "Never"
+            ],
+            [
+              "AiSensy, 10 staff",
+              "₹2,334",
+              "About 4.5 years",
+              "About 7 years"
+            ],
+            [
+              "WATI Pro, 10 staff",
+              "₹8,107",
+              "About 15 months",
+              "About 2 years"
+            ]
+          ],
+          "caption": "Running costs only, before GST, from the first table."
+        },
+        {
+          "t": "p",
+          "x": "Lower bills rarely justify a build. In the WATI row, moving to Interakt would save more, ₹10,324 a month, with nothing to build. Saved staff time is a better reason. Say staff look up 40 orders a day at 3 minutes each, for 26 days. That is 52 hours a month. At ₹150 an hour it is worth ₹7,800."
+        },
+        {
+          "t": "p",
+          "x": "Before you spend ₹2 lakh to save that, price the middle way. Codingclave [lists](https://codingclave.com/blog/wati-vs-interakt-vs-aisensy-2026) a starter connection between one of these tools and one store or CRM at ₹7,999 to ₹15,000. GST is extra. You also need a plan whose bot can fetch data. Interakt Advanced costs about ₹960 a month more than Growth in our example. Even at ₹15,000, the saved time covers both in a little over two months. Your software may be harder to connect, so get a quote for your own case and check that it includes the look-up during a chat."
+        },
+        {
+          "t": "p",
+          "x": "Custom has two more costs that quotes often leave out. Staff need an inbox to reply from, so ask if it is included. And somebody must fix the bot when Meta or your software changes."
+        }
+      ]
+    },
+    {
+      "h": "Test a tool for one week before you pay for a year",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "WATI offers a 7-day trial and Interakt has a free trial. AiSensy has a free plan, but it cannot send broadcasts and the bot is a paid add-on. Use the time for this:"
+        },
+        {
+          "t": "copy",
+          "label": "Trial week checklist",
+          "x": "TRIAL WEEK CHECKLIST FOR A WHATSAPP TOOL\nDo this on the exact plan you will buy, not on a higher trial plan.\n\n1. Send 10 real customer questions, in the words customers use. Pass: 8 or more get a right answer.\n2. Ask it for one thing only your software knows, such as the status of an order. Pass: the answer matches your software.\n3. Type \"I want to talk to a person\". Pass: a staff phone gets an alert, and the bot stops replying in that chat.\n4. Log in every staff member on the same afternoon. Pass: nobody is locked out, and no extra charge appears.\n5. Send one marketing, one utility and one ordinary message. Pass: the wallet falls by the rate you were told.\n6. Change a price in one bot answer yourself. Pass: done in 10 minutes, without calling support.\n7. Export your contacts and chats. Pass: you get a file you can open.\n8. Ask support in writing: what happens when the plan's bot, AI or message limit is used up? Pass: a clear answer within one working day.\n9. Ask in writing: is the WhatsApp account in our own Meta business portfolio? Pass: yes, and you can see it there."
+        },
+        {
+          "t": "p",
+          "x": "If a tool passes all nine, buy it. You do not need us. If it fails only number 2, ask about a small connection. If it fails 2 and 3 on every plan you can afford, get a custom quote. Pay monthly at first. WATI's page says it gives no refund on payments already made, and that your card must be enabled for international payments."
+        }
+      ]
+    },
+    {
+      "h": "If you want to leave later",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**Your number.** Under [Meta's new account model](https://developers.facebook.com/documentation/business-messaging/whatsapp/account-model-evolution), rolled out from September 2026, you own the WhatsApp account that holds the number and share it with providers. A new provider gets access, and the number does not move. Check now that the account is in your own Meta business portfolio.",
+            "**Your templates.** They stay with the old provider's messaging account. They must be copied or made again, and Meta says their quality ratings start afresh.",
+            "**Your bot flows.** Expect to build them again. Keep the questions and answers in your own document.",
+            "**Your chats and contacts.** Export them before the plan ends.",
+            "**A custom bot.** You can leave its developer only if you have the code, the accounts and the passwords. See [who owns the source code](/business-guides/software-agreement-source-code-ownership-india/)."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Do you use the number on the WhatsApp Business app today? WATI's price page tells you to delete that account first. Its help centre describes [coexistence](https://intercom.help/watiio-adf66c637a68/en/articles/11822402-introducing-whatsapp-coexistence), which keeps the app and the tool on one number. Ask for that before you delete anything. For a custom bot, ask the developer too, because Meta offers it only through its approved partners."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Which is cheapest: WATI, AiSensy or Interakt?",
+      "For our example with a bot, Interakt Growth. Without a bot, AiSensy Basic comes to ₹4,695 a month before GST. Interakt Starter comes to about ₹4,056, but you must pay ₹3,499 for a quarter. The ₹999 monthly Starter plan is for Instagram only. Interakt also lists its APIs only from Growth, so on Starter your own software cannot send the OTPs and order updates."
+    ],
+    [
+      "Is WATI, AiSensy or Interakt free to use?",
+      "AiSensy has a free plan without broadcasts. WATI and Interakt have free trials. Message charges apply on all of them after the free 1,000 replies a month."
+    ],
+    [
+      "Can I start with a tool and go custom later?",
+      "Yes, and it is often the safer order. A few months of real chats show which questions matter and what the bot must look up. That makes a custom quote more exact."
+    ],
+    [
+      "Do these prices include Meta's charges?",
+      "The message rates of all three include Meta's charge plus their markup. The monthly plans do not include messages. See [WhatsApp API charges in India](/business-guides/whatsapp-business-api-charges-india/) for each part of the bill."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Pricing, Interakt (checked 23 Dec 2026)",
+      "url": "https://www.interakt.shop/pricing/"
+    },
+    {
+      "title": "Pricing, WATI (checked 23 Dec 2026)",
+      "url": "https://www.wati.io/en/pricing/"
+    },
+    {
+      "title": "Plan comparison, WATI (checked 23 Dec 2026)",
+      "url": "https://www.wati.io/pricing-comparison/?billing_period=monthly"
+    },
+    {
+      "title": "Rate card for the Growth plan in rupees, 1 Oct 2026, WATI (checked 23 Dec 2026)",
+      "url": "https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf"
+    },
+    {
+      "title": "Rate card for the Pro plan in rupees, 1 Oct 2026, WATI (checked 23 Dec 2026)",
+      "url": "https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Pro-Plan-INR-I.pdf"
+    },
+    {
+      "title": "Pricing, AiSensy (checked 23 Dec 2026)",
+      "url": "https://aisensy.com/pricing"
+    },
+    {
+      "title": "Pricing on the WhatsApp Business Platform, with INR rate card, Meta (checked 23 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
+    },
+    {
+      "title": "Updates to WhatsApp Business accounts, Meta (checked 23 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/account-model-evolution"
+    },
+    {
+      "title": "Onboard WhatsApp Business app users, Meta (checked 23 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users"
+    },
+    {
+      "title": "Introducing WhatsApp coexistence, WATI help centre (checked 23 Dec 2026)",
+      "url": "https://intercom.help/watiio-adf66c637a68/en/articles/11822402-introducing-whatsapp-coexistence"
+    },
+    {
+      "title": "WATI, Interakt and AiSensy compared, with integration prices, Codingclave (checked 23 Dec 2026)",
+      "url": "https://codingclave.com/blog/wati-vs-interakt-vs-aisensy-2026"
+    },
+    {
+      "title": "Chatbot price in India, Codingclave (checked 23 Dec 2026)",
+      "url": "https://codingclave.com/blog/ai-chatbot-development-cost-india-2026"
+    }
+  ],
+  "related": [
+    "ai-chatbot-cost-india",
+    "whatsapp-business-api-charges-india",
+    "whatsapp-business-app-vs-api",
+    "whatsapp-chatbot-for-clinics"
+  ]
+}

@@ -12,12 +12,12 @@ Read first: `CLAUDE.md`, `HANDOFF.md`, `docs/ARTICLES.md` (format and quality ba
 | Group | Articles | Work left |
 |---|---|---|
 | Live guides in `content/articles/` from before | 8 | Strengthen and re-check |
-| New, checked and moved to `content/articles/` by 23 Dec | 30 | None |
-| On hold in `content/drafts/` | 3 | The reason is in each file's `hold` |
-| In `content/topics.json`, not written (skip `later`) | 63 (8 business, 55 student) | Write and check |
+| New, checked and moved to `content/articles/` by 23 Dec | 36 | None |
+| On hold in `content/drafts/` | 5 | The reason is in each file's `hold` |
+| In `content/topics.json`, not written (skip `later`) | 55 (all student) | Write and check |
 | New topics | 96 | Research, choose, write and check |
 
-8 + 30 + 3 + 63 + 96 = 200.
+8 + 36 + 5 + 55 + 96 = 200.
 
 ## Who edits what
 
@@ -31,11 +31,12 @@ Read first: `CLAUDE.md`, `HANDOFF.md`, `docs/ARTICLES.md` (format and quality ba
 
 1. **Check the remaining drafts.** Done on 23 Dec 2026 by Claude Code on the Mac: 26 passed, 1 is on hold.
 2. **Write the 14 business topics.** They are the closest to a project enquiry. Start with the cost articles and the WhatsApp ones.
-   Claude Code on the Mac wrote these six on 23 Dec 2026, so Duet leaves them: `custom-software-development-cost-india`,
-   `website-development-cost-small-business-india`, `how-to-choose-software-company-bangalore`, `whatsapp-business-api-charges-india`,
-   `ai-chatbot-cost-india`, `software-agreement-source-code-ownership-india`. Duet takes the other 8.
+   Claude Code on the Mac wrote all 14 on 23 Dec 2026, so Duet starts at step 3.
 3. **Write the 55 student topics**, in this order: scam checks, finding an internship, placement tests, resume and job search,
    interviews, course fees and offers, then the AI, coding, data and project ones.
+   Claude Code on the Mac took these eight on 23 Dec 2026, so Duet leaves them: `fake-internship-offer-letter-check`,
+   `how-to-check-company-is-real-india`, `should-you-pay-for-an-internship`, `telegram-task-job-scam`, `aicte-internship-portal-guide`,
+   `internship-in-bangalore-with-stipend`, `vtu-internship-rules`, `summer-internship-2027-timeline`. Duet starts with the placement tests.
 4. **Strengthen the 8 older guides** to the same bar.
 5. **Choose the 96 new topics** (next section), add them to `content/topics.json`, commit that, then write them.
 6. **Editor's pass over everything**, then fill `order` in `content/release.json`.
