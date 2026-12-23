@@ -1,0 +1,591 @@
+{
+  "slug": "ai-chatbot-cost-india",
+  "audience": "business",
+  "cluster": "What software and AI cost in India",
+  "title": "AI chatbot cost in India: setup, monthly bills and limits",
+  "seo": "AI chatbot cost in India: setup and monthly bills",
+  "description": "Monthly AI chatbot bills worked out at 500, 2,000 and 10,000 chats, with every assumption shown, and when a cheap tool or FAQ page is enough.",
+  "query": "ai chatbot cost in india",
+  "course": null,
+  "service": "ai-chatbot",
+  "topic": "AI chatbot",
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "In our worked example, a chatbot handling 500 chats a month costs about ₹2,773 a month with a ready-made tool on your website. On WhatsApp, two ready-made tools come to about ₹3,216 and ₹10,625, and a custom bot to ₹6,732. These totals include GST and the hours someone spends checking answers. A custom bot also has a build cost. Indian software companies publish prices from about ₹1.5 lakh to ₹15 lakh for a bot that answers from your own documents.",
+    "The AI itself is often the smallest part. Upkeep, tool fees and WhatsApp messages usually cost more. Every assumption is below, with a sheet where you can change it."
+  ],
+  "takeaways": [
+    "Start with a ready-made tool. One low-cost tool was the cheapest route at 500, 2,000 and 10,000 chats in our example, on a website and on WhatsApp.",
+    "With a low-cost AI model, one six-reply chat costs about ₹0.29 in AI usage. A bigger model can cost 20 times as much.",
+    "A custom WhatsApp bot can pay back against a dear tool, but not against the low-cost one. Build it for something a tool cannot do.",
+    "Ask every seller to split the quote: build, hosting, AI usage, WhatsApp and upkeep.",
+    "If most questions have the same ten answers, a good FAQ page may be enough."
+  ],
+  "sections": [
+    {
+      "h": "Monthly cost of six routes",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Route",
+            "500 chats",
+            "2,000 chats",
+            "10,000 chats",
+            "Build cost on top?"
+          ],
+          "rows": [
+            [
+              "Zoho SalesIQ Basic on your website, with Zoho's AI",
+              "₹2,773",
+              "₹7,421",
+              "₹34,372",
+              "No"
+            ],
+            [
+              "Zoho SalesIQ Basic on your website, with your own Gemini key",
+              "₹2,936",
+              "₹5,787",
+              "₹13,122",
+              "No"
+            ],
+            [
+              "Custom bot on your website",
+              "₹6,461",
+              "₹11,696",
+              "₹25,451",
+              "Yes"
+            ],
+            [
+              "Zoho SalesIQ Basic on WhatsApp, with your own Gemini key",
+              "₹3,216",
+              "₹7,324",
+              "₹21,369",
+              "No"
+            ],
+            [
+              "Interakt Growth on WhatsApp, with its AI agents",
+              "₹10,625",
+              "₹19,654",
+              "₹59,944",
+              "No"
+            ],
+            [
+              "Custom bot on WhatsApp, connected to Meta directly",
+              "₹6,732",
+              "₹13,188",
+              "₹33,457",
+              "Yes"
+            ]
+          ],
+          "caption": "Monthly totals with 18% GST added to every line. Our own sums from prices read on 23 December 2026. We have not run these tools. This is not a quote from us or from these companies."
+        },
+        {
+          "t": "p",
+          "x": "Three things stand out. Tools differ from each other more than you might expect, so price two or three. The low-cost tool stays cheapest even at 10,000 chats, if you connect your own low-cost AI model. And a custom bot is not the cheap route, so it needs a reason other than the monthly bill."
+        }
+      ]
+    },
+    {
+      "h": "The WhatsApp bill, line by line",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "We assume six bot replies in each chat, one message for each reply, and one phone number. So 500 chats means 3,000 messages."
+        },
+        {
+          "t": "h3",
+          "x": "Custom bot on WhatsApp"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line",
+            "500 chats",
+            "2,000 chats",
+            "10,000 chats"
+          ],
+          "rows": [
+            [
+              "Hosting",
+              "₹1,330",
+              "₹1,330",
+              "₹2,660"
+            ],
+            [
+              "AI model usage",
+              "₹145",
+              "₹582",
+              "₹2,909"
+            ],
+            [
+              "WhatsApp messages, paid to Meta",
+              "₹230",
+              "₹1,265",
+              "₹6,785"
+            ],
+            [
+              "Upkeep",
+              "₹4,000",
+              "₹8,000",
+              "₹16,000"
+            ],
+            [
+              "GST at 18%",
+              "₹1,027",
+              "₹2,012",
+              "₹5,104"
+            ],
+            [
+              "**Total a month**",
+              "**₹6,732**",
+              "**₹13,188**",
+              "**₹33,457**"
+            ],
+            [
+              "Cost of one chat",
+              "₹13.46",
+              "₹6.59",
+              "₹3.35"
+            ]
+          ],
+          "caption": "Rounded to the nearest rupee, so a column can add up to ₹1 more or less."
+        },
+        {
+          "t": "h3",
+          "x": "Interakt on WhatsApp"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line",
+            "500 chats",
+            "2,000 chats",
+            "10,000 chats"
+          ],
+          "rows": [
+            [
+              "Tool: Growth plan ₹2,799 + AI agents ₹2,499",
+              "₹5,298",
+              "₹5,298",
+              "₹5,298"
+            ],
+            [
+              "AI messages: ₹0.50 each after 100",
+              "₹1,450",
+              "₹5,950",
+              "₹29,950"
+            ],
+            [
+              "WhatsApp messages: ₹0.128 each after 1,000",
+              "₹256",
+              "₹1,408",
+              "₹7,552"
+            ],
+            [
+              "Checking answers",
+              "₹2,000",
+              "₹4,000",
+              "₹8,000"
+            ],
+            [
+              "GST at 18%",
+              "₹1,621",
+              "₹2,998",
+              "₹9,144"
+            ],
+            [
+              "**Total a month**",
+              "**₹10,625**",
+              "**₹19,654**",
+              "**₹59,944**"
+            ],
+            [
+              "Cost of one chat",
+              "₹21.25",
+              "₹9.83",
+              "₹5.99"
+            ]
+          ],
+          "caption": "From [Interakt's price page](https://www.interakt.shop/pricing/), which says \"+taxes\". It shows the AI agents at ₹2,499 a month in one place and ₹3,000 in another, so ask. We assume each AI reply pays both the AI price and the WhatsApp price. AiSensy, a similar tool, [lists](https://aisensy.com/pricing) a ₹1,500 plan and 1,000 AI messages for ₹1,350 a month, but not the price of further AI messages."
+        },
+        {
+          "t": "h3",
+          "x": "Zoho SalesIQ on WhatsApp"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line",
+            "500 chats",
+            "2,000 chats",
+            "10,000 chats"
+          ],
+          "rows": [
+            [
+              "Tool: Basic plan, one staff login",
+              "₹350",
+              "₹350",
+              "₹350"
+            ],
+            [
+              "AI model usage, paid to Google",
+              "₹139",
+              "₹554",
+              "₹2,770"
+            ],
+            [
+              "WhatsApp messages: Meta's rate plus 3%",
+              "₹237",
+              "₹1,303",
+              "₹6,989"
+            ],
+            [
+              "Checking answers",
+              "₹2,000",
+              "₹4,000",
+              "₹8,000"
+            ],
+            [
+              "GST at 18%",
+              "₹491",
+              "₹1,117",
+              "₹3,260"
+            ],
+            [
+              "**Total a month**",
+              "**₹3,216**",
+              "**₹7,324**",
+              "**₹21,369**"
+            ],
+            [
+              "Cost of one chat",
+              "₹6.43",
+              "₹3.66",
+              "₹2.14"
+            ]
+          ],
+          "caption": "Zoho sells WhatsApp credits in dollars and [adds a 3% fee](https://help.zoho.com/portal/en/kb/salesiq-2-0/for-administrators/channels/articles/whatsapp-channel-integration). We assume its message rate is otherwise the same as Meta's. Ask Zoho to confirm the rupee rate."
+        },
+        {
+          "t": "p",
+          "x": "[Zoho's price page](https://www.zoho.com/salesiq/pricing.html) lists Basic at ₹350 a month for one staff login, billed yearly, before tax. It includes 25,000 bot chats and one Zia Agent, which is Zoho's AI agent. It also has a limit of 1,000 staff chats a month. If the bot hands more than that to people, you need the Professional plan at ₹750. Zoho says its agents work [on all supported channels](https://help.zoho.com/portal/en/kb/salesiq-2-0/for-administrators/operators/articles/zia-agents-in-zoho-salesiq), and WhatsApp is a channel on Basic. Test that in the 15-day trial before you pay."
+        },
+        {
+          "t": "p",
+          "x": "You can pay for the AI in two ways. [Zoho's own AI models](https://www.zoho.com/agents/resources/help/platform-reference/model-configuration.html) are free up to 30 million tokens a month, then $1 per million. That covers 500 chats. At 2,000 chats we count 51 million tokens, so you pay about ₹1,939. At 10,000 chats it is 255 million, or about ₹20,779. Or you connect your own key from Google, OpenAI or Anthropic. Zoho adds no charge for that. We priced Gemini 2.5 Flash-Lite, at [$0.10 per million tokens read and $0.40 written](https://aistudio.google.com/docs/pricing)."
+        },
+        {
+          "t": "h3",
+          "x": "The assumptions"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**AI model for the custom bot.** Claude Haiku 5.5 at [$0.10 per million tokens read and $0.50 written](https://platform.claude.com/docs/en/about-claude/pricing), at ₹92.35 to a dollar. Tokens are small pieces of text. We assume 4,000 read and 250 written for each reply. Indian languages may use more.",
+            "**Hosting.** One small cloud server with weekly backups: [$12 a month, or $24 for the busy case](https://www.digitalocean.com/pricing/droplets), plus 20% for backups.",
+            "**WhatsApp.** Meta's rate of [₹0.115 a reply after 1,000 free ones a month](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing). Offers and reminders cost extra. See [WhatsApp API charges](/business-guides/whatsapp-business-api-charges-india/).",
+            "**Upkeep.** ₹1,000 an hour is an example rate, not a market average and not our price. Someone reads wrong answers and fixes the bot's information for 2, 4 or 8 hours a month. A custom bot needs the same time again for technical care."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "The Zoho website rows are the Zoho bill without the WhatsApp line. The custom website bot is the custom bill without the WhatsApp line."
+        }
+      ]
+    },
+    {
+      "h": "Change the numbers yourself",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Paste this into cell A1 of Excel or Google Sheets. It works out the custom WhatsApp bot above. For a website bot, put 0 in the WhatsApp rate row."
+        },
+        {
+          "t": "copy",
+          "label": "Chatbot monthly cost sheet",
+          "x": "Line\tSmall\tMedium\tBusy\nChats a month\t500\t2000\t10000\nBot replies in a chat\t6\t6\t6\nAI tokens read for each reply\t4000\t4000\t4000\nAI tokens written for each reply\t250\t250\t250\nAI price to read, $ per million tokens\t0.1\t0.1\t0.1\nAI price to write, $ per million tokens\t0.5\t0.5\t0.5\nRupees for one dollar\t92.35\t92.35\t92.35\nHosting, $ a month\t14.4\t14.4\t28.8\nUpkeep, hours a month\t4\t8\t16\nCost of one hour of upkeep (Rs)\t1000\t1000\t1000\nWhatsApp rate (Rs), put 0 for a website bot\t0.115\t0.115\t0.115\n\nHosting (Rs)\t=B9*B8\t=C9*C8\t=D9*D8\nAI usage (Rs)\t=B2*B3*(B4*B6+B5*B7)/1000000*B8\t=C2*C3*(C4*C6+C5*C7)/1000000*C8\t=D2*D3*(D4*D6+D5*D7)/1000000*D8\nWhatsApp messages (Rs)\t=MAX(0,B2*B3-1000)*B12\t=MAX(0,C2*C3-1000)*C12\t=MAX(0,D2*D3-1000)*D12\nUpkeep (Rs)\t=B10*B11\t=C10*C11\t=D10*D11\nGST at 18%\t=SUM(B14:B17)*0.18\t=SUM(C14:C17)*0.18\t=SUM(D14:D17)*0.18\nTotal a month\t=SUM(B14:B18)\t=SUM(C14:C18)\t=SUM(D14:D18)\nCost of one chat\t=B19/B2\t=C19/C2\t=D19/D2"
+        },
+        {
+          "t": "p",
+          "x": "The choice of AI model can change the answer a lot. Here is the same chat on three models:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Model, price per million tokens",
+            "One chat",
+            "2,000 chats",
+            "10,000 chats"
+          ],
+          "rows": [
+            [
+              "Claude Haiku 5.5: $0.10 read, $0.50 written",
+              "₹0.29",
+              "₹582",
+              "₹2,909"
+            ],
+            [
+              "Gemini 3.5 Flash-Lite: $0.30 read, $2.50 written",
+              "₹1.01",
+              "₹2,022",
+              "₹10,112"
+            ],
+            [
+              "Claude Sonnet 5.6: $2 read, $10 written",
+              "₹5.82",
+              "₹11,636",
+              "₹58,180"
+            ]
+          ],
+          "caption": "Before tax. Prices from [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) and [Google](https://aistudio.google.com/docs/pricing), 23 December 2026. Models that think before they answer write more tokens and cost more."
+        },
+        {
+          "t": "p",
+          "x": "Start with the cheapest model. Test it with 50 real questions from your customers. Pay for a bigger one only if the cheap one gets answers wrong that the bigger one gets right."
+        },
+        {
+          "t": "p",
+          "x": "Meta also has its own AI agent for WhatsApp. [Meta charges](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing) $2 per million tokens and says one message typically uses 20,000 to 25,000 tokens. That is about ₹3.70 to ₹4.60 a reply, with message delivery included and no free allowance. Smaller businesses were to get it through some paid WhatsApp Business Premium plans, [Business Today reported](https://www.businesstoday.in/technology/artificial-intelligence/story/whatsapp-introduces-token-based-pricing-for-ai-agents-from-august-1-540699-2026-07-03) in July 2026."
+        }
+      ]
+    },
+    {
+      "h": "What building one costs",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "These are prices other companies publish. They are not our quotes. Codingclave says GST is extra. The other two pages do not say."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Type of bot",
+            "Codingclave",
+            "Navtechy",
+            "Decipher"
+          ],
+          "rows": [
+            [
+              "Fixed buttons and answers",
+              "₹35,000 to ₹1.25 lakh",
+              "₹40,000 to ₹1.5 lakh",
+              "₹2 to 5 lakh"
+            ],
+            [
+              "AI that answers from your documents",
+              "₹2.5 to 6 lakh",
+              "₹1.5 to 6 lakh",
+              "₹6 to 15 lakh"
+            ],
+            [
+              "AI bot on WhatsApp",
+              "₹2 to 5.5 lakh",
+              "Not listed separately",
+              "About ₹1 to 2 lakh extra for WhatsApp"
+            ]
+          ],
+          "caption": "From [Codingclave](https://codingclave.com/blog/ai-chatbot-development-cost-india-2026), [Navtechy](https://navtechy.com/blog/ai-chatbot-development-cost-india) and [Decipher](https://decipherconsultancy.in/ai-chatbot-cost-in-india-guide), read on 23 December 2026. Decipher's cheaper bot also has some basic AI. It lists prototypes at lower prices too."
+        },
+        {
+          "t": "p",
+          "x": "The same words can mean very different work. The price goes up when the bot must read orders or stock from your software, handle several languages, or pass chats to staff in a proper inbox."
+        },
+        {
+          "t": "h3",
+          "x": "When does a custom WhatsApp bot pay back?"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Chats a month",
+            "Monthly saving against Interakt, before GST",
+            "₹2 lakh build",
+            "₹5.5 lakh build"
+          ],
+          "rows": [
+            [
+              "500",
+              "₹3,299",
+              "About 5 years",
+              "About 14 years"
+            ],
+            [
+              "2,000",
+              "₹5,479",
+              "About 3 years",
+              "About 8 years"
+            ],
+            [
+              "10,000",
+              "₹22,446",
+              "About 9 months",
+              "About 2 years"
+            ]
+          ],
+          "caption": "Build cost divided by the monthly saving. The two build prices are the ends of Codingclave's range for a WhatsApp AI bot."
+        },
+        {
+          "t": "p",
+          "x": "Against Zoho there is no payback at all: the custom bot costs more each month at all three sizes. So cost alone rarely justifies one. A better reason is that the tools cannot do something you need, such as check stock in your own system. A costly model removes the saving too. On Claude Sonnet 5.6, the custom bot costs more each month than Interakt at 2,000 and 10,000 chats."
+        }
+      ]
+    },
+    {
+      "h": "When you need less than an AI bot",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Copy your last 50 customer questions into a sheet. Mark each one as \"same answer for everyone\", \"depends on the customer\" or \"needs a person\"."
+        },
+        {
+          "t": "table",
+          "head": [
+            "What you find",
+            "What to use"
+          ],
+          "rows": [
+            [
+              "Most have the same answer for everyone, and there are only a few chats a day",
+              "A clear FAQ page, plus quick replies and an away message in the free WhatsApp Business app"
+            ],
+            [
+              "Most have the same answer, but people wait hours for it",
+              "A ready-made bot with buttons. AI is optional"
+            ],
+            [
+              "People ask the same things in many different ways, or in long sentences",
+              "A ready-made AI tool. Try it for a month"
+            ],
+            [
+              "Most answers depend on an order, booking or account",
+              "A tool that connects to your software, or a custom bot"
+            ],
+            [
+              "Most need a person",
+              "No bot. Send chats to the right person faster"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If you are choosing between tools on WhatsApp, see [custom bot or WATI, AiSensy and Interakt](/business-guides/custom-whatsapp-chatbot-vs-wati-aisensy-interakt/). If the bot is for your own staff, read about an [AI assistant for company documents](/business-guides/ai-assistant-for-company-documents/)."
+        }
+      ]
+    },
+    {
+      "h": "Limits to agree before you pay",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**It will sometimes be wrong.** Keep refunds, discounts, medical and legal answers with a person.",
+            "**It only knows what you give it.** Old price lists produce old prices. Name one person who updates them.",
+            "**Its bill can jump.** Ask for a monthly spending limit, a limit on replies in one chat, and an alert at 80%.",
+            "**It needs a way out.** A customer should reach a person by typing one word."
+          ]
+        },
+        {
+          "t": "copy",
+          "label": "Questions to ask before you accept a chatbot quote",
+          "x": "1. What are the separate prices for build, hosting, AI usage, WhatsApp messages and upkeep? Is GST included?\n2. How many chats a month does this price cover? What happens after that?\n3. Which AI model will you use, and what will one chat cost?\n4. Whose name are the AI, hosting and WhatsApp accounts in?\n5. What monthly spending limit will you set, and who gets the alert?\n6. Can we test it with 50 of our own questions before the final payment?\n7. What does it do when it does not know?\n8. How do staff take over a chat?\n9. Who updates the answers, and how long does a change take?\n10. If we stop, do we keep the code, the answers and the chat history?"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can I get an AI chatbot for free?",
+      "For a trial, yes. Zoho SalesIQ has a 15-day trial, but its free plan has live chat only, with no bot. Google has a free tier for some Gemini models, but it uses what you send to improve its products. Do not put customer data in it."
+    ],
+    [
+      "Is a WhatsApp chatbot costlier than a website chatbot?",
+      "Yes, because Meta charges for replies after the first 1,000 a month on each number. In our example that adds ₹230 at 500 chats and ₹6,785 at 10,000 chats, before GST."
+    ],
+    [
+      "Are AI chatbots allowed on WhatsApp?",
+      "Yes, for answering your own customers. [WhatsApp's terms](https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform) stop AI companies from offering a general AI assistant as the main service there. They let a business hire an AI provider, but chat data must not be used to train or improve AI models for others. See [the WhatsApp AI chatbot rules](/business-guides/whatsapp-ai-chatbot-rules/)."
+    ],
+    [
+      "How do I compare two quotes?",
+      "Compare the cost of the first year: the build price plus 12 monthly bills, with GST, at the same number of chats."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Pricing, Interakt (checked 23 Dec 2026)",
+      "url": "https://www.interakt.shop/pricing/"
+    },
+    {
+      "title": "Pricing, Zoho SalesIQ (checked 23 Dec 2026)",
+      "url": "https://www.zoho.com/salesiq/pricing.html"
+    },
+    {
+      "title": "Model configuration and pricing, Zia Agents, Zoho (checked 23 Dec 2026)",
+      "url": "https://www.zoho.com/agents/resources/help/platform-reference/model-configuration.html"
+    },
+    {
+      "title": "Zia Agents in Zoho SalesIQ, Zoho help (checked 23 Dec 2026)",
+      "url": "https://help.zoho.com/portal/en/kb/salesiq-2-0/for-administrators/operators/articles/zia-agents-in-zoho-salesiq"
+    },
+    {
+      "title": "WhatsApp channel integration, Zoho SalesIQ help (checked 23 Dec 2026)",
+      "url": "https://help.zoho.com/portal/en/kb/salesiq-2-0/for-administrators/channels/articles/whatsapp-channel-integration"
+    },
+    {
+      "title": "Pricing, AiSensy (checked 23 Dec 2026)",
+      "url": "https://aisensy.com/pricing"
+    },
+    {
+      "title": "Zoho SalesIQ plan comparison, Zoho (checked 23 Dec 2026)",
+      "url": "https://www.zoho.com/salesiq/pricing-comparison.html"
+    },
+    {
+      "title": "Claude API pricing, Anthropic (checked 23 Dec 2026)",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+      "title": "Gemini API pricing and data use by tier, Google (checked 23 Dec 2026)",
+      "url": "https://aistudio.google.com/docs/pricing"
+    },
+    {
+      "title": "Droplet pricing, DigitalOcean (checked 23 Dec 2026)",
+      "url": "https://www.digitalocean.com/pricing/droplets"
+    },
+    {
+      "title": "Pricing and INR rate card, WhatsApp Business Platform, Meta (checked 23 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
+    },
+    {
+      "title": "WhatsApp introduces token-based pricing for AI agents, Business Today, 3 Jul 2026 (checked 23 Dec 2026)",
+      "url": "https://www.businesstoday.in/technology/artificial-intelligence/story/whatsapp-introduces-token-based-pricing-for-ai-agents-from-august-1-540699-2026-07-03"
+    },
+    {
+      "title": "Chatbot price in India, Codingclave (checked 23 Dec 2026)",
+      "url": "https://codingclave.com/blog/ai-chatbot-development-cost-india-2026"
+    },
+    {
+      "title": "AI chatbot development cost in India, Navtechy (checked 23 Dec 2026)",
+      "url": "https://navtechy.com/blog/ai-chatbot-development-cost-india"
+    },
+    {
+      "title": "AI chatbot cost in India guide, Decipher (checked 23 Dec 2026)",
+      "url": "https://decipherconsultancy.in/ai-chatbot-cost-in-india-guide"
+    },
+    {
+      "title": "RBI reference rate archive, ₹92.3532 to a dollar on 21 Dec 2026, MSEI (checked 23 Dec 2026)",
+      "url": "https://www.msei.in/markets/Currency/Historical-Data/RBIReferenceRateArchives.aspx"
+    },
+    {
+      "title": "Meta Terms for WhatsApp Business Platform, last modified 23 Sep 2026 (checked 23 Dec 2026)",
+      "url": "https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform"
+    }
+  ],
+  "related": [
+    "whatsapp-business-api-charges-india",
+    "custom-whatsapp-chatbot-vs-wati-aisensy-interakt",
+    "ai-assistant-for-company-documents",
+    "ai-pilot-project-plan"
+  ]
+}

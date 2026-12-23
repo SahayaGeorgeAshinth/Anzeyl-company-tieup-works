@@ -12,11 +12,14 @@ it before you stop. The rules are in CLAUDE.md.
 - **Exact next steps:**
   1. **Cloud Claude, branch `claude-cloud`:** follow `docs/BLOG-PLAN.md`. Merge `origin/main` and `origin/claude-code` in first. It owns
      `content/articles/`, `content/drafts/`, `content/topics.json` and `content/release.json` until the plan is finished. First job: step 2, but only the 8 business topics
-     that the plan leaves to Duet. Claude Code on the Mac is writing the other six (claimed 23 Dec 2026, 02:46 UTC, 08:16 IST).
+     that the plan leaves to Duet. Claude Code on the Mac has written the other six.
   2. **Claude Code, branch `claude-code`:** does not edit those files. Watches the cloud pull request, answers "Needs code", and reviews a sample
      and the full build when the pull request says ARTICLES FINISHED. After any page change, run `npm run preview:page`.
-- **Articles:** 26 of 200 checked (plus the 8 older guides, still to be strengthened), 1 on hold (`tally-with-claude-or-chatgpt`: test it on a real Tally system, and ask Tally about its own AI connector), 69 planned and not written, 96 still to be chosen.
-  `order` in `content/release.json` lists these 34. Duet adds new ones at the end.
+- **Articles:** 30 of 200 checked (plus the 8 older guides, still to be strengthened), 3 on hold, 63 planned and not written, 96 still to be chosen.
+  On hold in `content/drafts/`: `tally-with-claude-or-chatgpt` (test on a real Tally system), `how-to-choose-software-company-bangalore`
+  (Anzeyl confirms its own answers), `software-agreement-source-code-ownership-india` (a lawyer reads it).
+  `order` in `content/release.json` lists these 38. Duet adds new ones at the end. Claude Code stopped at the usage limit on 23 Dec 2026, 03:50 UTC (09:20 IST).
+  Recheck early January 2027: the rupee billing part of `whatsapp-business-api-charges-india`.
 - **Known and left alone:** sign-up says when an email already has an account; login guesses sent at the same instant can pass the limit of 5;
   old enquiries are never deleted automatically. The deploy has never run on a real AWS account: try one enquiry, login and reset after the first one.
 - **Waits for Anzeyl:** the facts sheet in `docs/GROWTH.md` section 6, the real syllabus, how long to keep enquiries, and a lawyer's look at the

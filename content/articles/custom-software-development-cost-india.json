@@ -1,0 +1,497 @@
+{
+  "slug": "custom-software-development-cost-india",
+  "audience": "business",
+  "cluster": "What software and AI cost in India",
+  "title": "Custom software development cost in India, with 3 sample scopes",
+  "seo": "Custom Software Development Cost in India",
+  "description": "Published prices for a team tracker, an order and billing system and a customer portal, with screens, exclusions, timelines and yearly running costs.",
+  "query": "custom software development cost in india",
+  "course": null,
+  "service": "custom-software",
+  "topic": "cost of custom software",
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "A simple tracker for one team is published at about ₹2 lakh to ₹6 lakh, and an order and billing system or customer portal at about ₹6 lakh to ₹18 lakh, before 18% GST. Those are one Lucknow agency's asking prices. Two other firms list higher ranges for similar work. Upkeep then adds 15% to 20% of the build price every year.",
+    "Prices only mean something next to a scope. So below are three small-business systems with their screens, what is left out, how long they take and what they cost to run. Each one also names a cheaper option to try first."
+  ],
+  "takeaways": [
+    "One firm's range for a mid-size system starts at ₹6 lakh. Another's ends near ₹23 lakh. Send everyone the same written scope before you compare.",
+    "In our examples, running costs come to between ₹77,000 and ₹3.1 lakh a year. Most of that is upkeep, not hosting.",
+    "Links to other software are where estimates go wrong, one agency says. It lists a clean link at ₹30,000 to ₹60,000 and a difficult one at ₹1 lakh to ₹3 lakh.",
+    "Zoho lists order software from ₹999 a month and a customer portal even in its free accounting plan. Test those before you build.",
+    "Ask for hours, exclusions and yearly upkeep in every quote, not only a total."
+  ],
+  "sections": [
+    {
+      "h": "What firms publish today",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Type of system",
+            "Codingclave, Lucknow",
+            "Aalpha, Bengaluru and Hubballi",
+            "eCorpIT, Gurugram"
+          ],
+          "rows": [
+            [
+              "Small tool for one team",
+              "₹2 lakh to ₹6 lakh",
+              "₹7.4 lakh to ₹12 lakh ($8,000 to $13,000)",
+              "₹5 lakh to ₹30 lakh for internal tools, dashboards and portals. ₹1 lakh to ₹2 lakh for a standard business app with one CRM link"
+            ],
+            [
+              "System with several roles and links",
+              "₹6 lakh to ₹18 lakh",
+              "₹13.4 lakh to ₹22.6 lakh ($14,500 to $24,500)",
+              "₹5 lakh to ₹30 lakh"
+            ],
+            [
+              "Customer portal",
+              "₹2 lakh to ₹8 lakh for a small first build such as a portal. With several links, the row above",
+              "₹12.9 lakh to ₹21.7 lakh ($14,000 to $23,500)",
+              "₹5 lakh to ₹30 lakh"
+            ],
+            [
+              "Is GST included?",
+              "No, 18% is extra",
+              "The page doesn't say",
+              "The page doesn't say"
+            ]
+          ],
+          "caption": "Asking prices, read on 23 December 2026. Dollars converted at ₹92.35. They are not Anzeyl's prices, a ranking or a market average."
+        },
+        {
+          "t": "p",
+          "x": "Sources: [Codingclave](https://codingclave.com/blog/custom-software-development-cost-india), [Aalpha's calculator](https://www.aalpha.net/calculators/software-development-cost-calculator/) and [eCorpIT](https://ecorpit.com/ecorpit-custom-web-application-development-india-2026/). All three sell this work, and so does Anzeyl, so read every range as a seller's number."
+        },
+        {
+          "t": "p",
+          "x": "Custom software is [usually taxed at 18%](https://busy.in/sac-code-998314/). A ₹12,00,000 quote \"plus GST\" means ₹14,16,000 leaves your bank. If your business is GST-registered, ask your accountant whether you can claim the ₹2,16,000 back. If it isn't registered, it is a real cost. See [GST and TDS on a software bill](/business-guides/gst-tds-on-software-development-bill/)."
+        }
+      ]
+    },
+    {
+      "h": "Scope 1: a tracker for one team",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example: a 10-person service team in Bengaluru logs jobs in Excel and loses track of who is doing what."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Item",
+            "In this scope"
+          ],
+          "rows": [
+            [
+              "Screens (6)",
+              "Login, job list with filters, add or edit a job, job history, owner's summary, users and roles"
+            ],
+            [
+              "Roles",
+              "Staff and owner"
+            ],
+            [
+              "Connects to",
+              "Nothing. It imports the old Excel sheet once and exports to Excel"
+            ],
+            [
+              "Left out",
+              "Phone app, WhatsApp alerts, customer login, billing, working without internet"
+            ],
+            [
+              "Published timeline",
+              "4 to 8 weeks (Codingclave), 5 to 7 weeks (Aalpha)"
+            ],
+            [
+              "Published price",
+              "₹2 lakh to ₹6 lakh, or ₹7.4 lakh to ₹12 lakh"
+            ],
+            [
+              "Try first",
+              "A shared sheet, or AppSheet at [$10 per user a month](https://about.appsheet.com/pricing/)"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "For 10 people, AppSheet comes to about ₹1,10,800 a year before tax. It may cost you nothing extra, because the same plan is included in most paid Google Workspace plans. Our [Excel to web application guide](/business-guides/convert-excel-to-web-application/) shows when a sheet is still enough."
+        }
+      ]
+    },
+    {
+      "h": "Scope 2: an order and billing system",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example: a distributor takes 1,000 orders a month on calls and WhatsApp. Staff check stock, make the bill and chase payment."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Item",
+            "In this scope"
+          ],
+          "rows": [
+            [
+              "Screens (12)",
+              "Login, items and prices, customers and credit limits, new order, order list, stock check, packing list, GST bill, payments received, dues, reports, users and roles"
+            ],
+            [
+              "Roles",
+              "Sales, store, accounts, owner"
+            ],
+            [
+              "Connects to",
+              "Tally for sales entries, and WhatsApp for order and dispatch messages"
+            ],
+            [
+              "Left out",
+              "E-invoice and e-way bill, salesman phone app, barcode scanning, several godowns, old bills from before the start date"
+            ],
+            [
+              "Published timeline",
+              "10 to 20 weeks (Codingclave), 8 to 10 weeks (Aalpha)"
+            ],
+            [
+              "Published price",
+              "₹6 lakh to ₹18 lakh, or ₹13.4 lakh to ₹22.6 lakh"
+            ],
+            [
+              "Try first",
+              "[Zoho Inventory](https://www.zoho.com/in/inventory/pricing/), TallyPrime or a distributor product"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If the law requires e-invoices for your turnover, move that item from \"left out\" into the scope before you ask for quotes. Compare ready products in our [distributor order guide](/business-guides/order-management-for-distributors/), and read the [Tally integration guide](/business-guides/tally-integration-with-other-software/) before you accept a price for that link."
+        }
+      ]
+    },
+    {
+      "h": "Scope 3: a customer portal",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example: a firm with 600 regular customers wants them to see bills, pay and raise requests without calling the office."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Item",
+            "In this scope"
+          ],
+          "rows": [
+            [
+              "Screens (9)",
+              "Customer: login with OTP, home, bills, pay, documents, raise and track a request. Office: customer list, request inbox, reports"
+            ],
+            [
+              "Roles",
+              "Customer, office staff, owner"
+            ],
+            [
+              "Connects to",
+              "Your billing software for bills and dues, a payment gateway, and WhatsApp for alerts"
+            ],
+            [
+              "Left out",
+              "Making the bills (your billing software still does that), phone app, live chat, a second language"
+            ],
+            [
+              "Published timeline",
+              "7 to 9 weeks (Aalpha), 10 to 20 weeks (Codingclave)"
+            ],
+            [
+              "Published price",
+              "₹6 lakh to ₹18 lakh with three links like these, or ₹12.9 lakh to ₹21.7 lakh"
+            ],
+            [
+              "Try first",
+              "The customer portal inside your billing software"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "[Zoho Books](https://www.zoho.com/in/books/pricing/) lists a self-service customer portal in its free plan, which allows one user and one accountant. Its Standard plan is ₹749 a month, billed yearly, before tax. Pay for a custom portal only when customers need something these can't show, such as job photos, test reports or dealer prices."
+        }
+      ]
+    },
+    {
+      "h": "What each one costs to run every year",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Yearly cost",
+            "Tracker",
+            "Order and billing",
+            "Portal"
+          ],
+          "rows": [
+            [
+              "Example build price",
+              "₹4,00,000",
+              "₹12,00,000",
+              "₹8,00,000"
+            ],
+            [
+              "Hosting and backup copies",
+              "₹16,623",
+              "₹64,276",
+              "₹64,276"
+            ],
+            [
+              "WhatsApp messages",
+              "₹0",
+              "₹2,760",
+              "₹2,484"
+            ],
+            [
+              "Payment gateway at 2%",
+              "₹0",
+              "₹0",
+              "₹48,000"
+            ],
+            [
+              "Upkeep at 15% to 20% of build",
+              "₹60,000 to ₹80,000",
+              "₹1,80,000 to ₹2,40,000",
+              "₹1,20,000 to ₹1,60,000"
+            ],
+            [
+              "**Total each year**",
+              "**₹76,623 to ₹96,623**",
+              "**₹2,47,036 to ₹3,07,036**",
+              "**₹2,34,760 to ₹2,74,760**"
+            ],
+            [
+              "**Build plus 3 years**",
+              "**₹6.3 to ₹6.9 lakh**",
+              "**₹19.4 to ₹21.2 lakh**",
+              "**₹15.0 to ₹16.2 lakh**"
+            ]
+          ],
+          "caption": "Our calculation, before GST. The build prices are examples picked from inside Codingclave's ranges, not quotes."
+        },
+        {
+          "t": "p",
+          "x": "Change these assumptions to match your case:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Hosting:** [Amazon Lightsail list prices](https://aws.amazon.com/lightsail/pricing/) at ₹92.35 to a dollar. The tracker uses one $12 server. The other two use a $24 server and a $30 database. Backup copies are 60 GB and 80 GB at $0.05 per GB a month. A firm may quote more. Codingclave says a ₹12 lakh app usually costs ₹8,000 to ₹15,000 a month to host in its first year.",
+            "**WhatsApp:** Meta's rate of ₹0.115 for each order update, bill update or login code. We counted 2,000 messages a month for orders, and 1,800 for the portal, which is three for each customer. Login codes by SMS would be extra. A WhatsApp provider may charge a monthly fee on top.",
+            "**Gateway:** ₹2,00,000 a month paid online, at 2%. See [payment gateway charges](/business-guides/upi-payment-gateway-charges-website/).",
+            "**Upkeep:** both Codingclave and eCorpIT publish 15% to 20% of the build price a year. It covers security updates and small fixes. New features cost extra."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Upkeep is the larger part. If a seller talks only about \"cheap hosting\" and says nothing about upkeep, ask who will fix the system in month 14 and at what rate."
+        }
+      ]
+    },
+    {
+      "h": "What raises or lowers each quote",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Decision",
+            "Effect on price",
+            "Published guide price",
+            "Matters most for"
+          ],
+          "rows": [
+            [
+              "Email and password login instead of OTP or social login",
+              "Lower",
+              "₹30,000 to ₹60,000, against ₹80,000 to ₹1.5 lakh",
+              "Portal"
+            ],
+            [
+              "A link to a clean, documented service",
+              "Higher",
+              "₹30,000 to ₹60,000 each",
+              "All"
+            ],
+            [
+              "A link to Tally, Zoho, a courier or a map service",
+              "Higher",
+              "₹30,000 to ₹1.5 lakh each",
+              "Order system, portal"
+            ],
+            [
+              "A link to old software, or a service with no test account",
+              "Much higher",
+              "₹1 lakh to ₹3 lakh, and it can delay the work by weeks",
+              "Order system, portal"
+            ],
+            [
+              "WhatsApp messages",
+              "Higher",
+              "₹40,000 to ₹1.2 lakh to set up",
+              "Order system, portal"
+            ],
+            [
+              "Export to Excel instead of a report builder",
+              "Lower",
+              "Reports run from ₹1 lakh to ₹4 lakh. Custom report builders sit at the top",
+              "All"
+            ],
+            [
+              "A second language",
+              "Higher",
+              "₹50,000 to ₹2 lakh",
+              "Portal"
+            ],
+            [
+              "Moving years of old data",
+              "Higher",
+              "Not listed. Ask for it as a separate line",
+              "Order system"
+            ],
+            [
+              "A written list of roles, reports and links",
+              "Lower",
+              "Codingclave says its own quotes come out 20% to 30% lower",
+              "All"
+            ],
+            [
+              "Paid planning before the build",
+              "Adds a cost, lowers the risk",
+              "₹50,000 to ₹2.5 lakh for one to three weeks",
+              "Order system, portal"
+            ]
+          ],
+          "caption": "Guide prices are Codingclave's, before GST, read on 23 December 2026."
+        },
+        {
+          "t": "p",
+          "x": "The same page says estimates made without paid planning can be wrong by about 40% either way, and by about 15% after it. The simplest saving is to cut roles and links from version one. A screen you leave out can be added later."
+        }
+      ]
+    },
+    {
+      "h": "Should you build at all?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Take the order system. Zoho Inventory's Premium plan is ₹2,299 a month billed yearly, before GST, for 3,000 orders and 5 users. That is ₹82,764 over three years. The custom example costs at least ₹19.4 lakh over the same time. Zoho's price leaves out set-up, WhatsApp messages and any link to Tally, so add those before you decide."
+        },
+        {
+          "t": "p",
+          "x": "Before those extras, the custom system has to earn or save you about ₹51,600 more every month than Zoho does. If you can't name where that money comes from, buy the ready product."
+        },
+        {
+          "t": "p",
+          "x": "Building makes sense when at least one of these is true:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "You tried two ready products with your real data, and both failed on the same important step.",
+            "Staff spend many paid hours a month working around the product you have.",
+            "The way you work is the reason customers choose you, and no product supports it.",
+            "Fees per user would pass the custom cost as your team grows. Do the sum with your own numbers."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "There is also a middle way: keep the ready product and pay only for the one missing link or screen."
+        }
+      ]
+    },
+    {
+      "h": "Send this to every company you ask",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Quotes can't be compared when each firm imagines a different system. Copy one of the scopes above, change it, and send it with this form. The [project brief tool](/tools/project-brief/) can help you write the scope."
+        },
+        {
+          "t": "copy",
+          "label": "Quote request form",
+          "x": "QUOTE REQUEST                         Reply by: ________\nBusiness: ____________   Contact: ____________\n\nWHAT WE NEED\nThe problem in one sentence: ____________\nPeople who will use it: ____   Roles: ____________\nScreens (list each one): ____________\nMust connect to: ____________\nNot needed in version one: ____________\nReady products we tried, and why they failed: ____________\n\nPLEASE FILL IN\n1. Build price before GST: Rs ________   GST: Rs ________\n2. Hours: design ____  build ____  testing ____  set-up ____\n3. Price of each connection, separately: ____________\n4. What is NOT included: ____________\n5. Weeks to a first version we can test: ____\n   Weeks to finish: ____\n6. Hosting and other paid services, per year: Rs ________\n   Whose name are the accounts in? ____________\n7. Faults fixed free for ____ days after launch\n8. Upkeep after that, per year: Rs ________\n   What it covers: ____________\n9. Rate for new work, per hour: Rs ________\n10. When do the source code and its ownership pass to us?\n    ____________\n11. What could make this price go up? ____________"
+        },
+        {
+          "t": "p",
+          "x": "Then divide each build price by its hours. ₹4,00,000 for 400 hours is ₹1,000 an hour. If one firm needs 150 hours and another 500 for the same scope, one of them has read it differently. Ask both to explain before you look at the totals."
+        },
+        {
+          "t": "p",
+          "x": "Next, decide [fixed price or hourly](/business-guides/fixed-price-vs-time-and-material/), and check [who owns the source code](/business-guides/software-agreement-source-code-ownership-india/). If you want us to quote on your scope, see [custom software](/services/custom-software/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "What is the cheapest custom software I can get in India?",
+      "eCorpIT lists a simple web app from ₹50,000, but calls that the floor and not a business system. At that budget, a ready-made product or a no-code app usually gives you more."
+    ],
+    [
+      "How much advance should I pay?",
+      "There is no fixed rule. Tie each payment to something you can open and test. Our [fixed price guide](/business-guides/fixed-price-vs-time-and-material/) has a sample payment schedule that starts with 10%."
+    ],
+    [
+      "Does AI make custom software cheaper now?",
+      "A little. Aalpha says AI tools cut its build hours by about 40%, and its estimate already includes that. Codingclave says its quotes are only 10% to 15% lower than in 2024, because planning and connecting other software still take people's time. Ask for the hours in the quote instead of asking for an \"AI discount\"."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Custom software development cost in India, Codingclave (checked 23 Dec 2026)",
+      "url": "https://codingclave.com/blog/custom-software-development-cost-india"
+    },
+    {
+      "title": "Software development cost calculator, Aalpha (checked 23 Dec 2026)",
+      "url": "https://www.aalpha.net/calculators/software-development-cost-calculator/"
+    },
+    {
+      "title": "Custom web application development in India in 2026, eCorpIT (checked 23 Dec 2026)",
+      "url": "https://ecorpit.com/ecorpit-custom-web-application-development-india-2026/"
+    },
+    {
+      "title": "SAC code 998314, software development, Busy (checked 23 Dec 2026)",
+      "url": "https://busy.in/sac-code-998314/"
+    },
+    {
+      "title": "Amazon Lightsail pricing, AWS (checked 23 Dec 2026)",
+      "url": "https://aws.amazon.com/lightsail/pricing/"
+    },
+    {
+      "title": "Zoho Inventory pricing, India (checked 23 Dec 2026)",
+      "url": "https://www.zoho.com/in/inventory/pricing/"
+    },
+    {
+      "title": "Zoho Books pricing, India (checked 23 Dec 2026)",
+      "url": "https://www.zoho.com/in/books/pricing/"
+    },
+    {
+      "title": "AppSheet pricing, Google (checked 23 Dec 2026)",
+      "url": "https://about.appsheet.com/pricing/"
+    },
+    {
+      "title": "WhatsApp Business Platform pricing and INR rate card, Meta (checked 23 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
+    },
+    {
+      "title": "RBI reference rate archive, ₹92.3532 to a dollar on 21 Dec 2026, MSEI (checked 23 Dec 2026)",
+      "url": "https://www.msei.in/markets/Currency/Historical-Data/RBIReferenceRateArchives"
+    }
+  ],
+  "related": [
+    "fixed-price-vs-time-and-material",
+    "freelancer-vs-agency-software-project",
+    "convert-excel-to-web-application",
+    "how-to-choose-software-company-bangalore"
+  ]
+}

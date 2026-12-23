@@ -1,0 +1,390 @@
+{
+  "slug": "software-agreement-source-code-ownership-india",
+  "audience": "business",
+  "cluster": "Hiring a software team safely",
+  "title": "Software agreements in India: who owns the source code?",
+  "seo": "Who owns source code in India? Agreement checklist",
+  "description": "Paying for software in India does not make the code yours. A plain checklist of clauses, the question to ask for each, and a handover inventory.",
+  "query": "software development agreement india source code ownership",
+  "course": null,
+  "service": "custom-software",
+  "topic": "Software agreement and code ownership",
+  "hold": "An Indian lawyer must review the clause checklist, the reading of the Copyright Act, the stamp duty line and the agreement brief before this is published.",
+  "updated": "2026-12-23",
+  "intro": [
+    "In India, the person or company that writes the software normally owns the copyright in it, even after you have paid in full. The code becomes yours only through a written assignment, signed by whoever owns it. An invoice, an email saying \"it's yours\" or a copy of the files is not the same thing. The UN's patent and copyright agency, WIPO, [says many buyers get this wrong](https://www.wipo.int/en/web/ip-commercialization/w/blog/how-to-secure-ip-ownership-with-a-software-development-agreement).",
+    "Below is a checklist of the clauses to look for, one question to ask about each, and a handover inventory to copy. This is general information, not legal advice. Have a lawyer check your agreement before you sign."
+  ],
+  "takeaways": [
+    "Look for the word \"assigns\", plus the work, the rights, the period and the territory.",
+    "If the agreement is silent, the law reads the period as five years and the territory as India only.",
+    "Your supplier can only give you what it owns. Its freelancers must assign their work to it first.",
+    "Ownership on paper does not open an account. Get the repository, domain and hosting in your business's name from day one.",
+    "You do not always need to own the code. For a ready-made product, a clear licence and your data are enough."
+  ],
+  "sections": [
+    {
+      "h": "What the law says if your agreement is silent",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Copyright law treats a computer program as a [literary work](https://copyright.gov.in/Copyright_Act_1957/chapter_i.html). These rules from the [Copyright Act, 1957](https://copyright.gov.in/Copyright_Act_1957/chapter_iv.html) decide most cases:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Point",
+            "What the Act says",
+            "Section"
+          ],
+          "rows": [
+            [
+              "Who owns it first",
+              "The author. If an employee wrote it as part of the job, the employer, unless they agreed otherwise",
+              "17"
+            ],
+            [
+              "How it moves to you",
+              "Only in writing, signed by the owner or an authorised agent",
+              "19(1)"
+            ],
+            [
+              "What the paper must state",
+              "The work, the rights, the period, the territory, and the payment",
+              "19(2) and 19(3)"
+            ],
+            [
+              "No period written",
+              "Five years from the date of the assignment",
+              "19(5)"
+            ],
+            [
+              "No territory written",
+              "India only",
+              "19(6)"
+            ],
+            [
+              "Rights you don't use for one year",
+              "They lapse, unless the assignment says otherwise",
+              "19(4)"
+            ],
+            [
+              "Code not written yet",
+              "It can be assigned in advance. The assignment takes effect when the code exists",
+              "18(1)"
+            ]
+          ],
+          "caption": "Our plain summary, from the text on the Copyright Office website, read on 23 December 2026."
+        },
+        {
+          "t": "p",
+          "x": "The employee rule causes confusion. Your own staff's work normally belongs to your business. A freelancer or an agency is not your employee, so that rule does not help you."
+        },
+        {
+          "t": "p",
+          "x": "Without an assignment you are not helpless. Someone who lawfully has a copy of a program may copy or adapt it [to use it for the purpose it was supplied for, and make backups](https://copyright.gov.in/Copyright_Act_1957/chapter_xi.html) (section 52). But that does not let you sell it, license it to others or stop the developer from reusing it. And it is of no use if you never received the source code."
+        }
+      ]
+    },
+    {
+      "h": "Do you need to own it, or only use it?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Owning everything can cost more, and often you don't need it. Decide this before you ask for a quote."
+        },
+        {
+          "t": "table",
+          "head": [
+            "What you are buying",
+            "Ask for"
+          ],
+          "rows": [
+            [
+              "A subscription product, such as a CRM or billing tool",
+              "No ownership. Ask how you export your data, in which format, and what happens if you stop paying"
+            ],
+            [
+              "A website on WordPress, Shopify or a similar platform",
+              "Ownership of your text, photos and custom design. Accounts in your name. The platform and plugins stay under their own licences"
+            ],
+            [
+              "Software for your own daily work",
+              "Assignment is best. A permanent licence to use and change the source code can also work, if you will never sell it"
+            ],
+            [
+              "A product you plan to sell or raise money on",
+              "Full assignment of everything written for you, with no gaps. Expect a buyer or investor to ask for the papers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Clause checklist, with one question for each",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Read your draft next to this table. If you can't find a clause, ask the question in writing."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Clause",
+            "What good looks like",
+            "Question to ask"
+          ],
+          "rows": [
+            [
+              "**Written assignment**",
+              "\"The supplier assigns\", signed by someone with authority. \"Will assign\" may be read as only a promise",
+              "On what date does the code become ours, and which sentence says so?"
+            ],
+            [
+              "**When it takes effect**",
+              "At each paid stage, for the work in that stage. Not only after the last payment",
+              "If we stop halfway, do we own the parts we paid for?"
+            ],
+            [
+              "**The work**",
+              "Code, database design, screens, documents, tests and set-up scripts, with the project name",
+              "Is anything you make for us left out?"
+            ],
+            [
+              "**Scope of rights**",
+              "All rights in the work: to use, copy, change, sell and license it, in any medium",
+              "Can we give this code to another company to change or sell?"
+            ],
+            [
+              "**Period**",
+              "The full term of copyright",
+              "Does it say how long? If not, is it five years?"
+            ],
+            [
+              "**Territory**",
+              "Worldwide",
+              "Does it say worldwide?"
+            ],
+            [
+              "**Unused rights**",
+              "Rights do not lapse if we don't use them within a year",
+              "Is section 19(4) dealt with?"
+            ],
+            [
+              "**Payment for the rights**",
+              "Says that the project price includes payment for the assignment",
+              "Will you ever ask us for a royalty or extra fee?"
+            ],
+            [
+              "**People who wrote it**",
+              "Every employee and freelancer has assigned their work to the supplier",
+              "Who will write the code, and can you show signed papers for freelancers?"
+            ],
+            [
+              "**Supplier's own code**",
+              "Listed. The supplier keeps it, and we get a permanent licence to use and change it inside our software",
+              "Which parts existed before our project? Can we still use them if we leave you?"
+            ],
+            [
+              "**Third-party and open-source code**",
+              "A list with licences, updated at each release",
+              "Does any licence make us publish our own code?"
+            ],
+            [
+              "**Repository and accounts**",
+              "In our business's name from the first week. The supplier is an invited user",
+              "Can we log in today and see this week's work?"
+            ],
+            [
+              "**Handover**",
+              "A dated list, a working copy run by someone else, and help for a fixed number of days",
+              "What do we get on the last day, and what if we end early?"
+            ],
+            [
+              "**Secrecy and data**",
+              "Our data is used only for this project and deleted afterwards",
+              "Where is our data kept, and when will you delete it?"
+            ]
+          ],
+          "caption": "A reading aid, not contract wording. Your lawyer should write the actual clauses."
+        },
+        {
+          "t": "p",
+          "x": "Three of these are easy to miss. Section 19(3) says the paper must state the [payment for the rights](https://copyright.gov.in/Copyright_Act_1957/chapter_iv.html), so ask your lawyer how to word it. The Act also limits an assignment to media in commercial use at the time, unless others are named. And authors keep some personal rights even after assignment, such as the right to be named as the author ([section 57](https://copyright.gov.in/Copyright_Act_1957/chapter_xii.html)). A [legal note on these clauses](https://chambers.com/articles/ip-assignment-clauses-in-india-key-terms-legal-requirements-and-drafting-tips) warns against a blanket line that gives up all of them. Ask how the agreement covers credit and changes to the code."
+        },
+        {
+          "t": "p",
+          "x": "Ask your lawyer about stamp duty too. States have their own rules. [Karnataka's Stamp Act](https://prsindia.org/files/bills_acts/acts_states/karnataka/1957/1957KR34.pdf), for example, has a separate line for agreements that assign copyright. The copy we read may not show the latest rates, so ask for today's amount."
+        }
+      ]
+    },
+    {
+      "h": "Three checks you can do yourself",
+      "blocks": [
+        {
+          "t": "h3",
+          "x": "1. Compare the names in the code with the signed papers"
+        },
+        {
+          "t": "p",
+          "x": "Git, the tool most teams use to store code, records a name with each change. Ask any developer to run this inside the project folder:"
+        },
+        {
+          "t": "code",
+          "lang": "bash",
+          "x": "git shortlog -sne HEAD\n\n     7  Asha Rao <asha@example.com>\n     3  Imran K <imran@example.com>\n     1  dev-temp <dev-temp@example.net>",
+          "caption": "Output from a small example project we made. The names are invented."
+        },
+        {
+          "t": "p",
+          "x": "The number is how many changes each person saved. Match every name to an employee or a signed freelancer paper. Here you would ask, \"Who is dev-temp?\" Names in Git can be typed wrongly or changed, and code pasted from elsewhere will not show. So treat this as a starting point for questions, not proof."
+        },
+        {
+          "t": "h3",
+          "x": "2. Get the list of third-party code"
+        },
+        {
+          "t": "p",
+          "x": "Almost all software uses open-source parts, and that is fine. What matters is the licence. MIT is a permissive one: you mainly keep the notice. The [GPL and AGPL](https://choosealicense.com/licenses/) ask for source code to be shared in certain cases. For AGPL, that includes running a changed version as an online service. If the code is on GitHub, a developer can [export the list with licences](https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/exporting-a-software-bill-of-materials-for-your-repository) from Insights, then Dependency graph, then Export SBOM."
+        },
+        {
+          "t": "h3",
+          "x": "3. See if someone else can run it"
+        },
+        {
+          "t": "p",
+          "x": "Give the repository and notes to a developer who did not build it. If they cannot get it running, the handover is not complete, whatever the agreement says. Do this before the final payment."
+        }
+      ]
+    },
+    {
+      "h": "Handover inventory to copy",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Fill this in at the first milestone, not the last. Empty lines show you what to ask for while you still have payments left."
+        },
+        {
+          "t": "copy",
+          "label": "Handover inventory",
+          "x": "HANDOVER INVENTORY\nProject: ____________   Client: ____________   Supplier: ____________   Date: ________\nFor each line write: where it is / whose name it is in / who on our side has logged in and checked / date\n\n1. CODE\n[ ] Repository with full history: ____________\n[ ] Every separate part: website, admin panel, mobile app, server, scripts: ____________\n[ ] Version number or tag that is live today: ____________\n[ ] Set-up notes that a new developer followed: ____________\n\n2. ACCOUNTS (owner must be our business, with our email and phone)\n[ ] Domain name            [ ] DNS            [ ] Hosting or cloud\n[ ] Code repository        [ ] Google Play    [ ] Apple developer account\n[ ] Payment gateway        [ ] WhatsApp, SMS and email services\n[ ] AI and map services    [ ] Analytics and error alerts\nMonthly cost and renewal date of each: ____________\n\n3. DATA\n[ ] Full copy of the live database, and the date it was restored as a test: ____________\n[ ] Uploaded files and images: ____________\n[ ] Backup: how often, where, who can restore it: ____________\n[ ] Supplier's copies of our customer data deleted on: ____________\n\n4. DESIGN AND CONTENT\n[ ] Editable design files    [ ] Fonts and photos, with licences    [ ] Text and logos\n\n5. THIRD-PARTY CODE\n[ ] List of open-source parts with licences: ____________\n[ ] Paid plugins or components, licence holder and renewal date: ____________\n[ ] Supplier's own reusable code, and our licence to keep using it: ____________\n\n6. SECRETS\n[ ] Passwords and keys handed over through a password manager, not email or WhatsApp\n[ ] All of them changed after handover on: ____________\n[ ] Supplier's logins removed on: ____________ (or kept for support until: ________)\n\n7. PAPERS\n[ ] Signed assignment that names this project and version\n[ ] Supplier's confirmation that every employee and freelancer has assigned their work\n[ ] List of known faults and unfinished work\n\nPROOF\nA person who did not build it ran the software from the notes on: ________   Name: ____________\nAccepted by us: ____________        Handed over by: ____________"
+        },
+        {
+          "t": "p",
+          "x": "If the repository sits in the supplier's GitHub account, only someone with admin access can move it. After a move, GitHub [keeps the original owner as a collaborator](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository). So check the access list and remove people yourself."
+        },
+        {
+          "t": "p",
+          "x": "Tie the last payment to the \"Proof\" line. Our guide to [fixed price and hourly contracts](/business-guides/fixed-price-vs-time-and-material/) has a sample payment schedule."
+        }
+      ]
+    },
+    {
+      "h": "A one-page brief for your lawyer",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Filling this in first makes the meeting shorter."
+        },
+        {
+          "t": "copy",
+          "label": "Agreement brief for a lawyer",
+          "x": "WHAT WE ARE BUILDING: ____________\nSUPPLIER (company or individual, city): ____________\nPRICE AND STAGES: ____________\n\nWHAT WE NEED\n[ ] To own everything written for us\n[ ] Only a permanent licence to use and change it\n[ ] To be able to sell it or license it to others\n[ ] Use outside India (countries): ____________\n\nWHO WRITES IT\nSupplier's employees: ____   Freelancers: ____   Our own staff: ____\nAI coding tools used: ____________\n\nWHAT THE SUPPLIER WANTS TO KEEP\nIts existing code or tools: ____________\nRight to show our project as a sample of its work: yes / no\n\nPLEASE CHECK\n1. The assignment under sections 18 and 19 of the Copyright Act: work, rights, period, territory, payment, unused rights\n2. Whether ownership passes at each paid stage\n3. What happens if either side ends early or the supplier closes\n4. Authors' personal rights under section 57\n5. Stamp duty and signatures\n6. Who pays if someone else claims the code is theirs\n7. Customer data, secrecy and deletion"
+        },
+        {
+          "t": "p",
+          "x": "Ask about AI coding tools too. The Act says the author of a computer-generated work is [the person who causes it to be created](https://copyright.gov.in/Copyright_Act_1957/chapter_i.html). Whether and how that covers code from today's AI tools is a question for your lawyer."
+        }
+      ]
+    },
+    {
+      "h": "Already paid, with nothing in writing?",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "**Stay friendly and act soon.** It is easier while the supplier still wants your work or your reference.",
+            "**Ask for a short assignment for the finished work.** A lawyer can draft it. It should name the project and cover past versions.",
+            "**Move the accounts.** Start with the domain, hosting and repository.",
+            "**Take a full copy** of the code, database and files, and test it.",
+            "**Do not lock anyone out** until you know what runs on their personal accounts."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If the developer has stopped replying, read [what to do when a developer leaves your project incomplete](/business-guides/developer-left-project-incomplete/) first. If you haven't hired anyone yet, compare [a freelancer and an agency](/business-guides/freelancer-vs-agency-software-project/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Does a GST invoice marked \"source code included\" make me the owner?",
+      "Don't rely on it. It may show that you were promised a copy. An assignment must be signed by the owner or an authorised agent and state the rights, period and territory."
+    ],
+    [
+      "Do I need to register the copyright?",
+      "Ownership comes from authorship or a signed assignment. You can apply to enter the work in the Register of Copyrights, which courts accept as [first evidence of what it records](https://copyright.gov.in/Copyright_Act_1957/chapter_x.html). Ask your lawyer if it is worth it for your software."
+    ],
+    [
+      "Can the developer reuse parts of my software for someone else?",
+      "If you own it, not without your permission. If you only have a licence, probably yes, unless the agreement stops it. Many suppliers keep a common toolkit, so ask for that list."
+    ],
+    [
+      "Is a non-disclosure agreement enough?",
+      "No. It deals with keeping secrets. It does not move ownership."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Copyright Act, 1957, chapter IV, sections 17 to 19A, Copyright Office (checked 23 Dec 2026)",
+      "url": "https://copyright.gov.in/Copyright_Act_1957/chapter_iv.html"
+    },
+    {
+      "title": "Copyright Act, 1957, chapter I, definitions, Copyright Office (checked 23 Dec 2026)",
+      "url": "https://copyright.gov.in/Copyright_Act_1957/chapter_i.html"
+    },
+    {
+      "title": "Copyright Act, 1957, chapter XI, section 52, Copyright Office (checked 23 Dec 2026)",
+      "url": "https://copyright.gov.in/Copyright_Act_1957/chapter_xi.html"
+    },
+    {
+      "title": "Copyright Act, 1957, chapter X, register of copyrights, Copyright Office (checked 23 Dec 2026)",
+      "url": "https://copyright.gov.in/Copyright_Act_1957/chapter_x.html"
+    },
+    {
+      "title": "Copyright Act, 1957, chapter XII, section 57, Copyright Office (checked 23 Dec 2026)",
+      "url": "https://copyright.gov.in/Copyright_Act_1957/chapter_xii.html"
+    },
+    {
+      "title": "Karnataka Stamp Act, 1957, schedule entry on intellectual property, PRS India copy (checked 23 Dec 2026)",
+      "url": "https://prsindia.org/files/bills_acts/acts_states/karnataka/1957/1957KR34.pdf"
+    },
+    {
+      "title": "IP assignment clauses in India, Chambers (checked 23 Dec 2026)",
+      "url": "https://chambers.com/articles/ip-assignment-clauses-in-india-key-terms-legal-requirements-and-drafting-tips"
+    },
+    {
+      "title": "How to secure IP ownership with a software development agreement, WIPO (checked 23 Dec 2026)",
+      "url": "https://www.wipo.int/en/web/ip-commercialization/w/blog/how-to-secure-ip-ownership-with-a-software-development-agreement"
+    },
+    {
+      "title": "Open-source licences compared, Choose a License (checked 23 Dec 2026)",
+      "url": "https://choosealicense.com/licenses/"
+    },
+    {
+      "title": "Transferring a repository, GitHub Docs (checked 23 Dec 2026)",
+      "url": "https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository"
+    },
+    {
+      "title": "Exporting a software bill of materials, GitHub Docs (checked 23 Dec 2026)",
+      "url": "https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/exporting-a-software-bill-of-materials-for-your-repository"
+    }
+  ],
+  "related": [
+    "freelancer-vs-agency-software-project",
+    "developer-left-project-incomplete",
+    "fixed-price-vs-time-and-material",
+    "gst-tds-on-software-development-bill"
+  ]
+}
