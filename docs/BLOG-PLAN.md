@@ -22,13 +22,15 @@ Read first: `CLAUDE.md`, `HANDOFF.md`, `docs/ARTICLES.md` (format and quality ba
 ## Who edits what
 
 - Duet owns `content/articles/`, `content/drafts/`, `content/topics.json` and `content/release.json` until this plan is finished.
-- Claude Code on the Mac does not touch those files in that time. It keeps the site code, API, infra and design.
+- The one exception is the 18 drafts in step 1. Otherwise Claude Code on the Mac does not touch those files in that time.
+  It keeps the site code, API, infra and design.
 - If an article needs a code change (a new block type, a broken page), write it under "Needs code" in HANDOFF.md.
 - Start by merging `origin/main`, then `origin/claude-code`, into `claude-cloud`. Never push to the other branch or to main.
 
 ## Order of work
 
-1. **Check the remaining drafts.** They are the closest to being useful.
+1. **Check the remaining drafts.** Claude Code on the Mac took these 18 on 23 Dec 2026, so Duet starts at step 2 and leaves
+   `content/drafts/` files that were there on that date alone.
 2. **Write the 14 business topics.** They are the closest to a project enquiry. Start with the cost articles and the WhatsApp ones.
 3. **Write the 55 student topics**, in this order: scam checks, finding an internship, placement tests, resume and job search,
    interviews, course fees and offers, then the AI, coding, data and project ones.

@@ -11,7 +11,8 @@ it before you stop. The rules are in CLAUDE.md.
 - **Branch:** `claude-code`. The site build is finished and reviewed. 132 API and 63 web tests, types and the production build pass.
 - **Exact next steps:**
   1. **Cloud Claude, branch `claude-cloud`:** follow `docs/BLOG-PLAN.md`. Merge `origin/main` and `origin/claude-code` in first. It owns
-     `content/articles/`, `content/drafts/`, `content/topics.json` and `content/release.json` until the plan is finished. First job: fact-check the 18 drafts.
+     `content/articles/`, `content/drafts/`, `content/topics.json` and `content/release.json` until the plan is finished. First job: step 2, the 14 business topics.
+     The 18 drafts of step 1 are being fact-checked by Claude Code on the Mac (claimed 23 Dec 2026, 02:20 UTC, 07:50 IST).
   2. **Claude Code, branch `claude-code`:** does not edit those files. Watches the cloud pull request, answers "Needs code", and reviews a sample
      and the full build when the pull request says ARTICLES FINISHED. After any page change, run `npm run preview:page`.
 - **Articles:** 9 of 200 checked (plus the 8 older guides, still to be strengthened), 0 on hold, 18 drafted and unchecked, 69 planned and not written, 96 still to be chosen.
