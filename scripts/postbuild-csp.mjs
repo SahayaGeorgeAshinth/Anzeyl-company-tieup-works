@@ -24,7 +24,9 @@ for (const f of files) {
   // Google's script is allowed only in builds that have a GA ID, and ga.js still waits for the visitor's yes.
   const ga = /<script[^>]*\bsrc="\/ga\.js"/.test(html) ? ["https://www.googletagmanager.com"] : [];
   const csp = ["script-src 'self'", ...hashes, ...ga].join(" ") + "; object-src 'none'; base-uri 'self'";
-  html = html.replace(/<head>/, `<head><meta http-equiv="Content-Security-Policy" content="${csp}"/>`);
+  // A page whose <head> can't be found would go out with no policy at all, so that stops the build.
+  if (!/<head(?:\s[^>]*)?>/.test(html)) throw new Error(`${f}: no <head> to put the Content-Security-Policy in`);
+  html = html.replace(/<head(?:\s[^>]*)?>/, (h) => `${h}<meta http-equiv="Content-Security-Policy" content="${csp}"/>`);
   writeFileSync(f, html);
   total += hashes.size;
 }

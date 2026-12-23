@@ -69,7 +69,10 @@ export function memoryStore(): Store & { _dump(): unknown } {
     async getLead(id) { return leads.get(id) ?? null; },
     async listLeads(limit, cursor) {
       const all = [...leads.values()].sort((a, b) => (b.createdAt + b.id).localeCompare(a.createdAt + a.id));
-      const start = cursor ? all.findIndex((l) => l.id === cursor) + 1 : 0;
+      // An unknown cursor (an enquiry deleted, or a made-up value) ends the list, like DynamoDB, instead of starting over.
+      const at = cursor ? all.findIndex((l) => l.id === cursor) : -1;
+      if (cursor && at < 0) return { items: [] };
+      const start = at + 1;
       const items = all.slice(start, start + limit);
       return { items, cursor: start + limit < all.length ? items.at(-1)?.id : undefined };
     },

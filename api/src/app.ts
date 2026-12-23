@@ -87,11 +87,13 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
     return sent.some(Boolean);
   };
 
-  if (method === "GET" && path === "/api/health") {
+  if ((method === "GET" || method === "HEAD") && path === "/api/health") {
     try { await store.ping(); return json(200, { ok: true }); } catch (e) { log("health.failed", { err: errText(e) }); return json(503, { ok: false }); }
   }
 
   // State-changing requests must come from our own site as JSON (blocks CSRF from other origins).
+  // HEAD changes nothing either, but only the health check answers it.
+  if (method === "HEAD") return json(404, { error: "Not found." });
   if (method !== "GET") {
     const origin = req.headers["origin"];
     if (!origin || !config.allowedOrigins.includes(origin)) return json(403, { error: "Forbidden" });
@@ -146,6 +148,8 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
     // If the save failed the email is the only copy, so it goes out even for a busy connection or a repeat.
     if (!flagged || (!saved && flagged !== "spam"))
       mailed = await mail("lead", (student && config.leadToStudents?.length ? config.leadToStudents : config.leadTo), alertEmail(lead, siteUrl, saved), lead.email || undefined);
+    // A filled hidden field never gets a different answer, even when the database is down, so bots learn nothing.
+    if (!saved && trap) return done;
     if (!saved && !mailed) { log("lead.lost", { id }); return json(503, { error: "We couldn't save your enquiry. Please call or WhatsApp us instead." }); }
 
     if (saved) {

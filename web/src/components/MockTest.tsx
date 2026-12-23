@@ -3,6 +3,7 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from "react"
 import Link from "next/link";
 import { api } from "@/lib/api";
 import { track } from "@/lib/visitor";
+import { percent } from "@/lib/rules";
 import type { MockQuestion } from "@/lib/content";
 import { clearAttempt, loadAttempt, saveAttempt, secondsLeft, timeNote, type Attempt, type Result } from "./mockAttempt";
 
@@ -145,7 +146,7 @@ export function MockTest({ slug, course, minutes, questions, children }: { slug:
     <div className="quiz">
       <section className="score" ref={focusOn} tabIndex={-1} aria-label="Your result">
         <div className="big">{result.score}/{result.total}</div>
-        <div><h2>{Math.round((result.score / result.total) * 100)}%</h2><p>{result.saved ? "Saved to your dashboard. " : ""}Review each question below.</p></div>
+        <div><h2>{percent(result.score, result.total)}%</h2><p>{result.saved ? "Saved to your dashboard. " : ""}Review each question below.</p></div>
       </section>
       {questions.map((q, n) => {
         const r = result.review.find((x) => x.id === q.id);

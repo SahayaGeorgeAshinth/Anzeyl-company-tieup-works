@@ -17,23 +17,39 @@ const src = JSON.parse(readFileSync(join(root, "content/courses.json"), "utf8"))
 const fail = (m) => { console.error(`content error: ${m}`); process.exit(1); };
 const slugs = new Set();
 const qids = new Set();
+const text = (v) => typeof v === "string" && v.trim() !== "";
+const list = (v, where, min = 1) => { if (!Array.isArray(v) || v.length < min) fail(`${where} needs at least ${min}`); return v; };
 const checkQ = (q, where) => {
-  if (!q.id || qids.has(q.id)) fail(`duplicate or missing question id ${q.id} in ${where}`);
+  if (!q || typeof q.id !== "string" || !/^[a-z0-9-]{1,60}$/.test(q.id) || qids.has(q.id)) fail(`duplicate, missing or badly named question id ${q?.id} in ${where}`);
   qids.add(q.id);
-  if (!Array.isArray(q.options) || q.options.length < 2 || q.options.length > 6) fail(`${q.id}: 2 to 6 options`);
+  if (!text(q.q)) fail(`${q.id}: the question text is missing`);
+  if (!Array.isArray(q.options) || q.options.length < 2 || q.options.length > 6 || !q.options.every(text)) fail(`${q.id}: 2 to 6 options, none empty`);
+  if (new Set(q.options.map((o) => o.trim())).size !== q.options.length) fail(`${q.id}: two options are the same`);
   if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.options.length) fail(`${q.id}: answer out of range`);
+  // The result screen shows this for every question, right or wrong.
+  if (!text(q.explain)) fail(`${q.id}: the explanation is missing`);
 };
 
 const web = { courses: [] };
 const answers = {};
-for (const c of src.courses) {
-  if (!/^[a-z0-9-]+$/.test(c.slug) || slugs.has(c.slug)) fail(`bad course slug ${c.slug}`);
+// A missing list would otherwise crash the build with a TypeError, or build pages with nothing on them.
+for (const c of list(src.courses, "courses.json courses")) {
+  if (!/^[a-z0-9-]{1,60}$/.test(c?.slug ?? "") || slugs.has(c.slug)) fail(`bad course slug ${c?.slug}`);
   slugs.add(c.slug);
-  c.practice.forEach((q) => checkQ(q, c.slug));
+  if (!text(c.title)) fail(`${c.slug}: the title is missing`);
+  const lessonSlugs = new Set();
+  for (const l of list(c.lessons, `${c.slug} lessons`)) {
+    if (!/^[a-z0-9-]{1,80}$/.test(l?.slug ?? "") || lessonSlugs.has(l.slug)) fail(`${c.slug}: bad or repeated lesson slug ${l?.slug}`);
+    lessonSlugs.add(l.slug);
+    if (!text(l.title)) fail(`${c.slug}/${l.slug}: the title is missing`);
+  }
+  list(c.practice, `${c.slug} practice`).forEach((q) => checkQ(q, c.slug));
   const m = c.mock;
-  if (!/^[a-z0-9-]+$/.test(m.slug) || slugs.has(m.slug)) fail(`bad mock slug ${m.slug}`);
+  // The API's mock address only takes a-z, 0-9 and hyphens, up to 60.
+  if (!/^[a-z0-9-]{1,60}$/.test(m?.slug ?? "") || slugs.has(m.slug)) fail(`bad mock slug ${m?.slug} in ${c.slug}`);
   slugs.add(m.slug);
-  m.questions.forEach((q) => checkQ(q, m.slug));
+  if (!Number.isInteger(m.minutes) || m.minutes < 1 || m.minutes > 300) fail(`${m.slug}: minutes must be a whole number from 1 to 300`);
+  list(m.questions, `${m.slug} questions`).forEach((q) => checkQ(q, m.slug));
   answers[m.slug] = {
     course: c.slug,
     title: m.title,

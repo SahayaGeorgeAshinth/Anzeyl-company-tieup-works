@@ -125,7 +125,8 @@ describe("never losing an enquiry", () => {
     deps.store.putLead = down;
     expect((await call("POST", "/api/leads", lead)).status).toBe(201);
     expect(mails).toHaveLength(1);
-    expect((await call("POST", "/api/leads", { ...lead, contact_ref: "x" })).status).toBe(503);
+    // A filled hidden field gets the same answer as a person, even now, so bots learn nothing (review, 23 Dec 2026).
+    expect((await call("POST", "/api/leads", { ...lead, contact_ref: "x" })).status).toBe(201);
     expect(mails).toHaveLength(1);
   });
 });
