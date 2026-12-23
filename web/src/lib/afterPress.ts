@@ -11,9 +11,9 @@ export function afterPress(w: EventTarget) {
     pointercancel: () => end(0),
     click: () => end(0),
   };
-  for (const t in on) w.addEventListener(t, on[t]!, true);
+  for (const t in on) w.addEventListener(t, on[t]!, { capture: true });
   return {
     run: (job: () => void) => { if (down) jobs.push(job); else job(); },
-    stop: () => { for (const t in on) w.removeEventListener(t, on[t]!, true); },
+    stop: () => { for (const t in on) w.removeEventListener(t, on[t]!, { capture: true }); },
   };
 }
