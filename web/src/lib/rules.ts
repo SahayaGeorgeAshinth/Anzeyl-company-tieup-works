@@ -11,7 +11,8 @@ const asciiDigits = (v: string) => v.replace(/\p{Nd}/gu, (c) => {
 /** Indian mobile, Indian landline (with its area code) or a foreign number, in +country form. Null if it is none of these. */
 export function normPhone(v: string): string | null {
   if (/\p{L}/u.test(v)) return null;
-  const s = asciiDigits(v).replace(/\uFF0B/g, "+").replace(/[^\d+]/g, "");
+  // A full-width plus (＋) comes from some phone keyboards. The server reads it as + too.
+  const s = asciiDigits(v).replace(/\uff0b/g, "+").replace(/[^\d+]/g, "");
   const n = (s.startsWith("+") ? "+" : "") + s.replace(/\+/g, "");
   const local = n.match(/^(?:(?:\+|00|0)?91)?0?([6-9]\d{9})$/) ?? n.match(/^(?:(?:\+|00)910?|0)([1-5]\d{9})$/);
   if (local) return `+91${local[1]}`;
@@ -37,6 +38,9 @@ export function checkField(el: HTMLInputElement | HTMLSelectElement): string | n
   const r = rule(el.name === "password" ? el.value : v);
   return r === true ? null : r;
 }
+
+/** Whole percent, 0 when there is nothing to divide by, and never above 100. */
+export const percent = (part: number, whole: number) => (whole > 0 && Number.isFinite(part) ? Math.min(100, Math.max(0, Math.round((part / whole) * 100))) : 0);
 
 export const LEAD_FIELDS = ["area", "name", "phone", "email", "company", "problem"] as const;
 export type LeadField = (typeof LEAD_FIELDS)[number];

@@ -180,3 +180,25 @@ describe("leads dashboard", () => {
     expect(mailLink("a.b@c.in")).toBe("mailto:a.b@c.in");
   });
 });
+
+// Edge cases found in the review of 23 Dec 2026.
+import { percent } from "../src/lib/rules";
+describe("review fixes", () => {
+  it("never shows NaN or more than 100 percent", () => {
+    expect(percent(3, 0)).toBe(0);
+    expect(percent(0, 0)).toBe(0);
+    expect(percent(30, 20)).toBe(100);
+    expect(percent(7, 20)).toBe(35);
+    expect(percent(Number.NaN, 20)).toBe(0);
+  });
+  it.each(["\uff0b971 50 123 4567", "\u1049\u1048\u1047\u1046\u1045\u1044\u1043\u1042\u1041\u1040", "+91 98765 43210", "080 41234567", "12345", "+91 12345"])(
+    "reads %s the same way as the server", (typed) => expect(normPhone(typed)).toBe(server.normPhone(typed)));
+  it("has lessons, practice and a timed mock for every course, so no page is empty", () => {
+    for (const c of data.courses) {
+      expect(c.lessons.length).toBeGreaterThan(0);
+      expect(c.practice.length).toBeGreaterThan(0);
+      expect(c.mock.questions.length).toBeGreaterThan(0);
+      expect(c.mock.minutes).toBeGreaterThan(0);
+    }
+  });
+});

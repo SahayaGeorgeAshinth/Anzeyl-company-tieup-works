@@ -19,12 +19,14 @@ export const PHONE_MAX = 32;
 export const IN_MOBILE = /^(?:(?:\+|00|0)?91)?0?([6-9]\d{9})$/;
 export const IN_LANDLINE = /^(?:(?:\+|00)910?|0)([1-5]\d{9})$/;
 export const FOREIGN = /^(?:\+|00)((?!91)[1-9]\d{7,14})$/;
-// First digit of each script people here may type in: Arabic, Urdu, Devanagari, Bengali, Gurmukhi, Gujarati, Odia,
-// Tamil, Telugu, Kannada, Malayalam and full width.
-export const DIGIT_ZEROS = [0x660, 0x6f0, 0x966, 0x9e6, 0xa66, 0xae6, 0xb66, 0xbe6, 0xc66, 0xce6, 0xd66, 0xff10];
+// Phone keyboards in Indian languages type their own digits (Tamil, Kannada, Devanagari, Arabic, full width and more).
+// Every digit block in Unicode runs 0 to 9 without gaps, so walking back to the block's zero gives the value. The
+// browser uses the same rule, so a number the form accepts is never refused here.
 export const asciiDigits = (v: string) => v.replace(/\p{Nd}/gu, (c) => {
-  const p = c.codePointAt(0)!, z = DIGIT_ZEROS.find((d) => p >= d && p < d + 10);
-  return z === undefined ? c : String(p - z);
+  const cp = c.codePointAt(0)!;
+  let zero = cp;
+  while (/\p{Nd}/u.test(String.fromCodePoint(zero - 1))) zero--;
+  return String((cp - zero) % 10);
 });
 /** Returns the number in + form, or null. A Bengaluru landline looks like a mobile, so never assume WhatsApp. */
 export const normPhone = (v: string): string | null => {
@@ -163,7 +165,8 @@ export function validatePassword(p: unknown): string | null {
   if (typeof p !== "string") return "Please choose a password.";
   if (p.length < 10) return "Use at least 10 characters.";
   if (p.length > 128) return "Use 128 characters or fewer.";
-  if (/^(.)\1+$/.test(p) || /^(?:0123456789|1234567890|password\d*|qwertyuiop)/i.test(p)) return "That password is too easy to guess.";
+  // Whole easy passwords only: "password1234" is refused, "password managers are great" is a fine sentence.
+  if (/^(.)\1+$/.test(p) || /^(?:0?123456789\d*|1234567890\d*|password[\d\W_]*|qwertyuiop[\d\W_]*)$/i.test(p)) return "That password is too easy to guess.";
   return null;
 }
 export function validateSignup(body: Record<string, unknown>): Result<SignupInput> {
