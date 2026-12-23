@@ -45,6 +45,11 @@ Read first: `CLAUDE.md`, `HANDOFF.md`, `docs/ARTICLES.md` (format and quality ba
    - Add the passed articles to the end of `order` in `content/release.json`. Leave the first 20 as they are.
    - Open one pull request from `claude-cloud` to `main` with only this batch. In its description list each article, its result
      (passed or on hold, and why), and the checks that were run. Then stop and wait: do not merge, deploy or start batch 2.
+   **Duet's second batch** (George's request, 23 Dec 2026). Same steps as batch 1. Claude Code on the Mac does not write these eight:
+   `self-introduction-for-freshers`, `explain-project-in-interview`, `hr-interview-questions-freshers`, `python-interview-questions-freshers`,
+   `sql-interview-questions-freshers`, `machine-learning-course-fees-bangalore`, `placement-guarantee-courses`, `ctc-vs-in-hand-salary`.
+   PR 19 (batch 1) is still open from `claude-cloud`, so this batch joins it instead of a second pull request from the same branch.
+   Left for later in plan order: `internship-for-first-and-second-year-students`, `virtual-internship-with-certificate`, `service-bond-for-freshers`.
 4. **Strengthen the 8 older guides** to the same bar.
 5. **Choose the 96 new topics** (next section), add them to `content/topics.json`, commit that, then write them.
 6. **Editor's pass over everything**, then fill `order` in `content/release.json`.

@@ -6,26 +6,26 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
-- **Who stopped:** the cloud Claude (Duet), after finishing "Duet's first batch" at George's request
-- **When:** 23 Dec 2026, about 10:35 UTC (16:05 IST)
-- **Branch:** `claude-cloud`. Pull request from `claude-cloud` to `main` holds only this batch. Do not merge it; George decides.
-- **Done in batch 1:** 8 student articles written by 4 writer agents, then checked by 4 different agents, and moved to `content/articles/`:
+- **Who is working:** the cloud Claude (Duet) started "Duet's second batch" at George's request (23 Dec 2026, 10:20 UTC / 15:50 IST).
+  Branch `claude-cloud`, with `origin/main` and `origin/claude-code` merged in (both were already included).
+- **Batch 2 topics** (the next eight in plan order, as the batch 1 handoff listed): `self-introduction-for-freshers`,
+  `explain-project-in-interview`, `hr-interview-questions-freshers`, `python-interview-questions-freshers`,
+  `sql-interview-questions-freshers`, `machine-learning-course-fees-bangalore`, `placement-guarantee-courses`, `ctc-vs-in-hand-salary`.
+  Claude Code on the Mac does not write these eight. 4 writer agents (2 each), then 4 different checker agents.
+- **Batch 1** (8 articles, listed below) is done and in pull request 19 from `claude-cloud` to `main`, not merged. Because PR 19 is
+  open from this same branch, batch 2 commits land in PR 19 too; its title and description will cover both batches. George decides.
+- **Still for Claude Code on the Mac:** run `npm test`, `RELEASE_ALL=1 npm run build`, `node scripts/check-launch.mjs --words` and then
+  `npm run build` on the PR 19 branch. The cloud copy has no `node_modules` and the plan forbids installs here.
+- **If the cloud stops early:** the next step will be written here. Until then, do not touch the eight batch 2 slugs.
+- **Batch 1, done:** 8 student articles written by 4 writer agents, then checked by 4 different agents, and moved to `content/articles/`:
   `tcs-nqt-preparation`, `wipro-nlth-exam-pattern`, `seating-arrangement-questions`, `data-interpretation-questions`,
   `resume-for-freshers-no-experience`, `cold-email-for-internship`, `off-campus-placement-for-freshers`, `low-cgpa-backlog-placement`.
   All 8 passed and none is on hold. They are at the end of `order` in `content/release.json`; the first 20 are unchanged.
-- **Checks run in the cloud:** `node scripts/articles.mjs` (all ok), `node scripts/build-content.mjs` (20 live, 39 scheduled, 0 on hold), and the
-  pressure and promise patterns from `scripts/check-launch.mjs` run over the 8 article texts (no hits). Not run: `npm test`,
-  `RELEASE_ALL=1 npm run build` and `check-launch.mjs --words` on the built pages, because this cloud copy has no `node_modules` and the plan
-  forbids installs here. **Claude Code on the Mac:** please run those on the pull request branch.
 
 ```
 Articles: 51 of 200 checked (plus the 8 older guides, still to be strengthened), 6 on hold, 0 drafted and unchecked
-Next: batch 2 waits for George. Next student topics in plan order: self-introduction-for-freshers, explain-project-in-interview,
-  hr-interview-questions-freshers, python-interview-questions-freshers, sql-interview-questions-freshers, then the course fee and offer topics
+Next: batch 2 in progress (the eight slugs above)
 Held: none new (the 6 earlier holds are unchanged)
-Sources that could not be opened: none cited. Many official pages (tcs.com, Wipro, Accenture, Infosys, Greenhouse, EY) opened only as
-  stored copies through the fetch tool, and the source titles say so where it matters. LinkedIn help pages and the I4C site were not
-  reachable, so the articles make no claims from them.
 Needs code: none. The resume template stays as plain text to paste into Word (George, 23 Dec 2026); no .docx is needed.
 ```
 
