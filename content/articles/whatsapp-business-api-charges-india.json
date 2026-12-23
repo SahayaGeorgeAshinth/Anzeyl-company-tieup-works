@@ -248,7 +248,7 @@
         {
           "t": "copy",
           "label": "Questions for a WhatsApp provider",
-          "x": "1. What do you charge per message in India for marketing, utility, authentication and service?\n2. Do these rates include GST?\n3. Do you pass on Meta's 1,000 free service messages for each number?\n4. What is the monthly plan, and how many staff logins and phone numbers does it include?\n5. What costs extra: chatbot, AI replies, API access, a second number, setup?\n6. Do you charge for messages that were not delivered?\n7. Does unused wallet balance expire? Can we get it back if we leave?\n8. If we leave, can we take our phone number and our approved templates with us?\n9. Is our WhatsApp account billed in rupees now?"
+          "x": "1. What do you charge per message in India for marketing, utility, authentication and service?\n2. Do these rates include GST?\n3. Do you pass on Meta's 1,000 free service messages for each number?\n4. What is the monthly plan, and how many staff logins and phone numbers does it include?\n5. What costs extra: chatbot, AI replies, API access, a second number, setup?\n6. Do you charge for messages that were not delivered?\n7. Does unused wallet balance expire? Can we get it back if we leave?\n8. Will the WhatsApp account sit in our own Meta business portfolio, not yours? If we leave, how do we get our approved templates?\n9. Is our WhatsApp account billed in rupees now?"
         },
         {
           "t": "p",

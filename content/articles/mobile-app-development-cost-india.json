@@ -1,0 +1,550 @@
+{
+  "slug": "mobile-app-development-cost-india",
+  "audience": "business",
+  "cluster": "What software and AI cost in India",
+  "title": "Mobile app development cost in India: what you are paying for",
+  "seo": "Mobile App Development Cost in India, by Feature",
+  "description": "Hours and prices for login, payments, maps, chat, offline and an admin panel, official store fees, and one app idea cut to a smaller first version.",
+  "query": "mobile app development cost in india",
+  "course": null,
+  "service": "mobile-app-development",
+  "topic": "cost of a mobile app",
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "Indian firms publish prices from ₹1.25 lakh to ₹57 lakh for a business app with login and payments. They are not all pricing the same app. What you pay for is hours: about 30 to 60 for OTP login, 50 to 120 for chat, and 60 to 200 for the web panel your office uses.",
+    "So price the features, not the \"app\". Below are the hours for each common feature, the fees the stores charge, and one example app cut from at least 607 hours to 374."
+  ],
+  "takeaways": [
+    "The office panel is often the biggest single item, and customers never see it.",
+    "Ask each firm for hours per feature. A total alone can't be checked.",
+    "Google Play costs $25 once. Apple costs $99 every year. Neither store takes a cut when you sell physical goods or services.",
+    "Login codes by SMS cost about ₹6.46 each through Firebase and ₹0.25 or less through MSG91, an Indian SMS company, before tax and a one-time sender registration.",
+    "Set aside 15% to 25% of the build price every year for upkeep, going by two firms' figures.",
+    "Check for a ready-made product first. In our example it costs ₹6,330 a month."
+  ],
+  "sections": [
+    {
+      "h": "What firms publish today",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Firm",
+            "Simple app",
+            "App with payments and several features",
+            "Is GST included?"
+          ],
+          "rows": [
+            [
+              "[Codingclave](https://codingclave.com/blog/how-much-does-a-mobile-app-cost-in-india-2026), Lucknow",
+              "₹50,000 to ₹1.5 lakh, with no login",
+              "₹1.25 lakh to ₹4 lakh",
+              "No, GST is extra"
+            ],
+            [
+              "[Promatics](https://www.promaticsindia.com/blog/mobile-app-development-cost-in-india)",
+              "₹1.5 lakh to ₹4 lakh",
+              "₹4 lakh to ₹12 lakh",
+              "The page doesn't say"
+            ],
+            [
+              "[Innovatrix Infotech](https://dev.to/emperorakashi20/flutter-app-development-cost-in-india-2026-real-inr-pricing-hidden-costs-what-actually-drives-4b9h), Kolkata",
+              "₹4 lakh to ₹12 lakh, with login",
+              "₹12 lakh to ₹25 lakh",
+              "The page doesn't say"
+            ],
+            [
+              "[SolGuruz](https://solguruz.com/blog/app-development-cost-in-india/), Ahmedabad",
+              "₹7.6 lakh to ₹19 lakh, with login",
+              "₹19 lakh to ₹57 lakh",
+              "The page doesn't say"
+            ]
+          ],
+          "caption": "Asking prices, read on 23 December 2026. They are not Anzeyl's prices, a ranking or a market average."
+        },
+        {
+          "t": "p",
+          "x": "All four sell app development, so read every range as a seller's number."
+        },
+        {
+          "t": "p",
+          "x": "Look at the word \"simple\". Codingclave's simple app has no login. The Innovatrix and SolGuruz ones do. Login needs user accounts, a server and a database, so it changes the size of the job. Two quotes for a \"simple app\" may be for two different things."
+        }
+      ]
+    },
+    {
+      "h": "What each feature costs",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Two firms publish hours for each feature, and a third publishes prices. Here they are side by side."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Feature",
+            "Hours: Codingclave",
+            "Hours: Aalpha",
+            "Price: Innovatrix"
+          ],
+          "rows": [
+            [
+              "Login with OTP, Google or Apple",
+              "30 to 60",
+              "60",
+              "₹30,000 to ₹55,000 for email login. Google or Apple adds ₹20,000 to ₹35,000"
+            ],
+            [
+              "Payments (UPI, cards)",
+              "24 to 60",
+              "90",
+              "₹45,000 to ₹80,000"
+            ],
+            [
+              "Maps with live tracking",
+              "40 to 100",
+              "80",
+              "₹70,000 to ₹1.4 lakh"
+            ],
+            [
+              "Chat inside the app",
+              "50 to 120",
+              "120",
+              "₹80,000 to ₹1.5 lakh. With photos and videos, up to ₹3 lakh"
+            ],
+            [
+              "Works offline, sends later",
+              "50 to 120",
+              "96",
+              "₹50,000 to ₹1 lakh"
+            ],
+            [
+              "Admin panel for the office (web)",
+              "60 to 200",
+              "160",
+              "₹80,000 to ₹2 lakh"
+            ],
+            [
+              "Booking or time slots",
+              "40 to 100",
+              "110",
+              "Not listed"
+            ],
+            [
+              "Notifications",
+              "10 to 24",
+              "32",
+              "₹30,000 to ₹50,000"
+            ],
+            [
+              "Photo upload",
+              "12 to 30",
+              "64, with video",
+              "Not listed"
+            ],
+            [
+              "Second language",
+              "20 to 50",
+              "36",
+              "₹30,000 to ₹55,000"
+            ]
+          ],
+          "caption": "Read on 23 December 2026 from [Codingclave](https://codingclave.com/blog/how-much-does-a-mobile-app-cost-in-india-2026), [Aalpha's calculator](https://www.aalpha.net/calculators/mobile-app-cost-calculator/) and [Innovatrix](https://dev.to/emperorakashi20/flutter-app-development-cost-in-india-2026-real-inr-pricing-hidden-costs-what-actually-drives-4b9h). None of these figures includes GST or says that it does."
+        },
+        {
+          "t": "p",
+          "x": "Three things to know before you add these up:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**The base is extra.** Aalpha counts 160 hours for set-up, navigation and settings before any feature. Design is counted separately too.",
+            "**Check which phones are covered.** Codingclave's hours cover Android and iPhone from one code base. Aalpha's are for one of them, and its formula adds about 18% for both.",
+            "**Testing and management are extra.** Codingclave adds 15% to 20% of the hours for testing and 5% to 10% for managing the project.",
+            "**AI tools may cut the hours.** Aalpha takes about 40% off its build hours for this. The table shows its hours before that cut."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "To turn hours into rupees, multiply by the firm's rate. Codingclave puts smaller-city agencies at ₹800 to ₹1,500 an hour, and Bengaluru, Mumbai and Gurugram agencies at ₹1,500 to ₹3,000."
+        },
+        {
+          "t": "h3",
+          "x": "Why these features cost more than they look"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Payments:** taking the money is the easy part. Refunds, failed payments and matching each payment to an order take the hours.",
+            "**Offline:** two people may change the same job without a network. Someone must decide which change wins.",
+            "**Live tracking:** the phone must send its location while the app is not open. Google Play allows this only if the app's [main job needs it](https://support.google.com/googleplay/android-developer/answer/9799150?hl=en).",
+            "**Admin panel:** it is a second product. Every report and every type of user adds to it."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "One idea, cut to a smaller first version",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example: an appliance repair firm in Bengaluru has 10 technicians and about 500 jobs a month. Jobs are shared on WhatsApp and some get missed. The owner writes down everything the app could do. Then he asks one question of each item: will the main job fail without it?"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Item",
+            "Hours",
+            "First version?",
+            "What replaces it for now"
+          ],
+          "rows": [
+            [
+              "Set-up, navigation, settings",
+              "160",
+              "Keep",
+              ""
+            ],
+            [
+              "Login with OTP",
+              "30 to 60",
+              "Keep",
+              ""
+            ],
+            [
+              "Job list with time slots",
+              "40 to 100",
+              "Keep",
+              ""
+            ],
+            [
+              "Photo of the finished job",
+              "12 to 30",
+              "Keep",
+              ""
+            ],
+            [
+              "Notification for a new job",
+              "10 to 24",
+              "Keep",
+              ""
+            ],
+            [
+              "Office panel",
+              "60 to 200",
+              "Keep, at 60",
+              "One type of user, no reports. Export to Excel"
+            ],
+            [
+              "Live tracking of technicians",
+              "40 to 100",
+              "**Remove**",
+              "A Navigate button that opens Google Maps"
+            ],
+            [
+              "Chat with the office",
+              "50 to 120",
+              "**Remove**",
+              "A call button and the WhatsApp group"
+            ],
+            [
+              "Payment inside the app",
+              "24 to 60",
+              "**Remove**",
+              "The shop's UPI QR code, and a \"paid\" tick"
+            ],
+            [
+              "Offline working",
+              "50 to 120",
+              "**Remove**",
+              "A clear \"not sent, try again\" message"
+            ],
+            [
+              "Kannada and English",
+              "20 to 50",
+              "**Remove**",
+              "Few words, clear icons, one language"
+            ],
+            [
+              "Technician profile page",
+              "10 to 24",
+              "**Remove**",
+              "The office edits these details"
+            ]
+          ],
+          "caption": "Invented example. Hours are Codingclave's, except set-up, which is Aalpha's figure for one type of phone."
+        },
+        {
+          "t": "table",
+          "head": [
+            "",
+            "Full app",
+            "First version"
+          ],
+          "rows": [
+            [
+              "Hours for the items above",
+              "506 to 1,048",
+              "312 to 434"
+            ],
+            [
+              "With testing and management added",
+              "607 to 1,362",
+              "374 to 564"
+            ],
+            [
+              "At ₹1,000 an hour",
+              "₹6.1 lakh to ₹13.6 lakh",
+              "₹3.7 lakh to ₹5.6 lakh"
+            ],
+            [
+              "At ₹2,000 an hour",
+              "₹12.1 lakh to ₹27.2 lakh",
+              "₹7.5 lakh to ₹11.3 lakh"
+            ]
+          ],
+          "caption": "Our calculation, before 18% GST. We added 20% to the low end and 30% to the high end. Detailed design work may be extra."
+        },
+        {
+          "t": "p",
+          "x": "The first version is 41% to 62% of the full app. The Navigate button is a good example of why. [Google's map links](https://developers.google.com/maps/documentation/urls/get-started) need no key and no map account, so it takes very little work."
+        },
+        {
+          "t": "p",
+          "x": "Add a removed item only after a month of real use, when staff ask for it with a reason. If jobs are often lost in basements with no signal, bring offline working back first."
+        },
+        {
+          "t": "note",
+          "x": "After these cuts, nothing left needs an app from a store. An installable web page can do all of it. Codingclave prices that route at 40% to 60% of an app for both stores. See [app or website for your business](/business-guides/app-or-website-for-business/) before you ask for quotes."
+        }
+      ]
+    },
+    {
+      "h": "The ready-made price to beat",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This firm may not need a developer at all. [Zoho FSM](https://www.zoho.com/fsm/pricing.html) is made for field service teams. Its free plan lists work orders, a mobile app, invoicing and payments, for 30 appointments a month and up to 20 users."
+        },
+        {
+          "t": "p",
+          "x": "For 500 appointments, the Standard plan showed ₹6,330 a month, billed yearly, and it adds location tracking. That is ₹2,27,880 over three years, less than the lowest figure for our small first version. The page says two different things about tax, so ask whether GST is extra."
+        },
+        {
+          "t": "p",
+          "x": "Build only if you tried a ready product with real jobs for two weeks and can name the step it could not do. For other trades, see our guides to [coaching apps](/business-guides/coaching-institute-app-vs-classplus/) and [clinic software](/business-guides/clinic-management-software-price/)."
+        }
+      ]
+    },
+    {
+      "h": "Store fees and other bills after launch",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Bill",
+            "Amount",
+            "When you pay"
+          ],
+          "rows": [
+            [
+              "Google Play account",
+              "[$25](https://support.google.com/googleplay/android-developer/answer/6112435?hl=en), about ₹2,310",
+              "Once"
+            ],
+            [
+              "Apple developer account",
+              "[$99](https://developer.apple.com/programs/enroll/), about ₹9,140",
+              "Every year"
+            ],
+            [
+              "Store's cut on physical goods and services",
+              "None. Both [Google](https://support.google.com/googleplay/android-developer/answer/9858738?hl=en) and [Apple](https://developer.apple.com/app-store/review/guidelines/) tell you to use another payment method for these. You pay your payment gateway instead",
+              "Each sale"
+            ],
+            [
+              "Store's cut on digital items, such as a paid course or premium feature",
+              "Google: [15% on the first $1 million a year](https://support.google.com/googleplay/android-developer/answer/112622?hl=en) if you join its 15% tier. A [new fee plan](https://support.google.com/googleplay/android-developer/answer/16954621?hl=en) is due to reach India by 30 September 2027. Apple: [15%](https://developer.apple.com/app-store/small-business-program/) in its small business programme",
+              "Each sale"
+            ],
+            [
+              "Login codes by SMS",
+              "[$0.07 each](https://cloud.google.com/identity-platform/pricing) (about ₹6.46) through Firebase, after 10 free a day. [₹0.25 or less](https://msg91.com/in/pricing/sms) plus 18% GST through MSG91",
+              "Each login"
+            ],
+            [
+              "Google map shown inside the app",
+              "[Free, no limit](https://developers.google.com/maps/billing-and-pricing/pricing-india) for the India mobile map. Routes cost $1.50 for 1,000 after 70,000 free a month",
+              "Monthly"
+            ],
+            [
+              "Notifications",
+              "[Free](https://firebase.google.com/pricing) through Firebase",
+              "Not billed"
+            ],
+            [
+              "Upkeep",
+              "15% to 20% of the build price (Codingclave), or 20% to 25% (Innovatrix)",
+              "Every year"
+            ]
+          ],
+          "caption": "Checked on 23 December 2026. Rupee figures use ₹92.35 to a dollar, before tax."
+        },
+        {
+          "t": "p",
+          "x": "The SMS row catches people out. Example: 1,000 logins a month cost about ₹4,525 through Firebase, if the 10 free codes are used every day. At MSG91's ₹0.25 rate the same number works out to ₹295 with GST, but the smallest pack listed is 5,000 SMS, or ₹1,475. You must also register as a sender with a telecom operator, a [one-time ₹5,900](https://www.infobip.com/docs/essentials/asia-registration/dlt-registration). Keeping people logged in cuts this bill too."
+        },
+        {
+          "t": "p",
+          "x": "Upkeep is not optional. Since 31 August 2026, Google accepts new apps and updates only if they are [built for Android 16](https://support.google.com/googleplay/android-developer/answer/11926878?hl=en), and the required version goes up every year. If nobody does this work, you can't publish a fix on the day you need one."
+        },
+        {
+          "t": "p",
+          "x": "Open both store accounts in your own business name. New personal Google accounts also need a 14-day test with 12 people, which our [app or website guide](/business-guides/app-or-website-for-business/) explains."
+        }
+      ]
+    },
+    {
+      "h": "Do you need both Android and iPhone?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "For staff who all carry Android phones, no. Leaving out iPhone cuts about 15% of the build hours in Aalpha's formula, and about 30% of the price in Codingclave's example. It also removes the $99 yearly fee."
+        },
+        {
+          "t": "p",
+          "x": "For customers, ask for one shared code base (Flutter or React Native) and not two separate apps. In Codingclave's example, two separate apps cost 1.4 to 1.7 times as much."
+        }
+      ]
+    },
+    {
+      "h": "Send this with every request for a quote",
+      "blocks": [
+        {
+          "t": "copy",
+          "label": "App quote request, by feature",
+          "x": "APP QUOTE REQUEST                      Reply by: ________\nBusiness: ____________   Contact: ____________\n\nThe one job this app must do: ____________\nWho uses it, and how many people: ____________\nPhones they carry:  Android ___   iPhone ___\n\nVERSION ONE (please fill in hours for each)\nSet-up and navigation                        ____ hours\nLogin (OTP / password): ____________         ____ hours\nMain feature: ____________                   ____ hours\nFeature 2: ____________                      ____ hours\nOffice panel. Users: ____ Reports: ____      ____ hours\nTesting ____  Management ____  Design ____   hours\n\nNOT IN VERSION ONE (price each one separately)\nPayments ____  Live tracking ____  Chat ____\nOffline ____  Second language ____\n\nPLEASE ANSWER\n1. Rate per hour, before GST: Rs ________\n2. Can this be an installable web page instead? If not,\n   which feature stops it? ____________\n3. One shared code base, or two separate apps?\n4. Which SMS company sends the login codes, and at what\n   price for each code? Rs ____\n5. Store, hosting and SMS accounts will be in OUR name: yes / no\n6. Yearly upkeep: Rs ________   Does it include Google's and\n   Apple's yearly version changes? yes / no\n7. Free fault fixing after launch: ____ days"
+        },
+        {
+          "t": "p",
+          "x": "Compare the hours line by line. If one firm writes 20 hours for payments and another writes 90, ask both about refunds and failed payments."
+        },
+        {
+          "t": "p",
+          "x": "Our [custom software cost guide](/business-guides/custom-software-development-cost-india/) covers hosting and three-year totals. To ask us for a quote, start with [mobile app development](/services/mobile-app-development/) or the [project brief tool](/tools/project-brief/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can I get an app made for ₹20,000?",
+      "Codingclave says that money buys a template or a no-code export with your logo, not a custom app with its own server. If that is your budget, use a ready-made product or a web page instead."
+    ],
+    [
+      "How long does it take to build an app?",
+      "Codingclave lists 6 to 12 weeks for an app with login, payments and an office panel. Innovatrix lists 12 to 18 weeks for its middle size. Store review comes after that."
+    ],
+    [
+      "Will the price in the quote be the final price?",
+      "Only if the feature list is final. Ask for a written price for each change. Our guide to [fixed price or hourly work](/business-guides/fixed-price-vs-time-and-material/) explains how."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "How much does a mobile app cost in India, Codingclave (checked 23 Dec 2026)",
+      "url": "https://codingclave.com/blog/how-much-does-a-mobile-app-cost-in-india-2026"
+    },
+    {
+      "title": "Mobile app development cost calculator, Aalpha (checked 23 Dec 2026)",
+      "url": "https://www.aalpha.net/calculators/mobile-app-cost-calculator/"
+    },
+    {
+      "title": "Flutter app development cost in India, Innovatrix Infotech on DEV Community (checked 23 Dec 2026)",
+      "url": "https://dev.to/emperorakashi20/flutter-app-development-cost-in-india-2026-real-inr-pricing-hidden-costs-what-actually-drives-4b9h"
+    },
+    {
+      "title": "Mobile app development cost in India, Promatics (checked 23 Dec 2026)",
+      "url": "https://www.promaticsindia.com/blog/mobile-app-development-cost-in-india"
+    },
+    {
+      "title": "App development cost in India, SolGuruz (checked 23 Dec 2026)",
+      "url": "https://solguruz.com/blog/app-development-cost-in-india/"
+    },
+    {
+      "title": "Get started with Play Console, Google (checked 23 Dec 2026)",
+      "url": "https://support.google.com/googleplay/android-developer/answer/6112435?hl=en"
+    },
+    {
+      "title": "Service fees, Google Play (checked 23 Dec 2026)",
+      "url": "https://support.google.com/googleplay/android-developer/answer/112622?hl=en"
+    },
+    {
+      "title": "Payments policy, Google Play (checked 23 Dec 2026)",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9858738?hl=en"
+    },
+    {
+      "title": "Google Play's lower service fees and rollout dates, Google (checked 23 Dec 2026)",
+      "url": "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en"
+    },
+    {
+      "title": "Location in the background, Google Play (checked 23 Dec 2026)",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9799150?hl=en"
+    },
+    {
+      "title": "Target API level requirements, Google Play (checked 23 Dec 2026)",
+      "url": "https://support.google.com/googleplay/android-developer/answer/11926878?hl=en"
+    },
+    {
+      "title": "Apple Developer Program enrolment, Apple (checked 23 Dec 2026)",
+      "url": "https://developer.apple.com/programs/enroll/"
+    },
+    {
+      "title": "App Store Small Business Program, Apple (checked 23 Dec 2026)",
+      "url": "https://developer.apple.com/app-store/small-business-program/"
+    },
+    {
+      "title": "App Review Guidelines, section 3.1.3(e), Apple (checked 23 Dec 2026)",
+      "url": "https://developer.apple.com/app-store/review/guidelines/"
+    },
+    {
+      "title": "Identity Platform pricing, with SMS rates by country, Google Cloud (checked 23 Dec 2026)",
+      "url": "https://cloud.google.com/identity-platform/pricing"
+    },
+    {
+      "title": "Firebase pricing, Google (checked 23 Dec 2026)",
+      "url": "https://firebase.google.com/pricing"
+    },
+    {
+      "title": "SMS pricing in India, MSG91 (checked 23 Dec 2026)",
+      "url": "https://msg91.com/in/pricing/sms"
+    },
+    {
+      "title": "DLT registration in India, with the fee, Infobip (checked 23 Dec 2026)",
+      "url": "https://www.infobip.com/docs/essentials/asia-registration/dlt-registration"
+    },
+    {
+      "title": "Google Maps Platform pricing for India, Google (checked 23 Dec 2026)",
+      "url": "https://developers.google.com/maps/billing-and-pricing/pricing-india"
+    },
+    {
+      "title": "Maps URLs, Google (checked 23 Dec 2026)",
+      "url": "https://developers.google.com/maps/documentation/urls/get-started"
+    },
+    {
+      "title": "Zoho FSM pricing, rupees, 500 appointments a month (checked 23 Dec 2026)",
+      "url": "https://www.zoho.com/fsm/pricing.html"
+    },
+    {
+      "title": "RBI reference rate archive, ₹92.3532 to a dollar on 21 Dec 2026, MSEI (checked 23 Dec 2026)",
+      "url": "https://www.msei.in/markets/Currency/Historical-Data/RBIReferenceRateArchives"
+    }
+  ],
+  "related": [
+    "app-or-website-for-business",
+    "custom-software-development-cost-india",
+    "fixed-price-vs-time-and-material",
+    "coaching-institute-app-vs-classplus"
+  ]
+}

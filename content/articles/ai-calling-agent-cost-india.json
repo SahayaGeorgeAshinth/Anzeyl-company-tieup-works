@@ -1,0 +1,521 @@
+{
+  "slug": "ai-calling-agent-cost-india",
+  "audience": "business",
+  "cluster": "What software and AI cost in India",
+  "title": "AI calling agent price in India: the real cost per call",
+  "seo": "AI Calling Agent Price in India: Cost per Call",
+  "description": "What a completed 1, 3 and 5 minute AI call costs with phone charges, number rent, dropped calls and GST, and which calls to leave with a person.",
+  "query": "ai calling agent price in india",
+  "course": null,
+  "service": "ai-chatbot",
+  "topic": "cost of an AI calling agent",
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "The AI calling tools we compared charge about ₹3.50 to ₹6 a minute on pay-as-you-go in India. In our worked example of 500 finished calls a month, a three-minute call costs about ₹16 to ₹26 in all. That includes phone charges, number rent, calls that drop early, GST and someone checking the recordings. A one-minute call costs about ₹7 to ₹11, and a five-minute call about ₹25 to ₹42.",
+    "Set-up work and links to your other software are extra. All the sums are below, so you can put in your own numbers."
+  ],
+  "takeaways": [
+    "Check how a call is rounded up. A 61-second call costs ₹5.52 on one tool and ₹12.57 on another.",
+    "Short, dropped calls cost money too. Sarvam and Bolna say unanswered and busy calls are free, and Ringg says failed calls are.",
+    "At 500 calls a month, AI was not cheaper than an employee with free time. Its strength is nights, holidays and several calls at once.",
+    "A reminder by WhatsApp costs about ₹0.14 with GST. Don't pay for a call when a message will do.",
+    "Sales calls need a 140-series number and a declaration to your operator. The cheap rented numbers are not for sales calls."
+  ],
+  "sections": [
+    {
+      "h": "Published prices, side by side",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Tool",
+            "AI, per minute",
+            "Phone charge",
+            "Number rent",
+            "How a call is rounded",
+            "GST"
+          ],
+          "rows": [
+            [
+              "[Sarvam](https://docs.sarvam.ai/voice-agents/pricing)",
+              "₹3.50",
+              "₹0.20 per 30 seconds",
+              "₹59 for 30 days",
+              "AI: up to the next minute. Phone: up to the next 30 seconds",
+              "Extra"
+            ],
+            [
+              "[Bolna](https://www.bolna.ai/docs/pricing/call-pricing)",
+              "₹3.68 (4 cents) or ₹5.52 (6 cents), by model",
+              "Included on Bolna's Indian numbers",
+              "[$5 a month](https://www.bolna.ai/docs/buying-phone-numbers), about ₹460",
+              "Up to the next step, such as 30 seconds",
+              "18% extra when you pay in rupees"
+            ],
+            [
+              "[Ringg](https://www.ringg.ai/ai-voice-agent-pricing)",
+              "₹6",
+              "Included on Ringg's phone service",
+              "₹499 a month",
+              "By the second",
+              "Extra"
+            ],
+            [
+              "[Edesy](https://www.edesy.in/ai-voice-agent/pricing)",
+              "₹6",
+              "Separate",
+              "Separate",
+              "Up to the next minute",
+              "18% extra"
+            ],
+            [
+              "[Plivo](https://www.plivo.com/voice/pricing/in/), phone line only",
+              "Not included",
+              "₹0.38",
+              "₹200 a month",
+              "Up to the next 30 seconds",
+              "The page doesn't say"
+            ]
+          ],
+          "caption": "Pay-as-you-go prices, read on 23 December 2026. We have not used or tested these tools."
+        },
+        {
+          "t": "p",
+          "x": "Prices fall with volume. Sarvam goes down to ₹3.00 a minute from 65,000 minutes a month, and Edesy to ₹4 with a ₹14,999 monthly plan. Edesy also drops to ₹5 if you load ₹5,000 of credit at once. The sums below use the first, pay-as-you-go price."
+        },
+        {
+          "t": "p",
+          "x": "Bolna's [price page](https://www.bolna.ai/pricing) and help pages list phone charges and its platform fee as included. But one answer at the bottom of that price page says both are added. Ask Bolna to confirm in writing. Its rates are set in dollars, so the rupee price can move."
+        }
+      ]
+    },
+    {
+      "h": "Why the per-minute rate misleads",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Real calls do not end exactly on the minute. Here is the same call on four set-ups, before GST."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Call length",
+            "Sarvam",
+            "Bolna, lower rate",
+            "Ringg",
+            "Edesy with Plivo"
+          ],
+          "rows": [
+            [
+              "20 seconds, caller hangs up",
+              "₹3.70",
+              "₹1.84",
+              "₹2.00",
+              "₹6.19"
+            ],
+            [
+              "1 minute",
+              "₹3.90",
+              "₹3.68",
+              "₹6.00",
+              "₹6.38"
+            ],
+            [
+              "1 minute 1 second",
+              "₹7.60",
+              "₹5.52",
+              "₹6.10",
+              "₹12.57"
+            ],
+            [
+              "3 minutes",
+              "₹11.70",
+              "₹11.04",
+              "₹18.00",
+              "₹19.14"
+            ],
+            [
+              "3 minutes 10 seconds",
+              "₹15.40",
+              "₹12.88",
+              "₹19.00",
+              "₹25.33"
+            ],
+            [
+              "5 minutes",
+              "₹19.50",
+              "₹18.40",
+              "₹30.00",
+              "₹31.90"
+            ]
+          ],
+          "caption": "Our calculation from the prices above. Bolna is worked out on a 30-second step."
+        },
+        {
+          "t": "p",
+          "x": "If most of your calls are short, the rounding matters more than the rate. Ask each seller for the price of a 20-second call and a 61-second call."
+        }
+      ]
+    },
+    {
+      "h": "The all-in cost of a finished call",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example: a small Bengaluru business gets 500 finished calls a month. Another 125 callers hang up at about 20 seconds. Those calls are billed too."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line, for a 3-minute call",
+            "Sarvam with its own number",
+            "Bolna, lower rate, with its own number",
+            "Ringg with its own number",
+            "Edesy with a Plivo number"
+          ],
+          "rows": [
+            [
+              "AI time, 500 calls",
+              "₹5,250",
+              "₹5,520",
+              "₹9,000",
+              "₹9,000"
+            ],
+            [
+              "Phone charge, 500 calls",
+              "₹600",
+              "Included",
+              "Included",
+              "₹570"
+            ],
+            [
+              "125 dropped calls",
+              "₹463",
+              "₹230",
+              "₹250",
+              "₹774"
+            ],
+            [
+              "One phone number",
+              "₹59",
+              "₹460",
+              "₹499",
+              "₹200"
+            ],
+            [
+              "GST at 18%",
+              "₹1,147",
+              "₹1,118",
+              "₹1,755",
+              "₹1,898"
+            ],
+            [
+              "Checking recordings, 4 hours",
+              "₹800",
+              "₹800",
+              "₹800",
+              "₹800"
+            ],
+            [
+              "**Total a month**",
+              "**₹8,318**",
+              "**₹8,128**",
+              "**₹12,304**",
+              "**₹13,242**"
+            ],
+            [
+              "**Each finished 3-minute call**",
+              "**₹16.64**",
+              "**₹16.26**",
+              "**₹24.61**",
+              "**₹26.48**"
+            ],
+            [
+              "Each finished 1-minute call",
+              "₹7.43",
+              "₹7.57",
+              "₹10.45",
+              "₹11.43"
+            ],
+            [
+              "Each finished 5-minute call",
+              "₹25.84",
+              "₹24.94",
+              "₹38.77",
+              "₹41.54"
+            ]
+          ],
+          "caption": "Our calculation, rounded, from prices read on 23 December 2026. Bolna's $5 rent is counted at ₹92 to a dollar, the rate its price page uses. Not a quote from us or from these companies."
+        },
+        {
+          "t": "p",
+          "x": "Prepaying changes the order. With ₹5,000 of Edesy credit at ₹5 a minute, its three-minute call falls from ₹26.48 to about ₹22.65. On Bolna's higher rate, the same call is about ₹23.04."
+        },
+        {
+          "t": "p",
+          "x": "Change these to match your business:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Dropped calls:** one for every four finished calls. This is a guess. Use your own count after the first week.",
+            "**Checking:** 4 hours a month at ₹200 an hour. Someone must listen for wrong answers and fix them.",
+            "**GST:** 18% on every bill. If you are GST-registered, ask your accountant whether you can claim it back.",
+            "**Calls at the same time:** Sarvam's first plan allows 4 calls together and Bolna's up to 10. Ringg includes 2, and lists ₹1,995 for five more."
+          ]
+        },
+        {
+          "t": "h3",
+          "x": "Costs that come before the first call"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Set-up.** You can set up a simple agent yourself. [Acefone](https://www.acefone.com/blog/ai-voice-agent-pricing/), which sells these tools, says some sellers charge ₹50,000 to ₹2 lakh to set one up for large firms. Spread over a year of 500 calls a month, that adds ₹8.33 to ₹33.33 to every call.",
+            "**Links to your software.** Reading your calendar, CRM or order list may be a separate job. Ask for its price on its own line.",
+            "**Registering as a sender, if you will make outgoing calls.** Infobip lists a [one-time fee of ₹5,900](https://www.infobip.com/docs/essentials/asia-registration/dlt-registration). Our [TRAI rules checklist](/business-guides/trai-rules-automated-ai-calls/) explains what to register and declare."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Is it cheaper than a person?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Not always. Say an employee costs you ₹25,000 a month for 208 hours. That is about ₹120 an hour. Give each call two extra minutes for dialling and notes, and one minute for each dropped call."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Finished call",
+            "Employee's time",
+            "AI, all-in"
+          ],
+          "rows": [
+            [
+              "1 minute",
+              "₹6.51",
+              "₹7.43 to ₹11.43"
+            ],
+            [
+              "3 minutes",
+              "₹10.52",
+              "₹16.26 to ₹26.48"
+            ],
+            [
+              "5 minutes",
+              "₹14.52",
+              "₹24.94 to ₹41.54"
+            ]
+          ],
+          "caption": "Example for 500 finished calls a month. The salary and the extra minutes are our assumptions. The employee's phone bill is left out."
+        },
+        {
+          "t": "p",
+          "x": "So 500 three-minute calls take about 44 hours of a person's month. If your receptionist has those hours free, AI saves nothing. For outside call centres the answer can change. Inc42 puts [human calling at ₹7 to ₹8 a minute](https://inc42.com/features/the-unit-economics-of-indias-voice-ai-boom/), before hiring and training. That is ₹21 to ₹24 for three minutes, so the two cheaper AI routes beat it and the other two do not at these prices."
+        },
+        {
+          "t": "p",
+          "x": "AI earns its cost when nobody is there to answer: at night, on Sundays, or when several people ring together. Count the calls you miss in one week before you buy."
+        }
+      ]
+    },
+    {
+      "h": "Which calls should stay with a person",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Call",
+            "Who should take it",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Timings, address, \"is my order ready?\"",
+              "AI",
+              "Short, and the answer is already written down"
+            ],
+            [
+              "Missed call at night or on a holiday",
+              "AI takes the name and need. A person calls back",
+              "The other choice is no answer at all"
+            ],
+            [
+              "Appointment or delivery reminder",
+              "A message first. AI call only if there is no reply",
+              "A message costs far less"
+            ],
+            [
+              "First call to a new enquiry",
+              "A person in working hours, AI after hours",
+              "This call can win or lose the sale"
+            ],
+            [
+              "Price, discount or a changed order",
+              "Person",
+              "A wrong promise costs more than the call"
+            ],
+            [
+              "Complaint or an upset customer",
+              "Person",
+              "AI should pass it on at once"
+            ],
+            [
+              "Medical, legal or money advice",
+              "Person",
+              "A wrong answer can hurt someone"
+            ],
+            [
+              "Late payment",
+              "A polite message first, then a person",
+              "It needs judgement and affects the relationship"
+            ],
+            [
+              "Your ten biggest customers",
+              "Person",
+              "They expect to know who is calling"
+            ],
+            [
+              "Cold calls to a bought list",
+              "Nobody",
+              "These people gave no consent. See the rules below"
+            ]
+          ],
+          "caption": "Our suggestions, not an industry standard."
+        },
+        {
+          "t": "p",
+          "x": "Whatever you choose, the caller must be able to reach a person. On Sarvam, a call passed to a phone costs ₹0.40 per 30 seconds, and the AI charge stops."
+        },
+        {
+          "t": "p",
+          "x": "For reminders, compare the message price first. WhatsApp charges [₹0.115 for an order or appointment update](/business-guides/whatsapp-business-api-charges-india/), or about ₹0.14 with GST. The one-minute AI call above costs at least 50 times that."
+        }
+      ]
+    },
+    {
+      "h": "The number you call from changes the budget",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The low number rents above are for ordinary landline numbers, such as those starting with 080. They are enough for incoming calls. Outgoing calls have rules."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Sales and offers:** only from the 140 series. [Plivo's process](https://www.plivo.com/docs/voice/concepts/140-series-provisioning) asks for an office address in Mumbai or Karnataka, and room for at least 30 calls at once, paid monthly. The page shows no price, so ask before you plan a campaign.",
+            "**Service calls by small firms:** Plivo says [businesses that can't get 1600 or 1601 numbers](https://plivo.com/docs/voice/concepts/india-calling.md) may use landline numbers, with no offers in the call. That is one operator's reading, so get your own operator's answer in writing.",
+            "**Any automated outgoing call:** you must declare it to your operator first, even if the customer agreed to be called."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Read our [TRAI rules for automated and AI calls](/business-guides/trai-rules-automated-ai-calls/) before the first outgoing call. Complaints can stop all your numbers, not only the AI one."
+        }
+      ]
+    },
+    {
+      "h": "Test it for a week, then ask for a quote",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Start with incoming calls after closing time. It is the lowest-risk test, and you need no developer for it if a tool's own builder can hold your timings, prices and common answers."
+        },
+        {
+          "t": "p",
+          "x": "Free credit is enough for a first trial. Bolna's $5 credit is about 125 minutes at its lower rate, and Edesy's ₹50 is about 8 minutes. Call it yourself 20 times. Use Kannada, Hindi and English, a noisy street, and a question it can't answer."
+        },
+        {
+          "t": "copy",
+          "label": "Questions for any AI calling company",
+          "x": "AI CALLING AGENT: PRICE QUESTIONS          Date: ________\nCompany: ____________\n\nOUR CALLS\nFinished calls a month: ____   Usual length: ____ minutes\nIncoming / outgoing: ____      Most calls at one time: ____\nLanguages: ____________\n\nPLEASE PRICE THESE CALLS (all charges, before GST)\n20 seconds, caller hangs up:     Rs ____\n61 seconds:                      Rs ____\n3 minutes 10 seconds:            Rs ____\nCall passed to our staff, per minute: Rs ____\n\nMONTHLY AND ONE-TIME\nNumber rent, each: Rs ____       Minimum bill: Rs ____\nExtra calls at one time: Rs ____ Set-up: Rs ____\nLink to our CRM / calendar: Rs ____\nChanging the script later: Rs ____\n\nRULES AND CONTROL\n1. Are busy, unanswered and voicemail calls charged?\n2. Which number series will outgoing calls use?\n3. Who declares the calls to the operator? Show us proof.\n4. Where are recordings kept, and for how long?\n5. Do we keep the number and the recordings if we leave?\n\nAFTER ONE WEEK\nCalls answered: ____   Finished without help: ____\nPassed to a person: ____   Wrong answers: ____\nTotal bill / finished calls = Rs ____ per finished call"
+        },
+        {
+          "t": "p",
+          "x": "The last line is the only price that matters. If it is higher than what a finished call is worth to you, stop."
+        },
+        {
+          "t": "p",
+          "x": "If customers mostly write to you, a chatbot may cost less. See [what an AI chatbot costs](/business-guides/ai-chatbot-cost-india/). If the agent must work with software that ready tools can't reach, a developer can help. That is the kind of work on our [AI chatbot page](/services/ai-chatbot/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Why do some companies quote ₹1 or ₹2 a minute?",
+      "Inc42 reports that Bolna can go down to ₹1.75 to ₹2 a minute for large companies that promise long-term volume. A low rate may also leave out phone charges, set-up or a monthly fee. Ask for the price of a full three-minute call."
+    ],
+    [
+      "Do I pay when nobody answers?",
+      "Sarvam and Bolna say busy and unanswered calls are not charged. Ringg says failed calls are not. If voicemail picks up, Sarvam and Ringg charge for the time the agent stays on the line."
+    ],
+    [
+      "Can the AI speak Kannada?",
+      "Sarvam lists Kannada among its 11 Indian languages. Test it with your own customers' words, place names and product names before you rely on it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Voice Agents pricing, Sarvam (checked 23 Dec 2026)",
+      "url": "https://docs.sarvam.ai/voice-agents/pricing"
+    },
+    {
+      "title": "Call pricing, Bolna help pages (checked 23 Dec 2026)",
+      "url": "https://www.bolna.ai/docs/pricing/call-pricing"
+    },
+    {
+      "title": "Pricing, Bolna (checked 23 Dec 2026)",
+      "url": "https://www.bolna.ai/pricing"
+    },
+    {
+      "title": "Buying phone numbers, with the rent, Bolna help pages (checked 23 Dec 2026)",
+      "url": "https://www.bolna.ai/docs/buying-phone-numbers"
+    },
+    {
+      "title": "AI voice agent pricing, Ringg AI (checked 23 Dec 2026)",
+      "url": "https://www.ringg.ai/ai-voice-agent-pricing"
+    },
+    {
+      "title": "AI voice agent pricing, Edesy (checked 23 Dec 2026)",
+      "url": "https://www.edesy.in/ai-voice-agent/pricing"
+    },
+    {
+      "title": "Voice pricing for India, Plivo (checked 23 Dec 2026)",
+      "url": "https://www.plivo.com/voice/pricing/in/"
+    },
+    {
+      "title": "140-series numbers, Plivo (checked 23 Dec 2026)",
+      "url": "https://www.plivo.com/docs/voice/concepts/140-series-provisioning"
+    },
+    {
+      "title": "Calling within India and number series, Plivo (checked 23 Dec 2026)",
+      "url": "https://plivo.com/docs/voice/concepts/india-calling.md"
+    },
+    {
+      "title": "DLT registration, Infobip (checked 23 Dec 2026)",
+      "url": "https://www.infobip.com/docs/essentials/asia-registration/dlt-registration"
+    },
+    {
+      "title": "AI voice agent pricing, Acefone (checked 23 Dec 2026)",
+      "url": "https://www.acefone.com/blog/ai-voice-agent-pricing/"
+    },
+    {
+      "title": "The unit economics of India's voice AI boom, Inc42 (checked 23 Dec 2026)",
+      "url": "https://inc42.com/features/the-unit-economics-of-indias-voice-ai-boom/"
+    },
+    {
+      "title": "WhatsApp Business Platform pricing and INR rate card, Meta (checked 23 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
+    }
+  ],
+  "related": [
+    "trai-rules-automated-ai-calls",
+    "ai-chatbot-cost-india",
+    "whatsapp-business-api-charges-india",
+    "ai-pilot-project-plan"
+  ]
+}

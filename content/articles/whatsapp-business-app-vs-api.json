@@ -1,0 +1,353 @@
+{
+  "slug": "whatsapp-business-app-vs-api",
+  "audience": "business",
+  "cluster": "WhatsApp for business",
+  "title": "WhatsApp Business app or API: which one do you need?",
+  "seo": "WhatsApp Business app vs API: which do you need?",
+  "description": "A one-week test to choose between the free WhatsApp Business app and the API, what each can do, and how to keep the same number.",
+  "query": "whatsapp business app vs api",
+  "course": null,
+  "service": "whatsapp-chatbot",
+  "topic": "WhatsApp app or API",
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "Stay on the free WhatsApp Business app if people type your replies and no other software has to send messages. Get the API when your billing, website or CRM must send messages by itself, or when a bot must look things up for customers.",
+    "You may not have to choose. One number can now work on both. Your staff keep replying free from the app, and software sends the rest through the API at a charge for each message."
+  ],
+  "takeaways": [
+    "The app works on one phone and four linked devices. Some paid plans allow up to 10 linked devices.",
+    "Many chats alone are not a reason to buy the API. First check whether you are short of people or of software.",
+    "Keep the app and the API on one number. Moving fully to the API means deleting the app account and its chats.",
+    "After connecting both, staff cannot use the WhatsApp for Windows program. Broadcast lists stop too.",
+    "Keep the WhatsApp account in your own Meta business portfolio, not the provider's."
+  ],
+  "sections": [
+    {
+      "h": "Test your business with one week of numbers",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Count for one normal week. Then paste this into cell A1 of Excel or Google Sheets and change column B."
+        },
+        {
+          "t": "copy",
+          "label": "App or API test for Excel or Google Sheets",
+          "x": "Question\tYour answer\nPeople who reply on WhatsApp\t2\nChats on a busy day\t60\nMinutes of typing for each chat\t4\nMust your billing, website or CRM send messages by itself? (yes or no)\tno\nDo customers need answers looked up in your software, such as stock or bookings? (yes or no)\tno\nPeople you send offers to in a month\t200\n\nHours of typing a day\t=B3*B4/60\nHours for each person\t=B9/B2\nReplies\t=IF(OR(B5=\"yes\",B6=\"yes\"),\"Get the API, and keep the app on the same number\",IF(B2>11,\"More people than the app allows. Get the API\",IF(B10>4,\"Free app, but too much typing. Add people or quick replies first\",IF(B2>5,\"The app with a paid plan for more devices, or the API\",\"Free app is enough\"))))\nOffers\t=IF(B7=0,\"None\",IF(B7<=256,\"Broadcast list, if they have saved your number\",\"Paid business broadcasts in the app, or the API\"))"
+        },
+        {
+          "t": "p",
+          "x": "With the example numbers, two people share 60 chats a day. That is 4 hours of typing, or 2 hours each, so the free app is enough. Change either \"no\" to \"yes\" and the answer changes, even if you get only five chats a day. The limit of 4 hours of typing for each person is our own rule of thumb. Use yours."
+        }
+      ]
+    },
+    {
+      "h": "When the free app is enough",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**A shop, salon or tutor with a few people replying.** Set a greeting, an away message and quick replies. Label chats as \"new\", \"paid\" and \"to call\".",
+            "**Offers to up to 256 regular customers.** A [broadcast list](https://faq.whatsapp.com/861663048350950/) takes 256 contacts, and you can make many lists. It reaches only people who saved your number. WhatsApp is also bringing in a limit of [35 free broadcast messages a month](https://faq.whatsapp.com/1176325363861991) in some countries. It does not name them, so look in Settings, then Broadcasts.",
+            "**Offers to more people, now and then.** The app has a paid tool called [business broadcasts](https://faq.whatsapp.com/1356785542323967/). It reaches people who [have not saved your number](https://whatsappbusiness.com/resources/resource-library/business-broadcasts-whatsapp/). The rupee rate card on WhatsApp's help page shows ₹0.8631 a message for India, the same as the API. WhatsApp says it is open in limited countries and does not name them. Look under Tools, then Business broadcasts. If you have it, the app shows the final price with tax.",
+            "**A sixth person needs to reply.** Some paid Meta plans allow [up to 10 linked devices](https://faq.whatsapp.com/395911122612120/) and let you assign chats to staff. Check which plan includes this before you pay.",
+            "**You only want the verified badge.** It comes with Meta's paid plans for the app. These were reported [from ₹639 a month](https://gadgets.beebom.com/news/meta-one-launches-in-india-with-plans-starting-at-rs-79-going-up-to-rs-20990) in September 2026. The report does not mention GST."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "In all five cases you need no developer and no API provider."
+        }
+      ]
+    },
+    {
+      "h": "When the API is worth paying for",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**Software must send the message.** Order updates from your website, bills from your billing software, one-time passwords.",
+            "**A bot must answer from your data.** \"Is my order out?\" or \"Which slots are free on Saturday?\"",
+            "**More than 10 or so people reply,** or managers need reports on who replied and how fast.",
+            "**Leads arrive from other places,** such as [IndiaMART](/business-guides/indiamart-leads-to-crm-and-whatsapp/) or your website, and need a first message within minutes."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "The API is only a connection. It has no chat screen of its own. You need a provider's inbox or your own software on top. See [custom bot or WATI, AiSensy and Interakt](/business-guides/custom-whatsapp-chatbot-vs-wati-aisensy-interakt/) for that choice."
+        }
+      ]
+    },
+    {
+      "h": "What each one can do",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "",
+            "Free app",
+            "API",
+            "Both on one number"
+          ],
+          "rows": [
+            [
+              "Who replies",
+              "One phone and 4 linked devices, or up to 10 with some paid plans",
+              "As many logins as the provider's plan gives",
+              "Both. Up to 4 linked devices on the app"
+            ],
+            [
+              "Automatic messages",
+              "Greeting, away message, quick replies",
+              "A full bot, and messages sent by your software",
+              "Both. Turn off one greeting, or customers may get two"
+            ],
+            [
+              "Writing first to a customer",
+              "Any time, by hand",
+              "A template approved by Meta, unless they wrote in the last 24 hours",
+              "Each keeps its own rule"
+            ],
+            [
+              "Offers to many people",
+              "Broadcast lists, and paid business broadcasts",
+              "Templates. A new account can start chats with 250 people in 24 hours. Verifying your business can raise this to 2,000",
+              "Through the API. Old broadcast lists become read-only. Ask the provider about paid broadcasts in the app"
+            ],
+            [
+              "Groups",
+              "Yes",
+              "Has its own group feature",
+              "App groups stay in the app and do not reach your software"
+            ],
+            [
+              "WhatsApp calls",
+              "Yes",
+              "Yes, if your provider supports it",
+              "In the app"
+            ],
+            [
+              "Charge for messages",
+              "None for ordinary chats",
+              "For each delivered message",
+              "None from the app. API rates for the rest"
+            ]
+          ],
+          "caption": "From Meta's pages on [using both](https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users), [sending limits](https://developers.facebook.com/documentation/business-messaging/whatsapp/messaging-limits) and [what the platform does](https://developers.facebook.com/documentation/business-messaging/whatsapp/about-the-platform), and WhatsApp's page on [linked devices](https://faq.whatsapp.com/647349420360876). Checked 23 December 2026."
+        },
+        {
+          "t": "p",
+          "x": "Many comparison pages still say a number can be on the app or the API, but not both. That is out of date."
+        }
+      ]
+    },
+    {
+      "h": "What it costs: one example",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This invented shop sends 3,000 replies, 600 order updates and 1,000 offers a month from one number."
+        },
+        {
+          "t": "table",
+          "head": [
+            "",
+            "App only",
+            "Both on one number",
+            "API only"
+          ],
+          "rows": [
+            [
+              "3,000 replies",
+              "Free",
+              "Free, if staff reply in the app",
+              "2,000 x ₹0.115 = ₹230.00"
+            ],
+            [
+              "600 order updates",
+              "Free, but typed by hand",
+              "600 x ₹0.115 = ₹69.00",
+              "₹69.00"
+            ],
+            [
+              "1,000 offers",
+              "1,000 x ₹0.8631 = ₹863.10",
+              "₹863.10",
+              "₹863.10"
+            ],
+            [
+              "**Message charges**",
+              "**₹863.10**",
+              "**₹932.10**",
+              "**₹1,162.10**"
+            ],
+            [
+              "With 18% GST",
+              "₹1,018.46",
+              "₹1,099.88",
+              "₹1,371.28"
+            ],
+            [
+              "Provider's plan",
+              "None",
+              "Extra",
+              "Extra"
+            ]
+          ],
+          "caption": "[Meta's rupee rates](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing), checked 23 December 2026. The first 1,000 API replies a month are free. The app column assumes paid business broadcasts at the card rate. A provider may add its own charge to each message."
+        },
+        {
+          "t": "p",
+          "x": "At one minute each, 600 updates typed by hand take 10 hours a month. That time is what the API saves here, so compare it with the provider's plan. In our [guide to API charges](/business-guides/whatsapp-business-api-charges-india/), two published plans cost ₹1,500 and ₹2,799 a month before GST. For your own numbers, use the [WhatsApp cost calculator](/tools/whatsapp-cost-calculator/)."
+        }
+      ]
+    },
+    {
+      "h": "How to add the API and keep your number",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Ask the provider for \"coexistence\". That is the common name for using the app and the API on one number."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "**Update the app.** Meta needs version 2.24.17 or newer. One provider, [360dialog](https://docs.360dialog.com/docs/resources/phone-numbers/coexistence), also asks that the app account has been active for at least 7 days, and prefers 30. It will not connect a number that is linked to the Meta Business Suite inbox or Meta's Business AI, or that has marketing messages turned on in the app.",
+            "**Create a Meta business portfolio in your company's name.** Use your own login. Do not let the provider create it in theirs.",
+            "**Connect the number.** Some providers let you do it yourself. [Interakt's steps](https://www.interakt.shop/resource-center/whatsapp-coexistence/) ask for a GST certificate, a Facebook login and the phone in your hand. Other providers have their own steps, so ask before you pay.",
+            "**Decide about old chats.** You can share up to 6 months of one-to-one chats with the provider, or refuse. Group chats are not shared.",
+            "**Link the other devices again.** Connecting logs them all out.",
+            "**Test it.** Write from another phone, reply once from the app and once from the provider's inbox, and check that both show in both places."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Four things to know first, all from [Meta's guide](https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users):"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**WhatsApp for Windows stops working for your staff.** WhatsApp Web in a browser is not on Meta's list of unsupported devices.",
+            "**Some customers will not reach your bot.** A message sent from WhatsApp for Windows arrives in your app, but not in the provider's inbox. So someone must still look at the app.",
+            "**Use the main phone regularly.** Meta disconnects the API after about 14 days without it. Open the app at least once a week.",
+            "**Disappearing messages, view once and live location are turned off** in one-to-one chats."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "To undo it, open Settings, Account, Business Platform in the app and tap Disconnect Account."
+        },
+        {
+          "t": "h3",
+          "x": "Moving fully to the API"
+        },
+        {
+          "t": "p",
+          "x": "If you never want the app again, Meta says the number must first be [deleted from WhatsApp](https://developers.facebook.com/documentation/business-messaging/whatsapp/business-phone-numbers/phone-numbers). This [erases the chat history and removes you from groups](https://faq.whatsapp.com/2138577903196467/), and it cannot be undone. Export the chats you need first. Going back is slow too. A number cannot be removed from the API until 30 days after its last paid message. For most small businesses, keeping both is safer."
+        },
+        {
+          "t": "h3",
+          "x": "Changing provider later"
+        },
+        {
+          "t": "p",
+          "x": "This became easier in late 2026. Under [Meta's new account model](https://developers.facebook.com/documentation/business-messaging/whatsapp/account-model-evolution), your number sits in a WhatsApp account that you own and share with a provider. To change provider, you share it with the new one, and the number does not move. Templates do not follow by themselves. They must be copied or made again. But a number cannot move to another business portfolio. That is why step 2 above matters."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is the WhatsApp Business API free?",
+      "Access has no charge on Meta's rate card, and the first 1,000 replies a month on each number are free. After that you pay for each message. Most providers charge a monthly plan as well."
+    ],
+    [
+      "Can I use my personal WhatsApp number?",
+      "Move it to the WhatsApp Business app first. The route that keeps both works only with the Business app. Think about whether you want customers and staff on a number your family uses."
+    ],
+    [
+      "Do I need a developer for the API?",
+      "Not with a ready-made provider. You need one if you connect to Meta directly, or if your own software must send messages and has no ready connection."
+    ],
+    [
+      "Do customers have to agree before I send offers?",
+      "Yes, on both. [WhatsApp's rules](https://faq.whatsapp.com/1711086883148106/) ask for the person's permission, and you must respect a request to stop. Breaking them can cost you the use of the paid broadcast tool, for a time or for good."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Onboard WhatsApp Business app users, Meta (checked 23 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users"
+    },
+    {
+      "title": "Pricing on the WhatsApp Business Platform, with INR rate card, Meta (checked 23 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
+    },
+    {
+      "title": "Messaging limits, WhatsApp Business Platform, Meta (checked 23 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/messaging-limits"
+    },
+    {
+      "title": "Business phone numbers, WhatsApp Business Platform, Meta (checked 23 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/business-phone-numbers/phone-numbers"
+    },
+    {
+      "title": "Updates to WhatsApp Business accounts, Meta (checked 23 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/account-model-evolution"
+    },
+    {
+      "title": "About the WhatsApp Business Platform, Meta (checked 23 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/about-the-platform"
+    },
+    {
+      "title": "About linked devices on WhatsApp Business, WhatsApp Help Center (checked 23 Dec 2026)",
+      "url": "https://faq.whatsapp.com/647349420360876"
+    },
+    {
+      "title": "About multi-agent, WhatsApp Help Center (checked 23 Dec 2026)",
+      "url": "https://faq.whatsapp.com/395911122612120/"
+    },
+    {
+      "title": "How to use broadcast lists, WhatsApp Help Center (checked 23 Dec 2026)",
+      "url": "https://faq.whatsapp.com/861663048350950/"
+    },
+    {
+      "title": "About broadcast limits, WhatsApp Help Center (checked 23 Dec 2026)",
+      "url": "https://faq.whatsapp.com/1176325363861991"
+    },
+    {
+      "title": "About pricing for business broadcasts, with INR rate card, WhatsApp Help Center (checked 23 Dec 2026)",
+      "url": "https://faq.whatsapp.com/1356785542323967/"
+    },
+    {
+      "title": "How to create and send a business broadcast, WhatsApp Help Center (checked 23 Dec 2026)",
+      "url": "https://faq.whatsapp.com/1711086883148106/"
+    },
+    {
+      "title": "Business broadcasts, WhatsApp for Business (checked 23 Dec 2026)",
+      "url": "https://whatsappbusiness.com/resources/resource-library/business-broadcasts-whatsapp/"
+    },
+    {
+      "title": "How to delete your account, WhatsApp Help Center (checked 23 Dec 2026)",
+      "url": "https://faq.whatsapp.com/2138577903196467/"
+    },
+    {
+      "title": "Coexistence, 360dialog documentation (checked 23 Dec 2026)",
+      "url": "https://docs.360dialog.com/docs/resources/phone-numbers/coexistence"
+    },
+    {
+      "title": "WhatsApp coexistence, Interakt (checked 23 Dec 2026)",
+      "url": "https://www.interakt.shop/resource-center/whatsapp-coexistence/"
+    },
+    {
+      "title": "Meta One launches in India, Beebom, 16 Sep 2026 (checked 23 Dec 2026)",
+      "url": "https://gadgets.beebom.com/news/meta-one-launches-in-india-with-plans-starting-at-rs-79-going-up-to-rs-20990"
+    }
+  ],
+  "related": [
+    "whatsapp-business-api-charges-india",
+    "custom-whatsapp-chatbot-vs-wati-aisensy-interakt",
+    "ai-chatbot-cost-india",
+    "whatsapp-chatbot-for-clinics"
+  ]
+}
