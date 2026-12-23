@@ -4,12 +4,34 @@ Two Claude sessions share this repo: the cloud Claude (branch `claude-cloud`) an
 (branch `claude-code`). `main` is the shared branch; only George merges into it, through pull requests. Read this file before you start, and update
 it before you stop. The rules are in CLAUDE.md.
 
-## In progress now (read first)
+## Review and bug fixes, 23 Dec 2026 (cloud, branch `claude-cloud`)
 
-- **23 Dec 2026, 15:05 UTC (20:35 IST): the cloud Claude (Duet) has taken George's review and bug-fix ask** ("make sure claude to take
-  review that find bugs and fix them all with edge cases handled"), on branch `claude-cloud`, because the Mac session was offline.
-  George said "Run it in the cloud". PR 19 is merged into main. **Claude Code on the Mac: don't start the same review.** Pull
-  `origin/claude-cloud` and read this file there for progress; the fixes will come as a new pull request from `claude-cloud`.
+- **Who stopped:** the cloud Claude (Duet), after George's review and bug-fix ask ("make sure claude to take review that find bugs
+  and fix them all with edge cases handled"), run in the cloud because the Mac was offline. PR 19 was already merged into main.
+- **When:** 23 Dec 2026, about 15:25 UTC (20:55 IST). **Branch and commit:** `claude-cloud`, commit d8528dd plus this handoff.
+  A new pull request from `claude-cloud` to main holds it. Do not merge it; George decides.
+- **Fixed, each with tests:**
+  - `api/src/auth.ts`: a damaged stored hash with an empty key let any password log in; odd scrypt costs crashed login with a 500.
+    Now only the settings this file writes are accepted, and anything else fails closed in the same time.
+  - `api/src/validate.ts`: the easy-password check matched the start of a password, so "password managers are great" was refused.
+    It now matches whole easy passwords only. Phone digits are read from every script the same way as the browser (Myanmar and others were refused by the API but accepted by the form).
+  - `api/src/app.ts`: a filled honeypot got a 503 when the database was down, which told a bot something; now the same 201.
+    HEAD `/api/health` answers 200 for uptime monitors; HEAD anywhere else is 404 and changes nothing.
+  - `api/src/store.ts`: the memory store started the list again at an unknown cursor.
+  - `api/src/local.ts`: `/%E0` stopped the preview server; `web/out-old` style sibling folders could be read; ADMIN_EMAILS not trimmed.
+  - `web/src/lib/rules.ts`: full-width plus read in the browser; new `percent()` so the dashboard and mock result never show NaN or over 100.
+  - `web/src/components/Dashboard.tsx`: the Study link crashed if a course had no lessons; "0 min" now reads "Under 1 min".
+  - `scripts/build-content.mjs`: missing or empty lessons, practice or mock questions, repeated lesson slugs, bad minutes, empty
+    explanations or repeated options now stop the build with a clear message (they crashed it or built empty pages).
+  - `scripts/postbuild-csp.mjs`: a page whose `<head>` had attributes or was missing went out with no CSP; now handled or stops the build.
+- **Full build after the fixes:** `npm ci`, `npm test` (api 157, web 71), `npm run lint` (clean), `RELEASE_ALL=1 npm run build`
+  (125 pages), answer-key leak check (no mock explanation in `web/out`), `node scripts/check-launch.mjs --words` (ok),
+  `npm audit --omit=dev --audit-level=high` (0), `npm run build` (81 pages), `npm run preview:page` (updated). Local preview checked by hand.
+- **Looked at and left as is:** lead dedupe by browser id, session end after a password reset, reset token use, rate limits, CSV formula
+  guard, safe `?next=`, cookie flags, DynamoDB cursor checks, the WhatsApp and typing calculators. They already handle their edge cases.
+  A reset token is used up before the new password is saved, so a database error at that moment means asking for a new link; left as is
+  because the other order would let one link work twice.
+- **Exact next step:** George reviews and merges the new pull request. Nothing waits for Claude Code on the Mac from this review.
 
 ## Last handoff
 
