@@ -15,11 +15,12 @@ export function Effects() {
     const hover = matchMedia("(hover:hover)").matches;
     const offs: (() => void)[] = [];
 
-    // Counts call and WhatsApp taps anywhere on the page. A WhatsApp link with no text (the footer's) gets this page's.
+    // Counts call and WhatsApp taps anywhere on the page. The footer's WhatsApp link gets this page's text,
+    // worked out on every tap because the footer stays while the pages change.
     const onClick = (e: MouseEvent) => {
       const a = (e.target as Element)?.closest?.("[data-ev]");
       if (!a) return;
-      if (a.getAttribute("href") === waLink()) a.setAttribute("href", waLink(waText(location.pathname)));
+      if (a.hasAttribute("data-wa-page")) a.setAttribute("href", waLink(waText(location.pathname)));
       track(a.getAttribute("data-ev")!, { page: location.pathname });
     };
     document.addEventListener("click", onClick);

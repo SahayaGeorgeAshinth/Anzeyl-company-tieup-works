@@ -14,5 +14,7 @@ export function typingCost(t: Typing): TypingCost | null {
 export const fmtHours = (n: number) => `${n.toLocaleString("en-IN", { maximumFractionDigits: 1 })} hours`;
 /** Whole rupees: the inputs are estimates, so paise would only look exact. */
 export const fmtRupees = (n: number) => `Rs ${fmtCount(Math.round(n))}`;
+/** The hourly rate as it was typed, so the sum shown beside it adds up. */
+export const fmtRate = (n: number) => `Rs ${n.toLocaleString("en-IN", { maximumFractionDigits: 2 })}`;
 export const typingText = (t: Typing, c: TypingCost) =>
-  `Our team handles about ${fmtCount(t.perDay)} documents or tasks a day by hand, ${t.minutes.toLocaleString("en-IN")} minutes each, ${fmtCount(t.days)} working days a month. At ${fmtRupees(t.rate)} an hour that is about ${fmtHours(c.hoursMonth)} and ${fmtRupees(c.costMonth)} a month.`;
+  `Our team handles about ${fmtCount(t.perDay)} documents or tasks a day by hand, ${t.minutes.toLocaleString("en-IN")} minutes each, ${fmtCount(t.days)} working days a month. At ${fmtRate(t.rate)} an hour that is about ${fmtHours(c.hoursMonth)} and ${fmtRupees(c.costMonth)} a month.`;

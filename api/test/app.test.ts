@@ -93,6 +93,34 @@ describe("accounts", () => {
     // Somebody else's wrong guesses don't lock the owner of the account out on another connection.
     expect((await handle({ ...req("POST", "/api/auth/login", { email: "arun@example.com", password: "a-long-passphrase" }), ip: "203.0.113.9" }, deps)).status).toBe(200);
   });
+  it("gives the same answer to right and wrong guesses that slip past the first check together", async () => {
+    await handle(req("POST", "/api/auth/signup", signup), deps);
+    for (const password of ["a-long-passphrase", "wrong-wrong-wrong"]) {
+      let reads = 0;
+      deps.store.rateCount = async () => (reads++ < 3 ? 0 : 50); // the limit is reached while this one is being checked
+      deps.store.rateHit = async () => 51;
+      const r = await handle(req("POST", "/api/auth/login", { email: signup.email, password }), deps);
+      expect([r.status, r.cookies]).toEqual([429, undefined]);
+    }
+  });
+  it("logs out of the browser even when the database is down", async () => {
+    const cookie = cookieOf(await handle(req("POST", "/api/auth/signup", signup), deps));
+    deps.store.deleteSession = deps.store.getSession = async () => { throw new Error("db"); };
+    const r = await handle(req("POST", "/api/auth/logout", {}, { cookie }), deps);
+    expect(r.status).toBe(200);
+    expect(r.cookies?.[0]).toMatch(/^__Host-anz_sess=;.*Max-Age=0$/);
+  });
+  it("counts a sign-up as done when only the session could not be saved", async () => {
+    const put = deps.store.putSession;
+    deps.store.putSession = async () => { throw new Error("db"); };
+    const r = await handle(req("POST", "/api/auth/signup", signup), deps);
+    expect([r.status, r.cookies]).toEqual([201, undefined]);
+    deps.store.putSession = put;
+    expect((await handle(req("POST", "/api/auth/login", { email: signup.email, password: signup.password }), deps)).status).toBe(200);
+  });
+  it("answers HEAD on the health check", async () => {
+    expect((await handle({ ...req("HEAD", "/api/health"), headers: {} }, deps)).status).toBe(200);
+  });
   it("does not count successful logins towards the limit", async () => {
     await handle(req("POST", "/api/auth/signup", signup), deps);
     for (let i = 0; i < 8; i++) expect((await handle(req("POST", "/api/auth/login", { email: "arun@example.com", password: "a-long-passphrase" }), deps)).status).toBe(200);
@@ -123,7 +151,7 @@ describe("mock tests and practice", () => {
     const cookie = await login();
     const [slug, key] = Object.entries(answers)[0]!;
     const all = Object.fromEntries(key.questions.map((q) => [q.id, q.answer]));
-    const r = await handle(req("POST", `/api/mock/${slug}/submit`, { answers: all, seconds: 100 }, { cookie }), deps);
+    const r = await handle(req("POST", `/api/mock/${slug}/submit`, { answers: all, seconds: 100, started: Date.now() - 100_000 }, { cookie }), deps);
     const data = JSON.parse(r.body);
     expect(data.score).toBe(key.questions.length);
     expect(data.review[0]).toHaveProperty("explain");
@@ -131,6 +159,30 @@ describe("mock tests and practice", () => {
     expect(JSON.parse(half.body).score).toBe(0);
     const prog = JSON.parse((await handle(req("GET", "/api/progress", undefined, { cookie }), deps)).body);
     expect(prog.attempts).toHaveLength(2);
+  });
+  it("counts an attempt once when it is sent again, and keeps totals past the newest 20", async () => {
+    const cookie = await login();
+    const [slug, key] = Object.entries(answers)[0]!;
+    const all = Object.fromEntries(key.questions.map((q) => [q.id, q.answer]));
+    const t0 = Date.now() - 3600_000;
+    const send = (started: unknown, a: object) => handle(req("POST", `/api/mock/${slug}/submit`, { answers: a, started }, { cookie }), deps);
+    const progress = async () => JSON.parse((await handle(req("GET", "/api/progress", undefined, { cookie }), deps)).body);
+    expect(await progress()).toMatchObject({ attempts: [], taken: 0, best: 0 });
+    await send(t0, all); await send(t0, all); // the reply to the first was lost
+    expect(await progress()).toMatchObject({ taken: 1, best: 100, attempts: [{ at: new Date(t0).toISOString() }] });
+    for (let i = 1; i <= 24; i++) await send(t0 + i * 1000, {});
+    const p = await progress();
+    expect([p.attempts.length, p.taken, p.best]).toEqual([20, 25, 100]); // the 100% is no longer among the newest 20
+    expect(p.attempts[0].at).toBe(new Date(t0 + 24_000).toISOString());
+  });
+  it("uses the server's clock when the start time makes no sense", async () => {
+    const [slug] = Object.entries(answers)[0]!;
+    for (const [i, started] of [Date.now() + 9e7, 5, "x", 1.5, null].entries()) {
+      const cookie = await login(`clock${i}@example.com`), before = Date.now();
+      expect((await handle(req("POST", `/api/mock/${slug}/submit`, { answers: {}, started }, { cookie }), deps)).status).toBe(200);
+      const p = JSON.parse((await handle(req("GET", "/api/progress", undefined, { cookie }), deps)).body);
+      expect(Date.parse(p.attempts[0].at)).toBeGreaterThanOrEqual(before);
+    }
   });
   it("rejects unknown tests and courses", async () => {
     const cookie = await login();

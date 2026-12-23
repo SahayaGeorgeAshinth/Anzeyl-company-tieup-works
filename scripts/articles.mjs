@@ -31,6 +31,11 @@ export function texts(a) {
 }
 const words = (a) => texts(a).join(" ").replace(/\]\([^)]*\)/g, "]").split(/\s+/).filter(Boolean).length;
 
+/** The same as slugify in web/src/components/Rich.tsx: how a heading becomes the address its contents link jumps to. */
+export const slugify = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+// Already used by other parts of an article page.
+const TAKEN = ["main", "navlist", "faq", "sources", "rel-h", "contact", "lead", "lgnb", "lgns", "lgfb", "lgfs"];
+
 export function check(a, { routes, courses }) {
   const e = [];
   const need = (ok, m) => { if (!ok) e.push(m); };
@@ -52,9 +57,11 @@ export function check(a, { routes, courses }) {
   need(Array.isArray(a.sources) && a.sources.every((s) => s.title && /^https:\/\//.test(s.url)), "sources need a title and an https url");
   need(Array.isArray(a.related), "related must be a list");
   if (e.length) return e;
-  const hs = new Set();
+  const hs = new Set(), ids = new Set(TAKEN);
   for (const s of a.sections) {
     need(s.h && !hs.has(s.h), `duplicate or missing heading "${s.h}"`); hs.add(s.h);
+    const id = slugify(s.h ?? "");
+    need(id && !ids.has(id), `heading "${s.h}" needs different words: its contents link would jump to the wrong place`); ids.add(id);
     need(Array.isArray(s.blocks) && s.blocks.length, `section "${s.h}" is empty`);
     for (const b of s.blocks ?? []) {
       const f = BLOCKS[b.t];

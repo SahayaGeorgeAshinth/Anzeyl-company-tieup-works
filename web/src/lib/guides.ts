@@ -32,7 +32,7 @@ const hidden = new Set((index as { slug: string; audience: string; released: boo
 if (!businessGuides.length) hidden.add("/business-guides/");
 if (!guides.length) hidden.add("/guides/");
 /** False for an article that is not live yet, and for a guides page with nothing to list, so links to them show as plain words. */
-export const isLive = (href: string) => !hidden.has(href.split("#")[0]!);
+export const isLive = (href: string) => !hidden.has(href.split(/[?#]/)[0]!);
 
 /** Groups in the order their first article appears. */
 export function byCluster(list: Guide[]): [string, Guide[]][] {

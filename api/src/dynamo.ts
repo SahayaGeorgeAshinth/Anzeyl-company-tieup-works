@@ -1,6 +1,6 @@
 import { DynamoDBClient, ConditionalCheckFailedException } from "@aws-sdk/client-dynamodb";
 import { DynamoDBDocumentClient, GetCommand, PutCommand, DeleteCommand, UpdateCommand, QueryCommand } from "@aws-sdk/lib-dynamodb";
-import type { Store, Lead, User, Attempt, Count } from "./store.js";
+import { summarise, type Store, type Lead, type User, type Attempt, type Count } from "./store.js";
 
 // Single-table design. Every key is prefixed so items never collide.
 //   USER#<email>     / PROFILE          user profile + password hash
@@ -141,13 +141,20 @@ export function dynamoStore(table: string, client = DynamoDBDocumentClient.from(
       await client.send(new PutCommand({ TableName: table, Item: { pk: `USER#${email}`, sk: `ATTEMPT#${a.at}#${a.slug}`, ...a } }));
     },
     async getProgress(email) {
-      const [p, a] = await Promise.all([
-        client.send(new QueryCommand({ TableName: table, KeyConditionExpression: "pk = :p AND begins_with(sk, :s)", ExpressionAttributeValues: { ":p": `USER#${email}`, ":s": "PRACTICE#" } })),
-        client.send(new QueryCommand({ TableName: table, KeyConditionExpression: "pk = :p AND begins_with(sk, :s)", ExpressionAttributeValues: { ":p": `USER#${email}`, ":s": "ATTEMPT#" }, ScanIndexForward: false, Limit: 20 })),
-      ]);
+      const all = async (prefix: string) => {
+        const out: Record<string, unknown>[] = [];
+        let from: Record<string, unknown> | undefined;
+        do {
+          const r = await client.send(new QueryCommand({ TableName: table, KeyConditionExpression: "pk = :p AND begins_with(sk, :s)", ExpressionAttributeValues: { ":p": `USER#${email}`, ":s": prefix }, ScanIndexForward: false, ExclusiveStartKey: from }));
+          out.push(...(r.Items ?? []));
+          from = r.LastEvaluatedKey;
+        } while (from);
+        return out;
+      };
+      const [p, a] = await Promise.all([all("PRACTICE#"), all("ATTEMPT#")]);
       return {
-        practice: Object.fromEntries((p.Items ?? []).map((i) => [String(i.sk).slice(9), { answered: Number(i.answered ?? 0), correct: Number(i.correct ?? 0) }])),
-        attempts: (a.Items ?? []).map(({ slug, course, at, score, total, seconds }) => ({ slug, course, at, score, total, seconds }) as Attempt),
+        practice: Object.fromEntries(p.map((i) => [String(i.sk).slice(9), { answered: Number(i.answered ?? 0), correct: Number(i.correct ?? 0) }])),
+        ...summarise(a.map(({ slug, course, at, score, total, seconds }) => ({ slug, course, at, score, total, seconds }) as Attempt)),
       };
     },
     async putReset(hash, email, expiresAt) {
