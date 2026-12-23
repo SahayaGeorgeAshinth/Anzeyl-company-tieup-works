@@ -6,6 +6,15 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
+- **Temporary Hostinger copy, 23 Dec 2026 (16:15 UTC, 21:45 IST), Claude Code on the Mac.** George asked for it. **Live** and checked:
+  https://awake-magenta-marten-74.hostingersite.com/ (noindex), in the client's new Hostinger account (Premium, expires 23 Jan 2027).
+  - Built from `origin/pages-preview` (main ab5a3aa) with `scripts/pages-preview.py`, `BASE = ""` and `NEXT_PUBLIC_SITE_URL` set to that address.
+    Same limits as the Pages copy: the enquiry form opens WhatsApp; accounts, dashboards and scored tests are off.
+  - In `web/out/.htaccess` the `X-Origin-Verify` condition and its 403 rule were removed (they block every page without CloudFront), the HSTS header was
+    removed, and `X-Robots-Tag: noindex, nofollow` was added. `robots.txt` has no sitemap line. None of this is in the repo's source.
+  - To update: zip the contents of `web/out`, upload to `public_html`, then "Extract to > Here, replacing existing files" (plain "Here" makes a subfolder).
+  - Left over in `public_html`: a duplicate `anzeyl-hostinger-site/` folder and the zip. Deleting them is permanent, so it waits for George's yes.
+
 - **Second review, 23 Dec 2026 (15:35 UTC, 21:05 IST), Claude Code on the Mac, branch `claude-code`:** four reviewers and four separate fixers went over
   the API, forms, learning pages and interface, on top of PR 21. The fixes are PR 22, **merged** as ab5a3aa. 169 API and 94 web tests, lint, both builds,
   the wording check and `npm audit` pass. Not run: Terraform (CI does fmt and validate), a real AWS account, Safari, Firefox, a real phone.
