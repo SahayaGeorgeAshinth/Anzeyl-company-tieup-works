@@ -1,0 +1,375 @@
+{
+  "slug": "explain-project-in-interview",
+  "audience": "student",
+  "cluster": "Interview practice",
+  "title": "How to explain your project in an interview",
+  "seo": "How to Explain Your Project in an Interview",
+  "description": "A two-minute script filled for one Example project, wording for team work, 15 follow-up questions with honest answers, and how to talk about AI code.",
+  "query": "how to explain project in interview for freshers",
+  "course": "aptitude-placement-prep",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "Explain your project in about two minutes, in this order: what it is in one line, the problem and who had it, what it does, the tools and why, your own part, one hard problem you solved, the honest result, and what you would do next. Say \"I\" for your own work and name what others did. If you used AI tools, say which parts. The interviewer will spend the next ten minutes on follow-up questions, so prepare those more than the speech.",
+    "Below: a fill-in two-minute script, the same script filled for one Example project, exact wording for team projects, 15 follow-up questions with honest sample answers (with SQL and Python we ran), and how to talk truthfully about code an AI tool wrote."
+  ],
+  "takeaways": [
+    "Two minutes, eight parts. Spend the most time on your own part and one hard problem.",
+    "Say \"I built\" for your work and \"Arjun built\" for a teammate's. Never \"we did everything together\".",
+    "Give the real scale: \"40 students for two weeks\" is fine. Do not stretch it.",
+    "Prepare answers to follow-up questions. That is where interviews are decided.",
+    "Say what you used AI for and how you checked it. Never claim AI-written code as your own.",
+    "\"I don't know, but I would check X\" is a good answer. Bluffing is not."
+  ],
+  "sections": [
+    {
+      "h": "The two-minute script template",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The guides ranking for this search give similar steps: overview, problem, your role, challenges, results. GUVI suggests [one to two minutes](https://www.guvi.in/blog/how-to-explain-a-project-in-an-interview/) for the first explanation, and Placement Preparation suggests [two to three minutes](https://www.placementpreparation.io/blog/how-to-explain-a-project-in-an-interview/). None of them gives a bank of follow-up questions with answers, or says how to talk about AI-written code. This page does both."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Part",
+            "What to say",
+            "About"
+          ],
+          "rows": [
+            [
+              "1. One line",
+              "What it is and who it is for",
+              "10 seconds"
+            ],
+            [
+              "2. Problem",
+              "What was wrong before, and for whom",
+              "15 seconds"
+            ],
+            [
+              "3. What it does",
+              "The main flow, from the user's side",
+              "20 seconds"
+            ],
+            [
+              "4. Tools",
+              "Language, framework, database, and one reason for the choice",
+              "10 seconds"
+            ],
+            [
+              "5. Your part",
+              "Team size, what you built, what others built",
+              "20 seconds"
+            ],
+            [
+              "6. One hard problem",
+              "What went wrong, how you found it, what you changed",
+              "25 seconds"
+            ],
+            [
+              "7. Result",
+              "Real users, real numbers, or \"tested on sample data only\"",
+              "10 seconds"
+            ],
+            [
+              "8. AI use and next step",
+              "What AI helped with, and what you would add next",
+              "15 seconds"
+            ]
+          ],
+          "caption": "Eight parts of a two-minute project explanation. The times are our suggestion."
+        },
+        {
+          "t": "copy",
+          "label": "Two-minute project script template",
+          "x": "1. My [final-year / mini / personal] project is [name]. It is a [web app / script / device / model] that [what it does] for [who].\n\n2. The problem was [what was wrong before]. [Who] had to [what they did before, and why it was hard].\n\n3. In the app, [user] can [step 1], [step 2] and [step 3]. [Second user, if any] can [what they do].\n\n4. We used [language], [framework] and [database or hardware]. We chose them because [one honest reason].\n\n5. We were a team of [n]. I [your parts, with verbs: designed, wrote, tested]. [Name] built [their part], and [Name] built [their part].\n   (Solo project: I built all of it, from [first step] to [last step].)\n\n6. The hardest part for me was [problem]. [How you noticed it]. I [what you tried]. In the end I [what worked].\n\n7. [Who used it, for how long, how many] / [We tested it on sample data only. It has not had real users yet.]\n\n8. I used [AI tool] for [specific parts]. I wrote [specific parts] myself. If I did it again, I would [one improvement]."
+        }
+      ]
+    },
+    {
+      "h": "The script filled in for one Example project",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Meena is an invented student and the hostel complaint tracker is an invented project, so this is an Example. The script is about 290 words. Say it aloud with a stopwatch. If you go past two and a half minutes, shorten parts 3 and 4, not part 5 or 6."
+        },
+        {
+          "t": "copy",
+          "label": "Example: hostel complaint tracker, two-minute script",
+          "x": "My final-year project is a hostel complaint tracker. It is a web app where students report problems in their room, and the warden sees and closes them. (Example)\n\nThe problem was simple. Our hostel used a paper register. Complaints got lost, and students had no idea if anyone had seen theirs. The warden also could not tell which problems had been waiting for a week.\n\nIn the app, a student logs in, picks a category like Water, Electrical or Wi-Fi, and writes the problem. The warden sees a list, marks each one in progress or resolved, and gets a separate list of complaints open for more than three days.\n\nWe used Python with Flask, SQLite for the database, and Bootstrap for the pages. We chose them because all three of us knew Python, and SQLite needs no separate server for a small app.\n\nWe were a team of three. I designed the database, wrote the login with hashed passwords, and wrote the queries for the warden's lists. Arjun built the pages, and Kavya built the monthly report.\n\nThe hardest part for me was duplicate complaints. When one tap broke, twelve students reported it. I added a check: if the same room and category already has an open complaint from the last 24 hours, the app shows it and lets the student add their name instead of filing a new one.\n\nWe ran it for two weeks in one hostel block, with about 40 students. They logged 63 complaints.\n\nI used ChatGPT for the first draft of the page layout and to explain one Flask error. I wrote the database part and the duplicate check myself. If I did it again, I would add automatic tests and an email when a complaint is resolved."
+        },
+        {
+          "t": "p",
+          "x": "Notice what it does not say: no \"innovative\", no \"user-friendly\", no \"we faced many challenges\". Every sentence is a fact the interviewer can ask about, and Meena knows the answer to each one."
+        }
+      ]
+    },
+    {
+      "h": "Wording for your own part in team work",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Most college projects are team projects. The interviewer wants to know which part you can be asked about. Name your part with a verb, name your teammates' parts, and say which decisions were joint. Our lesson on [answering interview questions](/study-materials/aptitude-placement-prep/interviews/) explains why \"I\" matters."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Your situation",
+            "Say this"
+          ],
+          "rows": [
+            [
+              "You owned a clear module",
+              "\"We were four. I built the login and the database. Priya built the pages, and the other two did the reports and testing.\""
+            ],
+            [
+              "Your part was small",
+              "\"My part was smaller. I wrote the test cases and the project report, and I fixed the bugs we found in the last two weeks.\""
+            ],
+            [
+              "You led but did not code much",
+              "\"I split the work and ran our weekly check-ins. On the code, I only wrote the search feature.\""
+            ],
+            [
+              "You did it alone",
+              "\"It was a solo project, so I built all of it, from the database design to putting it online.\""
+            ],
+            [
+              "A teammate did the hardest part",
+              "\"The model training was Rahul's part. I understand how it works, but I would explain it at a high level. My own part was the API that serves it.\""
+            ],
+            [
+              "You do not remember who did what",
+              "Check the project's Git history before the interview (see below). Do not guess."
+            ]
+          ],
+          "caption": "Example wording. Put in your own names and parts."
+        },
+        {
+          "t": "p",
+          "x": "If your team used Git, it can remind you who did what. Inside the project folder, `git shortlog -sn HEAD` counts commits by author, and `git log --author=\"Your Name\" --name-only` lists the files you changed. Here is the real output on a small Example repository we made with three invented authors (Git 2.43.0):"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "$ git shortlog -sn HEAD\n     3\tMeena\n     2\tArjun\n     1\tKavya",
+          "caption": "Real output of git shortlog on a 6-commit Example repository"
+        },
+        {
+          "t": "p",
+          "x": "Commit counts are a reminder, not a score. A short commit can hold the hardest work. Use the file list to recall your part, then say it in your own words."
+        }
+      ]
+    },
+    {
+      "h": "15 follow-up questions with honest answers",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "These are the questions interviewers often ask after a project explanation. The answers are for Meena's Example project. Copy the honesty, not the facts. Where an answer admits a gap, that is on purpose. A clear \"we didn't do that, and here is how I would\" is better than a bluff that breaks on the next question."
+        },
+        {
+          "t": "h3",
+          "x": "About the idea and your part"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**1. Why did you choose this project?** \"Our hostel had a real problem with the paper register, and the warden agreed to try an app. I wanted a project with real users, not only a demo.\"",
+            "**2. What exactly did you build yourself?** \"The database design, the login, the two warden lists and the duplicate check. I did not build the pages or the monthly report. Arjun and Kavya did those, and I can explain them only at a high level.\"",
+            "**3. Why Flask and SQLite?** \"All three of us knew Python, and Flask is small enough to understand fully. SQLite is a single file with no server to run. For one hostel block that was enough. For a whole college, I would look at PostgreSQL or MySQL, for the reason in question 9.\"",
+            "**4. Explain your database tables.** \"Three tables. Students has id, name, room and the password hash. Complaints has id, student id, category, details, status, created date and resolved date. A third table links extra students to a complaint they also reported, which is how the duplicate check works.\""
+          ]
+        },
+        {
+          "t": "h3",
+          "x": "Technical questions"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**5. Show me one query you wrote.** \"This is the warden's overdue list: open complaints older than three days, counted by category.\" (The query and its real output are below.)",
+            "**6. How did you store passwords?** \"As hashes, never as plain text. I used `generate_password_hash` and, at login, `check_password_hash`, which come with Flask. I followed the official Flask tutorial, which says [passwords should never be stored in the database directly](https://flask.palletsprojects.com/en/stable/tutorial/views/).\"",
+            "**7. What was the hardest bug?** \"In the trial, some old complaints never showed up in the overdue list. An early form had saved dates as 10/12/2026 instead of 2026-12-10. SQLite's date functions don't understand the first format and return nothing for it, so the query skipped those rows. I made the app save one format, YYYY-MM-DD, and fixed the old rows. Now I check date formats first when a date query looks wrong.\" (We checked: on SQLite 3.45.1, `julianday('10/12/2026')` returns NULL.)",
+            "**8. How did you test it?** \"Honestly, mostly by hand. I kept a list of 20 steps and went through it before each change. The students in the trial found 6 more bugs. We had no automatic tests, and that is the first thing I would add.\"",
+            "**9. What would happen if the whole college used it?** \"I haven't tested that, so I can only say what I would check. SQLite's own documentation says it [allows only one writer at any instant](https://www.sqlite.org/whentouse.html). Writes are quick, so a hostel block is fine, but with many students filing at once I would move to a client-server database. I would also add an index on the status column. On a small test table, SQLite's query plan changed from scanning the whole table to using the index.\"",
+            "**10. How did you protect against SQL injection?** \"Every query uses `?` placeholders, so what a user types is treated as data, not as SQL. I tried what happens without them.\" (The test is below. Our lesson on [never trusting user input](/study-materials/full-stack-web-development/never-trust-input/) explains more.)"
+          ]
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "CREATE TABLE complaints (\n  id INTEGER PRIMARY KEY,\n  room TEXT NOT NULL,\n  category TEXT NOT NULL,\n  status TEXT NOT NULL DEFAULT 'open',\n  created_on TEXT NOT NULL\n);\nINSERT INTO complaints (room, category, status, created_on) VALUES\n  ('B-101', 'Water',      'resolved', '2026-12-01'),\n  ('B-102', 'Electrical', 'open',     '2026-12-10'),\n  ('B-205', 'Electrical', 'open',     '2026-12-18'),\n  ('B-101', 'Wi-Fi',      'open',     '2026-12-12'),\n  ('B-102', 'Water',      'open',     '2026-12-19'),\n  ('B-205', 'Wi-Fi',      'resolved', '2026-12-05');\n\n-- Complaints still open after more than 3 days, by category\nSELECT category, COUNT(*) AS open_over_3_days\nFROM complaints\nWHERE status = 'open'\n  AND julianday('2026-12-20') - julianday(created_on) > 3\nGROUP BY category\nORDER BY open_over_3_days DESC, category;",
+          "caption": "Question 5: the overdue query on a 6-row Example table, run with Python's sqlite3 module on SQLite 3.45.1"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "category | open_over_3_days\nElectrical | 1\nWi-Fi | 1",
+          "caption": "Real output. The Electrical complaint from 18 Dec and the Water one from 19 Dec are under 3 days old, so they are left out."
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "-- before CREATE INDEX idx_complaints_status ON complaints(status, created_on)\nSCAN complaints\nUSE TEMP B-TREE FOR GROUP BY\nUSE TEMP B-TREE FOR ORDER BY\n\n-- after\nSEARCH complaints USING INDEX idx_complaints_status (status=?)\nUSE TEMP B-TREE FOR GROUP BY\nUSE TEMP B-TREE FOR ORDER BY",
+          "caption": "Question 9: real EXPLAIN QUERY PLAN output for the same query, before and after the index (SQLite 3.45.1). On 6 rows the time difference is too small to measure."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import sqlite3\ndb = sqlite3.connect(\":memory:\")\ndb.execute(\"CREATE TABLE students (name TEXT, room TEXT)\")\ndb.executemany(\"INSERT INTO students VALUES (?, ?)\",\n               [(\"Student A\", \"B-101\"), (\"Student B\", \"B-102\")])\n\nroom = \"B-101' OR '1'='1\"   # what an attacker types in the room box\n\nunsafe = f\"SELECT name FROM students WHERE room = '{room}'\"\nprint(\"Unsafe:\", db.execute(unsafe).fetchall())\n\nsafe = \"SELECT name FROM students WHERE room = ?\"\nprint(\"Safe:  \", db.execute(safe, (room,)).fetchall())",
+          "caption": "Question 10: what a placeholder prevents (Python 3.13, sqlite3 module)"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "Unsafe: [('Student A',), ('Student B',)]\nSafe:   []",
+          "caption": "Real output. The unsafe query returned every student. The safe one found no room with that strange name."
+        },
+        {
+          "t": "h3",
+          "x": "AI, mistakes and what comes next"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**11. Did you use AI tools?** \"Yes. I used ChatGPT for the first draft of the page layout, and to explain one Flask session error. I wrote the database part and the duplicate check myself. When I used its layout, I removed parts we did not need and changed the form so it matched our tables.\" (More on this below.)",
+            "**12. What would you do differently?** \"Three things. Write tests from the first week. Agree on one date format before writing any code. And use Git branches from the start. We shared zip files for the first month and lost one day's work.\"",
+            "**13. Is it live? Who uses it now?** \"Not now. It ran on a lab computer for the two-week trial. After that the warden went back to the register, because nobody was given the job of keeping it running. I learned that a project needs an owner after it is built, not only a builder.\"",
+            "**14. Did your team disagree on anything?** \"Yes, on whether students should see each other's complaints. I wanted it, to cut duplicates. Kavya was worried about privacy. We agreed to show the room and category, but not the student's name. I think that was better than my first idea.\"",
+            "**15. How would you add an email when a complaint is resolved?** \"I haven't built it, so this is my plan. Students already give an email at sign-up. In the function where the warden marks a complaint resolved, after the database update succeeds, I would send the email. I would make sure a failed email does not undo the update. I would read the Flask documentation on sending mail before choosing a library.\""
+          ]
+        },
+        {
+          "t": "note",
+          "x": "When you don't know an answer, say so, say what you do know, and say how you would find out. For example: \"I haven't used Redis, but I know it keeps data in memory. I would read how it handles a restart before using it.\" Interviewers can tell a guess from an answer."
+        }
+      ]
+    },
+    {
+      "h": "Talking honestly about AI-written code",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "AI coding tools are normal now. In [Stack Overflow's 2025 Developer Survey](https://stackoverflow.co/company/press/archive/stack-overflow-2025-developer-survey/), 84% of respondents said they use or plan to use AI tools in their development process, 46% said they don't trust the accuracy of the output, and 45% named debugging AI-generated code as time-consuming. That is why interviewers ask. They are not checking whether you used AI. They want to know if you understood it and checked it."
+        },
+        {
+          "t": "p",
+          "x": "So the rule is simple: **say what you used AI for, specifically, and what you did yourself.** Do not hide it, and do not claim AI-written code as your own. An interviewer can ask you to change one line on the spot, and you will be found out in a minute. If your college or a company's test had a rule against AI tools, follow it. Ask your project guide if you are not sure."
+        },
+        {
+          "t": "copy",
+          "label": "File-by-file honesty check (do this before the interview)",
+          "x": "Open your project and list every file you might be asked about. Mark each one:\n\nA = I wrote it myself.\nB = AI or a tutorial gave a first version, and I changed it. I know what I changed and why.\nC = AI wrote it and I mostly kept it.\n\nFor every C file:\n[ ] Read it line by line. Look up anything you can't explain.\n[ ] Change one small thing and run it, to prove you understand it.\n[ ] If you still can't explain a part, be ready to say so plainly.\n\nFor every A and B file:\n[ ] Pick one function and practise explaining it without looking.\n\nThen write one sentence you will say if asked:\n\"I used [tool] for [parts]. I checked it by [how]. I wrote [parts] myself.\""
+        },
+        {
+          "t": "table",
+          "head": [
+            "How you used AI",
+            "Honest answer, Example"
+          ],
+          "rows": [
+            [
+              "For small parts",
+              "\"I used Copilot for some form code and the CSS. I wrote the database and the business rules myself, and I can walk you through them.\""
+            ],
+            [
+              "For most of the code",
+              "\"Most of the first version came from prompts in ChatGPT. My work was deciding the features, testing it and fixing what broke. For example, the login it gave me saved passwords as plain text, and I changed it to hashes. I am now rebuilding the main part myself to learn it properly.\""
+            ],
+            [
+              "To explain errors",
+              "\"When I got stuck on an error, I pasted it into ChatGPT for an explanation, then fixed the code myself.\""
+            ],
+            [
+              "Not at all",
+              "\"I didn't use AI tools for this one. I used the Flask tutorial and the documentation.\" Say it only if it is true."
+            ]
+          ],
+          "caption": "Wording for different levels of AI use"
+        },
+        {
+          "t": "p",
+          "x": "If most of your project came from AI, the honest answer still works, but you need one part you can explain deeply. Pick the most important function, rewrite it yourself, and talk about that. A small part you truly understand is worth more than a big project you can't explain."
+        }
+      ]
+    },
+    {
+      "h": "Practise before the interview",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Fill in the template for your project. Time it aloud.",
+            "Do the file-by-file honesty check.",
+            "Write a one-line answer to each of the 15 questions for your own project. Mark the ones you can't answer, and fix those gaps first.",
+            "Ask a friend to play the interviewer and ask any 5 of the questions in random order. Or paste your script into an AI chat and ask it to question you one at a time, without rewriting your answers.",
+            "Open your code on the laptop you will use, in case they ask you to share your screen."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "You don't need a paid course for this. Your own project, this page and an hour with a friend are enough. In your self-introduction, give the project one line only and let the interviewer ask. See [self introduction for freshers](/guides/self-introduction-for-freshers/). For the viva at college, see our [final-year project viva questions](/guides/final-year-project-viva-questions/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "How long should I take to explain my project?",
+      "About two minutes for the first explanation. GUVI suggests one to two minutes, and Placement Preparation two to three. Keep a 30-second version for HR rounds, and let the follow-up questions carry the rest."
+    ],
+    [
+      "What if my project is very simple?",
+      "That is fine if it is finished and you understand all of it. Say the real scale, explain one problem you solved, and say what you would add next. A small project you can explain beats a big one you can't."
+    ],
+    [
+      "Should I say the project was a team project?",
+      "Yes, always. Then say exactly which part was yours. Claiming a teammate's part is risky, because the next question may be about it."
+    ],
+    [
+      "Will saying I used ChatGPT hurt my chances?",
+      "We can't promise how any company will judge it. Saying exactly what you used it for, and showing you understood and checked the result, is honest and easy to defend. Hiding it and then failing a follow-up question is far worse."
+    ],
+    [
+      "What if I can't answer a question about my own project?",
+      "Say so plainly, say what you do know, and say how you would find out. Then go back to your project before the next interview and close that gap."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "How to Explain a Project in an Interview: A Step-by-Step Guide That Works, HCL GUVI blog (checked 23 Dec 2026)",
+      "url": "https://www.guvi.in/blog/how-to-explain-a-project-in-an-interview/"
+    },
+    {
+      "title": "How to Explain a Project in an Interview (Examples and Tips), Placement Preparation (checked 23 Dec 2026)",
+      "url": "https://www.placementpreparation.io/blog/how-to-explain-a-project-in-an-interview/"
+    },
+    {
+      "title": "How to Explain Projects in Interviews as a Fresher, TalentSprint (checked 23 Dec 2026)",
+      "url": "https://talentsprint.com/blog/how-to-explain-project-in-interview-fresher"
+    },
+    {
+      "title": "Blueprints and Views, Flask Documentation 3.1.x (checked 23 Dec 2026)",
+      "url": "https://flask.palletsprojects.com/en/stable/tutorial/views/"
+    },
+    {
+      "title": "Appropriate Uses For SQLite, SQLite (checked 23 Dec 2026)",
+      "url": "https://www.sqlite.org/whentouse.html"
+    },
+    {
+      "title": "Stack Overflow's 2025 Developer Survey Reveals Trust in AI at an All Time Low, Stack Overflow press release, 29 Jul 2025 (checked 23 Dec 2026)",
+      "url": "https://stackoverflow.co/company/press/archive/stack-overflow-2025-developer-survey/"
+    }
+  ],
+  "related": [
+    "self-introduction-for-freshers",
+    "final-year-project-viva-questions",
+    "resume-for-freshers-no-experience",
+    "hr-interview-questions-freshers",
+    "sql-for-beginners"
+  ]
+}

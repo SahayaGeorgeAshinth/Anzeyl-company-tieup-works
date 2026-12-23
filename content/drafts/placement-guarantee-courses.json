@@ -1,0 +1,350 @@
+{
+  "slug": "placement-guarantee-courses",
+  "audience": "student",
+  "cluster": "Course fees and job offers",
+  "title": "\"Placement guarantee\" courses: read these clauses first",
+  "seo": "\"Placement Guarantee\" Courses: Clauses to Read",
+  "description": "What counts as placement, salary triggers, refunds, EMIs and placement rates, a sample clause in plain words, and what the 2024 CCPA rules say.",
+  "query": "placement guarantee and pay after placement courses",
+  "course": null,
+  "service": null,
+  "topic": null,
+  "hold": "Anzeyl must confirm in writing, before this is public: (1) whether any Anzeyl course offers placement support, a refund if no job, pay after placement or EMIs, and if so the exact terms (what counts as a job, salary trigger, time window, student conditions, refund amount and timing, lender); (2) its course fees with GST status and its refund terms; (3) any placement figure it plans to publish, with the batch, the number of students and the period. Then replace the section 'Anzeyl's own answers' with those terms. A lawyer should also confirm the section on the 2024 coaching guidelines and whether they cover skill courses like these, because the official PDF on the Department of Consumer Affairs site could not be opened and the text was read from the government press release and a copy published by LiveLaw.",
+  "updated": "2026-12-23",
+  "intro": [
+    "A \"placement guarantee\" is usually not a promise of a job. In most offers it means one of two things: a refund if you meet every condition and still get no job, or a fee you pay only after you get a job at a set salary. Before you pay, read four clauses in writing: what counts as placement, what you must do, what you get back and when, and how the placement rate was counted.",
+    "Indian rules back you here. The Central Consumer Protection Authority's 2024 coaching guidelines treat false claims of \"guaranteed selection, job security\" or a salary rise as misleading advertising. Anzeyl sells courses too. Our fee, refund and placement terms are not published yet, so ask us the same questions."
+  ],
+  "takeaways": [
+    "A job promise is only as good as its definition of a job. Get that definition in writing.",
+    "Pay after placement is not free. It is a fee, often larger, paid later.",
+    "Ask what you get back, by when, and which payments are never refunded.",
+    "Ask for the number of students behind any placement rate, not just the percentage.",
+    "False claims of guaranteed selection, job security or a salary rise are misleading advertising under the 2024 CCPA guidelines."
+  ],
+  "sections": [
+    {
+      "h": "What these offers usually mean",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Institutes use several names. The name matters less than the clause behind it. This table shows what each usually means and where the risk sits."
+        },
+        {
+          "t": "table",
+          "head": [
+            "What the advert says",
+            "What it usually means",
+            "Your risk"
+          ],
+          "rows": [
+            [
+              "Placement assistance or placement support",
+              "Help with your resume, mock interviews and introductions to employers. No job is promised",
+              "You pay the full fee whether or not you get a job"
+            ],
+            [
+              "\"Job guarantee\" or \"placement guarantee\"",
+              "A refund, often partial, if you meet every condition and still get no qualifying job in a set time",
+              "If you miss one condition, such as attendance, the refund may not apply"
+            ],
+            [
+              "Pay after placement",
+              "A small fee now and the main fee after you join a job at or above a set salary",
+              "The later fee can be larger than the price of paying upfront. Some payments before the job are not refunded"
+            ],
+            [
+              "Income share",
+              "A share of your salary each month for a set period, up to a cap",
+              "A higher salary means you pay more, up to the cap"
+            ],
+            [
+              "No cost EMI",
+              "Usually a loan from a bank or finance company",
+              "You may owe the lender even if you leave the course. Ask"
+            ]
+          ],
+          "caption": "General patterns, not the terms of any one institute. Always read the agreement you are asked to sign."
+        },
+        {
+          "t": "p",
+          "x": "One provider's own page shows how detailed these terms get. Its [pay after placement explainer](https://www.masaischool.com/blog/placement-guarantee-vs-pay-after-placement/), updated 8 December 2026, says the main fee is due only after an offer at or above the minimum CTC in the agreement, typically from ₹3 LPA. It also says students need 90% attendance, 80% of assignments and 60% in assessments, cannot reject an eligible offer, still owe the fee for a job they find themselves, and may owe a drop-off fee if they leave. Those are the kinds of lines to look for in any agreement."
+        }
+      ]
+    },
+    {
+      "h": "What the 2024 coaching advertising guidelines say",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The Central Consumer Protection Authority (CCPA), under the Department of Consumer Affairs, issued the Guidelines for Prevention of Misleading Advertisement in Coaching Sector, 2024 on 13 November 2024. The [government press release](https://pib.gov.in/PressReleasePage.aspx?PRID=2073013) says a breach is treated as a contravention of the Consumer Protection Act, 2019. The same release says the CCPA had by then issued 45 notices to coaching centres and imposed penalties of ₹54,60,000 on 18 of them."
+        },
+        {
+          "t": "p",
+          "x": "We could not open the official PDF on the Department of Consumer Affairs site, so the clause numbers below come from [a copy of the guidelines published by LiveLaw](https://livelaw.in/pdf_upload/guidelines-for-prevention-of-misleading-advertisement-in-coaching-sector-2024-571711.pdf), read on 23 December 2026, and match the press release."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Who it covers (clause 2).** \"Coaching\" includes \"academic support, imparting education, guidance, instructions, study programme or tuition\". A coaching centre is one that teaches more than fifty students. Counselling, sports, dance, theatre and other creative activities are left out.",
+            "**Fees and refunds (clause 3(a)).** False claims about the course, its duration, the faculty, the fee or the \"course exit policy including fee-refund\" are misleading.",
+            "**Placement numbers (clause 3(b)).** False claims about the number of selections, ranks or success rate are misleading.",
+            "**Jobs and salaries (clause 3(c)).** False claims \"such as guaranteed selection, job security, job promotions, salary increase\" are misleading.",
+            "**Pressure (clause 3(e)).** A false sense of urgency or scarcity to push an immediate purchase is misleading.",
+            "**What an advert must show (clause 4).** The rank, the course name and duration, and whether the course was paid, next to a successful student's photo. The disclaimer must be in the same font as the claim. A student's name or photo needs written consent, taken after the selection."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Read clause 3(c) carefully. It bans false claims. It does not say that every refund-if-no-job scheme is illegal. Whether a particular skill course counts as coaching under these guidelines is a question for a lawyer, but the definition is wide."
+        },
+        {
+          "t": "p",
+          "x": "The Advertising Standards Council of India (ASCI), a self-regulatory body for advertisers, has [its own guidelines for educational institutions](https://www.ascionline.in/wp-content/uploads/2023/05/ASCI-GUIDELINES-FOR-EDUCATIONAL-INSTITUTIONS-PROGRAMMES-AND-PLATFORMS.pdf). Clause 5(e) says an advert that gives the number of students placed must also give the total number of students. Clause 5(a) allows placement and salary claims only for the latest completed academic year, with evidence. Clause 3 asks for the disclaimer \"past record is no guarantee of future prospects\"."
+        }
+      ]
+    },
+    {
+      "h": "The clause checklist",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Ask for the full agreement before you pay anything. Then check each row. If a row has no clause, ask for one in writing."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Clause",
+            "What to look for",
+            "Question to ask"
+          ],
+          "rows": [
+            [
+              "What counts as placement",
+              "Full-time job or internship, contract or permanent, any city or yours, CTC or in-hand salary",
+              "Would a 6-month contract job at ₹15,000 a month in another state count as placement?"
+            ],
+            [
+              "Who must find the job",
+              "Whether a job you find yourself, or a family business, still counts",
+              "If I get a job on my own, do I still owe the fee?"
+            ],
+            [
+              "The time window",
+              "How long after the course the promise lasts, and who decides it is over",
+              "On what date does the placement period end?"
+            ],
+            [
+              "Your conditions",
+              "Attendance, assignment and test marks, number of applications, interviews attended",
+              "Please list every condition I must meet, with the numbers"
+            ],
+            [
+              "Refusing an offer",
+              "Whether refusing one offer cancels the promise",
+              "If I refuse an offer, what happens to my refund or fee?"
+            ],
+            [
+              "Refund",
+              "Amount, which parts are never refunded, GST, the date it is paid, how to claim, the claim deadline",
+              "If I meet every condition and get no job, exactly how much do I get back, and by when?"
+            ],
+            [
+              "Leaving early",
+              "Exit or drop-off fee, and whether it adds to what you have already paid",
+              "If I leave in week 2 or week 10, what do I owe?"
+            ],
+            [
+              "EMI or loan",
+              "The lender's name, interest, processing fee, credit check, what you owe if you leave",
+              "Who is the lender, and do I still pay the EMIs if I stop the course?"
+            ],
+            [
+              "Placement rate",
+              "Batch, total students, how many finished, time period, median salary, not just the highest",
+              "For your last completed batch, how many joined, finished and got a job at the agreed salary?"
+            ],
+            [
+              "Changes",
+              "Whether the institute can change the terms after you sign",
+              "Can these terms change after I pay? How will I be told?"
+            ]
+          ],
+          "caption": "The question column is written so that a yes or no answer is not enough. Ask for numbers and dates."
+        }
+      ]
+    },
+    {
+      "h": "One sample clause, rewritten in plain words",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Here is an Example clause. We wrote it to look like the kind found in real agreements. It does not come from any institute."
+        },
+        {
+          "t": "copy",
+          "label": "Example clause (invented)",
+          "x": "The Institute shall refund 50% of the Programme Fee (exclusive of taxes and registration charges) to a Learner who, having fulfilled all Eligibility Criteria set out in Schedule B, does not receive a Qualifying Offer within 180 days of the Programme End Date, subject to the Learner submitting a claim within 15 days thereafter. A Qualifying Offer means any offer of employment, including internships and contractual roles, with a CTC of not less than INR 2,40,000 per annum. Rejection of any Qualifying Offer shall render the Learner ineligible."
+        },
+        {
+          "t": "p",
+          "x": "**In plain words:** you get half the course fee back, without the GST and the registration fee, if you meet every rule in Schedule B, get no qualifying offer for six months after the course ends, and then claim within 15 days. A qualifying offer can be an internship or a contract role, as long as it says ₹2,40,000 a year CTC. That is ₹20,000 a month before deductions. If you refuse one such offer, you get nothing back."
+        },
+        {
+          "t": "p",
+          "x": "**What is missing:** Schedule B itself, the date the refund is paid, who decides whether an offer qualifies, and whether an offer in any city counts. Ask for all four before you pay."
+        }
+      ]
+    },
+    {
+      "h": "How one batch can show four placement rates",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A placement percentage depends on what is divided by what. This script takes one Example batch with invented numbers and works out the rate four ways."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "# Example batch (invented numbers). One batch, four honest-looking placement rates.\njoined = 120          # paid and started\nfinished = 90         # completed the course\neligible = 70         # met attendance, marks and project rules\nplaced = 56           # got any job offer within 6 months\nplaced_at_trigger = 42  # got an offer at or above the salary in the agreement\n\nfor label, base in [(\"of eligible students\", eligible), (\"of students who finished\", finished),\n                    (\"of students who joined\", joined)]:\n    print(f\"{placed / base:.0%} placed {label} ({placed} of {base})\")\nprint(f\"{placed_at_trigger / joined:.0%} of students who joined got a job at the agreed salary ({placed_at_trigger} of {joined})\")",
+          "caption": "Run with Python 3.13.18 on 23 December 2026."
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "80% placed of eligible students (56 of 70)\n62% placed of students who finished (56 of 90)\n47% placed of students who joined (56 of 120)\n35% of students who joined got a job at the agreed salary (42 of 120)",
+          "caption": "Real output of the script above."
+        },
+        {
+          "t": "p",
+          "x": "All four lines describe the same batch. \"80% placed\" and \"35% got a job at the agreed salary\" are both true. So when you see a percentage, ask for the four numbers behind it: how many joined, how many finished, how many got any job, and how many got a job at the salary in the agreement. ASCI's clause 5(e) asks advertisers to show the total number of students for this reason."
+        }
+      ]
+    },
+    {
+      "h": "What pay after placement can cost",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Pay after placement feels free at the start. It is not. Compare the total you would pay later with the upfront price. This script uses Example income share terms, which are invented: 15% of your monthly salary for 36 months, with a cap of ₹3,00,000 and nothing due below ₹25,000 a month."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "# Example income share terms (invented): 15% of gross monthly salary, 36 months,\n# cap Rs 3,00,000, nothing due below Rs 25,000 a month.\ndef inr(n):  # Indian digit grouping, e.g. 1,62,000\n    s = str(round(n))\n    if len(s) <= 3:\n        return s\n    head, tail = s[:-3], s[-3:]\n    parts = []\n    while len(head) > 2:\n        parts.insert(0, head[-2:])\n        head = head[:-2]\n    return \",\".join([head] + parts + [tail]) if head else \",\".join(parts + [tail])\n\ndef total_paid(monthly_salary, share=0.15, months=36, cap=300000, floor=25000):\n    if monthly_salary < floor:\n        return 0\n    return min(monthly_salary * share * months, cap)\n\nfor salary in [22000, 30000, 45000, 60000]:\n    print(f\"Salary Rs {inr(salary)} a month: you pay Rs {inr(total_paid(salary))} in total\")",
+          "caption": "Run with Python 3.13.18 on 23 December 2026. For simplicity it checks the salary once. Real agreements may pause and restart payments month by month."
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "Salary Rs 22,000 a month: you pay Rs 0 in total\nSalary Rs 30,000 a month: you pay Rs 1,62,000 in total\nSalary Rs 45,000 a month: you pay Rs 2,43,000 in total\nSalary Rs 60,000 a month: you pay Rs 3,00,000 in total",
+          "caption": "Real output of the script above."
+        },
+        {
+          "t": "p",
+          "x": "If the same course costs ₹75,000 upfront, a student on ₹45,000 a month pays more than three times as much under these Example terms. A comparison of several providers' offers, [published by one of those providers on 22 December 2026](https://www.masaischool.com/resources/pay-after-placement-courses-2027), makes the same point: the deferred fee can be higher than the upfront price, and payments made before a job are often not refunded. Add GST if the agreement adds it."
+        }
+      ]
+    },
+    {
+      "h": "Questions to send before you pay",
+      "blocks": [
+        {
+          "t": "copy",
+          "label": "Message to any institute",
+          "x": "Hello,\n\nBefore I join [course name], please send me the full agreement and reply in writing:\n\n1. What exactly counts as placement? Do internships, contract jobs or jobs in other cities count?\n2. What salary must the offer be, and is that CTC or in-hand?\n3. If I find a job myself, do I still owe the fee?\n4. What must I do to stay eligible? Please give every condition with its numbers.\n5. If I meet every condition and get no job, how much do I get back, by what date, and how do I claim?\n6. Which payments are never refunded? Is GST refunded?\n7. If I leave early, what do I owe?\n8. If there is an EMI or loan, who is the lender, and do I still pay if I stop the course?\n9. For your last completed batch, how many students joined, finished, got any job, and got a job at the agreed salary?\n10. Can these terms change after I pay?\n\nThank you,\n[Your name]"
+        },
+        {
+          "t": "p",
+          "x": "Good signs: a written agreement you can take home, clear numbers, and time to think. Bad signs: \"pay today to keep your seat\", no written refund rule, or a placement rate with no batch size. Show the agreement to a parent or a teacher before you sign."
+        }
+      ]
+    },
+    {
+      "h": "Do you need a course like this at all?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Often you do not. Campus drives and most company job applications cost nothing to apply to. Start with our [campus placement plan](/guides/campus-placement-preparation-plan/) and our guide to [off-campus placement for freshers](/guides/off-campus-placement-for-freshers/). If you are comparing fees for a technical course, see [machine learning course fees in Bangalore](/guides/machine-learning-course-fees-bangalore/)."
+        }
+      ]
+    },
+    {
+      "h": "If a promise was not kept",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "**Keep everything.** The advert, the agreement, chats, payment receipts and your attendance and marks records.",
+            "**Ask in writing.** Quote the clause, say what you are owed, and give a date for a reply.",
+            "**If there is no reply,** register a complaint with the [National Consumer Helpline](https://consumerhelpline.gov.in/public/). Its page lists 1915, from 8 am to 8 pm, and WhatsApp on 8800001915. It forwards your complaint to the company and you can follow the reply online.",
+            "**Never pay a fee to get a refund.**"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "None of these steps is sure to get your money back, but written records make your case stronger."
+        }
+      ]
+    },
+    {
+      "h": "Anzeyl's own answers",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Anzeyl sells courses, so we have an interest in this subject. We have not yet published our course fees, refund terms or any placement terms. Until we do, there is nothing of ours to compare. Ask us every question on this page, and do not pay us or anyone else until the answers are in writing."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is a placement guarantee illegal in India?",
+      "Not by itself. The 2024 CCPA guidelines treat false claims of guaranteed selection, job security or a salary rise as misleading. A refund scheme with true, clear terms is a different thing. Ask a lawyer about a specific case."
+    ],
+    [
+      "Is pay after placement free?",
+      "No. You pay later, and often more in total than the upfront price. Some payments before the job, such as a seat fee, are often not refunded."
+    ],
+    [
+      "What if I find a job on my own?",
+      "Read the clause. On at least one provider's page, a job you find yourself still triggers the fee."
+    ],
+    [
+      "Can they make me accept any job offer?",
+      "Some agreements say you cannot refuse an eligible offer without losing the refund or owing the fee. Find out what counts as eligible before you sign."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "CCPA issues Guidelines for Prevention of Misleading Advertisement in Coaching Sector, 2024, Press Information Bureau, Ministry of Consumer Affairs, 13 Nov 2024 (checked 23 Dec 2026)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2073013"
+    },
+    {
+      "title": "Guidelines for Prevention of Misleading Advertisement in Coaching Sector, 2024, copy published by LiveLaw (checked 23 Dec 2026)",
+      "url": "https://livelaw.in/pdf_upload/guidelines-for-prevention-of-misleading-advertisement-in-coaching-sector-2024-571711.pdf"
+    },
+    {
+      "title": "ASCI Guidelines for Educational Institutions, Programmes and Platforms, Advertising Standards Council of India (checked 23 Dec 2026)",
+      "url": "https://www.ascionline.in/wp-content/uploads/2023/05/ASCI-GUIDELINES-FOR-EDUCATIONAL-INSTITUTIONS-PROGRAMMES-AND-PLATFORMS.pdf"
+    },
+    {
+      "title": "Job guarantee courses vs pay after placement, Masai School blog, updated 8 Dec 2026 (checked 23 Dec 2026)",
+      "url": "https://www.masaischool.com/blog/placement-guarantee-vs-pay-after-placement/"
+    },
+    {
+      "title": "Pay after placement courses 2027, Masai School resources, 22 Dec 2026 (checked 23 Dec 2026)",
+      "url": "https://www.masaischool.com/resources/pay-after-placement-courses-2027"
+    },
+    {
+      "title": "National Consumer Helpline, Department of Consumer Affairs (checked 23 Dec 2026)",
+      "url": "https://consumerhelpline.gov.in/public/"
+    }
+  ],
+  "related": [
+    "campus-placement-preparation-plan",
+    "off-campus-placement-for-freshers",
+    "fake-internship-offer-letter-check",
+    "how-to-check-company-is-real-india"
+  ]
+}

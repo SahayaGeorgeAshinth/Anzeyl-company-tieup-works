@@ -1,0 +1,468 @@
+{
+  "slug": "hr-interview-questions-freshers",
+  "audience": "student",
+  "cluster": "Interview practice",
+  "title": "HR interview questions for freshers, answered honestly",
+  "seo": "HR Interview Questions for Freshers With Answers",
+  "description": "15 HR questions with what each checks, a weak and a better answer, including backlogs, bond, relocation and salary, plus a scoring sheet for two friends.",
+  "query": "hr interview questions for freshers with answers",
+  "course": "aptitude-placement-prep",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "In a fresher HR interview, expect questions about you (tell me about yourself, strengths, weakness, a failure), about the job (why this company, five-year plan, why this branch to software), and about the drive's rules: backlogs, gaps, relocation, bonds, salary and other offers. A good answer gives the direct answer first, one true example, and one line linking it to the job, in about a minute.",
+    "Below are 15 common questions. For each one: what the interviewer is really checking, a weak answer and why it fails, and a better Example answer to change to your own facts. Then a scoring sheet so two friends can practise and score each other. Every answer here is honest. None of them asks you to hide a backlog, a gap or an offer, because companies check documents and a found-out lie costs more than the truth."
+  ],
+  "takeaways": [
+    "Answer in the first sentence, give one true detail, link it to the job, and stop within about 90 seconds.",
+    "Drive notices put backlog, gap, location and bond rules in writing. Read yours before the interview and answer to match.",
+    "Never deny a backlog or gap. Your marksheets show it, and companies run background checks.",
+    "For a bond, ask the length, the exit amount and what it covers before agreeing. A request for a deposit is a warning sign.",
+    "For salary, quote the package in the notice or a range you can back up, and remember CTC is not your monthly pay.",
+    "Practise out loud with a friend using the 10-point scoring sheet, and rewrite your two weakest answers."
+  ],
+  "sections": [
+    {
+      "h": "What the HR round checks",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The technical round checks if you can do the work. The HR round checks three other things: whether you are honest, whether you will fit and stay, and whether you meet the drive's rules on backlogs, gaps, location and bonds. Most HR questions are one of these three in disguise."
+        },
+        {
+          "t": "p",
+          "x": "Use one shape for almost every answer: the direct answer in the first sentence, one true example with a detail they can check, then one line that links back to the job. Aim for 45 to 90 seconds. Stop when you have answered."
+        },
+        {
+          "t": "note",
+          "x": "Every answer below is an **Example** for an invented student, Priya, a final-year BE ECE student who built an attendance app. Do not learn them by heart. Change every detail to your own true story. If something in an answer is not true for you, remove it."
+        }
+      ]
+    },
+    {
+      "h": "Questions 1 to 5: about you",
+      "blocks": [
+        {
+          "t": "h3",
+          "x": "1. Tell me about yourself"
+        },
+        {
+          "t": "p",
+          "x": "**What it checks:** Whether you can give a short, clear summary and stop. It also sets the topics for the rest of the interview, because they ask about what you mention."
+        },
+        {
+          "t": "p",
+          "x": "**Weak answer:** \"My name is Priya. I am from Tiruchirappalli. My father is a teacher and my mother is a homemaker. My hobbies are reading and listening to music.\" It repeats the resume, tells them about your family, and says nothing about the job."
+        },
+        {
+          "t": "copy",
+          "label": "Example: a better answer to \"Tell me about yourself\"",
+          "x": "I am Priya, a final-year BE Electronics and Communication student at Example College, 2027 batch. Over the last year I moved towards software. I built an attendance app in Python and SQLite that two classes in my department used for a semester, and I fixed the bugs they reported. I enjoy finding why something breaks. I applied for this role because I want to work on software that real users depend on, and the role starts with training, which suits where I am now."
+        },
+        {
+          "t": "h3",
+          "x": "2. Why should we hire you?"
+        },
+        {
+          "t": "p",
+          "x": "**What it checks:** Whether you know what the role needs and can match one or two real facts about yourself to it, without boasting."
+        },
+        {
+          "t": "p",
+          "x": "**Weak answer:** \"Because I am hard working, a quick learner and a team player, and I will give 100% to the company.\" Every candidate says this. None of it can be checked."
+        },
+        {
+          "t": "copy",
+          "label": "Example: a better answer to \"Why should we hire you?\"",
+          "x": "From the job description, the role needs someone who can learn a new tool quickly and work with a team. In my attendance app project I learned SQLite in about two weeks from the documentation, and I worked with two classmates using Git. We split the work and reviewed each other's code. I can't say I'm better than every other candidate, but I can show you that project and explain any part of it."
+        },
+        {
+          "t": "h3",
+          "x": "3. What are your strengths?"
+        },
+        {
+          "t": "p",
+          "x": "**What it checks:** Self-awareness, and whether you can back a claim with one short story."
+        },
+        {
+          "t": "p",
+          "x": "**Weak answer:** \"My strengths are leadership, communication, time management and problem solving.\" Four claims and no proof. They will pick one and ask for an example you have not prepared."
+        },
+        {
+          "t": "copy",
+          "label": "Example: a better answer to \"What are your strengths?\"",
+          "x": "One strength is that I finish things. In my final-year project our sensor stopped giving readings two weeks before the review. I spent three evenings testing each part and found a loose ground connection. We submitted on time. I like staying with a problem until I find the actual cause."
+        },
+        {
+          "t": "h3",
+          "x": "4. What is your biggest weakness?"
+        },
+        {
+          "t": "p",
+          "x": "**What it checks:** Honesty, and whether you are working on it. They are not trying to catch you out."
+        },
+        {
+          "t": "p",
+          "x": "**Weak answer:** \"I am a perfectionist. I work too hard.\" Interviewers hear this every day. It sounds like you are hiding the real answer."
+        },
+        {
+          "t": "copy",
+          "label": "Example: a better answer to \"What is your biggest weakness?\"",
+          "x": "I used to be nervous speaking in front of a group. In second year I avoided presenting in seminars. Since then I joined our department's tech club and presented three times, and I practise with a friend before each one. I'm still not fully comfortable, but I no longer avoid it."
+        },
+        {
+          "t": "p",
+          "x": "Pick a real weakness that will not stop you doing the job. Do not say a skill the role needs badly, such as \"I can't work with people\" for a team role."
+        },
+        {
+          "t": "h3",
+          "x": "5. Tell me about a time you failed"
+        },
+        {
+          "t": "p",
+          "x": "**What it checks:** Whether you own a mistake, and what you changed after it."
+        },
+        {
+          "t": "p",
+          "x": "**Weak answer:** \"I have never really failed at anything.\" Nobody believes this, and it suggests you can't learn from mistakes."
+        },
+        {
+          "t": "copy",
+          "label": "Example: a better answer to \"Tell me about a time you failed\"",
+          "x": "In my third-year mini project I promised to finish the database part in one week. I didn't plan it and it took three. My teammates had to wait. After that I started breaking work into small tasks with dates and telling the team early when something slipped. In my final-year project I used that habit and we finished our part two days before the review."
+        },
+        {
+          "t": "p",
+          "x": "Use three parts: what happened, what you did, what changed. This is close to the STAR method (Situation, Task, Action, Result) that guides such as Masai's teach. Do not blame a teacher or teammate."
+        }
+      ]
+    },
+    {
+      "h": "Questions 6 to 8: about the job and the company",
+      "blocks": [
+        {
+          "t": "h3",
+          "x": "6. Why do you want to join our company?"
+        },
+        {
+          "t": "p",
+          "x": "**What it checks:** Whether you looked at the company before the interview, and whether you will stay."
+        },
+        {
+          "t": "p",
+          "x": "**Weak answer:** \"Your company is a reputed MNC with a good work culture and growth opportunities.\" This could be said about any company. It shows you did not read anything about them."
+        },
+        {
+          "t": "copy",
+          "label": "Example: a better answer to \"Why do you want to join our company?\"",
+          "x": "I read on your careers page that freshers go through a training programme before they join a project. As someone who moved from electronics to software, that training matters to me. I also saw that you work with banks and hospitals. I would like to work on systems that many people use every day."
+        },
+        {
+          "t": "p",
+          "x": "Spend 15 minutes on the company's own careers page and recent news before the interview. Use one real fact, not five."
+        },
+        {
+          "t": "h3",
+          "x": "7. Where do you see yourself in five years?"
+        },
+        {
+          "t": "p",
+          "x": "**What it checks:** Whether your plans fit the role, and whether you are likely to leave soon."
+        },
+        {
+          "t": "p",
+          "x": "**Weak answer:** \"I see myself as a manager in your company. Or maybe I will do an MBA.\" Jumping to manager sounds unrealistic. Mentioning an MBA tells them you may leave."
+        },
+        {
+          "t": "copy",
+          "label": "Example: a better answer to \"Where do you see yourself in five years?\"",
+          "x": "In five years I'd like to be someone the team trusts with a full module, from design to testing. In the first two years I want to get strong at the basics of the work I'm given. After that I'd like to grow into whichever area I'm good at, maybe testing or backend work. I'm not fixed on a title yet."
+        },
+        {
+          "t": "h3",
+          "x": "8. Why software, when your degree is in another branch?"
+        },
+        {
+          "t": "p",
+          "x": "**What it checks:** For ECE, EEE, mechanical, civil or BCom students: whether the switch is a real choice or only because the job is available."
+        },
+        {
+          "t": "p",
+          "x": "**Weak answer:** \"Because there are no jobs in my core field and IT pays more.\" It may be true, but it says you will leave when a core job comes. It also says nothing about your interest."
+        },
+        {
+          "t": "copy",
+          "label": "Example: a better answer to \"Why software, when your degree is in another branch?\"",
+          "x": "I liked the programming part of my course more than the circuits part. In second year I learned Python on my own and built two small projects. One is the attendance app I mentioned. My electronics background helps me understand how hardware and software meet, which is useful for embedded and IoT work. But software is what I want to do every day."
+        },
+        {
+          "t": "p",
+          "x": "If you have not built anything yet, say what you are learning and show it. A true, small answer beats a big, vague one."
+        }
+      ]
+    },
+    {
+      "h": "Questions 9 to 15: backlogs, gaps, relocation, bond, salary, offers",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "These are the questions freshers fear most, and where false answers cause the most damage. Drive notices put the rules in writing, and companies check your documents. The honest answer, said calmly, is nearly always the safer one."
+        },
+        {
+          "t": "h3",
+          "x": "9. Do you have any backlogs?"
+        },
+        {
+          "t": "p",
+          "x": "**What it checks:** Whether you meet the drive's rule, and whether you tell the truth. Many drives ask for no active backlog. The [TCS NQT 2026 page](https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring) said no pending backlog at the time of the selection process, and a Cognizant 2025 notice said no standing arrears at joining."
+        },
+        {
+          "t": "p",
+          "x": "**Weak answer:** \"No.\" If you had one, this is a lie, and your marksheets will show it. A Cognizant notice we opened mentions background verification."
+        },
+        {
+          "t": "copy",
+          "label": "Example: a better answer to \"Do you have any backlogs?\"",
+          "x": "I had one backlog in Engineering Mathematics in my second semester. I cleared it in the next exam. Since then I plan my study time from the start of each semester, and I have no active backlogs now."
+        },
+        {
+          "t": "p",
+          "x": "If a backlog is still active, say so and give the re-exam date. Our guide on [low CGPA and backlogs](/guides/low-cgpa-backlog-placement/) lists real drive rules and three more truthful answers."
+        },
+        {
+          "t": "h3",
+          "x": "10. Can you explain the gap in your education?"
+        },
+        {
+          "t": "p",
+          "x": "**What it checks:** What you did in that time, and whether you are within the drive's gap rule. The TCS NQT 2026 page allowed an overall academic gap of up to 24 months and said gaps must be declared."
+        },
+        {
+          "t": "p",
+          "x": "**Weak answer:** \"There is no gap. I was preparing for exams.\" Denying a gap that the dates show is worse than the gap. A vague answer invites more questions."
+        },
+        {
+          "t": "copy",
+          "label": "Example: a better answer to \"Can you explain the gap in your education?\"",
+          "x": "After Class 12 I took one year to prepare for the engineering entrance exam. I didn't get the college I wanted, so I joined my current college the next year. That year taught me to study on my own every day. I now use the same habit for coding practice."
+        },
+        {
+          "t": "p",
+          "x": "If the reason was health or family, you can say \"health reasons\" or \"family reasons\" in one line, then talk about what you did after. You do not have to share private details. The [low CGPA and backlogs guide](/guides/low-cgpa-backlog-placement/) has more on drive rules."
+        },
+        {
+          "t": "h3",
+          "x": "11. Are you willing to relocate?"
+        },
+        {
+          "t": "p",
+          "x": "**What it checks:** Whether you will join wherever they post you. Many drives put this in writing. An Infosys off-campus drive letter said the candidate should be willing to relocate to any location, and a Cognizant notice said flexibility on office location and shift timing is mandatory."
+        },
+        {
+          "t": "p",
+          "x": "**Weak answer:** \"Yes, anywhere. (Said by someone who will not go.)\" If you say yes and then refuse the posting, you lose the offer and the company remembers it."
+        },
+        {
+          "t": "copy",
+          "label": "Example: a better answer to \"Are you willing to relocate?\"",
+          "x": "Yes, I'm willing to relocate. I have checked with my family and we are okay with it. If there is a choice, I would prefer Chennai or Bengaluru, but I understand the posting depends on the project."
+        },
+        {
+          "t": "p",
+          "x": "If you truly cannot relocate, say it now, politely: \"I can't relocate for the next year because of a family responsibility. I understand if that doesn't fit this role.\" Losing one drive is better than refusing an offer later."
+        },
+        {
+          "t": "h3",
+          "x": "12. Are you okay with a bond or service agreement?"
+        },
+        {
+          "t": "p",
+          "x": "**What it checks:** Whether you will stay for the period they need. Some companies ask freshers to sign a service agreement. A 75way Technologies drive letter listed a 1.5-year service agreement, while a Cognizant notice listed \"No service bonds\". So ask; don't assume."
+        },
+        {
+          "t": "p",
+          "x": "**Weak answer:** \"Yes, no problem. (Without knowing the terms.)\" You are agreeing to something you have not read."
+        },
+        {
+          "t": "copy",
+          "label": "Example: a better answer to \"Are you okay with a bond or service agreement?\"",
+          "x": "I'm open to it. Could you tell me how long it is, whether there is an amount to pay if I leave early, and whether training costs are part of it? I'd like to read the agreement with my family before I sign."
+        },
+        {
+          "t": "p",
+          "x": "We do not give legal advice on bonds. Read the full agreement before you sign, and ask your placement officer or a lawyer if a term worries you. A real bond is a promise to stay. If anyone asks you to pay a deposit before joining, stop and read our [offer letter check](/guides/fake-internship-offer-letter-check/). TCS's NQT page says it does not ask candidates to deposit money at any stage."
+        },
+        {
+          "t": "h3",
+          "x": "13. What salary do you expect?"
+        },
+        {
+          "t": "p",
+          "x": "**What it checks:** Whether you know the market for this role and are realistic. Some campus drive notices print the package for each role. A Cognizant 2025 batch notice listed 4 LPA, 5.4 LPA and 6.75 LPA for three roles."
+        },
+        {
+          "t": "p",
+          "x": "**Weak answer:** \"As per company norms. Or: I expect 10 lakhs.\" \"As per norms\" dodges the question. A number far above the notice shows you did not read it."
+        },
+        {
+          "t": "copy",
+          "label": "Example: a better answer to \"What salary do you expect?\"",
+          "x": "The drive notice says the package for this role is 4 LPA, and I'm comfortable with that. For off-campus roles where no figure is given: From the job post and similar roles I saw, freshers in this role are offered about [range you found]. I'd be comfortable in that range, but I'm open to your standard offer for freshers."
+        },
+        {
+          "t": "p",
+          "x": "LPA means lakhs per annum, the yearly CTC. Your monthly in-hand pay is lower. See [CTC vs in-hand salary](/guides/ctc-vs-in-hand-salary/) before you quote or accept a number."
+        },
+        {
+          "t": "h3",
+          "x": "14. Do you have any other offers?"
+        },
+        {
+          "t": "p",
+          "x": "**What it checks:** Whether you are likely to join, and sometimes how much they need to offer. They may check."
+        },
+        {
+          "t": "p",
+          "x": "**Weak answer:** \"Yes, I have three offers. (When you have none.)\" An invented offer is a lie that can be found out with one question, such as the joining date or the CTC."
+        },
+        {
+          "t": "copy",
+          "label": "Example: a better answer to \"Do you have any other offers?\"",
+          "x": "Yes, I have one offer from [company] for a support role. I haven't accepted it yet. This role is my first choice because it is development work, which is what I want to do. If you don't have one: Not yet. I'm still in the placement season, and this is one of the roles I want most."
+        },
+        {
+          "t": "p",
+          "x": "Do not use a real offer to threaten the company. State it, say which you prefer and why, and stop."
+        },
+        {
+          "t": "h3",
+          "x": "15. Do you have any questions for us?"
+        },
+        {
+          "t": "p",
+          "x": "**What it checks:** Interest in the role, and whether you listened. Saying no can look like you don't care."
+        },
+        {
+          "t": "p",
+          "x": "**Weak answer:** \"No, everything is clear. Or: How many leaves do I get, and when is the first hike?\" The first ends the interview flat. The second makes leave and pay sound like your main interest."
+        },
+        {
+          "t": "copy",
+          "label": "Example: a better answer to \"Do you have any questions for us?\"",
+          "x": "Yes, two. What does the training for freshers cover before the first project? And what would a good first six months look like for someone in this role?"
+        },
+        {
+          "t": "p",
+          "x": "Ask one or two. Questions about pay, bond terms and location are fair, but if they were not covered, ask them once the offer comes, or ask the placement officer."
+        }
+      ]
+    },
+    {
+      "h": "Practice scoring sheet for two friends",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Reading answers is not practice. Saying them out loud to someone who scores you is. You need one friend, a phone timer and 40 minutes. One of you is the interviewer, the other answers. Swap after all 15 questions."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "The interviewer asks the 15 questions in a random order, not the order above.",
+            "The candidate answers without notes. The interviewer times each answer.",
+            "After each answer, the interviewer gives 0, 1 or 2 points on each of the five lines in the sheet, so each answer is out of 10.",
+            "At the end, the interviewer names the two lowest-scoring answers. The candidate rewrites only those two and says them again.",
+            "Repeat a week later with the questions in a new order. Compare the totals."
+          ]
+        },
+        {
+          "t": "copy",
+          "label": "Scoring sheet (copy into a notebook or a spreadsheet)",
+          "x": "HR PRACTICE SCORING SHEET\nCandidate: ________  Interviewer: ________  Date: ________\n\nScore each answer 0, 1 or 2 on each line. Maximum 10 per answer.\nA. Direct: the first sentence answers the question. (0 no, 1 partly, 2 yes)\nB. Proof: one true, specific detail I could check. (0 none, 1 vague, 2 specific)\nC. Honest: nothing I think is made up or stretched. (0 doubtful, 1 unsure, 2 believable)\nD. Length: 45 to 90 seconds. (0 under 20 or over 150, 1 a bit short or long, 2 in range)\nE. Calm: no blaming anyone, few filler words, looks at me. (0, 1 or 2)\n\nQ  | A | B | C | D | E | Total /10 | Seconds | One thing to fix\n1  |   |   |   |   |   |           |         |\n2  |   |   |   |   |   |           |         |\n3  |   |   |   |   |   |           |         |\n4  |   |   |   |   |   |           |         |\n5  |   |   |   |   |   |           |         |\n6  |   |   |   |   |   |           |         |\n7  |   |   |   |   |   |           |         |\n8  |   |   |   |   |   |           |         |\n9  |   |   |   |   |   |           |         |\n10 |   |   |   |   |   |           |         |\n11 |   |   |   |   |   |           |         |\n12 |   |   |   |   |   |           |         |\n13 |   |   |   |   |   |           |         |\n14 |   |   |   |   |   |           |         |\n15 |   |   |   |   |   |           |         |\nGrand total: ____ / 150\n\nTwo lowest answers to rewrite: Q__ and Q__"
+        },
+        {
+          "t": "p",
+          "x": "How to read the total: the number is only for comparing you with yourself next week. There is no pass mark. If line C is low for any answer, fix that first, because an answer that sounds made up hurts more than one that is short."
+        }
+      ]
+    },
+    {
+      "h": "What to do on the day",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Read the drive notice again the night before. Note the package, location, bond and backlog lines, so your answers to questions 9 to 13 match it.",
+            "Keep your marksheets, ID and resume in order. What you say about marks, gaps and backlogs should match the documents exactly.",
+            "If you don't know an answer, say so: \"I'm not sure. I would find out by...\" is better than guessing.",
+            "If an interviewer asks about religion, marriage plans or family details that have nothing to do with the job, you can answer briefly or say politely that you'd prefer to talk about your work."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "You don't need a paid course for the HR round. A friend, this sheet and two practice sessions cover most of it. Paid mock interviews help most if you freeze when speaking to strangers and have no one to practise with."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "How long should an HR interview answer be?",
+      "About 45 to 90 seconds for most questions. Give the direct answer first, one example, and stop. If they want more, they will ask."
+    ],
+    [
+      "Should I lie about a backlog or a gap?",
+      "No. Your marksheets show backlogs and dates show gaps, and many companies do background verification. Say it in one line, say what you did about it, and move on."
+    ],
+    [
+      "Is it okay to say no to relocation?",
+      "Yes, if it is true, and say it in the interview, not after the offer. Many drive notices ask for willingness to work at any location, so you may lose that drive, but refusing a posting later is worse."
+    ],
+    [
+      "Should I sign a bond as a fresher?",
+      "That depends on the terms and your situation, and we don't give legal advice on it. Ask for the length, any exit amount and what it covers, read the full agreement, and ask your placement officer or a lawyer about anything unclear."
+    ],
+    [
+      "What should I say when asked about salary in a campus drive?",
+      "If the notice gives the package, say you are comfortable with it. If it doesn't, give a range from the job post or similar roles and say you are open to their standard fresher offer."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "TCS All India NQT Hiring, Tata Consultancy Services, 2026 drive page (stored copy, checked 23 Dec 2026)",
+      "url": "https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring"
+    },
+    {
+      "title": "Cognizant cybersecurity hiring, 2025 batch, PDF on IK Gujral Punjab Technical University's site, upload folder Mar 2025 (checked 23 Dec 2026)",
+      "url": "https://ptu.ac.in/wp-content/uploads/2025/03/Letter-regarding-Cognizant-Cybersecurity-Campus-Hiring.pdf"
+    },
+    {
+      "title": "Cognizant 2025 batch placement notice, Mahakal Institute of Technology, Ujjain, last date 28 Apr 2025 (checked 23 Dec 2026)",
+      "url": "https://mitujjain.ac.in/uploads/placementnotice/698ac11707bd2.pdf"
+    },
+    {
+      "title": "Infosys Campus Recruitment Program eligibility sheet, undated PDF on IK Gujral Punjab Technical University's site, upload folder Dec 2025 (stored copy, checked 23 Dec 2026)",
+      "url": "https://ptu.ac.in/wp-content/uploads/2025/12/Letter-Infosys-Off-Campus-Recruitment-Drive.pdf"
+    },
+    {
+      "title": "75way Technologies placement drive letter, PDF on IK Gujral Punjab Technical University's site, upload folder Jan 2025 (checked 23 Dec 2026)",
+      "url": "https://ptu.ac.in/wp-content/uploads/2025/01/Letter-75way-Technologies-Pvt.-Ltd.-Placement-Drive.pdf"
+    },
+    {
+      "title": "HR interview questions and answers for freshers and experienced, Naukri Campus, 29 Jan 2026 (checked 23 Dec 2026)",
+      "url": "https://naukri.com/campus/career-guidance/hr-interview-questions-answers-for-freshers-and-experienced"
+    },
+    {
+      "title": "HR Interview Questions for Freshers: 32 With Sample Answers, Masai School (checked 23 Dec 2026)",
+      "url": "https://www.masaischool.com/resources/hr-interview-questions-for-freshers/"
+    }
+  ],
+  "related": [
+    "low-cgpa-backlog-placement",
+    "campus-placement-preparation-plan",
+    "resume-for-freshers-no-experience",
+    "off-campus-placement-for-freshers",
+    "fake-internship-offer-letter-check"
+  ]
+}

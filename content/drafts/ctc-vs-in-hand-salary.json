@@ -1,0 +1,514 @@
+{
+  "slug": "ctc-vs-in-hand-salary",
+  "audience": "student",
+  "cluster": "Course fees and job offers",
+  "title": "CTC vs in-hand salary: read your first offer letter",
+  "seo": "CTC vs In-Hand Salary for Freshers",
+  "description": "An Example ₹6 lakh offer decoded line by line to monthly pay, a calculator with its assumptions, tax year 2026-27 rules and variable pay traps.",
+  "query": "ctc vs in hand salary for freshers",
+  "course": null,
+  "service": null,
+  "topic": null,
+  "hold": "A chartered accountant must check the tax figures (Income-tax Act 2025 slabs, standard deduction, section 156 rebate, Finance Act 2026), PF, professional tax and labour-code points before this is public. Checked 23 Dec 2026 against official pages; the EPFO site and Karnataka PT page could not be opened.",
+  "updated": "2026-12-23",
+  "intro": [
+    "CTC is what the company spends on you in a year. In-hand salary is what reaches your bank each month after PF, professional tax and income tax. In the Example structures below, monthly in-hand came to about 70% to 81% of CTC divided by 12. In our Example ₹6 lakh offer in Bengaluru, that is about ₹40,546 a month, not ₹50,000, with no income tax under the new regime for tax year 2026-27.",
+    "Below: an Example offer decoded line by line, the tax and PF rules we used with their sources and dates, a calculator you can fill in with your own letter, and the traps in variable pay and joining bonuses. Tax rules change and a chartered accountant should check them for your case. We could not open every official page, and say which ones."
+  ],
+  "takeaways": [
+    "Only gross salary (basic, HRA, allowances) is paid monthly. Employer PF, gratuity, insurance and variable pay sit in CTC but not in your monthly pay.",
+    "In-hand = gross minus your PF, professional tax and income tax. In the Example ₹6 lakh offer that is ₹40,546 a month.",
+    "Tax year 2026-27, new regime: with the ₹75,000 standard deduction and the rebate, a salary up to ₹12.75 lakh pays no income tax.",
+    "The PF wage ceiling rose to ₹25,000 a month from 17 Sep 2026. Above that, check whether PF is on full basic or capped.",
+    "Variable pay is \"up to\", and joining bonuses often have to be repaid if you leave early. Read both lines.",
+    "Ask HR for the monthly split in writing before you accept."
+  ],
+  "sections": [
+    {
+      "h": "What CTC includes, and what reaches your bank",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "CTC means cost to company: everything the company expects to spend on you in a year. Some of it is paid to you every month. Some is paid once a year, or only if you meet a target. Some is never paid to you as cash at all, such as your employer's PF share and the gratuity provision. Campus notices quote CTC, often as LPA (lakhs per annum). A [Cognizant 2025 batch notice](https://mitujjain.ac.in/uploads/placementnotice/698ac11707bd2.pdf) listed 4 LPA, 5.4 LPA and 6.75 LPA for three roles, with no monthly split."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Part of CTC",
+            "Paid monthly?",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Basic, HRA, special allowance",
+              "Yes",
+              "Together called gross or fixed salary. Your deductions come out of this."
+            ],
+            [
+              "Employee PF (12% of PF wages)",
+              "No, deducted",
+              "It is your money, saved in your PF account. It comes out of gross."
+            ],
+            [
+              "Employer PF (12% of PF wages)",
+              "No",
+              "Goes to your PF and pension accounts. Counted in CTC, not in your pay."
+            ],
+            [
+              "Gratuity",
+              "No",
+              "Paid when you leave, usually only after five years of continuous service."
+            ],
+            [
+              "Health insurance premium",
+              "No",
+              "Pays for the policy. It is a benefit, not cash."
+            ],
+            [
+              "Variable or performance pay",
+              "Usually yearly or quarterly",
+              "Written as \"up to\". Depends on your rating and the company's results."
+            ],
+            [
+              "Joining bonus",
+              "Once",
+              "Often has to be paid back if you leave early. See the traps below."
+            ]
+          ],
+          "caption": "Where each part of a typical fresher CTC goes"
+        },
+        {
+          "t": "p",
+          "x": "Then three deductions come out of gross every month: your PF share, professional tax (a state tax) and income tax (TDS). What is left is in-hand pay."
+        }
+      ]
+    },
+    {
+      "h": "Example offer decoded line by line",
+      "blocks": [
+        {
+          "t": "note",
+          "x": "This is an **Example** offer from an invented company, Example Technologies, Bengaluru, for a fresher with CTC ₹6,00,000. The structure is typical, but every company splits CTC its own way. Put your own letter's numbers in the calculator below."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line in the offer",
+            "A year (₹)",
+            "A month (₹)",
+            "Reaches your bank monthly?"
+          ],
+          "rows": [
+            [
+              "Basic",
+              "2,64,000",
+              "22,000",
+              "Yes, part of gross"
+            ],
+            [
+              "House rent allowance (HRA), 40% of basic",
+              "1,05,600",
+              "8,800",
+              "Yes, part of gross"
+            ],
+            [
+              "Special allowance (balance)",
+              "1,51,028",
+              "12,586",
+              "Yes, part of gross"
+            ],
+            [
+              "**Gross salary**",
+              "**5,20,628**",
+              "**43,386**",
+              "Before deductions"
+            ],
+            [
+              "Employer PF, 12% of basic",
+              "31,680",
+              "2,640",
+              "No, goes to PF"
+            ],
+            [
+              "Gratuity, 15/26 of monthly basic",
+              "12,692",
+              "1,058",
+              "No, paid only on leaving after eligibility"
+            ],
+            [
+              "Group health insurance premium",
+              "5,000",
+              "417",
+              "No, a benefit"
+            ],
+            [
+              "Variable pay, up to 5% of CTC",
+              "30,000",
+              "2,500",
+              "No, paid once a year if earned"
+            ],
+            [
+              "**Total CTC**",
+              "**6,00,000**",
+              "**50,000**",
+              "Only gross is monthly"
+            ]
+          ],
+          "caption": "Example Technologies offer, CTC ₹6,00,000 (Example). Rounded to the rupee, so the monthly column may not add up exactly."
+        },
+        {
+          "t": "p",
+          "x": "Now take the monthly deductions out of the gross of ₹43,386."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Step",
+            "₹ a month",
+            "How it is worked out"
+          ],
+          "rows": [
+            [
+              "Gross salary",
+              "43,386",
+              "Basic + HRA + special allowance"
+            ],
+            [
+              "Less your PF share",
+              "2,640",
+              "12% of basic ₹22,000. Basic is under the ₹25,000 PF ceiling, so it is on full basic"
+            ],
+            [
+              "Less professional tax (Karnataka)",
+              "200",
+              "₹300 in February, ₹2,500 in the year"
+            ],
+            [
+              "Less income tax (TDS)",
+              "0",
+              "Taxable salary is under ₹12 lakh, so the rebate cancels the tax. Worked out below"
+            ],
+            [
+              "**In-hand pay**",
+              "**40,546**",
+              "₹40,446 in February"
+            ]
+          ],
+          "caption": "Example: monthly in-hand for the ₹6,00,000 offer, new tax regime, tax year 2026-27"
+        },
+        {
+          "t": "p",
+          "x": "So the Example offer that reads as ₹50,000 a month (6,00,000 divided by 12) pays about ₹40,546 a month. That is about 81% of CTC divided by 12. If the full variable pay of ₹30,000 is paid, cash over the year comes to about ₹5,16,448. Your PF account gets your ₹2,640 and the employer's ₹2,640 every month on top, but you can't spend it now."
+        },
+        {
+          "t": "h3",
+          "x": "Why the income tax is zero here"
+        },
+        {
+          "t": "p",
+          "x": "Taxable salary for the year is gross ₹5,20,628 plus variable ₹30,000, minus the ₹75,000 standard deduction: ₹4,75,628. Tax on that at the slab rates is ₹3,781. Because taxable income is under ₹12 lakh, the rebate under [section 156 of the Income-tax Act, 2025](https://www.incometaxindia.gov.in/w/section-156-88) removes all of it, up to ₹60,000. Employer PF and gratuity are not added to taxable salary in this calculation."
+        }
+      ]
+    },
+    {
+      "h": "Tax and PF rules used, with dates",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Everything here is for **tax year 2026-27** (1 April 2026 to 31 March 2027), under the Income-tax Act, 2025, and the **new tax regime**, which is the default. We did not calculate the old regime. All pages were opened on 23 Dec 2026."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Rule",
+            "Value used",
+            "Source"
+          ],
+          "rows": [
+            [
+              "New regime slabs",
+              "Up to ₹4 lakh nil; ₹4 to 8 lakh 5%; ₹8 to 12 lakh 10%; ₹12 to 16 lakh 15%; ₹16 to 20 lakh 20%; ₹20 to 24 lakh 25%; above ₹24 lakh 30%",
+              "[Section 202, Income-tax Act 2025](https://www.incometaxindia.gov.in/w/section-202-78)"
+            ],
+            [
+              "Standard deduction",
+              "₹75,000 for salary taxed under the new regime",
+              "[Section 19](https://www.incometaxindia.gov.in/w/section-19-206)"
+            ],
+            [
+              "Rebate",
+              "Tax payable or ₹60,000, whichever is less, if income is up to ₹12 lakh. Just above ₹12 lakh, tax is capped at the income over ₹12 lakh",
+              "Section 156"
+            ],
+            [
+              "Cess",
+              "4% health and education cess on tax",
+              "[Finance Bill 2026](https://incometaxindia.gov.in/Budgets%20and%20Bills/2026/Finance_Bill-2026.pdf), clause 3, for the tax year from 1 April 2026"
+            ],
+            [
+              "Professional tax deduction",
+              "Not allowed under the new regime",
+              "Section 202(2) excludes section 19 Table Sl. No. 1, tax on employment"
+            ],
+            [
+              "PF rate",
+              "12% from you and 12% from the employer, of PF wages (basic plus DA). Employer share split 3.67% to EPF and 8.33% to pension",
+              "EPFO wage ceiling FAQs; [KPMG flash news, 26 Sep 2026](https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2026/09/KPMG-Flash-News-FAQs-on-EPFO-Wage-Ceiling-Limit.pdf)"
+            ],
+            [
+              "PF wage ceiling",
+              "₹25,000 a month from 17 Sep 2026 (was ₹15,000)",
+              "[PIB release, 16 Sep 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310973)"
+            ],
+            [
+              "Professional tax, Karnataka",
+              "₹200 a month if gross is ₹25,000 or more, ₹300 in February, ₹2,500 a year",
+              "[greytHR help page, Aug 2025](https://greythr.freshdesk.com/support/solutions/articles/1060000142762-what-are-the-new-professional-tax-slabs-for-karnataka-effective-april-2025-). We could not open the Karnataka government page"
+            ]
+          ],
+          "caption": "Rules used in this article, checked 23 Dec 2026. A chartered accountant should confirm them"
+        },
+        {
+          "t": "note",
+          "x": "What we could not confirm. The rates are from the Income-tax Act, 2025 pages on the Income Tax Department site and the Finance Bill 2026. We did not open the final Finance Act 2026 text. The EPFO site did not open for us, so the PF rates come from a copy of EPFO's wage ceiling FAQs and KPMG's summary of them. Professional tax differs by state. Surcharge applies only above ₹50 lakh and is left out."
+        },
+        {
+          "t": "p",
+          "x": "Above a basic of ₹25,000, companies differ. EPFO's FAQs say the statutory contribution may generally be restricted to the ceiling, so some employers deduct PF on ₹25,000 (₹3,000 a month) and some on full basic. Your offer letter's PF line tells you which."
+        },
+        {
+          "t": "p",
+          "x": "Here is the tax part as a short Python function you can run. We ran it on Python 3.13.18."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "# New regime, tax year 2026-27. Salary only, resident, no surcharge.\nSLABS = [(400000, 0), (800000, 5), (1200000, 10), (1600000, 15),\n         (2000000, 20), (2400000, 25), (10**12, 30)]\n\ndef tax(gross_salary_year):\n    income = max(gross_salary_year - 75000, 0)   # standard deduction\n    t, low = 0, 0\n    for high, rate in SLABS:\n        if income > low:\n            t += (min(income, high) - low) * rate / 100\n        low = high\n    if income <= 1200000:\n        t -= min(t, 60000)                       # rebate\n    else:\n        t = min(t, income - 1200000)             # marginal relief\n    return round(t * 1.04)                        # 4% cess\n\nfor salary in (550628, 1275000, 1300000, 1500000):\n    print(salary, tax(salary))",
+          "caption": "Income tax for a salary, new regime, tax year 2026-27"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "550628 0\n1275000 0\n1300000 26000\n1500000 97500",
+          "caption": "Real output: yearly gross salary (plus variable) and tax in rupees"
+        },
+        {
+          "t": "p",
+          "x": "Look at the second and third lines. A salary of ₹12,75,000 pays no tax, because after the standard deduction taxable income is exactly ₹12 lakh. At ₹13,00,000 the tax is ₹26,000, not the full slab amount of ₹66,300 (₹63,750 plus cess), because of the marginal relief in section 156."
+        }
+      ]
+    },
+    {
+      "h": "Calculator you can edit",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "There is no calculator widget on this site, so here are the steps. Copy them into a notebook or a spreadsheet, fill in your own numbers from the offer letter, and work down the list."
+        },
+        {
+          "t": "copy",
+          "label": "CTC to in-hand calculator (tax year 2026-27, new regime)",
+          "x": "FROM THE OFFER LETTER (yearly figures)\nA  Basic (plus DA, if any)            = ______\nB  HRA                                = ______\nC  Special and other fixed allowances = ______\nD  Variable pay, if fully paid        = ______\nE  Employer PF, gratuity, insurance   = ______ (not paid to you monthly)\n   Check: A + B + C + D + E should equal your CTC.\n\nMONTHLY GROSS\nG  = (A + B + C) / 12                 = ______\n\nYOUR PF SHARE (a month)\nPF wage = A / 12, but if your letter says PF is capped, use 25,000 when A / 12 is more than 25,000\nP  = 12% of PF wage                   = ______\n\nPROFESSIONAL TAX (a month)\nT  = 200 if G is 25,000 or more (Karnataka; 2,500 a year). Other states: check your state's rate.\n\nINCOME TAX (a year, new regime)\nI  = (A + B + C + D) - 75,000          = ______ taxable income\nSlab tax on I: 0 up to 4,00,000; 5% of the part from 4 to 8 lakh; 10% from 8 to 12 lakh;\n15% from 12 to 16 lakh; 20% from 16 to 20 lakh; 25% from 20 to 24 lakh; 30% above 24 lakh.\nIf I is 12,00,000 or less: tax = 0.\nIf I is more than 12,00,000: tax = the smaller of (slab tax) and (I - 12,00,000).\nAdd 4% cess: tax x 1.04              = ______ a year\nM  = tax / 12                         = ______ a month\n\nIN-HAND (a month)\nG - P - T - M                         = ______\n\nASSUMPTIONS: resident, salary is your only income, no surcharge (income under 50 lakh),\nno ESI, no voluntary PF, no meal card or NPS. Checked 23 Dec 2026. Ask a chartered\naccountant before relying on it."
+        },
+        {
+          "t": "p",
+          "x": "The same calculation at other CTCs, with the same kind of split (basic half of gross, HRA 40% of basic, variable 10% of CTC, insurance ₹5,000). Monthly in-hand leaves out variable pay, but the tax includes it, as if the full variable is paid."
+        },
+        {
+          "t": "table",
+          "head": [
+            "CTC (₹)",
+            "Monthly gross",
+            "PF on",
+            "Your PF a month",
+            "Tax a year",
+            "In-hand a month"
+          ],
+          "rows": [
+            [
+              "4,00,000",
+              "27,290",
+              "Full basic",
+              "1,637",
+              "0",
+              "25,445"
+            ],
+            [
+              "6,00,000",
+              "41,127",
+              "Full basic",
+              "2,468",
+              "0",
+              "38,450"
+            ],
+            [
+              "10,00,000",
+              "69,903",
+              "Capped at ₹25,000",
+              "3,000",
+              "0",
+              "66,695"
+            ],
+            [
+              "10,00,000",
+              "68,801",
+              "Full basic",
+              "4,128",
+              "0",
+              "64,465"
+            ],
+            [
+              "15,00,000",
+              "1,06,523",
+              "Capped at ₹25,000",
+              "3,000",
+              "86,310",
+              "96,122"
+            ],
+            [
+              "15,00,000",
+              "1,03,394",
+              "Full basic",
+              "6,204",
+              "80,453",
+              "90,277"
+            ]
+          ],
+          "caption": "Example structures, not real offers. Rounded to the rupee, Karnataka professional tax"
+        },
+        {
+          "t": "p",
+          "x": "This table uses a different split from the Example Technologies offer above, which is why its ₹6 lakh row differs. The structure matters as much as the CTC. At ₹10 lakh and ₹15 lakh, PF on full basic cuts monthly in-hand by about ₹2,200 to ₹5,800. Part of that is your larger PF share, and part is the employer's larger PF share using up more of the same CTC. Both go into your PF account, so the money is saved, not lost."
+        }
+      ]
+    },
+    {
+      "h": "Traps in variable pay, bonuses and other lines",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**Variable pay is a maximum, not a promise.** \"Up to ₹30,000\" can mean ₹0 to ₹30,000. Ask how it was paid out last year, how often it is paid, and whether a fresher who joins mid-year gets a part of it.",
+            "**Joining bonus is often paid back if you leave.** Read the clawback line: how long you must stay, and whether you repay all of it or a part. Some letters add the joining bonus to \"first-year CTC\", which makes the CTC look bigger only in year one.",
+            "**Gratuity is in CTC but you may never get it.** The [labour ministry's FAQs on the labour codes](https://labour.gov.in/sites/default/files/faqs_on_labour_codes.pdf) list cases where five years of continuous service is not needed, such as the end of a fixed-term contract, which is paid pro rata. In other cases, such as resigning after two years, the five-year rule applies.",
+            "**Insurance and employer PF are in CTC.** Both are real benefits, but neither is cash you can spend this month.",
+            "**Relocation and retention bonuses.** Like joining bonuses, these often come with a stay period. Check for a repayment clause.",
+            "**A bond or service agreement.** If the letter has one, read the length and the amount to repay if you leave early. We don't give legal advice on bonds. See the bond question in our [HR interview guide](/guides/hr-interview-questions-freshers/), and if anyone asks you to pay a deposit, use the [offer letter check](/guides/fake-internship-offer-letter-check/)."
+          ]
+        },
+        {
+          "t": "h3",
+          "x": "What the labour codes changed"
+        },
+        {
+          "t": "p",
+          "x": "The four labour codes came into force on 21 November 2025, says the [government's release](https://pib.gov.in/PressReleasePage.aspx?PRID=2192463). Three points matter for a first offer:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**The 50% rule.** The labour ministry's FAQs say that if the allowances and benefits left out of \"wages\" (except gratuity and retrenchment compensation) are more than 50%, the extra is added back to wages for statutory purposes. Variable pay, performance incentives and reimbursements are not wages. When an offer has a small basic and large allowances, this can raise PF and gratuity and lower monthly in-hand. In the Example offer, basic is about 51% of gross.",
+            "**Appointment letters.** The release says appointment letters are now mandatory for all workers. Ask for the letter in writing before you resign from anything or turn down another offer.",
+            "**Pay date.** The release says IT and ITES workers' salary must be released by the 7th of every month."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "How the 50% rule applies to a given salary structure is for HR and a chartered accountant to answer, not for an article."
+        }
+      ]
+    },
+    {
+      "h": "Questions to ask HR before you accept",
+      "blocks": [
+        {
+          "t": "copy",
+          "label": "Questions to send to HR about your offer",
+          "x": "Thank you for the offer. Before I accept, could you please confirm:\n1. The monthly gross salary, and the split into basic, HRA and other allowances.\n2. Whether PF is deducted on full basic or on the ₹25,000 ceiling.\n3. How variable pay is decided and paid, and what percentage was paid last year.\n4. The joining bonus amount, when it is paid, and any repayment terms if I leave.\n5. Whether there is a service agreement or bond, its length and any amount to repay.\n6. Which state's professional tax applies, based on my work location.\nThank you."
+        },
+        {
+          "t": "p",
+          "x": "You don't need a paid course or a paid tool for this. The offer letter, the calculator above and one email to HR answer most of it. For anything about tax planning, old versus new regime, or a big bond amount, talk to a chartered accountant."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is in-hand salary the same as gross salary?",
+      "No. Gross is basic plus allowances before deductions. In-hand is gross minus your PF share, professional tax and income tax."
+    ],
+    [
+      "How much tax will I pay on a 6 LPA fresher salary?",
+      "In our Example structure, none. For tax year 2026-27 under the new regime, taxable income after the ₹75,000 standard deduction is under ₹12 lakh, so the section 156 rebate cancels the tax. Your case may differ if you have other income."
+    ],
+    [
+      "Is employer PF part of my salary?",
+      "It is part of your CTC and goes into your PF account, so it is your money. But it is not paid to you each month and you can't spend it now."
+    ],
+    [
+      "Will I get the full variable pay?",
+      "Not necessarily. Variable pay depends on your rating and the company's results. Ask HR what was paid out last year and whether freshers who join mid-year get a part."
+    ],
+    [
+      "Do I have to repay the joining bonus?",
+      "Only if your letter says so. Many letters ask you to repay it if you leave within a set period. Read that clause and ask HR if it is unclear."
+    ],
+    [
+      "Which tax regime should I choose?",
+      "The new regime is the default, and this article uses only that. If you pay high rent and want to compare the old regime, ask a chartered accountant."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Section 202, New tax regime for individuals, Income-tax Act 2025, Income Tax Department (stored copy, checked 23 Dec 2026)",
+      "url": "https://www.incometaxindia.gov.in/w/section-202-78"
+    },
+    {
+      "title": "Section 19, Deductions from salaries, Income-tax Act 2025, Income Tax Department (stored copy, checked 23 Dec 2026)",
+      "url": "https://www.incometaxindia.gov.in/w/section-19-206"
+    },
+    {
+      "title": "Section 156, Rebate, Income-tax Act 2025, Income Tax Department (stored copy, checked 23 Dec 2026)",
+      "url": "https://www.incometaxindia.gov.in/w/section-156-88"
+    },
+    {
+      "title": "Finance Bill 2026, clause 3, rates for the tax year from 1 April 2026, Income Tax Department (checked 23 Dec 2026)",
+      "url": "https://incometaxindia.gov.in/Budgets%20and%20Bills/2026/Finance_Bill-2026.pdf"
+    },
+    {
+      "title": "Cabinet Approves Higher EPFO Wage Ceiling of Rs. 25,000, PIB, 16 Sep 2026 (checked 23 Dec 2026)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310973"
+    },
+    {
+      "title": "FAQs on revision of the EPFO statutory wage ceiling, EPFO, copy hosted on staffnews.in, Oct 2026 (checked 23 Dec 2026)",
+      "url": "https://www.staffnews.in/wp-content/uploads/2026/10/EPFO_Wage_Ceiling_FAQs.pdf"
+    },
+    {
+      "title": "Flash News: FAQs on EPFO wage ceiling limit, KPMG India, 26 Sep 2026 (checked 23 Dec 2026)",
+      "url": "https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2026/09/KPMG-Flash-News-FAQs-on-EPFO-Wage-Ceiling-Limit.pdf"
+    },
+    {
+      "title": "Government Makes the Four Labour Codes effective, PIB, 21 Nov 2025 (checked 23 Dec 2026)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2192463"
+    },
+    {
+      "title": "FAQs on Labour Codes, Ministry of Labour and Employment (stored copy, checked 23 Dec 2026)",
+      "url": "https://labour.gov.in/sites/default/files/faqs_on_labour_codes.pdf"
+    },
+    {
+      "title": "New Professional Tax slabs for Karnataka effective April 2025, greytHR help, updated 7 Aug 2025 (checked 23 Dec 2026)",
+      "url": "https://greythr.freshdesk.com/support/solutions/articles/1060000142762-what-are-the-new-professional-tax-slabs-for-karnataka-effective-april-2025-"
+    },
+    {
+      "title": "Cognizant 2025 batch placement notice, Mahakal Institute of Technology, Ujjain, last date 28 Apr 2025 (checked 23 Dec 2026)",
+      "url": "https://mitujjain.ac.in/uploads/placementnotice/698ac11707bd2.pdf"
+    }
+  ],
+  "related": [
+    "hr-interview-questions-freshers",
+    "fake-internship-offer-letter-check",
+    "off-campus-placement-for-freshers",
+    "campus-placement-preparation-plan"
+  ]
+}

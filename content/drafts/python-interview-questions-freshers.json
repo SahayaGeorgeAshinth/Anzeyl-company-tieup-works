@@ -1,0 +1,757 @@
+{
+  "slug": "python-interview-questions-freshers",
+  "audience": "student",
+  "cluster": "Interview practice",
+  "title": "Python interview questions for freshers: predict the output",
+  "seo": "Python Interview Questions for Freshers",
+  "description": "25 Python snippets run on Python 3.13 with the real output, why the usual wrong answer is wrong, and one class built up through OOP.",
+  "query": "python interview questions for freshers",
+  "course": "aptitude-placement-prep",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "Fresher Python interviews usually test two things: can you predict what a short piece of code prints, and can you explain why. The common topics are lists and copies, mutable default arguments, `is` versus `==`, scope, and a basic class. Below are 25 short snippets we ran on Python 3.13.18, each with the real output, the wrong answer most people give and the rule that explains it. After that, one class grows step by step through encapsulation, inheritance and polymorphism.",
+    "Many question lists give answers with no output, or output that was never run. Here you can check every line yourself, because every snippet is a complete program."
+  ],
+  "takeaways": [
+    "All 25 snippets were run on Python 3.13.18. The output shown is the real output.",
+    "Many of these trick questions are about two names pointing to the same object: aliasing, shared rows, shallow copies and default arguments.",
+    "Learn the fix as well as the answer, for example `bag=None` for the mutable default argument.",
+    "and and or return one of the values, not True or False. round() sends halves to the even number.",
+    "Explain OOP with one growing example, like the canteen card, rather than four textbook definitions."
+  ],
+  "sections": [
+    {
+      "h": "How to use these 25 questions",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Cover the output, read the code line by line and write your answer on paper first. Say out loud what each name points to after every line. Then check the output and read why the common wrong answer is wrong. An interviewer cares more about that reasoning than about the answer itself."
+        },
+        {
+          "t": "p",
+          "x": "Every snippet was run on Python 3.13.18. The output shown is what it really printed, copied without edits. Error messages are caught and printed so you can see their exact wording, which can change between Python versions. The rules behind each answer come from the official Python documentation, linked where it matters."
+        },
+        {
+          "t": "note",
+          "x": "Practise on Python 3. Some question lists online still mix in Python 2 code, which gives different answers or does not run at all on Python 3."
+        }
+      ]
+    },
+    {
+      "h": "Lists, tuples and copies (1 to 5)",
+      "blocks": [
+        {
+          "t": "h3",
+          "x": "1. Assignment does not copy a list"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "a = [1, 2, 3]\nb = a\nc = a[:]\na.append(4)\nprint(b)\nprint(c)",
+          "caption": "Snippet 1: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "[1, 2, 3, 4]\n[1, 2, 3]",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** `[1, 2, 3]` on the first line. **Why it is wrong:** `b = a` does not copy anything. Both names point to the same list, so the append shows through `b`. `a[:]` builds a new list, so `c` keeps the old three items. **Say it like this:** \"b is a second name for the same list, c is a copy.\""
+        },
+        {
+          "t": "h3",
+          "x": "2. A grid made with * shares its rows"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "grid = [[0] * 3] * 3\ngrid[0][0] = 5\nprint(grid)",
+          "caption": "Snippet 2: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "[[5, 0, 0], [5, 0, 0], [5, 0, 0]]",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** `[[5, 0, 0], [0, 0, 0], [0, 0, 0]]`. **Why it is wrong:** the outer `* 3` repeats a reference to one inner list three times. The [Built-in Types page](https://docs.python.org/3/library/stdtypes.html) says the items \"are not copied; they are referenced multiple times\". Build rows separately with `[[0] * 3 for _ in range(3)]`."
+        },
+        {
+          "t": "h3",
+          "x": "3. Shallow copy versus deep copy"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import copy\n\nmarks = {\"maths\": [90, 80]}\nshallow = copy.copy(marks)\ndeep = copy.deepcopy(marks)\nmarks[\"maths\"].append(70)\nprint(shallow[\"maths\"])\nprint(deep[\"maths\"])",
+          "caption": "Snippet 3: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "[90, 80, 70]\n[90, 80]",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** `[90, 80]` on both lines. **Why it is wrong:** `copy.copy` makes a new dictionary, but the list inside it is still shared with `marks`. `copy.deepcopy` copies the inner list too, so only it is safe from the append."
+        },
+        {
+          "t": "h3",
+          "x": "4. += on a list inside a tuple"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "t = (1, [2, 3])\ntry:\n    t[1] += [4]\nexcept TypeError as e:\n    print(\"TypeError:\", e)\nprint(t)",
+          "caption": "Snippet 4: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "TypeError: 'tuple' object does not support item assignment\n(1, [2, 3, 4])",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** either \"no error\" or \"error, and the tuple is unchanged\". **Why it is wrong:** both halves happen. `+=` first extends the list in place, which works, then tries to store the result back into the tuple slot, which fails because tuples cannot be changed. The [Python Programming FAQ](https://docs.python.org/3/faq/programming.html) explains this exact case."
+        },
+        {
+          "t": "h3",
+          "x": "5. Brackets do not make a tuple, the comma does"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "x = (5)\ny = (5,)\nprint(type(x).__name__, type(y).__name__, len(y))",
+          "caption": "Snippet 5: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "int tuple 1",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** `tuple tuple 1`. **Why it is wrong:** `(5)` is just the number 5 in brackets, like `(2 + 3)`. A one-item tuple needs a trailing comma: `(5,)`."
+        }
+      ]
+    },
+    {
+      "h": "Strings and numbers (6 to 10)",
+      "blocks": [
+        {
+          "t": "h3",
+          "x": "6. Strings do not change, and slicing stops early"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "s = \"PYTHON\"\ns.lower()\nprint(s)\nprint(s[1:4], s[-2:], s[::-2])",
+          "caption": "Snippet 6: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "PYTHON\nYTH ON NHY",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** `python` on the first line, and `YTHO` for the first slice. **Why it is wrong:** strings are immutable, so `s.lower()` returns a new string that nobody saved. In `s[1:4]` the end index is not included, so you get indexes 1, 2 and 3. `s[::-2]` walks backwards from the end and takes every second letter: N, H, Y."
+        },
+        {
+          "t": "h3",
+          "x": "7. Floor division and % with negative numbers"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "print(7 // 2, -7 // 2, -7 % 3)",
+          "caption": "Snippet 7: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "3 -4 2",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** `3 -3 -1`, which is what C and Java give. **Why it is wrong:** Python's `//` rounds towards minus infinity, so -3.5 becomes -4. The [expressions reference](https://docs.python.org/3/reference/expressions.html) says `%` takes the sign of the second operand, so `-7 % 3` is 2. Check: `(-7 // 3) * 3 + (-7 % 3)` is `-9 + 2`, which is -7."
+        },
+        {
+          "t": "h3",
+          "x": "8. round() rounds halves to the even number"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "print(round(2.5), round(3.5), round(2.675, 2))",
+          "caption": "Snippet 8: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "2 4 2.67",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** `3 4 2.68`. **Why it is wrong:** when a number is exactly halfway, `round()` picks the even choice, so 2.5 goes down to 2 and 3.5 goes up to 4. `2.675` cannot be stored exactly as a float, so it is a little below 2.675 and rounds down. The [built-in functions page](https://docs.python.org/3/library/functions.html) gives this same example and says it \"is not a bug\"."
+        },
+        {
+          "t": "h3",
+          "x": "9. 0.1 + 0.2 is not exactly 0.3"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import math\n\nprint(0.1 + 0.2 == 0.3)\nprint(0.1 + 0.2)\nprint(math.isclose(0.1 + 0.2, 0.3))",
+          "caption": "Snippet 9: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "False\n0.30000000000000004\nTrue",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** `True`. **Why it is wrong:** 0.1 and 0.2 have no exact binary form, so their sum is off in the 17th decimal place. Compare floats with `math.isclose()`, as the [floating point tutorial](https://docs.python.org/3/tutorial/floatingpoint.html) shows."
+        },
+        {
+          "t": "h3",
+          "x": "10. Numbers stored as text sort as text"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "print(\"10\" < \"9\")\nprint(sorted([\"10\", \"9\", \"100\"]))\nprint(sorted([\"10\", \"9\", \"100\"], key=int))",
+          "caption": "Snippet 10: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "True\n['10', '100', '9']\n['9', '10', '100']",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** `False`, then `['9', '10', '100']`. **Why it is wrong:** strings compare one character at a time, and \"1\" comes before \"9\". This bites when marks or prices are read from a CSV file as text. `key=int` sorts them as numbers without changing the list items."
+        }
+      ]
+    },
+    {
+      "h": "Comparisons, truth values and dictionaries (11 to 15)",
+      "blocks": [
+        {
+          "t": "h3",
+          "x": "11. == compares values, is compares objects"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "a = [1, 2]\nb = [1, 2]\nprint(a == b, a is b)",
+          "caption": "Snippet 11: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "True False",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** `True True`. **Why it is wrong:** `==` asks \"same contents?\" and `is` asks \"same object in memory?\". Two lists built separately are two objects. Use `is` for checks like `x is None`, and `==` for values."
+        },
+        {
+          "t": "h3",
+          "x": "12. and and or return one of the values"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "print(0 or \"default\")\nprint([] and \"x\")\nprint(5 and 7)",
+          "caption": "Snippet 12: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "default\n[]\n7",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** `True`, `False`, `True`. **Why it is wrong:** the [expressions reference](https://docs.python.org/3/reference/expressions.html) says `and` and `or` \"return the last evaluated argument\", not a forced True or False. 0 is false, so `or` moves on and returns \"default\". The empty list is false, so `and` stops there and returns it. Both 5 and 7 are true, so `and` returns the last one, 7."
+        },
+        {
+          "t": "h3",
+          "x": "13. Chained comparisons"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "print(1 < 3 > 2)\nprint(3 > 2 > 1 == 1)\nprint((3 > 2) > 1)",
+          "caption": "Snippet 13: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "True\nTrue\nFalse",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** `False` on the first line, from reading it as `(1 < 3) > 2`. **Why it is wrong:** Python reads `1 < 3 > 2` as `1 < 3 and 3 > 2`, which is True. Brackets break the chain: `(3 > 2)` is True, True counts as 1, and `1 > 1` is False."
+        },
+        {
+          "t": "h3",
+          "x": "14. True is the number 1"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "print(True + True)\nprint(sum([True, False, True]))\nprint(isinstance(True, int))",
+          "caption": "Snippet 14: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "2\n2\nTrue",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** `TrueTrue`, or an error. **Why it is wrong:** `bool` is a subclass of `int` ([Built-in Types](https://docs.python.org/3/library/stdtypes.html)), so True behaves like 1 and False like 0. That is why `sum(m >= 40 for m in marks)` counts how many students passed."
+        },
+        {
+          "t": "h3",
+          "x": "15. 1, True and 1.0 are the same dictionary key"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "d = {1: \"one\", True: \"yes\", 1.0: \"float\"}\nprint(d)\nprint(len(d))",
+          "caption": "Snippet 15: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "{1: 'float'}\n1",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** a dictionary with three keys. **Why it is wrong:** the three keys are equal (`1 == True == 1.0`), and Python requires equal numbers to have equal hashes ([Built-in Types](https://docs.python.org/3/library/stdtypes.html)). So they are one key. The first key written, `1`, stays. Each later line only replaces the value, so the last value, 'float', wins."
+        }
+      ]
+    },
+    {
+      "h": "Functions and scope (16 to 20)",
+      "blocks": [
+        {
+          "t": "h3",
+          "x": "16. The mutable default argument"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "def add_item(item, bag=[]):\n    bag.append(item)\n    return bag\n\nprint(add_item(\"pen\"))\nprint(add_item(\"book\"))",
+          "caption": "Snippet 16: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "['pen']\n['pen', 'book']",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** `['pen']`, then `['book']`. **Why it is wrong:** the [Python Programming FAQ](https://docs.python.org/3/faq/programming.html) says default values \"are created exactly once, when the function is defined\". Every call without `bag` shares that one list. The fix is `bag=None` and then `if bag is None: bag = []` inside the function. Learn the fix as well as the output."
+        },
+        {
+          "t": "h3",
+          "x": "17. *args, keyword-only arguments and **kwargs"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "def show(a, *args, b=2, **kwargs):\n    print(a, args, b, kwargs)\n\nshow(1, 2, 3, c=4)\nshow(1, b=5)",
+          "caption": "Snippet 17: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "1 (2, 3) 2 {'c': 4}\n1 () 5 {}",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** an error, or `b` becoming 3. **Why it is wrong:** after `*args`, every extra positional value goes into the `args` tuple, so `b` can only be set by name. `c=4` matches no parameter, so it goes into the `kwargs` dictionary. In the second call `args` is empty and `b=5` is used."
+        },
+        {
+          "t": "h3",
+          "x": "18. Lambdas in a loop all see the last value"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "funcs = [lambda: i for i in range(3)]\nprint([f() for f in funcs])\n\nfixed = [lambda i=i: i for i in range(3)]\nprint([f() for f in fixed])",
+          "caption": "Snippet 18: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "[2, 2, 2]\n[0, 1, 2]",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** `[0, 1, 2]` on the first line. **Why it is wrong:** each lambda looks up `i` when it is called, not when it is made. By then the loop has finished and `i` is 2. The default argument `i=i` saves the value at the moment each lambda is made. The [Python Programming FAQ](https://docs.python.org/3/faq/programming.html) gives the same fix."
+        },
+        {
+          "t": "h3",
+          "x": "19. Assigning inside a function makes the name local"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "count = 10\n\ndef bump():\n    try:\n        count += 1\n    except UnboundLocalError as e:\n        print(\"UnboundLocalError:\", e)\n\nbump()\nprint(count)",
+          "caption": "Snippet 19: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "UnboundLocalError: cannot access local variable 'count' where it is not associated with a value\n10",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** no error, and 11 at the end. **Why it is wrong:** because `count += 1` assigns to `count`, Python treats `count` as local for the whole function, so the read fails before anything is assigned. The global stays 10. The [FAQ](https://docs.python.org/3/faq/programming.html) covers this under UnboundLocalError. Use `global count`, or better, pass the value in and return the new one."
+        },
+        {
+          "t": "h3",
+          "x": "20. Loop variables stay, comprehension variables do not"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "for i in range(3):\n    pass\nprint(i)\n\nsquares = [j * j for j in range(3)]\ntry:\n    print(j)\nexcept NameError as e:\n    print(\"NameError:\", e)",
+          "caption": "Snippet 20: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "2\nNameError: name 'j' is not defined",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** a NameError for `i`, or `2` for `j`. **Why it is wrong:** a `for` loop does not make a new scope, so `i` keeps its last value, 2. A list comprehension runs in its own nested scope, so `j` never reaches the outer code ([expressions reference](https://docs.python.org/3/reference/expressions.html))."
+        }
+      ]
+    },
+    {
+      "h": "Sorting, loops, generators and finally (21 to 25)",
+      "blocks": [
+        {
+          "t": "h3",
+          "x": "21. sort() returns None"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "nums = [3, 1, 2]\nresult = nums.sort()\nprint(result)\nprint(nums)\nprint(sorted([3, 1, 2], reverse=True))",
+          "caption": "Snippet 21: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "None\n[1, 2, 3]\n[3, 2, 1]",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** `[1, 2, 3]` on the first line. **Why it is wrong:** `list.sort()` changes the list in place and returns `None`, as the [Built-in Types page](https://docs.python.org/3/library/stdtypes.html) explains. `sorted()` returns a new list and leaves the original alone. Writing `nums = nums.sort()` is a real bug that loses your data."
+        },
+        {
+          "t": "h3",
+          "x": "22. else on a loop"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "for n in [3, 5, 7]:\n    if n % 2 == 0:\n        print(\"found even\")\n        break\nelse:\n    print(\"no even number\")",
+          "caption": "Snippet 22: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "no even number",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** nothing printed, or \"else only goes with if\". **Why it is wrong:** a loop's `else` runs when the loop ends without hitting `break`. No number here is even, so `break` never runs and the `else` does. Think of it as \"no break\"."
+        },
+        {
+          "t": "h3",
+          "x": "23. zip stops at the shortest list"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "names = [\"Asha\", \"Ravi\", \"Meena\"]\nmarks = [91, 78]\nfor i, (name, mark) in enumerate(zip(names, marks), start=1):\n    print(i, name, mark)",
+          "caption": "Snippet 23: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "1 Asha 91\n2 Ravi 78",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** a third line with Meena, or an IndexError. **Why it is wrong:** `zip()` stops when the shortest input runs out and quietly drops the rest ([built-in functions](https://docs.python.org/3/library/functions.html)). Meena has no mark, so that name is dropped with no warning. Pass `strict=True` to get a ValueError when lengths differ. `start=1` only changes where `enumerate` begins counting."
+        },
+        {
+          "t": "h3",
+          "x": "24. A generator can be used once"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "squares = (x * x for x in range(3))\nprint(list(squares))\nprint(list(squares))",
+          "caption": "Snippet 24: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "[0, 1, 4]\n[]",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** `[0, 1, 4]` twice. **Why it is wrong:** a generator hands out each value once. The first `list()` takes all three, so the second finds nothing left. If you need the values twice, use a list comprehension with square brackets."
+        },
+        {
+          "t": "h3",
+          "x": "25. finally runs before the return finishes"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "def check():\n    try:\n        return \"from try\"\n    finally:\n        print(\"finally runs first\")\n\nprint(check())",
+          "caption": "Snippet 25: what does this print?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "finally runs first\nfrom try",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "**Common wrong answer:** \"from try\" first, or \"finally is skipped because of return\". **Why it is wrong:** `return` saves the value, then `finally` runs, then the function hands the value back. So the print inside `finally` comes first, and the caller prints \"from try\" after it."
+        }
+      ]
+    },
+    {
+      "h": "One class, grown through the main OOP ideas",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Interviewers often say \"explain OOP with an example\". One small class that grows is easier to explain than four unrelated ones. This Example is a college canteen card with a balance in rupees. Each step is a complete script that we ran, so you can paste any step into a file and get the same output."
+        },
+        {
+          "t": "h3",
+          "x": "Step 1: class, object, __init__ and self"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "class CanteenCard:\n    def __init__(self, owner, balance=0):\n        self.owner = owner\n        self.balance = balance\n\n    def top_up(self, amount):\n        self.balance += amount\n\nasha = CanteenCard(\"Asha\", 100)\nravi = CanteenCard(\"Ravi\")\nasha.top_up(50)\nprint(asha.owner, asha.balance)\nprint(ravi.owner, ravi.balance)",
+          "caption": "Example: Step 1"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "Asha 150\nRavi 0",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "A class is the plan, and `asha` and `ravi` are two objects made from it. `__init__` runs once for each new object and fills in its attributes. `self` is the object the method was called on, so `asha.top_up(50)` changes only Asha's balance. **Interview question:** \"What is self?\" Answer: the object itself, passed in automatically as the first argument."
+        },
+        {
+          "t": "h3",
+          "x": "Step 2: class attributes versus instance attributes"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "class CanteenCard:\n    cards_issued = 0\n\n    def __init__(self, owner, balance=0):\n        self.owner = owner\n        self.balance = balance\n        CanteenCard.cards_issued += 1\n\nasha = CanteenCard(\"Asha\")\nravi = CanteenCard(\"Ravi\")\nprint(CanteenCard.cards_issued, asha.cards_issued)\nasha.cards_issued = 99\nprint(CanteenCard.cards_issued, asha.cards_issued, ravi.cards_issued)",
+          "caption": "Example: Step 2"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "2 2\n2 99 2",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "`cards_issued` lives on the class, so every card sees the same count. Writing `asha.cards_issued = 99` does not change the class. It creates a new attribute on Asha's object that hides the class one, so Ravi still sees 2. The [classes tutorial](https://docs.python.org/3/tutorial/classes.html) warns about a related trap: a list kept as a class attribute is shared by every object. **Interview question:** \"Where would you keep a counter of all objects made?\" On the class."
+        },
+        {
+          "t": "h3",
+          "x": "Step 3: encapsulation with a property"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "class CanteenCard:\n    def __init__(self, owner, balance=0):\n        self.owner = owner\n        self._balance = balance\n\n    @property\n    def balance(self):\n        return self._balance\n\n    def top_up(self, amount):\n        if amount <= 0:\n            raise ValueError(\"top-up must be more than 0\")\n        self._balance += amount\n\n    def pay(self, amount):\n        if amount > self._balance:\n            raise ValueError(f\"{self.owner} has only Rs {self._balance}\")\n        self._balance -= amount\n\ncard = CanteenCard(\"Asha\", 100)\ncard.pay(40)\nprint(card.balance)\ntry:\n    card.balance = 1000\nexcept AttributeError as e:\n    print(\"AttributeError:\", e)\ntry:\n    card.pay(500)\nexcept ValueError as e:\n    print(\"ValueError:\", e)",
+          "caption": "Example: Step 3"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "60\nAttributeError: property 'balance' of 'CanteenCard' object has no setter\nValueError: Asha has only Rs 60",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "Python has no truly private attributes. The [classes tutorial](https://docs.python.org/3/tutorial/classes.html) says a leading underscore, as in `_balance`, marks a name as internal by convention. The `@property` lets outside code read `card.balance` but not assign to it, and `pay()` refuses to let the balance go below zero. That is encapsulation: the object protects its own rules. Two leading underscores (`__balance`) would trigger name mangling, which the same tutorial explains, but it does not make the value secret."
+        },
+        {
+          "t": "h3",
+          "x": "Step 4: __str__ and __repr__"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "class CanteenCard:\n    def __init__(self, owner, balance=0):\n        self.owner = owner\n        self._balance = balance\n\n    @property\n    def balance(self):\n        return self._balance\n\n    def pay(self, amount):\n        if amount > self._balance:\n            raise ValueError(f\"{self.owner} has only Rs {self._balance}\")\n        self._balance -= amount\n\n    def __str__(self):\n        return f\"{self.owner}: Rs {self._balance}\"\n\n    def __repr__(self):\n        return f\"CanteenCard({self.owner!r}, {self._balance})\"\n\ncard = CanteenCard(\"Asha\", 60)\nprint(card)\nprint([card])",
+          "caption": "Example: Step 4"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "Asha: Rs 60\n[CanteenCard('Asha', 60)]",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "`print()` uses `__str__`, the friendly text for users. A list shows its items with `__repr__`, the exact text for developers, which here looks like the code that would rebuild the object. **Interview question:** \"What is the difference between __str__ and __repr__?\" Exactly this, with this example."
+        },
+        {
+          "t": "h3",
+          "x": "Step 5: inheritance, super(), overriding and polymorphism"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "class CanteenCard:\n    def __init__(self, owner, balance=0):\n        self.owner = owner\n        self._balance = balance\n\n    @property\n    def balance(self):\n        return self._balance\n\n    def pay(self, amount):\n        if amount > self._balance:\n            raise ValueError(f\"{self.owner} has only Rs {self._balance}\")\n        self._balance -= amount\n\n    def __str__(self):\n        return f\"{self.owner}: Rs {self._balance}\"\n\n    def __repr__(self):\n        return f\"CanteenCard({self.owner!r}, {self._balance})\"\n\n\nclass StaffCard(CanteenCard):\n    def __init__(self, owner, balance=0, credit=200):\n        super().__init__(owner, balance)\n        self.credit = credit\n\n    def pay(self, amount):\n        if amount > self._balance + self.credit:\n            raise ValueError(f\"{self.owner} is over the credit limit\")\n        self._balance -= amount\n\ncards = [CanteenCard(\"Asha\", 50), StaffCard(\"Prakash\", 50)]\nfor c in cards:\n    try:\n        c.pay(120)\n        print(\"paid:\", c)\n    except ValueError as e:\n        print(\"refused:\", e)\n\nprint(isinstance(cards[1], CanteenCard))\nprint([k.__name__ for k in StaffCard.__mro__])",
+          "caption": "Example: Step 5"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "refused: Asha has only Rs 50\npaid: Prakash: Rs -70\nTrue\n['StaffCard', 'CanteenCard', 'object']",
+          "caption": "Output on Python 3.13.18"
+        },
+        {
+          "t": "p",
+          "x": "`StaffCard` inherits everything from `CanteenCard`. `super().__init__()` lets the parent set up owner and balance, and the child adds `credit`. The child overrides `pay()` with its own rule. The loop calls the same `pay(120)` on both cards and each follows its own rule, which is polymorphism. `isinstance` is True because a staff card is a canteen card. `__mro__` is the order Python searches for a method: child, parent, then `object`. Abstraction is the idea that the loop only needs `pay()` and does not care how each card checks its limit."
+        },
+        {
+          "t": "copy",
+          "label": "OOP in four lines, to say in an interview",
+          "x": "Encapsulation: the canteen card keeps its balance behind a property, so outside code can read it but not set it, and pay() refuses to go below zero.\nInheritance: StaffCard reuses CanteenCard and calls super().__init__() to set up the shared parts.\nPolymorphism: the same pay(120) call works on both cards, and each applies its own limit.\nAbstraction: code that uses a card only needs pay() and balance, not how the limit is checked."
+        }
+      ]
+    },
+    {
+      "h": "What to do after these 25",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Redo every snippet from memory a day later and write the output before you run it.",
+            "Change one thing in each snippet, predict the new output, then run it. For example, give `add_item` a `bag=None` default and check the fix.",
+            "Explain the canteen card out loud in two minutes, as if the interviewer asked \"explain OOP\". Record yourself once.",
+            "Write three small programs with no help: reverse a string, count words in a sentence with a dictionary, and find the second largest number in a list. Small tasks like these appear on most fresher question lists.",
+            "If the job post lists SQL, practise it too. Our [SQL interview questions](/guides/sql-interview-questions-freshers/) use one small dataset for 25 tasks."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "You do not need a paid course for this part. Python is free, the official documentation is free, and the snippets above run on any laptop. Structured help is useful if you keep freezing in mock interviews or cannot keep a routine alone. Our [interview lesson](/study-materials/aptitude-placement-prep/interviews/) and the [placement prep course](/courses/aptitude-placement-prep/) are there if you want that. No course can promise you an offer."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Which Python version should I prepare with?",
+      "Use a current Python 3 release. We ran every snippet on Python 3.13.18. Error message wording can differ slightly between versions, but the behaviour in these 25 snippets follows rules in the Python documentation, not version quirks."
+    ],
+    [
+      "Do fresher interviews ask predict-the-output questions?",
+      "They are common on fresher question lists, because they show quickly whether you understand how Python handles names and objects. You will usually also get a small coding task and questions on your own project."
+    ],
+    [
+      "Is it enough to memorise these answers?",
+      "No. Interviewers change one line and ask again. Learn the rule behind each answer, such as \"defaults are created once\", so you can handle a version you have not seen."
+    ],
+    [
+      "How should I explain OOP if I freeze?",
+      "Use one example you know well. Say what the class stores, show one rule it protects, show one child class that changes a method, and show the same call working on both. The canteen card above follows exactly that order."
+    ],
+    [
+      "Do I need to know NumPy and pandas for a Python fresher interview?",
+      "Only if the role is data or machine learning. For those, see our guide to [Python for machine learning](/guides/python-for-machine-learning/). For a general developer role, core Python comes first."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Programming FAQ, Python documentation (checked 23 Dec 2026)",
+      "url": "https://docs.python.org/3/faq/programming.html"
+    },
+    {
+      "title": "Built-in Functions, Python documentation (checked 23 Dec 2026)",
+      "url": "https://docs.python.org/3/library/functions.html"
+    },
+    {
+      "title": "Built-in Types, Python documentation (checked 23 Dec 2026)",
+      "url": "https://docs.python.org/3/library/stdtypes.html"
+    },
+    {
+      "title": "Expressions, The Python Language Reference (checked 23 Dec 2026)",
+      "url": "https://docs.python.org/3/reference/expressions.html"
+    },
+    {
+      "title": "Floating-Point Arithmetic: Issues and Limitations, Python tutorial (checked 23 Dec 2026)",
+      "url": "https://docs.python.org/3/tutorial/floatingpoint.html"
+    },
+    {
+      "title": "Classes, Python tutorial (checked 23 Dec 2026)",
+      "url": "https://docs.python.org/3/tutorial/classes.html"
+    }
+  ],
+  "related": [
+    "sql-interview-questions-freshers",
+    "explain-project-in-interview",
+    "self-introduction-for-freshers",
+    "campus-placement-preparation-plan",
+    "python-for-machine-learning"
+  ]
+}
