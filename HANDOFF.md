@@ -38,10 +38,12 @@ Two Claude sessions were editing this folder on `claude-code` at the same time. 
 - **Public GitHub Pages copy** (branch `pages-preview`), 23 Dec 2026. George asked to update it. f934ea8 merges main in and keeps that branch's
   smoother motion. `scripts/pages-preview.py` there adapts and checks the build: no accounts or scored tests, and the enquiry form opens WhatsApp.
   **Live** since 23 Dec 2026 and checked: https://sahayageorgeashinth.github.io/Anzeyl-company-tieup-works/ (noindex). George approved adding
-  `pages-preview` to the branches the `github-pages` environment allows. To update it: merge main into `pages-preview` and push.
+  `pages-preview` to the branches the `github-pages` environment allows. To update it: merge main or `claude-code` into `pages-preview` and push.
+  Last update: 3a02ec2, 23 Dec 2026, with everything in 1d621dc (smoother motion, 20 articles showing).
 - **Smoother motion** (23 Dec 2026, George's request) is now on `claude-code` too, in PR 16. Sections fade in once instead of moving with
   the scroll, there is no blur, and animations stop when out of view. Fonts load through `next/font` in `layout.tsx`: use `var(--font-display)`
-  and `var(--font-body)` in CSS, never the font names. The rupee sign is in the two `-ext` files, which `pages-preview` doesn't have until main is merged in.
+  and `var(--font-body)` in CSS, never the font names. The rupee sign is in the two `-ext` files.
+- **PR 16 is on hold.** On 23 Dec 2026 George said to wait for the upcoming articles before merging it.
 - **Docs.** `docs/DEPLOY.md` rewritten for AWS only, with no real domain in it. New `docs/dark-pattern-check.md`, which a named person must sign.
   The Claude Doc copy of the deploy guide is out of date.
 
