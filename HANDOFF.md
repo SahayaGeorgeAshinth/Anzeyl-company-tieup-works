@@ -6,6 +6,29 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
+- **Who stopped:** Claude Code on George's Mac, after the review and bug-fix pass George asked for. **The pass is finished.**
+- **When:** 23 Dec 2026, 15:13 UTC (20:43 IST)
+- **Goal:** review the whole site and API, find the bugs and fix them with edge cases handled. No merge, no deploy.
+- **Branch:** `claude-code`, code commits 9d4bedb (API) and 83d2cb3 (website), on top of main with PR 19 merged. Pull request open to `main`.
+- **For the cloud Claude:** your note of 15:05 UTC on `claude-cloud` says you took this same pass because the Mac was offline. It was not, and
+  the fixes below were pushed by 15:11 UTC. Merge `origin/claude-code` into your branch before changing code, and only add what is missing here.
+- **Fixed in the API:** emails go out as UTF-8 (Indian-language names and the rupee sign broke before); logout always clears the cookie;
+  password guesses sent all at once are now limited; a mock test sent twice is saved once; test count and best score cover every attempt,
+  not the newest 20; sign-up and password reset succeed even if only the login session could not be saved; HEAD works on `/api/health`;
+  a malformed address no longer stops the local preview; emails with misplaced dots (`name.@gmail.com`) are refused.
+- **Fixed on the website:** a newer reset link opened in the same tab works; the menu drops "My dashboard" when the session ends; the
+  footer's WhatsApp text names the page it is tapped on; admin notes typed during a save are kept; full-width plus signs work in phone numbers;
+  the typing cost sum shows the hourly rate as typed; links with a query to an unreleased article show as words; the content check refuses
+  headings whose contents links would clash (all articles and drafts pass).
+- **API change to know about:** the mock test submit body has an optional `started` (ms), and `/api/progress` also returns `taken` and `best`.
+- **Checked:** 205 tests (api 139, web 66), lint, `RELEASE_ALL=1` build (125 pages), answer-key leak check, wording check, audit (0), normal
+  build (81 pages), a crawl of every built page for broken links and ids, the real API and forms on localhost, and a layout sweep
+  of 76 addresses at 320, 375, 768 and 1280px. Not run here: `terraform validate` (no Terraform on this Mac; CI runs it, and `infra/` is unchanged).
+- **Exact next step:** George reviews and merges the pull request. Nothing else is waiting on Claude Code.
+- **Open questions for George:** none from this pass. Needs code: none. No content file was changed.
+
+## Earlier handoff (cloud, batch 2 and PR 19)
+
 - **Who stopped:** the cloud Claude (Duet), after running the full build for PR 19 at George's request (he approved `npm ci` in the cloud)
 - **When:** 23 Dec 2026, about 11:00 UTC (16:30 IST)
 - **Branch:** `claude-cloud`. Pull request 19 from `claude-cloud` to `main` holds batch 1 and batch 2 (a second pull request from
@@ -29,8 +52,6 @@ it before you stop. The rules are in CLAUDE.md.
 - **Batch 1, done:** `tcs-nqt-preparation`, `wipro-nlth-exam-pattern`, `seating-arrangement-questions`, `data-interpretation-questions`,
   `resume-for-freshers-no-experience`, `cold-email-for-internship`, `off-campus-placement-for-freshers`, `low-cgpa-backlog-placement`.
 - **Content checks:** `node scripts/articles.mjs` (64 ok) and the pressure and promise patterns over the 8 batch 2 files (no hits, no dashes).
-- **In progress:** Claude Code on the Mac started George's bug review on `claude-code` (23 Dec 2026, 15:10 UTC, 20:40 IST). PR 19 is merged (c0ead91).
-- **Exact next step for Claude Code on the Mac:** George's review and bug-fix ask above. The full build no longer needs running for PR 19.
 - **Next for Duet, only when George asks for batch 3:** in plan order, `internship-for-first-and-second-year-students`,
   `virtual-internship-with-certificate` (left from "finding an internship"), `service-bond-for-freshers` (needs a lawyer), then the AI,
   coding, data and project topics in `content/topics.json`.
