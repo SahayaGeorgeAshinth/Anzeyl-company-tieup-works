@@ -1,0 +1,529 @@
+{
+  "slug": "cold-email-for-internship",
+  "audience": "student",
+  "cluster": "Resume and job search",
+  "title": "Cold email for an internship: 5 examples you can adapt",
+  "seo": "Cold Email for Internship: 5 Examples",
+  "description": "Five full cold emails for internships by situation, with notes on each line, a weak email rewritten, a follow-up and a tracker sheet.",
+  "query": "cold email for internship",
+  "course": null,
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "A cold email for an internship goes to one named person and is short enough to read on a phone, about 100 to 150 words. It does four things: says who you are, shows you know what they do, gives one piece of proof such as a project link, and makes one small, clear ask with dates. If there is no reply, follow up once after about a week, then stop.",
+    "Below are five full emails for five common situations, with a note on every line, one weak email rewritten, a follow-up, and a tracker you can paste into Google Sheets. Every person, college and company in them is an Example."
+  ],
+  "takeaways": [
+    "Write to a named person, not \"Sir/Madam\" or a general inbox, when you can.",
+    "One project link does more than any adjective about yourself.",
+    "Ask for one thing with dates, and give an easy way to say no.",
+    "Follow up once after about a week. Then stop.",
+    "No reliable reply rate for Indian students was found. Track your own."
+  ],
+  "sections": [
+    {
+      "h": "The shape of a good cold email",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "**Subject line:** what you want plus one specific detail. \"Intern request: I built a booking page for a dental clinic\" beats \"Internship\".",
+            "**Who you are:** name, year, branch, college, in one line.",
+            "**Why them:** one true sentence about their work that shows you looked.",
+            "**Proof:** one project, what it did, and a link. A number helps if it is real.",
+            "**The ask:** one thing, with dates. Add a smaller second ask, such as a short call, for when they can't take an intern.",
+            "**Signature:** full name, year, college, a link and a phone number."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Leave out \"esteemed organisation\", \"hard working\", \"passionate\" and \"PFA\". Attach your resume as a one-page PDF with your name in the file name. If you still need that resume, start with our [fresher resume template](/guides/resume-for-freshers-no-experience/)."
+        }
+      ]
+    },
+    {
+      "h": "Example 1: a startup with no internship posted",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Divya, a third-year CSE student, writes to the founder of a small software company. It has no internship page."
+        },
+        {
+          "t": "copy",
+          "label": "Example email 1: startup founder",
+          "x": "Subject: Intern request: I built a booking page for a dental clinic\n\nHi Arun,\n\nI'm Divya, a third-year CSE student at Example College of Engineering, Madurai. I saw on your website that Example Labs builds appointment software for small clinics.\n\nLast semester I built a booking page for my uncle's dental clinic in React and Firebase. Patients have booked 140 appointments through it since August. The code and a 2-minute demo video are here: github.com/example-divya/clinic-booking\n\nCould I join your team as an intern for 8 weeks in May and June 2027? I can work full time in those months.\n\nIf you're not taking interns, would you be open to a 15-minute call where I show you the project and hear what you'd change?\n\nThanks,\nDivya M\nThird-year BE CSE, Example College of Engineering, Madurai\ngithub.com/example-divya | +91 9XXXX XXXXX"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line",
+            "Why it is there"
+          ],
+          "rows": [
+            [
+              "Subject line",
+              "Says what Divya wants and gives a reason to open it"
+            ],
+            [
+              "\"I'm Divya, a third-year CSE student...\"",
+              "Who, which year and which college, in one line"
+            ],
+            [
+              "\"I saw on your website...\"",
+              "Shows Divya knows what they build. Only write what you really read"
+            ],
+            [
+              "Booking page, 140 appointments",
+              "Proof that the work is used. The number must be true"
+            ],
+            [
+              "8 weeks in May and June 2027",
+              "A clear ask with dates is easier to answer than \"any internship\""
+            ],
+            [
+              "\"If you're not taking interns...\"",
+              "A smaller ask, so the reader can still say yes to something"
+            ],
+            [
+              "Signature",
+              "Year, college and a link, so nobody has to search for them"
+            ]
+          ],
+          "caption": "Notes on example email 1"
+        }
+      ]
+    },
+    {
+      "h": "Example 2: a professor, for a research internship",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Rahul, a third-year ECE student, writes to a professor at another institute after reading the professor's paper. Some institutes run formal summer research programmes with their own forms and last dates, so the email asks about that too. Our [summer internship 2027 timeline](/guides/summer-internship-2027-timeline/) lists the 2027 last dates announced so far, such as JNCASR and CMI, and when the IIT summer schemes opened last year."
+        },
+        {
+          "t": "copy",
+          "label": "Example email 2: professor",
+          "x": "Subject: Summer research internship query: low-power SRAM design\n\nDear Professor Example,\n\nI'm Rahul K, a third-year ECE student at Example Institute of Technology, Tiruchirappalli. I read your 2025 paper on low-power SRAM cells and tried to repeat the leakage comparison for the 6T cell in LTspice. My numbers were close to yours at 0.8 V but drifted at 0.6 V, and I'd like to understand why.\n\nI have finished courses in digital electronics, CMOS VLSI and analog circuits (CGPA 8.4). My one-page CV is attached as a PDF, and my simulation files are at github.com/example-rahul/sram-leakage\n\nDo you take undergraduate interns for summer 2027? If your institute runs a formal summer programme, please tell me and I'll apply through it.\n\nThank you for your time.\n\nRahul K\nThird-year BE ECE, Example Institute of Technology, Tiruchirappalli\n+91 9XXXX XXXXX"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line",
+            "Why it is there"
+          ],
+          "rows": [
+            [
+              "\"Dear Professor\"",
+              "More formal than a startup email. Use the title on the faculty page"
+            ],
+            [
+              "The paper and the LTspice attempt",
+              "Shows real interest and real work. Never claim to have read a paper you haven't"
+            ],
+            [
+              "\"drifted at 0.6 V\"",
+              "An honest question gives the professor something to reply to"
+            ],
+            [
+              "CV attached, simulation files linked",
+              "The professor can check the work in a minute"
+            ],
+            [
+              "Courses and CGPA",
+              "Research supervisors often want to see the basics. Leave the CGPA out if you prefer"
+            ],
+            [
+              "\"If your institute runs a formal summer programme\"",
+              "Respects their process and shows you will follow it"
+            ]
+          ],
+          "caption": "Notes on example email 2"
+        }
+      ]
+    },
+    {
+      "h": "Example 3: a senior from your college",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Sneha, a final-year IT student, writes to an alumnus who works on a data team. Sneha asks for advice first, and for a referral only for a role that is posted."
+        },
+        {
+          "t": "copy",
+          "label": "Example email 3: alumnus",
+          "x": "Subject: Junior from Example College: two quick questions on data roles\n\nHi Karan,\n\nI'm Sneha, a final-year IT student at Example College, Coimbatore, the same college you graduated from in 2021. I found you through our alumni group on LinkedIn.\n\nI'm applying for data analyst internships. I've built one Power BI dashboard on Tamil Nadu rainfall data (link below) and I'm learning SQL.\n\nCould I ask you two quick questions over email or a 10-minute call?\n1. Which skills did your team look for in its last batch of interns?\n2. Is there anything on my dashboard that would make a reviewer stop reading?\n\nI also saw a Data Analyst Intern role on your company's careers page (job ID 00000). If, after seeing my work, you think I fit, would you be comfortable referring me? If not, that's completely fine, and your advice alone would help a lot.\n\nThanks,\nSneha R\ngithub.com/example-sneha/rainfall-dashboard | +91 9XXXX XXXXX"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line",
+            "Why it is there"
+          ],
+          "rows": [
+            [
+              "Subject with the college name",
+              "The shared college is the reason a stranger reads on"
+            ],
+            [
+              "\"I found you through our alumni group\"",
+              "Says how Sneha got the address. People are warier of a mystery"
+            ],
+            [
+              "One dashboard, learning SQL",
+              "Honest about where Sneha is. Karan can judge the level from the link"
+            ],
+            [
+              "Two numbered questions",
+              "Easy to answer in a few lines on a phone"
+            ],
+            [
+              "Job ID from the careers page",
+              "A referral needs a real, posted role. Asking someone to \"get you in\" puts them in a bad spot"
+            ],
+            [
+              "\"If not, that's completely fine\"",
+              "Makes it easy to say no, which makes a yes more likely"
+            ]
+          ],
+          "caption": "Notes on example email 3"
+        }
+      ]
+    },
+    {
+      "h": "Example 4: a local CA firm, for a BCom student",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Mohammed, a second-year BCom student, writes to a chartered accountant's office near the college. With a local office, an email followed by a visit often works better than email alone."
+        },
+        {
+          "t": "copy",
+          "label": "Example email 4: local CA firm",
+          "x": "Subject: BCom student: request for a 4-week summer internship\n\nDear Mr Example,\n\nI'm Mohammed A, a second-year BCom student at Example Arts and Science College, Tirunelveli. Your firm is a 10-minute walk from my college. Fathima, a senior who interned with you last summer, recommended your firm.\n\nFor the last 6 months I have entered the daily sales for my aunt's textile shop in Tally Prime and made the monthly sales summary she sends to her accountant. I would like to learn how a CA office handles bookkeeping and GST work for many clients.\n\nCould I work with your team for 4 weeks from 4 May 2027? I am free full time during the summer holidays.\n\nI can bring my printed resume to your office at a time that suits you. My resume is also attached.\n\nThank you,\nMohammed A\nSecond-year BCom, Example Arts and Science College, Tirunelveli\n+91 9XXXX XXXXX"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line",
+            "Why it is there"
+          ],
+          "rows": [
+            [
+              "\"a 10-minute walk from my college\"",
+              "Tells them commuting is not a problem"
+            ],
+            [
+              "\"Fathima, a senior who interned with you\"",
+              "A real mutual contact is strong. Only name someone who agreed to be named"
+            ],
+            [
+              "Tally Prime, 6 months, monthly summary",
+              "Real, small, checkable work. They can test it on day one"
+            ],
+            [
+              "\"how a CA office handles bookkeeping and GST work\"",
+              "Says what Mohammed wants to learn, and why this kind of firm"
+            ],
+            [
+              "\"4 weeks from 4 May 2027\"",
+              "Exact start date and length"
+            ],
+            [
+              "\"I can bring my printed resume\"",
+              "Offers the next step, so they only need to reply with a time"
+            ]
+          ],
+          "caption": "Notes on example email 4"
+        }
+      ]
+    },
+    {
+      "h": "Example 5: after a LinkedIn hiring post",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Aishwarya, a final-year BSc Statistics student, saw a hiring manager's post. Aishwarya applies the way the post asks first, then sends a short note."
+        },
+        {
+          "t": "copy",
+          "label": "Example email 5: hiring post",
+          "x": "Subject: Data analyst intern post (12 Dec): applied, with a sample dashboard\n\nHi Meera,\n\nI saw your LinkedIn post on 12 December saying your team is hiring data analyst interns. I've applied through the form in your post, and I'm writing because I made something that matches the role.\n\nYour post mentioned cleaning sales data in SQL and building weekly reports. For practice, I took a public retail sales dataset, cleaned it in PostgreSQL, and built a weekly sales report in Power BI. It shows which product groups fell week on week. Link: github.com/example-aishwarya/retail-weekly\n\nI'm a final-year BSc Statistics student at Example College, Chennai, and I can start in January 2027.\n\nIf there's a task or test you'd like me to do, I'm happy to do it.\n\nThanks,\nAishwarya S\n+91 9XXXX XXXXX"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line",
+            "Why it is there"
+          ],
+          "rows": [
+            [
+              "Date of the post in the subject",
+              "The manager may have several posts. This tells them which one"
+            ],
+            [
+              "\"I've applied through the form\"",
+              "Follow the post's instructions first. The email adds to them, not replaces them"
+            ],
+            [
+              "Matches two duties from the post",
+              "Shows the sample is made for this role, not sent to everyone"
+            ],
+            [
+              "\"I can start in January 2027\"",
+              "Answers the first question a hiring manager has"
+            ],
+            [
+              "\"If there's a task or test...\"",
+              "Offers to prove it instead of only claiming it"
+            ]
+          ],
+          "caption": "Notes on example email 5"
+        }
+      ]
+    },
+    {
+      "h": "One weak email, rewritten",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Nothing in this common email is false, but nothing gives the reader a reason to reply."
+        },
+        {
+          "t": "copy",
+          "label": "Example: weak email",
+          "x": "Subject: Internship\n\nRespected Sir/Madam,\n\nI am Ravi, studying BE. I am very hard working and passionate to learn new technologies. I am interested in doing internship in your esteemed organisation. Kindly provide me any internship opportunity in any domain. PFA my resume.\n\nWaiting for your positive reply.\n\nThanking you,\nRavi"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "\"Internship\" as a subject line could be from anyone, about anything.",
+            "\"Respected Sir/Madam\" tells the reader the same email went to many people.",
+            "Year, branch and college are missing.",
+            "\"Hard working\" and \"passionate\" are claims with no proof.",
+            "\"Any internship in any domain\" pushes the work of deciding onto the reader.",
+            "\"Waiting for your positive reply\" pressures them, and gives them no easy way to say no."
+          ]
+        },
+        {
+          "t": "copy",
+          "label": "Example: the same student, rewritten",
+          "x": "Subject: Python intern request: I automated a weekly report for a power-loom unit\n\nHi Priya,\n\nI'm Ravi, a third-year BE CSE student at Example College, Salem. I saw on your careers page that Example Data Works builds reporting tools for small factories.\n\nLast semester I wrote a Python script that turns the daily production log of my uncle's power-loom unit, kept in Excel, into a one-page weekly report. He has used it every Monday since July. Code: github.com/example-ravi/loom-report\n\nCould I intern with your team for 6 weeks in June and July 2027? My one-page resume is attached.\n\nIf you're not hiring interns, a one-line reply saying so would still help.\n\nThanks,\nRavi S\nThird-year BE CSE, Example College, Salem\n+91 9XXXX XXXXX"
+        },
+        {
+          "t": "p",
+          "x": "The rewrite is about twice as long, and every added word names something: one person, one role, one project, one set of dates."
+        }
+      ]
+    },
+    {
+      "h": "The follow-up message",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A guide on [The Muse](https://www.themuse.com/advice/ask-for-an-internship-email-examples) by an MIT career adviser, and one on [The Forage](https://www.theforage.com/blog/basics/internship-email), both suggest waiting about a week before you follow up. Reply in the same thread, so the first email sits below it. Add one new thing if you can."
+        },
+        {
+          "t": "copy",
+          "label": "Example follow-up, sent 7 days later",
+          "x": "Subject: Re: Intern request: I built a booking page for a dental clinic\n\nHi Arun,\n\nI'm following up on my email from 2 December about an internship in May and June 2027.\n\nSince then I've added SMS reminders to the clinic booking page. The clinic says fewer patients now miss appointments (same link: github.com/example-divya/clinic-booking).\n\nIf you're not taking interns this year, a one-line reply saying so is completely fine, and I won't write again.\n\nThanks,\nDivya M"
+        },
+        {
+          "t": "p",
+          "x": "Send one follow-up, then stop. \"I won't write again\" is a promise, so keep it. If they reply months later, that's a bonus."
+        }
+      ]
+    },
+    {
+      "h": "Where to find the right address",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**Startups and small firms:** the website's contact or careers page, or the founder's own LinkedIn profile.",
+            "**Professors:** the institute's faculty page. Check it lists the research you are writing about.",
+            "**Alumni:** your college's alumni group or LinkedIn's search by college. Your placement cell may also help.",
+            "**Local offices:** the address and email on the firm's own website or signboard. Visiting in person is fine."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Don't guess addresses like firstname@company, and don't buy email lists. A guess can reach the wrong person, and mass emails to strangers look like spam. Send each email by hand, to one person, with no CC list."
+        }
+      ]
+    },
+    {
+      "h": "A tracker sheet for your emails",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "After 15 emails, you won't remember who you wrote to or when. Keep a sheet. Here is how it looks with four Example rows:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Sent on",
+            "Company",
+            "Person and role",
+            "Where I found the address",
+            "Situation",
+            "Follow up on",
+            "Status",
+            "Next step"
+          ],
+          "rows": [
+            [
+              "2 Dec 2026",
+              "Example Labs",
+              "Arun, founder",
+              "Website contact page",
+              "Startup",
+              "9 Dec 2026",
+              "Followed up",
+              "Stop after this"
+            ],
+            [
+              "3 Dec 2026",
+              "Example Institute",
+              "Professor Example",
+              "Faculty page",
+              "Professor",
+              "10 Dec 2026",
+              "Replied: apply",
+              "Apply to the summer programme"
+            ],
+            [
+              "8 Dec 2026",
+              "Example Analytics",
+              "Karan, alumnus",
+              "LinkedIn alumni search",
+              "Alumnus",
+              "15 Dec 2026",
+              "Replied: call",
+              "Prepare two questions"
+            ],
+            [
+              "10 Dec 2026",
+              "Example and Co",
+              "Mr Example, partner",
+              "Firm's website",
+              "Local firm",
+              "17 Dec 2026",
+              "Sent",
+              "Visit the office"
+            ]
+          ],
+          "caption": "Example tracker. Follow-up date is 7 days after the send date"
+        },
+        {
+          "t": "copy",
+          "label": "Tracker header row",
+          "x": "Sent on,Company,Person and role,Where I found the address,Situation,Follow up on,Status,Next step"
+        },
+        {
+          "t": "copy",
+          "label": "Tracker formulas and status words",
+          "x": "Follow up on, in F2:   =A2+7\nReply rate, in any empty cell:   =COUNTIF(G2:G200,\"Replied*\")/COUNTA(A2:A200)\n\nStatus words (start every reply with \"Replied\" so the formula counts it):\nSent | Followed up | Replied: no | Replied: call | Replied: apply | Replied: offer | Closed"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Paste the header row into cell A1 of a new Google Sheet.",
+            "With the cell still selected, use [Data > Split text to columns](https://support.google.com/docs/answer/6325535) and pick comma as the separator.",
+            "Type send dates as dates, such as 2026-12-02, so the sheet can add 7 days. Put the follow-up formula in F2 and drag it down.",
+            "Put the reply-rate formula in an empty cell and format it as a percent."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "We checked both formulas in LibreOffice Calc, which uses the same formula names, on 23 December 2026. With the four rows above, F2 showed 9 December 2026 and the reply rate showed 0.5, that is 2 replies out of 4. We did not test them inside Google Sheets."
+        }
+      ]
+    },
+    {
+      "h": "How many replies to expect",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "We searched for a reliable reply rate for cold emails from Indian students and did not find one. Here is what we did find:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "One India-focused guide by JobRise gives a [15 to 30% response rate](https://jobrise.io/en/blog/cold-email-to-recruiter-template-india-2026/) for cold emails \"done right\", but names no sample, period or method.",
+            "The only study with real counts we found is from Whali, a company that sells a cold email tool. It looked at [6,337 emails sent by its own users](https://whali.com/blog/cold-email-data-study-students-2026) at UK and European universities between November 2025 and May 2026, and counted 83 replies, a 1.3% reply rate. Whali says the real rate is higher, and estimates 4 to 7%, because it only sees replies that come back to the connected inbox. The page does not mention India."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "So nobody can tell you what to expect, and you should doubt anyone who promises a rate. Use your tracker instead. After 20 or more emails, divide replies by emails sent. For example, 3 replies out of 20 emails is 15%. If it is low, change one thing at a time: the subject line, the proof, or who you write to."
+        }
+      ]
+    },
+    {
+      "h": "When a reply is a warning sign",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Most replies will be a no, a request to apply on a portal, or a call. Be careful if a reply asks you to pay a fee, buy a course first, or move to a Telegram or WhatsApp group to get \"tasks\". Read [should you pay for an internship](/guides/should-you-pay-for-an-internship/) and [how to check a fake offer letter](/guides/fake-internship-offer-letter-check/) before you send money or documents."
+        },
+        {
+          "t": "p",
+          "x": "The same rules apply to us. You can see how Anzeyl takes internship applications on our [internships page](/internships/). You don't need us, or any paid service, to send good cold emails. A finished project and the five patterns above are enough."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Should I write the cold email in English?",
+      "For companies and professors, yes, unless you know the person prefers another language. For a local office, a short call or visit in the local language after the email is fine."
+    ],
+    [
+      "Is LinkedIn or email better?",
+      "Use what the person uses. If a hiring post says to apply on a form, do that first. A LinkedIn message should be shorter than an email: who you are, the link and the ask."
+    ],
+    [
+      "How many cold emails should I send?",
+      "No number is proven. Send a few well-researched emails each week rather than many copies of one email, and track replies to see what works for you."
+    ],
+    [
+      "Can I send the same email to many companies?",
+      "Keep the structure the same, but change the \"why them\" line and the proof for each. A reader can tell when a line was not written for them."
+    ],
+    [
+      "When is the best time to send?",
+      "We found no reliable data on this for India. Send on a working day, during working hours, so it is near the top of their inbox when they look."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Cold Email for Students 2026: What 6,337 Emails Reveal, Whali (checked 23 Dec 2026)",
+      "url": "https://whali.com/blog/cold-email-data-study-students-2026"
+    },
+    {
+      "title": "Cold Email to Recruiter Template: Get Interview Calls in India 2026, JobRise (checked 23 Dec 2026)",
+      "url": "https://jobrise.io/en/blog/cold-email-to-recruiter-template-india-2026/"
+    },
+    {
+      "title": "Asking for an Internship via Email? Use Our Steps, Examples, and Template, The Muse (checked 23 Dec 2026)",
+      "url": "https://www.themuse.com/advice/ask-for-an-internship-email-examples"
+    },
+    {
+      "title": "How to Ask for an Internship (Email Examples), Forage (checked 23 Dec 2026)",
+      "url": "https://www.theforage.com/blog/basics/internship-email"
+    },
+    {
+      "title": "Split text, remove duplicates, or trim whitespace, Google Docs Editors Help (checked 23 Dec 2026)",
+      "url": "https://support.google.com/docs/answer/6325535"
+    }
+  ],
+  "related": [
+    "resume-for-freshers-no-experience",
+    "how-to-get-an-internship",
+    "should-you-pay-for-an-internship",
+    "summer-internship-2027-timeline",
+    "internship-for-first-and-second-year-students"
+  ]
+}

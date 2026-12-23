@@ -1,0 +1,463 @@
+{
+  "slug": "tcs-nqt-preparation",
+  "audience": "student",
+  "cluster": "Placement test practice",
+  "title": "TCS NQT preparation: pattern, 3-week plan and practice",
+  "seo": "TCS NQT Preparation: Pattern, Plan and Practice",
+  "description": "The TCS NQT pattern from TCS's own page, where coaching sites disagree, a 21-day plan and 10 original practice questions with worked answers.",
+  "query": "tcs nqt preparation",
+  "course": "aptitude-placement-prep",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "To prepare for TCS NQT, practise for two parts. Part A, Foundation, is 75 minutes: 25 minutes each of Numerical, Verbal and Reasoning Ability. Part B, Advanced, is 115 minutes: 25 minutes of Advanced Quantitative and Reasoning and 90 minutes of Advanced Coding. That makes 190 minutes. This is the pattern on [TCS's own NQT hiring page](https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring) for its 2026 drive, whose registration closed on 20 March 2026. Check the same page when the next drive opens.",
+    "TCS gives the minutes but not the number of questions. Coaching sites fill that gap, and they do not agree with each other. This guide shows where they differ, gives a 21-day plan built on the official minutes, and has 10 practice questions we wrote ourselves, each with a worked answer."
+  ],
+  "takeaways": [
+    "Official pattern (TCS page, 2026 drive): Foundation 75 minutes, Advanced 115 minutes, 190 minutes in all.",
+    "TCS does not publish question counts. Coaching sites say 83 questions but disagree on coding: 2 problems or 3.",
+    "TCS says the Advanced section is needed for a Digital or Prime offer, so do not skip it.",
+    "Practise at the real speed: about 75 seconds a question in Numerical and Reasoning, if the coaching counts are right.",
+    "TCS says it never asks for money at any stage. Anyone who asks you to pay is not TCS."
+  ],
+  "sections": [
+    {
+      "h": "The pattern, and where the sources disagree",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Only the first row of this table comes from TCS. The rest are coaching sites. Their question counts are reports from past test takers, not official numbers. All pages were opened on 23 Dec 2026."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Source (date shown)",
+            "Foundation",
+            "Advanced",
+            "Coding problems",
+            "Total"
+          ],
+          "rows": [
+            [
+              "TCS NQT hiring page (2026 drive, registration from 18 Feb 2026)",
+              "75 min: Numerical 25, Verbal 25, Reasoning 25. No counts",
+              "115 min: Quant and Reasoning 25, Coding 90. No counts",
+              "Not stated",
+              "190 min"
+            ],
+            [
+              "PrepInsta (updated 9 Jul 2026)",
+              "76 min, 65 questions: Numerical 20, Verbal 25 in 26 min, Reasoning 20",
+              "14 to 16 shared Quant and Reasoning questions in its table, 15 to 20 in its text",
+              "2",
+              "191 min, 83 questions"
+            ],
+            [
+              "FACE Prep (no date shown)",
+              "75 min, 65 questions: 20, 25, 20",
+              "15 questions: 10 Quant, 5 Reasoning",
+              "3",
+              "190 min, 83 questions"
+            ],
+            [
+              "placementpreparation.io (titled 2026, no date)",
+              "20, 25, 20 questions, 25 min each",
+              "10 Quant, 5 Reasoning in a shared 25 min",
+              "3",
+              "190 min, 83 questions"
+            ],
+            [
+              "GUVI (13 Jul 2026)",
+              "75 min, no counts",
+              "115 min, no counts",
+              "Not stated",
+              "190 min"
+            ],
+            [
+              "Codegnan (30 Oct 2026)",
+              "75 min, no counts",
+              "115 min, no counts",
+              "Not stated",
+              "190 min"
+            ]
+          ],
+          "caption": "TCS NQT pattern by source, checked 23 Dec 2026"
+        },
+        {
+          "t": "p",
+          "x": "So the minutes agree everywhere except PrepInsta, which lists 26 minutes for Verbal. The real gaps are the number of coding problems and the Advanced question count. PrepInsta also contradicts itself on email writing: one line says there is no email writing section, another says Verbal now has one professional email question."
+        },
+        {
+          "t": "note",
+          "x": "Trust your own test. Your test invitation, the instructions from TCS iON (TCS's test partner) and the screen on test day decide the pattern, not any coaching page, this one included. Prepare for both 2 and 3 coding problems, and write one practice email a week in case it appears."
+        },
+        {
+          "t": "p",
+          "x": "Negative marking: TCS's page does not mention it. PrepInsta, FACE Prep and placementpreparation.io all say there is none. If that is true, never leave a question blank. Check the instructions on the day before you guess."
+        }
+      ]
+    },
+    {
+      "h": "Who can take it, and what the result decides",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "For the 2026 drive, TCS's page listed these rules. A new drive can change them, so read the page for your drive."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Batches of 2024, 2025 and 2026, in B.Tech, B.E, M.Tech, M.E, MCA or M.Sc/M.S from an AICTE or UGC recognised institution.",
+            "At least 60% aggregate (or equivalent CGPA) in Class 10, Class 12, diploma if any, graduation and postgraduation if any.",
+            "No pending backlogs during selection, and a total academic gap of no more than 24 months.",
+            "You register on the TCS NextStep portal, click Apply For Drive and choose the IT category."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Your score decides whether you are called for a Ninja, Digital or Prime interview. The page says the Advanced section is mandatory if you want a Digital or Prime offer, and it gave CTC for UG graduates with up to 2 years of experience of 9.09 to 9.66 LPA for Prime, 7.09 to 7.72 LPA for Digital and a minimum of 3.4 LPA for Ninja. Postgraduates were listed higher."
+        }
+      ]
+    },
+    {
+      "h": "How much time you get per question",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "If the coaching counts are right, this is your speed target. We worked these out from the official minutes and the reported counts."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Section",
+            "Minutes (TCS)",
+            "Reported questions",
+            "Time per question"
+          ],
+          "rows": [
+            [
+              "Numerical Ability",
+              "25",
+              "20",
+              "75 seconds"
+            ],
+            [
+              "Verbal Ability",
+              "25",
+              "25",
+              "60 seconds"
+            ],
+            [
+              "Reasoning Ability",
+              "25",
+              "20",
+              "75 seconds"
+            ],
+            [
+              "Advanced Quant and Reasoning",
+              "25",
+              "15",
+              "100 seconds"
+            ],
+            [
+              "Advanced Coding",
+              "90",
+              "2 or 3",
+              "45 or 30 minutes a problem"
+            ]
+          ],
+          "caption": "Example speed targets, based on the FACE Prep and placementpreparation.io counts"
+        }
+      ]
+    },
+    {
+      "h": "A 21-day plan",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This plan needs about two hours a day. Each day has one learning block and one timed block, because the NQT tests speed as much as method. If you have more than three weeks, use our [6-week placement plan](/guides/campus-placement-preparation-plan/) instead."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Days",
+            "Focus",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "1",
+              "Baseline",
+              "Take the [aptitude speed test](/mock-tests/aptitude-speed-test/) cold. Note every topic you got wrong."
+            ],
+            [
+              "2 to 3",
+              "Percentages, profit and loss",
+              "Learn the fraction method from [Percentages without a calculator](/study-materials/aptitude-placement-prep/percentages/). 20 timed questions each day."
+            ],
+            [
+              "4",
+              "Ratio, averages, mixtures",
+              "Learn, then 20 questions at 75 seconds each."
+            ],
+            [
+              "5",
+              "Time and work, pipes",
+              "Use the units method in [Time and work](/study-materials/aptitude-placement-prep/time-and-work/). 20 questions."
+            ],
+            [
+              "6",
+              "Speed, distance, trains",
+              "20 questions. Write the formula once, then stop writing it."
+            ],
+            [
+              "7",
+              "Review",
+              "Redo every wrong question from days 2 to 6 without notes."
+            ],
+            [
+              "8",
+              "Series and coding-decoding",
+              "Reasoning set: 20 questions in 25 minutes."
+            ],
+            [
+              "9",
+              "Arrangements and ordering",
+              "Draw a diagram for every puzzle. 3 puzzle sets."
+            ],
+            [
+              "10",
+              "Verbal: grammar and sentence completion",
+              "25 questions in 25 minutes. Write one short formal email."
+            ],
+            [
+              "11",
+              "Verbal: reading",
+              "3 passages, then mark which wrong answers came from not reading the question."
+            ],
+            [
+              "12",
+              "Advanced quant",
+              "Permutations, probability, number properties. 15 questions in 25 minutes."
+            ],
+            [
+              "13 to 14",
+              "Coding basics",
+              "Arrays and strings in one language. 2 problems a day, 45 minutes each, with your own test cases."
+            ],
+            [
+              "15",
+              "Full Foundation mock",
+              "75 minutes, three sections back to back."
+            ],
+            [
+              "16 to 17",
+              "Coding",
+              "Sorting, counting, simple maths problems. Time every problem."
+            ],
+            [
+              "18",
+              "Full mock",
+              "All 190 minutes in one sitting, as close to test conditions as you can."
+            ],
+            [
+              "19",
+              "Error log",
+              "Group your mistakes: method, speed or careless. Fix the biggest group."
+            ],
+            [
+              "20",
+              "Light mock",
+              "One Foundation section and one coding problem. Stop early."
+            ],
+            [
+              "21",
+              "Rest and check",
+              "Read your test invitation and TCS iON instructions. Check ID, centre and reporting time. Sleep."
+            ]
+          ],
+          "caption": "Example 21-day plan, about 2 hours a day"
+        },
+        {
+          "t": "p",
+          "x": "Do not spend the last three days learning new topics. A topic you half know on test day costs more time than it earns."
+        }
+      ]
+    },
+    {
+      "h": "10 practice questions with worked answers",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "We wrote these in the NQT style. They are not from any real TCS paper. Try each one with a timer before you read the answer. We checked every answer with a Python script."
+        },
+        {
+          "t": "h3",
+          "x": "1. Numerical: two price changes"
+        },
+        {
+          "t": "p",
+          "x": "A phone costs ₹16,000. Its price rises by 25%, then falls by 20%. What is the final price? **Answer: ₹16,000.** After the rise it is 16,000 × 1.25 = ₹20,000. After the fall it is 20,000 × 0.8 = ₹16,000. Using a + b + ab/100: 25 − 20 − 5 = 0%. A common wrong answer is ₹16,800, from taking 25 − 20 = 5% as the net change."
+        },
+        {
+          "t": "h3",
+          "x": "2. Numerical: time and work"
+        },
+        {
+          "t": "p",
+          "x": "A and B together finish a job in 12 days. A alone takes 20 days. How long does B take alone? **Answer: 30 days.** Call the job 60 units. A and B do 5 units a day, A does 3, so B does 2. 60 ÷ 2 = 30 days."
+        },
+        {
+          "t": "h3",
+          "x": "3. Numerical: averages"
+        },
+        {
+          "t": "p",
+          "x": "The average of 5 numbers is 24. One number is removed and the average of the other 4 is 22. What number was removed? **Answer: 32.** The total was 5 × 24 = 120. The new total is 4 × 22 = 88. 120 − 88 = 32."
+        },
+        {
+          "t": "h3",
+          "x": "4. Numerical: trains"
+        },
+        {
+          "t": "p",
+          "x": "A 240 metre train passes a pole in 12 seconds. How long does it take to cross a 360 metre platform? **Answer: 30 seconds.** Speed is 240 ÷ 12 = 20 metres a second (72 km/h). To cross the platform it covers its own length plus the platform: 240 + 360 = 600 metres. 600 ÷ 20 = 30 seconds."
+        },
+        {
+          "t": "h3",
+          "x": "5. Reasoning: number series"
+        },
+        {
+          "t": "p",
+          "x": "3, 7, 15, 31, 63, ? **Answer: 127.** Each term is double the last plus 1: 63 × 2 + 1 = 127. Check with differences: 4, 8, 16, 32, so the next is 64, and 63 + 64 = 127."
+        },
+        {
+          "t": "h3",
+          "x": "6. Reasoning: coding and decoding"
+        },
+        {
+          "t": "p",
+          "x": "In a code, PLAN is written as RNCP. How is STEP written? **Answer: UVGR.** Each letter moves 2 places forward: P to R, L to N, A to C, N to P. So S to U, T to V, E to G, P to R."
+        },
+        {
+          "t": "h3",
+          "x": "7. Reasoning: ordering"
+        },
+        {
+          "t": "p",
+          "x": "Five friends P, Q, R, S and T have different heights. Q is taller than R but shorter than T. P is the shortest. S is taller than T. Who is the second tallest? **Answer: T.** Chain the clues: S > T > Q > R, and P is last. Our script tried all 120 orders and only this one fits."
+        },
+        {
+          "t": "h3",
+          "x": "8. Verbal: error spotting"
+        },
+        {
+          "t": "p",
+          "x": "Find the error: \"Each of the students have submitted the assignment.\" **Answer: \"have\" should be \"has\".** The subject is \"each\", which is singular. \"Of the students\" only describes it."
+        },
+        {
+          "t": "h3",
+          "x": "9. Advanced quant: counting"
+        },
+        {
+          "t": "p",
+          "x": "How many 4-digit even numbers can be made from the digits 1 to 6 if no digit repeats? **Answer: 180.** Fill the last place first, because it has a rule: 3 choices (2, 4 or 6). Then 5, 4 and 3 choices for the other places. 3 × 5 × 4 × 3 = 180. Our script listed every arrangement and counted 180."
+        },
+        {
+          "t": "h3",
+          "x": "10. Coding: first unique character"
+        },
+        {
+          "t": "p",
+          "x": "Given a word in lowercase letters, print the first character that appears exactly once. If there is none, print -1. Count every character first, then walk the word again and stop at the first count of 1. This takes one pass to count and one to find, so it stays fast on long input."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "from collections import Counter\n\ndef first_unique(s):\n    count = Counter(s)\n    for ch in s:\n        if count[ch] == 1:\n            return ch\n    return \"-1\"\n\nfor test in [\"swiss\", \"level\", \"aabbcc\", \"z\"]:\n    print(test, \"->\", first_unique(test))",
+          "caption": "Python 3 solution"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "swiss -> w\nlevel -> v\naabbcc -> -1\nz -> z",
+          "caption": "Real output when we ran it"
+        },
+        {
+          "t": "p",
+          "x": "In the real test you read input from the keyboard instead of a fixed list. Practise both, and always test the case with no unique letter (aabbcc) and the one-letter case (z)."
+        }
+      ]
+    },
+    {
+      "h": "When you need help, and when you do not",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Many students prepare for the NQT alone with free material, a timer and an honest error log. You do not need a paid course to prepare well. A course helps if you keep missing the same type of question and cannot see why, or if you cannot keep a daily routine on your own. Our [aptitude placement prep course](/courses/aptitude-placement-prep/) and free [practice questions](/practice/aptitude-placement-prep/) are there if you want structure. No course can promise you a TCS offer."
+        },
+        {
+          "t": "p",
+          "x": "Be careful with anyone who promises a TCS job for a fee. TCS's hiring page says it does not ask candidates to deposit any money at any stage."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "How many questions are in TCS NQT?",
+      "TCS does not publish a question count. Coaching sites report about 83: 65 in Foundation and the rest in Advanced, counting the coding problems. They disagree on whether there are 2 or 3 coding problems, so prepare for both."
+    ],
+    [
+      "Is the Advanced section compulsory?",
+      "TCS's page encourages everyone to attempt both parts and says the Advanced section is mandatory if you want a Digital or Prime offer. Attempt it even if you are aiming for Ninja."
+    ],
+    [
+      "Is there negative marking in TCS NQT?",
+      "TCS's page does not say. Several coaching sites say there is none. Read the instructions on the test screen before you guess."
+    ],
+    [
+      "Which language should I use for the coding section?",
+      "TCS's page does not list languages. placementpreparation.io reports C, C#, C++, Java and Python. Use the language you write fastest and most correctly, and confirm it is offered on your test."
+    ],
+    [
+      "Can I prepare for TCS NQT in 3 weeks?",
+      "Yes, if you already know school maths and one programming language. Follow a daily plan with timed practice. If you are starting from zero in coding, give yourself longer."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "TCS All India NQT Hiring, Tata Consultancy Services, 2026 drive page (checked 23 Dec 2026, cached copy)",
+      "url": "https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring"
+    },
+    {
+      "title": "TCS NQT Detailed Syllabus 2026 and Exam Pattern, PrepInsta (checked 23 Dec 2026)",
+      "url": "https://prepinsta.com/tcs-nqt/syllabus/"
+    },
+    {
+      "title": "TCS NQT Exam Pattern 2026: Sections, Duration, and Marking, FACE Prep (checked 23 Dec 2026)",
+      "url": "https://www.faceprep.in/article/tcs-exam-pattern/"
+    },
+    {
+      "title": "TCS NQT Latest Syllabus and Test Pattern 2026, placementpreparation.io (checked 23 Dec 2026)",
+      "url": "https://www.placementpreparation.io/tcs-nqt/syllabus-and-test-pattern/"
+    },
+    {
+      "title": "TCS NQT Exam Pattern, GUVI blog (checked 23 Dec 2026)",
+      "url": "https://www.guvi.in/blog/tcs-nqt-exam-pattern/"
+    },
+    {
+      "title": "TCS NQT 2026: Registration Dates, Eligibility, Exam Pattern and Syllabus, Codegnan (checked 23 Dec 2026)",
+      "url": "https://codegnan.com/blogs/tcs-nqt/"
+    }
+  ],
+  "related": [
+    "campus-placement-preparation-plan",
+    "quantitative-aptitude-shortcuts",
+    "wipro-nlth-exam-pattern",
+    "seating-arrangement-questions",
+    "data-interpretation-questions"
+  ]
+}

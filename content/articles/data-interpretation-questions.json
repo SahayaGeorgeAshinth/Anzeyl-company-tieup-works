@@ -1,0 +1,629 @@
+{
+  "slug": "data-interpretation-questions",
+  "audience": "student",
+  "cluster": "Placement test practice",
+  "title": "Data interpretation questions: solve faster by estimating",
+  "seo": "Data Interpretation Questions with Solutions",
+  "description": "Six original DI sets (tables, bar, pie and line charts) from easy to hard, each solved exactly and by estimating, with step counts and an error log.",
+  "query": "data interpretation questions with solutions",
+  "course": "aptitude-placement-prep",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "In a multiple-choice data interpretation (DI) question, you rarely need the exact number. You need enough accuracy to pick one option. Estimate first: stay in percentages, round only as much as the gap between the options allows, and test against an easy benchmark like 20% or a half. Calculate exactly only when two options are too close for your estimate.",
+    "Below are six new DI sets, from easy to hard, using a table, a bar chart, a pie chart, a line chart and a two-chart combination. Every question is solved twice, once exactly and once by estimating, with the number of steps each way. A script checked every number. At the end there is an error log you can copy."
+  ],
+  "takeaways": [
+    "Estimating saves the most on 'which is highest' questions and little on one-number questions.",
+    "Round only as far as the options allow: your rounding error must be less than half the gap to the next option.",
+    "Stay in percentages until the last step. Convert to rupees or units only if the question asks.",
+    "Use a benchmark. 'Is the margin above 20%?' is one multiplication: profit times 5 against revenue.",
+    "When two candidates are within a few percent, stop estimating and calculate those two exactly.",
+    "If an earlier question already gave you exact counts, reuse them. That can beat estimating."
+  ],
+  "sections": [
+    {
+      "h": "How much time you get",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "DI usually sits in the numerical or quantitative section. For TCS NQT, TCS's own page gives [Numerical Ability 25 minutes](https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring) but no topic list or question count. One preparation site lists pie charts, tabular DI and graphical DI in that section and puts it at [20 questions](https://www.placementpreparation.io/tcs-nqt/syllabus-and-test-pattern/), which is 75 seconds a question. [PrepInsta](https://prepinsta.com/tcs-nqt/syllabus/) lists DI under the advanced quantitative section, and [another site](https://www.newleafins.org/placement-prep/tcs-nqt/pattern) says 15 to 18 questions in about 30 minutes, which does not match TCS's 25 minutes."
+        },
+        {
+          "t": "p",
+          "x": "Calculators are also reported differently. One site says an on-screen calculator is given for the [foundation numerical section only](https://www.newleafins.org/placement-prep/tcs-nqt/pattern), and another says one is [available throughout](https://www.faceprep.in/article/4-strategies-to-crack-the-tcs-aptitude-test/). TCS's page does not mention calculators, and patterns change between drives. Trust the instructions in your own test invitation and on the test screen."
+        },
+        {
+          "t": "p",
+          "x": "Even with an on-screen calculator, estimate first. Typing a long division takes time too, and an estimate tells you which options are out before you type anything. The target times below are our own suggestion: 75 seconds a question plus time to read the chart."
+        }
+      ]
+    },
+    {
+      "h": "Four estimation moves",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "These are about reading charts and choosing options. For fraction tricks like 12.5% = 1/8, use the [quantitative aptitude shortcuts](/guides/quantitative-aptitude-shortcuts/) guide and the [percentages lesson](/study-materials/aptitude-placement-prep/percentages/). They are not repeated here."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "**Stay in percentages.** If a pie chart gives shares of a total, compare the shares. 20% of a total is a fifth of it whatever the total is.",
+            "**Use a benchmark.** To find the year with a margin above 20%, ask whether profit times 5 is more than revenue. One multiplication replaces a division.",
+            "**Check the option gap before rounding.** If the two closest options are 7% apart, you can round each number by a percent or two. If they are 2% apart, you cannot.",
+            "**Reuse and flip.** If you already know the iPhone share, the Android share is 100% minus it. Later questions in a set often reuse earlier work."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**How we count steps.** One step is one addition, subtraction, multiplication or comparison. A long division or a multiplication with awkward numbers counts one step for each digit you have to work out. Step counts are not seconds, but fewer and easier steps mean less time and fewer slips."
+        }
+      ]
+    },
+    {
+      "h": "Set 1 (easy): a sales table",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Store",
+            "January",
+            "February",
+            "March"
+          ],
+          "rows": [
+            [
+              "A",
+              "412",
+              "389",
+              "455"
+            ],
+            [
+              "B",
+              "298",
+              "341",
+              "322"
+            ],
+            [
+              "C",
+              "517",
+              "498",
+              "536"
+            ],
+            [
+              "D",
+              "183",
+              "207",
+              "194"
+            ]
+          ],
+          "caption": "Example data, invented: units sold by four stores of a phone accessories chain"
+        },
+        {
+          "t": "p",
+          "x": "**Q1.** What percentage of January sales came from store A? (a) 25.4% (b) 29.2% (c) 32.6% (d) 35.1%"
+        },
+        {
+          "t": "p",
+          "x": "**Q2.** Which store had the largest percentage increase from January to March? (a) A (b) B (c) C (d) D"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "Exact way",
+            "Estimate way",
+            "Answer"
+          ],
+          "rows": [
+            [
+              "Q1",
+              "January total: 412 + 298 + 517 + 183 = 1,410 (3 steps). 412 ÷ 1,410 = 0.292 (3 digits, 3 steps). **6 steps**",
+              "Total is about 400 + 300 + 500 + 200 = 1,400 (3 easy steps). 412 ÷ 1,400 is about 0.29 (2 digits). **5 steps**",
+              "(b) 29.2%"
+            ],
+            [
+              "Q2",
+              "Four gains: 43, 24, 19, 11 (4 steps). Four percentages: 10.4%, 8.1%, 3.7%, 6.0% (8 steps). Compare (3 steps). **15 steps**",
+              "Four gains (4 steps). Write 10% of each January figure: 41, 30, 52, 18 (4 easy steps). Only A gained more than its 10% (4 comparisons). **12 steps**",
+              "(a) A"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Target time: 2.5 minutes. On an easy table, estimating saves only a step or two."
+        }
+      ]
+    },
+    {
+      "h": "Set 2 (easy): a bar chart",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Year",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025"
+          ],
+          "rows": [
+            [
+              "Students placed",
+              "140",
+              "165",
+              "210",
+              "198",
+              "252"
+            ]
+          ],
+          "caption": "Example data, invented: a bar chart of students placed each year by a college placement cell, given here as its values"
+        },
+        {
+          "t": "p",
+          "x": "**Q1.** What was the percentage increase from 2022 to 2023? (a) 21.4% (b) 24.6% (c) 27.3% (d) 30.9%"
+        },
+        {
+          "t": "p",
+          "x": "**Q2.** What was the average number placed per year? (a) 183 (b) 193 (c) 203 (d) 213"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "Exact way",
+            "Estimate way",
+            "Answer"
+          ],
+          "rows": [
+            [
+              "Q1",
+              "210 - 165 = 45. 45 ÷ 165 = 0.273 (3 digits). **4 steps**",
+              "Gain 45. A quarter of 165 is about 41, so 41 would be 25%. 45 is about a tenth more than 41, so the answer is about 27%. Only (c) fits. **3 steps**",
+              "(c) 27.3%"
+            ],
+            [
+              "Q2",
+              "140 + 165 + 210 + 198 + 252 = 965 (4 steps). 965 ÷ 5 = 193 (3 digits). **7 steps**",
+              "Round to tens: 140 + 170 + 210 + 200 + 250 = 970 (4 easy steps). 970 ÷ 5 = 194. The nearest option is 193, and the next, 203, is 9 away. **5 steps**",
+              "(b) 193"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Target time: 2.5 minutes. The Q2 estimate works because the options are 10 apart and rounding moved the answer by only 1. Always compare your rounding error with the gap."
+        }
+      ]
+    },
+    {
+      "h": "Set 3 (medium): a pie chart",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Cost head",
+            "Salaries",
+            "Rent",
+            "Cloud and software",
+            "Marketing",
+            "Travel",
+            "Other"
+          ],
+          "rows": [
+            [
+              "Share of total",
+              "46%",
+              "14%",
+              "11%",
+              "9%",
+              "6%",
+              "14%"
+            ]
+          ],
+          "caption": "Example data, invented: pie chart of a small software firm's yearly costs, total ₹186.4 lakh"
+        },
+        {
+          "t": "p",
+          "x": "**Q1.** How much does the firm spend on salaries? (a) ₹74.6 lakh (b) ₹85.7 lakh (c) ₹93.2 lakh (d) ₹101.5 lakh"
+        },
+        {
+          "t": "p",
+          "x": "**Q2.** Rent and travel together are what percentage of salaries? (a) 36.2% (b) 43.5% (c) 51.1% (d) 58.7%"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "Exact way",
+            "Estimate way",
+            "Answer"
+          ],
+          "rows": [
+            [
+              "Q1",
+              "186.4 × 40 = 7,456 and 186.4 × 6 = 1,118.4. Add: 8,574.4. Divide by 100: 85.744. **4 steps**",
+              "Half of 186.4 is 93.2, which is option (c), so (c) is 50% and (a) is about 40%. 46% lies between them, and only (b) does. **2 steps**",
+              "(b) ₹85.7 lakh"
+            ],
+            [
+              "Q2",
+              "14% + 6% = 20%. 20 ÷ 46 = 0.435 (3 digits). **4 steps**",
+              "20%. 20 ÷ 50 is 40% and 20 ÷ 40 is 50%, so the answer is between 40% and 50%. Only (b) fits. **3 steps**",
+              "(b) 43.5%"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Target time: 3 minutes. Q2 never needed the ₹186.4 lakh at all. Converting to rupees first is an easy way to waste time on a pie chart."
+        }
+      ]
+    },
+    {
+      "h": "Set 4 (medium): a line chart",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Year",
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025",
+            "2026"
+          ],
+          "rows": [
+            [
+              "Revenue (₹ crore)",
+              "42",
+              "48",
+              "55",
+              "61",
+              "66",
+              "74"
+            ],
+            [
+              "Cost (₹ crore)",
+              "35",
+              "39",
+              "47",
+              "50",
+              "57",
+              "58"
+            ]
+          ],
+          "caption": "Example data, invented: a line chart of a company's revenue and cost, given here as its values"
+        },
+        {
+          "t": "p",
+          "x": "**Q1.** In which year was profit as a percentage of revenue the highest? (a) 2022 (b) 2024 (c) 2025 (d) 2026"
+        },
+        {
+          "t": "p",
+          "x": "**Q2.** By about what percentage did revenue grow from 2021 to 2026? (a) 62% (b) 69% (c) 76% (d) 83%"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "Exact way",
+            "Estimate way",
+            "Answer"
+          ],
+          "rows": [
+            [
+              "Q1",
+              "Profits: 7, 9, 8, 11, 9, 16 (6 steps). Margins: 16.7%, 18.8%, 14.5%, 18.0%, 13.6%, 21.6% (6 divisions, 3 digits each, 18 steps). Compare (5 steps). **29 steps**",
+              "Profits (6 steps). Benchmark 20%: is profit × 5 more than revenue? 35, 45, 40, 55, 45, 80 against 42, 48, 55, 61, 66, 74 (6 steps). Only 2026 passes (6 comparisons). **18 steps**",
+              "(d) 2026"
+            ],
+            [
+              "Q2",
+              "74 - 42 = 32. 32 ÷ 42 = 0.762 (3 digits). **4 steps**",
+              "32. 32 ÷ 40 would be 80%. Dividing by 42 gives a bit less, and 32 is more than 3/4 of 42 (31.5), so it is between 75% and 80%. Only (c) fits. **3 steps**",
+              "(c) 76%"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Target time: 3 minutes. Q1 is where estimating starts to pay: 11 fewer steps, and the steps left are one-digit multiplications. A benchmark works whenever you want to know which item clears a line, not the exact value of each."
+        }
+      ]
+    },
+    {
+      "h": "Set 5 (hard): a table with percentages",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Team",
+            "Headcount",
+            "Women (% of team)"
+          ],
+          "rows": [
+            [
+              "Testing",
+              "240",
+              "45%"
+            ],
+            [
+              "Support",
+              "380",
+              "35%"
+            ],
+            [
+              "Development",
+              "620",
+              "25%"
+            ],
+            [
+              "Data",
+              "150",
+              "40%"
+            ],
+            [
+              "Design",
+              "90",
+              "60%"
+            ]
+          ],
+          "caption": "Example data, invented: teams in an IT services company"
+        },
+        {
+          "t": "p",
+          "x": "**Q1.** Which team has the most women? (a) Testing (b) Support (c) Development (d) Design"
+        },
+        {
+          "t": "p",
+          "x": "**Q2.** Women are what percentage of all employees? (a) 30.2% (b) 34.5% (c) 38.9% (d) 42.1%"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "Exact way",
+            "Estimate way",
+            "Answer"
+          ],
+          "rows": [
+            [
+              "Q1",
+              "Women per team: 108, 133, 155, 60, 54 (5 multiplications, 2 steps each). Compare (4 steps). **14 steps**",
+              "Development: a quarter of 620 = 155. Support: 35% is just over a third of 380, so about 130, below 155. Testing: under half of 240, so under 120. Data and Design each have fewer than 155 people, so they cannot win. **8 steps**",
+              "(c) Development"
+            ],
+            [
+              "Q2",
+              "Reuse the Q1 counts: 108 + 133 + 155 + 60 + 54 = 510 (4 steps). Headcount: 1,480 (4 steps). 510 ÷ 1,480 = 0.345 (3 digits). **11 steps**",
+              "Women, rounded: 110 + 130 + 155 + 60 + 55 = 510 (9 steps). Headcount 1,480 (4 steps). A third of 1,480 is about 493. 510 is a bit more, so a bit over 33%. Option (c) would need about 576 women. **15 steps**",
+              "(b) 34.5%"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Target time: 4 minutes. This set is hard because it has two layers, but its percentages are friendly. Q1 and Q2 together take 25 steps exact and 23 estimating, and Q2 is quicker exact because it reuses the Q1 counts. When the numbers are easy, just calculate. Estimation is a tool, not a rule."
+        }
+      ]
+    },
+    {
+      "h": "Set 6 (hard): two charts together",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "State",
+            "Tamil Nadu",
+            "Karnataka",
+            "Kerala",
+            "Andhra Pradesh",
+            "Telangana"
+          ],
+          "rows": [
+            [
+              "Share of downloads (pie chart)",
+              "28%",
+              "22%",
+              "17%",
+              "19%",
+              "14%"
+            ],
+            [
+              "Android : iPhone (table)",
+              "7 : 1",
+              "5 : 1",
+              "13 : 3",
+              "9 : 1",
+              "4 : 1"
+            ]
+          ],
+          "caption": "Example data, invented: a learning app's 2,40,000 downloads in 2026, split by state and by phone type"
+        },
+        {
+          "t": "p",
+          "x": "**Q1.** Which state had the most iPhone downloads? (a) Tamil Nadu (b) Karnataka (c) Kerala (d) Telangana"
+        },
+        {
+          "t": "p",
+          "x": "**Q2.** How many Android downloads were there in all? (a) 1,89,450 (b) 1,96,130 (c) 2,03,870 (d) 2,11,560"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "Exact way",
+            "Estimate way",
+            "Answer"
+          ],
+          "rows": [
+            [
+              "Q1",
+              "State totals: 67,200, 52,800, 40,800, 45,600, 33,600 (10 steps). iPhone: 8,400, 8,800, 7,650, 4,560, 6,720 (10 steps). Compare (4 steps). **24 steps**",
+              "Stay in percent of all downloads. iPhone share: Tamil Nadu 28 ÷ 8 = 3.5, Karnataka 22 ÷ 6 ≈ 3.7, Kerala 17 × 3 ÷ 16 ≈ 3.2, Andhra 1.9, Telangana 2.8 (5 steps). Three are clearly behind (3 steps). Tamil Nadu and Karnataka are close, so cross-multiply: 28 × 6 = 168 against 22 × 8 = 176 (3 steps). **11 steps**",
+              "(b) Karnataka"
+            ],
+            [
+              "Q2",
+              "Reuse the Q1 iPhone counts: 8,400 + 8,800 + 7,650 + 4,560 + 6,720 = 36,130 (4 steps). 2,40,000 - 36,130 = 2,03,870 (1 step). **5 steps**",
+              "Reuse Q1: iPhone shares add to about 3.5 + 3.7 + 3.2 + 1.9 + 2.8 = 15.1% (4 steps). Android is about 85%. 85% of 2,40,000 is 2,04,000 (2 steps). Option (c) is 130 away, and every other option is more than 7,500 away. **7 steps**",
+              "(c) 2,03,870"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Target time: 4 minutes. Q1 shows the limit of estimating. Tamil Nadu (3.5%) and Karnataka (about 3.67%) are less than 5% apart, so a rough estimate could pick the wrong one. Use estimation to cut five candidates to two, then do the exact check on those two only. Q2 shows the other limit: once you have exact iPhone counts from Q1, subtracting their total is quicker than any estimate."
+        }
+      ]
+    },
+    {
+      "h": "What the step counts show",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Set",
+            "Q1 steps (exact / estimate)",
+            "Q2 steps (exact / estimate)"
+          ],
+          "rows": [
+            [
+              "1 Easy table",
+              "6 / 5",
+              "15 / 12"
+            ],
+            [
+              "2 Easy bar chart",
+              "4 / 3",
+              "7 / 5"
+            ],
+            [
+              "3 Medium pie chart",
+              "4 / 2",
+              "4 / 3"
+            ],
+            [
+              "4 Medium line chart",
+              "29 / 18",
+              "4 / 3"
+            ],
+            [
+              "5 Hard table",
+              "14 / 8",
+              "11 / 15"
+            ],
+            [
+              "6 Hard two charts",
+              "24 / 11",
+              "5 / 7"
+            ]
+          ],
+          "caption": "All 12 questions: 127 steps exact, 92 steps estimating"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "On one-number questions with friendly data, estimating saves one or two steps. Do whichever you trust more.",
+            "On 'which is highest' questions, estimating saves the most, because you skip exact values for items that are clearly out.",
+            "When an earlier question has already given you exact counts, reuse them. In Sets 5 and 6, Q2 is quicker done exactly for that reason."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**Go exact when:** two options are closer than your rounding error, the question asks for an exact count with options that differ in the last digits, or the numbers are already friendly."
+        }
+      ]
+    },
+    {
+      "h": "Error log template",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Fixing a mistake you keep repeating saves more time than doing extra sets. After each session, write one line for every wrong or slow question. After a week, count the codes and practise the most common one next."
+        },
+        {
+          "t": "copy",
+          "label": "DI error log (copy into a notebook or sheet)",
+          "x": "DATE | SET / Q | CHART TYPE | MY TIME / TARGET | EXACT OR ESTIMATE | ERROR CODE | WHAT I WILL DO NEXT TIME\n\nExample line:\n22 Dec | Set 4 Q1 | line chart | 3m10s / 1m30s | exact | S | Use the 20% benchmark before dividing\n\nERROR CODES\nR  Read the wrong row, column, year or unit (lakh vs crore, % vs number)\nB  Wrong base for a percentage (divided by the new value instead of the old)\nP  Mixed up percent and percentage points (a share going from 20% to 25% is 5 points, but a 25% rise)\nA  Arithmetic slip\nG  Estimate too rough for the gap between options\nC  Converted to rupees or units when percentages were enough\nS  Slow: calculated exactly when an estimate would do\nT  Stayed too long on one question instead of moving on\n\nWEEKLY COUNT\nR __  B __  P __  A __  G __  C __  S __  T __\nMost common this week: ____   Practice plan for next week: ____"
+        },
+        {
+          "t": "p",
+          "x": "The example line in the template is invented. Fill in your own."
+        }
+      ]
+    },
+    {
+      "h": "How to use these sets",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Do each set once without looking, with a timer. Write your answers and your time.",
+            "Check against the tables above, then redo every question the other way. If you calculated exactly, now estimate, and the other way round.",
+            "Log every wrong or slow question with a code.",
+            "Then practise under one clock with the free [aptitude speed test](/mock-tests/aptitude-speed-test/) and the [practice questions](/practice/aptitude-placement-prep/)."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "You do not need a paid course to get fast at DI. Old papers, a timer and the error log can be enough. If you want a guided plan for the whole aptitude test, our [aptitude course](/courses/aptitude-placement-prep/) covers it. For the reasoning section, see [seating arrangement questions](/guides/seating-arrangement-questions/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is estimating risky in a test with negative marking?",
+      "Only if your estimate is rougher than the gap between the options. Check the gap first. If two options are within your rounding error, calculate those two exactly before you answer."
+    ],
+    [
+      "Should I use the on-screen calculator if the test gives one?",
+      "Use it for the final exact check between two close options. Estimate first, so you know which options are already out and can spot a typing slip."
+    ],
+    [
+      "What is the difference between percent and percentage points?",
+      "If a share goes from 20% to 25%, it rose by 5 percentage points. The rise as a percent of the old share is 25%. DI questions often use one to trap the other."
+    ],
+    [
+      "How many DI sets should I practise a day?",
+      "There is no fixed number. Two timed sets a day with an error log is a sensible start. The log matters more than the count, because it shows which mistake you keep making."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "TCS All India NQT hiring, Tata Consultancy Services (checked 23 Dec 2026)",
+      "url": "https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring"
+    },
+    {
+      "title": "TCS NQT syllabus and test pattern 2026, PlacementPreparation.io (checked 23 Dec 2026)",
+      "url": "https://www.placementpreparation.io/tcs-nqt/syllabus-and-test-pattern/"
+    },
+    {
+      "title": "TCS NQT detailed syllabus 2026 and exam pattern, PrepInsta (checked 23 Dec 2026)",
+      "url": "https://prepinsta.com/tcs-nqt/syllabus/"
+    },
+    {
+      "title": "TCS NQT 2026 test pattern, section-wise breakdown, NewLeaf (checked 23 Dec 2026)",
+      "url": "https://www.newleafins.org/placement-prep/tcs-nqt/pattern"
+    },
+    {
+      "title": "4 strategies to crack the TCS aptitude test, FACE Prep (checked 23 Dec 2026)",
+      "url": "https://www.faceprep.in/article/4-strategies-to-crack-the-tcs-aptitude-test/"
+    }
+  ],
+  "related": [
+    "quantitative-aptitude-shortcuts",
+    "seating-arrangement-questions",
+    "tcs-nqt-preparation",
+    "campus-placement-preparation-plan",
+    "wipro-nlth-exam-pattern"
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "slug": "off-campus-placement-for-freshers",
+  "audience": "student",
+  "cluster": "Resume and job search",
+  "title": "Off-campus placements for freshers: a weekly system",
+  "seo": "Off-Campus Placement for Freshers: Weekly System",
+  "description": "Run your off-campus job search as a weekly routine: an hour plan, a tracker you can copy, how to read batch and backlog rules, and checks for fake drives.",
+  "query": "off campus placement for freshers",
+  "course": "aptitude-placement-prep",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "Off-campus placement means you find and apply for fresher jobs yourself, outside your college's placement cell. It works best as a fixed weekly routine. We suggest about 8 hours a week while you are still in college, or about 20 hours a week if you have graduated and are not placed yet. Each week you find openings on official pages, read the batch and eligibility lines before you apply, log every application in a tracker, practise for the online test, and check that every drive is real before you share a document."
+  ],
+  "takeaways": [
+    "Fix the hours first. A weekly plan you keep beats a long list of applications you send in one night.",
+    "Read the batch line before anything else. \"Graduating batch of 2025\" means a 2026 pass-out cannot apply to that drive.",
+    "Backlog rules often have two stages: what is allowed when you take the test, and what must be cleared by joining.",
+    "Log every application with its date, source and next step, and follow up once after about a week.",
+    "Apply only through the company's own careers page or an official test portal, and never pay to apply."
+  ],
+  "sections": [
+    {
+      "h": "The weekly hour plan",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Pick your column and block the hours in your calendar for the next four weeks. These are our suggested splits, not rules from any company. Change them around tests and semester exams."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Block",
+            "What you do",
+            "Final-year student (hours a week)",
+            "Graduated, not placed yet (hours a week)"
+          ],
+          "rows": [
+            [
+              "Find and log openings",
+              "Check your target companies' careers pages and saved alerts. Add each opening to the tracker",
+              "1.5",
+              "3"
+            ],
+            [
+              "Apply",
+              "Change your resume's summary and project order for the role, then apply",
+              "2",
+              "5"
+            ],
+            [
+              "Aptitude",
+              "Timed sets: quant, reasoning and verbal",
+              "1.5",
+              "4"
+            ],
+            [
+              "Coding or domain skill",
+              "One language and basic data structures, or SQL and Excel for analyst roles",
+              "1.5",
+              "5"
+            ],
+            [
+              "People",
+              "One referral request or alumni message, written for that person",
+              "0.5",
+              "1.5"
+            ],
+            [
+              "Speak",
+              "Say your self-introduction and one project explanation out loud, and record it",
+              "0.5",
+              "1"
+            ],
+            [
+              "Weekly review",
+              "Update the tracker, send follow-ups, plan next week",
+              "0.5",
+              "0.5"
+            ],
+            [
+              "Total",
+              "",
+              "8",
+              "20"
+            ]
+          ],
+          "caption": "Suggested weekly split. The totals were checked with a short script."
+        },
+        {
+          "t": "p",
+          "x": "For the graduated plan, 20 hours is 4 hours on five days, with the weekend for one full mock test and rest. Aim for about 4 to 6 well-matched applications a week as a final-year student and 10 to 15 as a graduate. These are suggestions to keep the work steady, not numbers that predict an offer."
+        },
+        {
+          "t": "p",
+          "x": "For the aptitude block, use timed sets such as our free [aptitude practice](/practice/aptitude-placement-prep/) and the [aptitude speed test](/mock-tests/aptitude-speed-test/), and look at which topic costs you the most time."
+        }
+      ]
+    },
+    {
+      "h": "Where to look, in this order",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "**Company careers pages.** Make a list of 25 to 40 companies that hire freshers in your branch and check their careers pages every week. This is the source you can trust most.",
+            "**National fresher tests.** Big IT employers run their own entry tests. See our guides to [TCS NQT preparation](/guides/tcs-nqt-preparation/) and the [Wipro NLTH exam pattern](/guides/wipro-nlth-exam-pattern/).",
+            "**Government job portal.** The [National Career Service portal](https://www.ncs.gov.in/) is run by the Ministry of Labour and Employment and says it charges no fee at any stage. On 23 Dec 2026 its home page showed \"Active Vacancies: 3.7 L\". That is the portal's own count, and it covers all kinds of jobs, not only fresher roles.",
+            "**Job portals and LinkedIn job posts.** Useful for finding openings. Before you apply, find the same role on the company's own careers page.",
+            "**Referrals.** Ask seniors and alumni who work at the company. A short, specific message works better than \"please refer me\". Our guide on [cold emails for internships](/guides/cold-email-for-internship/) has wording you can adapt.",
+            "**Telegram and WhatsApp groups.** Treat a post there only as a lead. Never apply through a link in the group. Search for the role on the company's site instead."
+          ]
+        },
+        {
+          "t": "note",
+          "x": "When a portal or course provider says it has \"lakhs of jobs\" or a high placement rate, that is its own claim. Ask what it counts and over what period before you trust it."
+        }
+      ]
+    },
+    {
+      "h": "How to read batch and eligibility wording",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Most wasted applications fail on one line: the batch. Read these lines before you read the salary. The quotes below are from company pages we opened on 23 Dec 2026, several only as stored copies. Most are for older batches, so they show how the wording works. They are not this year's rules."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Wording",
+            "Where we saw it",
+            "What it means for you"
+          ],
+          "rows": [
+            [
+              "\"Candidates from the graduating batch of 2025\"",
+              "TCS NQT FAQ page",
+              "You finish your degree in 2025. A 2024 or 2026 pass-out does not fit this drive"
+            ],
+            [
+              "\"2021 - 2024 pass-outs with Foreign Language Proficiency in Japanese\"",
+              "Accenture India students and graduates page",
+              "This year range is only for the Japanese-language role. Any of those four years fits it, a 2025 pass-out does not. Check which role a batch line belongs to"
+            ],
+            [
+              "\"0-23 months work experience\"",
+              "Accenture India students and graduates page",
+              "Freshers fit, and so do people with under two years of work. Declare any job you have had"
+            ],
+            [
+              "\"Up to 1 pending or active backlog/arrear/ATKT is permitted at the time of appearing for the TCS interview process\"",
+              "TCS BPS hiring page for arts and commerce graduates, batch of 2025",
+              "One uncleared paper is allowed when you take part in the process, but see the next line"
+            ],
+            [
+              "\"If selected, no pending backlogs/arrears/ATKT will be permitted at the time of joining TCS\"",
+              "Same TCS BPS page",
+              "You must clear it before you join. Plan the re-exam date against the joining date"
+            ],
+            [
+              "\"The overall academic gap should not exceed 24 months until the highest qualification\"",
+              "Same TCS BPS page",
+              "Add up every gap from school to your degree. The total must be 24 months or less"
+            ],
+            [
+              "\"No extended education would be allowed\"",
+              "Same TCS BPS page",
+              "If you took longer than the normal course length, you do not fit this drive"
+            ],
+            [
+              "\"60% or 6.0 CGPA or equivalent as per your university guidelines\"",
+              "Wipro Elite NTH 2022 page, an old drive",
+              "Use your university's own conversion rule, not a formula from a website"
+            ]
+          ],
+          "caption": "Real wording, opened 23 Dec 2026, some as stored copies. Links are in the sources at the end."
+        },
+        {
+          "t": "p",
+          "x": "Other phrases you will meet, shown here as **Example** wording, not quotes from a real company:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Example:** \"60% throughout\" usually means 60% or more in Class 10, Class 12 (or diploma) and your degree, each one separately. One score below the line can stop the application.",
+            "**Example:** \"Final-year students and recent graduates\" does not say which years. Look for a year of passing elsewhere in the post, or ask the recruiter in writing.",
+            "**Example:** \"All branches\" may still leave some out further down the page. Read the whole post."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**Worked example (invented):** Karthik is a 2026 BE graduate with 64% in the degree, 58% in Class 12 and no backlogs. A post says \"2026 pass-outs, 60% throughout\". Karthik's degree passes, but Class 12 is under 60%, so this drive is a no. A second post says \"2025 and 2026 pass-outs, 60% in graduation\". That one fits. Karthik logs both, marks the first \"not eligible\" with the reason, and applies to the second."
+        },
+        {
+          "t": "p",
+          "x": "If your marks or backlogs are the problem, our guide to [low CGPA and backlog placement](/guides/low-cgpa-backlog-placement/) shows which doors are still open."
+        }
+      ]
+    },
+    {
+      "h": "Application tracker template",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Use a spreadsheet with these columns. Paste the lines below into a new sheet in Google Sheets or Excel and split them by comma. The rows are invented examples."
+        },
+        {
+          "t": "copy",
+          "label": "Application tracker (CSV)",
+          "x": "company,role,source,batch_rule,date_applied,stage,next_action,next_date\nExample Infotech,Graduate Engineer Trainee,careers page,2026 pass-outs,2026-12-08,test booked,take online test,2026-12-27\nExample Analytics,Data Analyst Trainee,referral,2025 or 2026 pass-outs,2026-12-10,applied,follow up by email,2026-12-17\nExample Systems,Associate Software Engineer,job portal,2026 batch only,2026-12-15,applied,follow up by email,2026-12-22\nExample Retail Tech,Support Engineer,LinkedIn post,not stated,,checking,find the official careers page,2026-12-23\nExample Labs,Junior Developer,careers page,2024 to 2026 pass-outs,2026-12-01,rejected,note the reason,"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**stage** uses a few fixed words: checking, applied, test booked, interview, offer, rejected, not eligible.",
+            "**next_date** is the day you act next. For a plain application, set it 7 days after you apply and send one polite follow-up then.",
+            "**source** tells you, after four weeks, which channel brings tests and interviews. Spend more time on that one."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If you save the sheet as `tracker.csv`, this short Python script lists your stages and every follow-up that is due. It uses only the standard library."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import csv\nfrom collections import Counter\n\nTODAY = \"2026-12-23\"  # dates are YYYY-MM-DD, so text comparison works\n\nwith open(\"tracker.csv\", newline=\"\") as f:\n    rows = list(csv.DictReader(f))\n\nprint(\"Stages:\", dict(Counter(r[\"stage\"] for r in rows)))\napplied = [r for r in rows if r[\"date_applied\"]]\nreplied = [r for r in applied if r[\"stage\"] != \"applied\"]\nprint(f\"Applied: {len(applied)}, heard back: {len(replied)}\")\nprint(\"Due today or overdue:\")\nfor r in rows:\n    if r[\"next_date\"] and r[\"next_date\"] <= TODAY:\n        print(f\"  {r['company']}: {r['next_action']} (was due {r['next_date']})\")",
+          "caption": "Change TODAY to today's date before you run it."
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "Stages: {'test booked': 1, 'applied': 2, 'checking': 1, 'rejected': 1}\nApplied: 4, heard back: 2\nDue today or overdue:\n  Example Analytics: follow up by email (was due 2026-12-17)\n  Example Systems: follow up by email (was due 2026-12-22)\n  Example Retail Tech: find the official careers page (was due 2026-12-23)",
+          "caption": "Real output of the script on the example rows above."
+        }
+      ]
+    },
+    {
+      "h": "LinkedIn profile checklist",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Recruiters and alumni often open your profile before they reply. It should match your resume, with nothing you cannot explain."
+        },
+        {
+          "t": "copy",
+          "label": "LinkedIn checklist for freshers",
+          "x": "[ ] Clear face photo, plain background\n[ ] Headline says the role you want and two real skills, for example: \"2026 BE CSE graduate | Java and SQL | Looking for software trainee roles\"\n[ ] About section: 3 to 5 short lines on what you build, what you are learning and the roles you want\n[ ] Education with your year of passing written clearly\n[ ] Each project with one line on what it does, the tools, and a link to the code or a demo\n[ ] Skills list matches your resume, nothing you have not used\n[ ] Certificates only if you finished them and can talk about them\n[ ] Location and the cities you are willing to work in\n[ ] Open to Work turned on, with the job titles you are applying for\n[ ] Profile web address shortened to your name and printed on your resume\n[ ] One post a week or a fortnight about something you built or learned, with a screenshot\n[ ] No phone number or home address in public view"
+        },
+        {
+          "t": "p",
+          "x": "LinkedIn lets you show the Open to Work signal to everyone, which adds a green banner to your photo, or only to recruiters, as [this US university career centre's post explains](https://career.pennwest.edu/blog/2025/12/03/should-you-let-recruiters-know-youre-open-to-work-on-linkedin/). As a fresher who is not employed, showing it to everyone is usually fine. For the resume side, see [resume for freshers with no experience](/guides/resume-for-freshers-no-experience/)."
+        }
+      ]
+    },
+    {
+      "h": "Check every drive before you share documents",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Fake drives copy real company names. Before you fill a form, pay anything or send your Aadhaar or marksheets, find the same opening on the company's own careers page. Large employers say clearly that they do not take money:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "TCS: \"TCS does not ask candidates to deposit any money at any stage of the recruitment process\" ([TCS BPS hiring page](https://tcs.com/careers/india/tcs-bps-hiring-batch-2025)).",
+            "Infosys: it \"does not charge/accept any amount or security deposit from job seekers\", its recruiters write from \"@infosys.com\" addresses, and it \"will not request for an interview on any instant messaging applications\" ([Infosys recruitment fraud alert](https://www.infosys.com/careers/apply/recruitment-fraud-alert.html))."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "For the full checks, see [how to check if a company is real](/guides/how-to-check-company-is-real-india/) and [how to check a fake internship offer letter](/guides/fake-internship-offer-letter-check/). The second one also says what to do if you have already paid."
+        }
+      ]
+    },
+    {
+      "h": "Review after four weeks",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Count your tracker rows at the end of week four and change one thing:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "What you see",
+            "What to change"
+          ],
+          "rows": [
+            [
+              "Many applications, almost no tests",
+              "Check the batch and marks lines more closely. Rewrite your resume summary and project lines for each role"
+            ],
+            [
+              "Tests, but you do not clear them",
+              "Move hours from applying to aptitude and coding for the next two weeks"
+            ],
+            [
+              "Interviews, but no offer",
+              "Practise speaking. Use our lesson on [answering interview questions](/study-materials/aptitude-placement-prep/interviews/) and record yourself"
+            ],
+            [
+              "Most replies come from one source",
+              "Spend more of your finding time on that source"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Off-campus hiring takes time, and nobody can promise when an offer will come. If you want a structured internship to build a project for your resume, you can look at [our internships](/internships/) and check your readiness with the [internship readiness tool](/tools/internship-readiness/). You do not need us for this plan. A spreadsheet, the free practice pages and steady hours are enough."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can a 2025 pass-out apply to a drive for the 2026 batch?",
+      "Not if the post names only 2026. The batch line is usually a hard filter. Look for drives that name your year, or wording like \"2024 to 2026 pass-outs\"."
+    ],
+    [
+      "Should I pay to register for an off-campus drive?",
+      "No. TCS and Infosys say on their own pages that they do not take money from candidates. If a test asks for a fee, check it on the company's or test maker's own site, never through a link in a chat group."
+    ],
+    [
+      "How many companies should I apply to each week?",
+      "Our suggestion is about 4 to 6 well-matched applications a week in final year and 10 to 15 after graduation. Matching the batch and eligibility lines matters more than the count."
+    ],
+    [
+      "How long should I wait before following up?",
+      "About a week. Send one short, polite message that names the role and the date you applied. If there is still no reply, move on and keep the row in your tracker."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "TCS NQT hiring FAQ, graduating batch of 2025, TCS (stored copy, checked 23 Dec 2026)",
+      "url": "https://tcs.com/careers/india/tcs-campus-hiring-dummy"
+    },
+    {
+      "title": "TCS BPS hiring for batch of 2025, arts and commerce graduates, eligibility, TCS (stored copy, checked 23 Dec 2026)",
+      "url": "https://tcs.com/careers/india/tcs-bps-hiring-batch-2025"
+    },
+    {
+      "title": "Students and graduates, Accenture India careers (stored copy, checked 23 Dec 2026)",
+      "url": "https://accenture.com/in-en/careers/students-graduates"
+    },
+    {
+      "title": "Elite National Talent Hunt 2022, Wipro (stored copy, checked 23 Dec 2026)",
+      "url": "https://wipro.jibeapply.com/elite"
+    },
+    {
+      "title": "Recruitment fraud alert, Infosys careers (stored copy, checked 23 Dec 2026)",
+      "url": "https://www.infosys.com/careers/apply/recruitment-fraud-alert.html"
+    },
+    {
+      "title": "National Career Service portal, Ministry of Labour and Employment (checked 23 Dec 2026)",
+      "url": "https://www.ncs.gov.in/"
+    },
+    {
+      "title": "Should you let recruiters know you are open to work on LinkedIn, PennWest career centre, 3 Dec 2025 (stored copy, checked 23 Dec 2026)",
+      "url": "https://career.pennwest.edu/blog/2025/12/03/should-you-let-recruiters-know-youre-open-to-work-on-linkedin/"
+    }
+  ],
+  "related": [
+    "low-cgpa-backlog-placement",
+    "resume-for-freshers-no-experience",
+    "cold-email-for-internship",
+    "how-to-check-company-is-real-india",
+    "fake-internship-offer-letter-check"
+  ]
+}
