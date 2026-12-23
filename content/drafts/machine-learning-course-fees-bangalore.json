@@ -44,14 +44,14 @@
               "IISc Centre for Continuing Education, [From Data to Decisions: Machine Learning and AI](https://cce.iisc.ac.in/courses/from-data-to-decisions-machine-learning-ai-for-real-world-science-engineering-2/) (Sep to Dec 2026 batch)",
               "₹15,000 course fee plus ₹300 application fee. Total shown: ₹18,054",
               "18% added (₹2,754)",
-              "Online, Saturdays 10 am to 2 pm. Needs an engineering or science degree and basic Python",
+              "Online, Saturdays 10 am to 2 pm. 3 credits; total hours not shown. Needs an engineering or science degree and basic Python",
               "Not shown"
             ],
             [
               "DataMites, [Machine Learning course in Bangalore](https://datamites.com/machine-learning-course-training-bangalore)",
               "Live online ₹43,874, classroom ₹49,662, blended ₹26,510 (listed as offer prices)",
               "Not shown",
-              "5 months, 350 learning hours. Live online has 100 live hours, classroom has 48 classroom hours",
+              "5 months and 350 learning hours for live online (100 live online hours) and classroom (48 classroom hours). Blended: hours not shown",
               "Says the policy depends on when you cancel. The policy itself is on another page"
             ],
             [
@@ -65,22 +65,22 @@
               "NIIT, [StackRoute Certified Data Scientist (Entry Level)](https://www.niit.com/india/machine-learning-program-bangalore)",
               "₹2,25,000",
               "18% added. Total by our sum: ₹2,65,500",
-              "40 weeks. Mode and total hours not clearly shown",
-              "Not shown on the course page"
+              "40 weeks. Mode not clearly stated; the page mentions live mentor-led virtual sessions. Hours not shown",
+              "Not shown on the course page. It points to separate terms"
             ],
             [
               "[NPTEL](https://nptel.ac.in/) machine learning courses, for example [Introduction to Machine Learning, IIT Kharagpur](https://nptel.ac.in/courses/106105152)",
               "Free to learn. ₹1,000 for the optional proctored exam",
               "Not shown",
-              "Online videos and assignments. The IIT Kharagpur course runs 8 weeks. The exam is at a test centre",
-              "No fee to refund unless you take the exam"
+              "Online videos and assignments. The IIT Kharagpur course is 8 weeks; its last listed run was July to September 2026. The exam is at a test centre",
+              "Not shown for the exam fee. Learning is free"
             ]
           ],
           "caption": "Fees as shown on each page on 23 December 2026. The IISc fee is for the September to December 2026 batch. The same course is listed again for January to March 2027, but that listing did not show a fee. We did not include fees from blog posts or listing sites."
         },
         {
           "t": "p",
-          "x": "Notice two things. First, IISc adds GST to both the course fee and the application fee: 18% of ₹15,300 is ₹2,754. Its [fee rules](https://cce.iisc.ac.in/cce-proficience/fees-guidelines/) say the course fee is ₹5,000 per credit plus 18% GST, with ₹300 for each course. Second, the courses are not the same. The IISc course is a single university-level course for graduates. The higher-priced ones are longer programmes with projects and career support. Compare like with like."
+          "x": "Notice two things. First, IISc adds GST to both the course fee and the application fee: 18% of ₹15,300 is ₹2,754. Its [fee rules](https://cce.iisc.ac.in/cce-proficience/fees-guidelines/) say the course fee is ₹5,000 per credit plus 18% GST, with a ₹300 registration fee for each course. Second, the courses are not the same. The IISc course is a single university-level course for graduates. The higher-priced ones are longer programmes with projects and career support. Compare like with like."
         },
         {
           "t": "note",
@@ -153,8 +153,8 @@
         {
           "t": "ul",
           "items": [
-            "**NPTEL.** Free courses from Indian institutes, such as IIT Kharagpur's Introduction to Machine Learning. [The NPTEL home page](https://nptel.ac.in/) says learning is free and the optional proctored exam costs ₹1,000. Enrolment for the January 2027 semester was open when we checked. Search its catalogue for \"machine learning\" and check which courses run this semester.",
-            "**Google's Machine Learning Crash Course.** Google introduced it as [a free, 15-hour self-study course](https://blog.google/technology/developers/machine-learning-crash-course/) and rebuilt it in November 2024. Its [course page](https://developers.google.com/machine-learning/crash-course) lists 12 modules, from linear regression to large language models, and showed no price when we checked.",
+            "**NPTEL.** Free courses from Indian institutes, such as IIT Kharagpur's Introduction to Machine Learning. [The NPTEL home page](https://nptel.ac.in/) says learning is free and the optional proctored exam costs ₹1,000. Enrolment for the January 2027 semester was open when we checked, but the IIT Kharagpur course page did not list a January 2027 run. Search its catalogue for \"machine learning\" and check which courses run this semester.",
+            "**Google's Machine Learning Crash Course.** Google introduced it as [a free, 15-hour self-study course](https://blog.google/technology/developers/machine-learning-crash-course/) and rebuilt it in November 2024. Its [course page](https://developers.google.com/machine-learning/crash-course) lists 12 modules, from linear regression to large language models and ML fairness, and showed no price when we checked.",
             "**Our own free lessons.** Start with [What machine learning really is](/study-materials/ai-machine-learning/what-is-ml/) and [Data comes first](/study-materials/ai-machine-learning/data-first/).",
             "**A plan.** Our guide to [learning machine learning from scratch](/guides/learn-machine-learning-from-scratch/) gives the order to learn things in, and [Python for machine learning](/guides/python-for-machine-learning/) covers the code you need first."
           ]
@@ -203,7 +203,7 @@
       "url": "https://cce.iisc.ac.in/proficience-courses/"
     },
     {
-      "title": "Fees and Guidelines, CCE PROFICIENCE, IISc (checked 23 Dec 2026)",
+      "title": "Fees and Guidelines, CCE PROFICIENCE, IISc (checked 23 Dec 2026; only a stored copy of unknown date could be opened)",
       "url": "https://cce.iisc.ac.in/cce-proficience/fees-guidelines/"
     },
     {
@@ -215,7 +215,7 @@
       "url": "https://www.upgrad.com/artificial-intelligence-course/machine-learning-course-in-bangalore-city"
     },
     {
-      "title": "Machine Learning Program in Bangalore, StackRoute Certified Data Scientist, NIIT (checked 23 Dec 2026)",
+      "title": "Machine Learning Program in Bangalore, StackRoute Certified Data Scientist, NIIT (checked 23 Dec 2026; only a stored copy of unknown date could be opened)",
       "url": "https://www.niit.com/india/machine-learning-program-bangalore"
     },
     {
@@ -231,7 +231,7 @@
       "url": "https://developers.google.com/machine-learning/crash-course"
     },
     {
-      "title": "Our Machine Learning Crash Course goes in depth on generative AI, Google blog, 12 Nov 2024 (checked 23 Dec 2026)",
+      "title": "Our Machine Learning Crash Course goes in depth on generative AI, Google blog, 12 Nov 2024 (checked 23 Dec 2026; stored copy)",
       "url": "https://blog.google/technology/developers/machine-learning-crash-course/"
     }
   ],

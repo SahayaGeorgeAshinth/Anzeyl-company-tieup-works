@@ -13,13 +13,13 @@
   "updated": "2026-12-23",
   "intro": [
     "Fresher Python interviews usually test two things: can you predict what a short piece of code prints, and can you explain why. The common topics are lists and copies, mutable default arguments, `is` versus `==`, scope, and a basic class. Below are 25 short snippets we ran on Python 3.13.18, each with the real output, the wrong answer most people give and the rule that explains it. After that, one class grows step by step through encapsulation, inheritance and polymorphism.",
-    "Many question lists give answers with no output, or output that was never run. Here you can check every line yourself, because every snippet is a complete program."
+    "Every snippet is a complete program, so you can paste it into a file, predict the output and check it yourself."
   ],
   "takeaways": [
     "All 25 snippets were run on Python 3.13.18. The output shown is the real output.",
     "Many of these trick questions are about two names pointing to the same object: aliasing, shared rows, shallow copies and default arguments.",
     "Learn the fix as well as the answer, for example `bag=None` for the mutable default argument.",
-    "and and or return one of the values, not True or False. round() sends halves to the even number.",
+    "`and` and `or` return one of their operands, not always True or False. `round()` sends exact halves to the even number.",
     "Explain OOP with one growing example, like the canteen card, rather than four textbook definitions."
   ],
   "sections": [
@@ -688,7 +688,7 @@
             "Redo every snippet from memory a day later and write the output before you run it.",
             "Change one thing in each snippet, predict the new output, then run it. For example, give `add_item` a `bag=None` default and check the fix.",
             "Explain the canteen card out loud in two minutes, as if the interviewer asked \"explain OOP\". Record yourself once.",
-            "Write three small programs with no help: reverse a string, count words in a sentence with a dictionary, and find the second largest number in a list. Small tasks like these appear on most fresher question lists.",
+            "Write three small programs with no help: reverse a string, count words in a sentence with a dictionary, and find the second largest number in a list. Small tasks like these are common in fresher coding rounds.",
             "If the job post lists SQL, practise it too. Our [SQL interview questions](/guides/sql-interview-questions-freshers/) use one small dataset for 25 tasks."
           ]
         },
@@ -723,27 +723,27 @@
   ],
   "sources": [
     {
-      "title": "Programming FAQ, Python documentation (checked 23 Dec 2026)",
+      "title": "Programming FAQ, Python documentation (stored copy, checked 23 Dec 2026)",
       "url": "https://docs.python.org/3/faq/programming.html"
     },
     {
-      "title": "Built-in Functions, Python documentation (checked 23 Dec 2026)",
+      "title": "Built-in Functions, Python documentation (stored copy, checked 23 Dec 2026)",
       "url": "https://docs.python.org/3/library/functions.html"
     },
     {
-      "title": "Built-in Types, Python documentation (checked 23 Dec 2026)",
+      "title": "Built-in Types, Python documentation (stored copy, checked 23 Dec 2026)",
       "url": "https://docs.python.org/3/library/stdtypes.html"
     },
     {
-      "title": "Expressions, The Python Language Reference (checked 23 Dec 2026)",
+      "title": "Expressions, The Python Language Reference (stored copy, checked 23 Dec 2026)",
       "url": "https://docs.python.org/3/reference/expressions.html"
     },
     {
-      "title": "Floating-Point Arithmetic: Issues and Limitations, Python tutorial (checked 23 Dec 2026)",
+      "title": "Floating-Point Arithmetic: Issues and Limitations, Python tutorial (stored copy, checked 23 Dec 2026)",
       "url": "https://docs.python.org/3/tutorial/floatingpoint.html"
     },
     {
-      "title": "Classes, Python tutorial (checked 23 Dec 2026)",
+      "title": "Classes, Python tutorial (stored copy, checked 23 Dec 2026)",
       "url": "https://docs.python.org/3/tutorial/classes.html"
     }
   ],

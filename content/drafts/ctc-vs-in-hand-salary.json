@@ -12,13 +12,13 @@
   "hold": "A chartered accountant must check the tax figures (Income-tax Act 2025 slabs, standard deduction, section 156 rebate, Finance Act 2026), PF, professional tax and labour-code points before this is public. Checked 23 Dec 2026 against official pages; the EPFO site and Karnataka PT page could not be opened.",
   "updated": "2026-12-23",
   "intro": [
-    "CTC is what the company spends on you in a year. In-hand salary is what reaches your bank each month after PF, professional tax and income tax. In the Example structures below, monthly in-hand came to about 70% to 81% of CTC divided by 12. In our Example ₹6 lakh offer in Bengaluru, that is about ₹40,546 a month, not ₹50,000, with no income tax under the new regime for tax year 2026-27.",
+    "CTC is what the company spends on you in a year. In-hand salary is what reaches your bank each month after PF, professional tax and income tax. In the Example structures below, monthly in-hand came to about 72% to 81% of CTC divided by 12. In our Example ₹6 lakh offer in Bengaluru, that is about ₹40,546 a month, not ₹50,000, with no income tax under the new regime for tax year 2026-27.",
     "Below: an Example offer decoded line by line, the tax and PF rules we used with their sources and dates, a calculator you can fill in with your own letter, and the traps in variable pay and joining bonuses. Tax rules change and a chartered accountant should check them for your case. We could not open every official page, and say which ones."
   ],
   "takeaways": [
     "Only gross salary (basic, HRA, allowances) is paid monthly. Employer PF, gratuity, insurance and variable pay sit in CTC but not in your monthly pay.",
     "In-hand = gross minus your PF, professional tax and income tax. In the Example ₹6 lakh offer that is ₹40,546 a month.",
-    "Tax year 2026-27, new regime: with the ₹75,000 standard deduction and the rebate, a salary up to ₹12.75 lakh pays no income tax.",
+    "Tax year 2026-27, new regime: with the ₹75,000 standard deduction and the rebate, a salary up to ₹12.75 lakh pays no income tax, if salary is your only income.",
     "The PF wage ceiling rose to ₹25,000 a month from 17 Sep 2026. Above that, check whether PF is on full basic or capped.",
     "Variable pay is \"up to\", and joining bonuses often have to be repaid if you leave early. Read both lines.",
     "Ask HR for the monthly split in writing before you accept."
@@ -270,11 +270,11 @@
         },
         {
           "t": "note",
-          "x": "What we could not confirm. The rates are from the Income-tax Act, 2025 pages on the Income Tax Department site and the Finance Bill 2026. We did not open the final Finance Act 2026 text. The EPFO site did not open for us, so the PF rates come from a copy of EPFO's wage ceiling FAQs and KPMG's summary of them. Professional tax differs by state. Surcharge applies only above ₹50 lakh and is left out."
+          "x": "What we could not confirm. The rates are from the Income-tax Act, 2025 pages on the Income Tax Department site and the Finance Bill 2026. We did not open the final Finance Act 2026 text. The EPFO site did not open for us, so the PF rates come from a copy of the wage ceiling FAQs hosted on another site and KPMG's summary of them. The ₹25,000 ceiling and its 17 Sep 2026 start date are confirmed by the government's press release. Professional tax differs by state. Surcharge applies only above ₹50 lakh and is left out."
         },
         {
           "t": "p",
-          "x": "Above a basic of ₹25,000, companies differ. EPFO's FAQs say the statutory contribution may generally be restricted to the ceiling, so some employers deduct PF on ₹25,000 (₹3,000 a month) and some on full basic. Your offer letter's PF line tells you which."
+          "x": "Above a basic of ₹25,000, companies differ. The wage ceiling FAQs say the statutory contribution may generally be restricted to the ceiling, so some employers deduct PF on ₹25,000 (₹3,000 a month) and some on full basic. Your offer letter's PF line tells you which."
         },
         {
           "t": "p",
@@ -312,7 +312,7 @@
         },
         {
           "t": "p",
-          "x": "The same calculation at other CTCs, with the same kind of split (basic half of gross, HRA 40% of basic, variable 10% of CTC, insurance ₹5,000). Monthly in-hand leaves out variable pay, but the tax includes it, as if the full variable is paid."
+          "x": "The same calculation at other CTCs, with the same kind of split (basic half of gross, HRA 40% of basic, variable 10% of CTC, insurance ₹5,000, gratuity 15/26 of monthly basic, employer PF on the same base as yours). Monthly in-hand leaves out variable pay, but the tax includes it, as if the full variable is paid."
         },
         {
           "t": "table",
@@ -331,7 +331,7 @@
               "Full basic",
               "1,637",
               "0",
-              "25,445"
+              "25,444"
             ],
             [
               "6,00,000",
@@ -339,7 +339,7 @@
               "Full basic",
               "2,468",
               "0",
-              "38,450"
+              "38,451"
             ],
             [
               "10,00,000",
@@ -370,11 +370,11 @@
               "1,03,394",
               "Full basic",
               "6,204",
-              "80,453",
-              "90,277"
+              "80,454",
+              "90,278"
             ]
           ],
-          "caption": "Example structures, not real offers. Rounded to the rupee, Karnataka professional tax"
+          "caption": "Example structures, not real offers. Rounded to the rupee. Karnataka professional tax spread evenly as ₹2,500 a year (about ₹208 a month)"
         },
         {
           "t": "p",
@@ -473,7 +473,7 @@
       "url": "https://www.incometaxindia.gov.in/w/section-156-88"
     },
     {
-      "title": "Finance Bill 2026, clause 3, rates for the tax year from 1 April 2026, Income Tax Department (checked 23 Dec 2026)",
+      "title": "Finance Bill 2026, clause 3, rates for the tax year from 1 April 2026, Income Tax Department (stored copy, checked 23 Dec 2026)",
       "url": "https://incometaxindia.gov.in/Budgets%20and%20Bills/2026/Finance_Bill-2026.pdf"
     },
     {
@@ -481,11 +481,11 @@
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310973"
     },
     {
-      "title": "FAQs on revision of the EPFO statutory wage ceiling, EPFO, copy hosted on staffnews.in, Oct 2026 (checked 23 Dec 2026)",
+      "title": "FAQs on revision of the EPFO statutory wage ceiling, copy hosted on staffnews.in, Oct 2026; the copy does not name its issuer (checked 23 Dec 2026)",
       "url": "https://www.staffnews.in/wp-content/uploads/2026/10/EPFO_Wage_Ceiling_FAQs.pdf"
     },
     {
-      "title": "Flash News: FAQs on EPFO wage ceiling limit, KPMG India, 26 Sep 2026 (checked 23 Dec 2026)",
+      "title": "Flash News: FAQs on EPFO wage ceiling limit, KPMG India, 26 Sep 2026 (stored copy, checked 23 Dec 2026)",
       "url": "https://assets.kpmg.com/content/dam/kpmgsites/in/pdf/2026/09/KPMG-Flash-News-FAQs-on-EPFO-Wage-Ceiling-Limit.pdf"
     },
     {
@@ -497,7 +497,7 @@
       "url": "https://labour.gov.in/sites/default/files/faqs_on_labour_codes.pdf"
     },
     {
-      "title": "New Professional Tax slabs for Karnataka effective April 2025, greytHR help, updated 7 Aug 2025 (checked 23 Dec 2026)",
+      "title": "New Professional Tax slabs for Karnataka effective April 2025, greytHR help, updated 7 Aug 2025 (stored copy, checked 23 Dec 2026)",
       "url": "https://greythr.freshdesk.com/support/solutions/articles/1060000142762-what-are-the-new-professional-tax-slabs-for-karnataka-effective-april-2025-"
     },
     {

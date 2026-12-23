@@ -13,7 +13,7 @@
   "updated": "2026-12-23",
   "intro": [
     "A good fresher self-introduction takes about one minute and has five parts: your name and town, what you study now, one or two things you have done that fit the job, one short line about you outside class, and why you want this role. Say facts, not adjectives. \"I kept the sales book for my father's shop in Excel for two years\" says more than \"I am hard working\".",
-    "Below: a fill-in builder you can finish in 10 minutes, five full Example introductions for common fresher situations, a weak introduction edited line by line, and a checklist to record yourself and check the result, with an AI practice prompt that asks you follow-up questions instead of writing your answer for you."
+    "Below: a 10-minute fill-in builder, five full Example introductions, a weak one edited line by line, a record-and-check list, and an AI practice prompt that questions you instead of writing for you."
   ],
   "takeaways": [
     "Aim for about one minute. Write 120 to 160 words, then time yourself saying it.",
@@ -97,11 +97,11 @@
         },
         {
           "t": "note",
-          "x": "Keep the project to one line here. The interviewer will usually ask about it next, and that answer needs its own preparation. See [how to explain your project in an interview](/guides/explain-project-in-interview/)."
+          "x": "The interviewer will usually ask about your project next, so prepare that answer separately with [how to explain your project in an interview](/guides/explain-project-in-interview/)."
         },
         {
           "t": "p",
-          "x": "Our five Example introductions below are 129 to 156 words each, counted with a short script. Read one aloud with a timer. That tells you your own speaking pace, which is better than any rule."
+          "x": "Our five Example introductions below are 129 to 156 words each, leaving out the word Example. We counted them with a short script. Read one aloud with a timer. That tells you your own speaking pace, which is better than any rule."
         }
       ]
     },
@@ -119,7 +119,7 @@
         {
           "t": "copy",
           "label": "Example: BSc Computer Science, no project yet",
-          "x": "Good morning. My name is Arun, and I am from Tiruchirappalli. (Example)\nI am in the final year of BSc Computer Science at a college in Tiruchirappalli, and I will graduate in 2027.\nI have not built a full project yet, so I will be honest about what I do have. I wrote all 30 of our C and Python lab programs myself, and I completed the NPTEL course on Python with a score of 71.\nFor two years I have kept the daily sales book for my father's mobile recharge shop. I moved it from a notebook to Excel, so I can now see each month's total in one minute.\nRight now I am building a small expense tracker in Python, and I plan to put it on GitHub this month.\nI applied for the IT support trainee role because I like fixing problems for people, and the shop taught me to stay calm with customers."
+          "x": "Good morning. My name is Arun, and I am from Tiruchirappalli. (Example)\nI am in the final year of BSc Computer Science at a college in Tiruchirappalli, and I will graduate in 2027.\nI have not built a full project yet, so I will be honest about what I do have. I wrote all 30 of our C and Python lab programs myself, and I completed an NPTEL course on Python with a score of 71.\nFor two years I have kept the daily sales book for my father's mobile recharge shop. I moved it from a notebook to Excel, so I can now see each month's total in one minute.\nRight now I am building a small expense tracker in Python, and I plan to put it on GitHub this month.\nI applied for the IT support trainee role because I like fixing problems for people, and the shop taught me to stay calm with customers."
         },
         {
           "t": "p",
@@ -175,7 +175,7 @@
         },
         {
           "t": "p",
-          "x": "Short sentences are a strength here, not a weakness. Selvi mentions the Tamil-medium schooling once, says what is being done about English, and goes back to the work. Use this if you studied in Tamil, Kannada, Telugu, Hindi or any other medium. Only say you are comfortable in English if you can hold a five-minute conversation. If you can't yet, say you are improving, and practise every day."
+          "x": "Short sentences are a strength here, not a weakness. Selvi mentions the Tamil-medium schooling once, says what is being done about English, and goes back to the work. Use this if you studied in Tamil, Kannada, Telugu, Hindi or any other medium. Only say you are comfortable in English if you can hold a five-minute conversation."
         }
       ]
     },
@@ -201,7 +201,7 @@
           "rows": [
             [
               "Myself Ravi",
-              "Common in Indian English, but not correct English",
+              "Common in Indian English, but not standard English",
               "I am Ravi, or My name is Ravi"
             ],
             [
@@ -299,7 +299,7 @@
         {
           "t": "ul",
           "items": [
-            "Your project: what it does, which part you did, and one problem you solved. Our [project guide](/guides/explain-project-in-interview/) has a two-minute script for this.",
+            "Your project: what it does, which part you did, and one problem you solved.",
             "Your hobby: if you say you read, expect \"what was the last book you read?\". If you say cricket, expect \"what is your role in the team?\".",
             "Your gap or branch change: \"what did you learn in that year?\" or \"why not a mechanical job?\". Have one honest sentence ready.",
             "Why this company: something specific you read on its website or in the job description.",
@@ -308,7 +308,7 @@
         },
         {
           "t": "p",
-          "x": "You don't need a paid course to prepare an introduction. This page, a phone and one friend who will ask you follow-up questions are enough. If you want structured practice for the whole placement process, our [placement preparation course](/courses/aptitude-placement-prep/) covers aptitude and interviews, but it is not needed for this one answer."
+          "x": "You don't need a paid course for this answer. A phone and one friend who asks follow-up questions are enough. For the whole placement process, our [placement preparation course](/courses/aptitude-placement-prep/) covers aptitude and interview practice."
         }
       ]
     }
@@ -337,11 +337,11 @@
   ],
   "sources": [
     {
-      "title": "Self Introduction for Freshers: Best Tips, Examples and Sample Answers for Interviews, Naukri.com blog (checked 23 Dec 2026)",
+      "title": "Self Introduction for Freshers: Best Tips, Examples and Sample Answers for Interviews, Naukri.com blog, updated 29 Sep 2025 (checked 23 Dec 2026; only a stored copy of 9 Dec 2026 could be opened)",
       "url": "https://www.naukri.com/blog/self-introduction-for-freshers/"
     },
     {
-      "title": "Self Introduction for Freshers: Best Tips, Examples and Sample Answers for Interviews, apna.co Career Central (checked 23 Dec 2026)",
+      "title": "Self Introduction for Freshers: Best Tips, Examples and Sample Answers for Interviews, apna.co Career Central, 17 Dec 2025 (checked 23 Dec 2026)",
       "url": "https://apna.co/career-central/self-introduction-for-freshers-interview-tips-examples/"
     }
   ],

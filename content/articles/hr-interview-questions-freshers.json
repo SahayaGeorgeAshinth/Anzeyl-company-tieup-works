@@ -18,7 +18,7 @@
   "takeaways": [
     "Answer in the first sentence, give one true detail, link it to the job, and stop within about 90 seconds.",
     "Drive notices put backlog, gap, location and bond rules in writing. Read yours before the interview and answer to match.",
-    "Never deny a backlog or gap. Your marksheets show it, and companies run background checks.",
+    "Never deny a backlog or gap. Your marksheets show it, and companies can run background checks.",
     "For a bond, ask the length, the exit amount and what it covers before agreeing. A request for a deposit is a warning sign.",
     "For salary, quote the package in the notice or a range you can back up, and remember CTC is not your monthly pay.",
     "Practise out loud with a friend using the 10-point scoring sheet, and rewrite your two weakest answers."
@@ -258,11 +258,11 @@
         },
         {
           "t": "p",
-          "x": "**What it checks:** Whether you will join wherever they post you. Many drives put this in writing. An Infosys off-campus drive letter said the candidate should be willing to relocate to any location, and a Cognizant notice said flexibility on office location and shift timing is mandatory."
+          "x": "**What it checks:** Whether you will join wherever they post you. Many drives put this in writing. An Infosys Campus Recruitment Program eligibility sheet said the candidate should be willing to relocate to any location, and a Cognizant notice said flexibility on office location and shift timing is mandatory."
         },
         {
           "t": "p",
-          "x": "**Weak answer:** \"Yes, anywhere. (Said by someone who will not go.)\" If you say yes and then refuse the posting, you lose the offer and the company remembers it."
+          "x": "**Weak answer:** \"Yes, anywhere. (Said by someone who will not go.)\" If you say yes and then refuse the posting, you can lose the offer."
         },
         {
           "t": "copy",
@@ -292,7 +292,7 @@
         },
         {
           "t": "p",
-          "x": "We do not give legal advice on bonds. Read the full agreement before you sign, and ask your placement officer or a lawyer if a term worries you. A real bond is a promise to stay. If anyone asks you to pay a deposit before joining, stop and read our [offer letter check](/guides/fake-internship-offer-letter-check/). TCS's NQT page says it does not ask candidates to deposit money at any stage."
+          "x": "We do not give legal advice on bonds. Read the full agreement before you sign, and ask your placement officer or a lawyer if a term worries you. A service agreement is about how long you stay. If anyone asks you to pay a deposit before joining, stop and read our [offer letter check](/guides/fake-internship-offer-letter-check/). TCS's NQT page says it does not ask candidates to deposit money at any stage."
         },
         {
           "t": "h3",
@@ -364,7 +364,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Reading answers is not practice. Saying them out loud to someone who scores you is. You need one friend, a phone timer and 40 minutes. One of you is the interviewer, the other answers. Swap after all 15 questions."
+          "x": "Reading answers is not practice. Saying them out loud to someone who scores you is. You need one friend, a phone timer and about an hour: 15 answers each at 45 to 90 seconds is 22 to 45 minutes of talking, plus scoring. One of you is the interviewer, the other answers. Swap after all 15 questions."
         },
         {
           "t": "ol",
@@ -413,7 +413,7 @@
     ],
     [
       "Should I lie about a backlog or a gap?",
-      "No. Your marksheets show backlogs and dates show gaps, and many companies do background verification. Say it in one line, say what you did about it, and move on."
+      "No. Your marksheets show backlogs and dates show gaps, and companies can run background verification. Say it in one line, say what you did about it, and move on."
     ],
     [
       "Is it okay to say no to relocation?",
@@ -454,7 +454,7 @@
       "url": "https://naukri.com/campus/career-guidance/hr-interview-questions-answers-for-freshers-and-experienced"
     },
     {
-      "title": "HR Interview Questions for Freshers: 32 With Sample Answers, Masai School (checked 23 Dec 2026)",
+      "title": "HR Interview Questions for Freshers: 32 With Sample Answers, Masai School, updated 23 Dec 2026 (checked 23 Dec 2026)",
       "url": "https://www.masaischool.com/resources/hr-interview-questions-for-freshers/"
     }
   ],

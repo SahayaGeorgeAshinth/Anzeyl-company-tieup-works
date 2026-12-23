@@ -13,7 +13,7 @@
   "updated": "2026-12-23",
   "intro": [
     "Explain your project in about two minutes, in this order: what it is in one line, the problem and who had it, what it does, the tools and why, your own part, one hard problem you solved, the honest result, and what you would do next. Say \"I\" for your own work and name what others did. If you used AI tools, say which parts. The interviewer will spend the next ten minutes on follow-up questions, so prepare those more than the speech.",
-    "Below: a fill-in two-minute script, the same script filled for one Example project, exact wording for team projects, 15 follow-up questions with honest sample answers (with SQL and Python we ran), and how to talk truthfully about code an AI tool wrote."
+    "Below: a fill-in script, the same script filled for one Example project, wording for team projects, 15 follow-up questions with honest sample answers (with SQL and Python we ran), and how to talk truthfully about code an AI tool wrote."
   ],
   "takeaways": [
     "Two minutes, eight parts. Spend the most time on your own part and one hard problem.",
@@ -29,7 +29,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "The guides ranking for this search give similar steps: overview, problem, your role, challenges, results. GUVI suggests [one to two minutes](https://www.guvi.in/blog/how-to-explain-a-project-in-an-interview/) for the first explanation, and Placement Preparation suggests [two to three minutes](https://www.placementpreparation.io/blog/how-to-explain-a-project-in-an-interview/). None of them gives a bank of follow-up questions with answers, or says how to talk about AI-written code. This page does both."
+          "x": "The guides ranking for this search give similar steps: overview, problem, your role, challenges, results. GUVI suggests [one to two minutes](https://www.guvi.in/blog/how-to-explain-a-project-in-an-interview/) for the first explanation, and Placement Preparation suggests [two to three minutes](https://www.placementpreparation.io/blog/how-to-explain-a-project-in-an-interview/). None of the three guides we read gives follow-up questions with answers, or says how to talk about AI-written code. This page does both."
         },
         {
           "t": "table",
@@ -192,10 +192,10 @@
           "t": "ul",
           "items": [
             "**5. Show me one query you wrote.** \"This is the warden's overdue list: open complaints older than three days, counted by category.\" (The query and its real output are below.)",
-            "**6. How did you store passwords?** \"As hashes, never as plain text. I used `generate_password_hash` and, at login, `check_password_hash`, which come with Flask. I followed the official Flask tutorial, which says [passwords should never be stored in the database directly](https://flask.palletsprojects.com/en/stable/tutorial/views/).\"",
+            "**6. How did you store passwords?** \"As hashes, never as plain text. I used `generate_password_hash` from Werkzeug, which Flask is built on, and `check_password_hash` at login, as the official Flask tutorial does. The tutorial says [passwords should never be stored in the database directly](https://flask.palletsprojects.com/en/stable/tutorial/views/).\"",
             "**7. What was the hardest bug?** \"In the trial, some old complaints never showed up in the overdue list. An early form had saved dates as 10/12/2026 instead of 2026-12-10. SQLite's date functions don't understand the first format and return nothing for it, so the query skipped those rows. I made the app save one format, YYYY-MM-DD, and fixed the old rows. Now I check date formats first when a date query looks wrong.\" (We checked: on SQLite 3.45.1, `julianday('10/12/2026')` returns NULL.)",
             "**8. How did you test it?** \"Honestly, mostly by hand. I kept a list of 20 steps and went through it before each change. The students in the trial found 6 more bugs. We had no automatic tests, and that is the first thing I would add.\"",
-            "**9. What would happen if the whole college used it?** \"I haven't tested that, so I can only say what I would check. SQLite's own documentation says it [allows only one writer at any instant](https://www.sqlite.org/whentouse.html). Writes are quick, so a hostel block is fine, but with many students filing at once I would move to a client-server database. I would also add an index on the status column. On a small test table, SQLite's query plan changed from scanning the whole table to using the index.\"",
+            "**9. What would happen if the whole college used it?** \"I haven't tested that, so I can only say what I would check. SQLite's own documentation says it [allows only one writer at any instant](https://www.sqlite.org/whentouse.html). Writes are quick, so a hostel block is fine, but with many students filing at once I would move to a client-server database. I would also add an index on the status and created date. On a small test table, SQLite's query plan changed from scanning the whole table to using the index.\"",
             "**10. How did you protect against SQL injection?** \"Every query uses `?` placeholders, so what a user types is treated as data, not as SQL. I tried what happens without them.\" (The test is below. Our lesson on [never trusting user input](/study-materials/full-stack-web-development/never-trust-input/) explains more.)"
           ]
         },
@@ -236,7 +236,7 @@
         {
           "t": "ul",
           "items": [
-            "**11. Did you use AI tools?** \"Yes. I used ChatGPT for the first draft of the page layout, and to explain one Flask session error. I wrote the database part and the duplicate check myself. When I used its layout, I removed parts we did not need and changed the form so it matched our tables.\" (More on this below.)",
+            "**11. Did you use AI tools?** \"Yes, for the first draft of the page layout and to explain one Flask session error. From its layout, I removed parts we did not need and changed the form to match our tables. The database part and the duplicate check are my own.\" (More on this below.)",
             "**12. What would you do differently?** \"Three things. Write tests from the first week. Agree on one date format before writing any code. And use Git branches from the start. We shared zip files for the first month and lost one day's work.\"",
             "**13. Is it live? Who uses it now?** \"Not now. It ran on a lab computer for the two-week trial. After that the warden went back to the register, because nobody was given the job of keeping it running. I learned that a project needs an owner after it is built, not only a builder.\"",
             "**14. Did your team disagree on anything?** \"Yes, on whether students should see each other's complaints. I wanted it, to cut duplicates. Kavya was worried about privacy. We agreed to show the room and category, but not the student's name. I think that was better than my first idea.\"",
@@ -320,7 +320,7 @@
   "faq": [
     [
       "How long should I take to explain my project?",
-      "About two minutes for the first explanation. GUVI suggests one to two minutes, and Placement Preparation two to three. Keep a 30-second version for HR rounds, and let the follow-up questions carry the rest."
+      "About two minutes for the first explanation. TalentSprint also suggests keeping a 30-second version, which suits HR rounds. Let the follow-up questions carry the rest."
     ],
     [
       "What if my project is very simple?",
@@ -333,10 +333,6 @@
     [
       "Will saying I used ChatGPT hurt my chances?",
       "We can't promise how any company will judge it. Saying exactly what you used it for, and showing you understood and checked the result, is honest and easy to defend. Hiding it and then failing a follow-up question is far worse."
-    ],
-    [
-      "What if I can't answer a question about my own project?",
-      "Say so plainly, say what you do know, and say how you would find out. Then go back to your project before the next interview and close that gap."
     ]
   ],
   "sources": [

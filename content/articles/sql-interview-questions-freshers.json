@@ -13,7 +13,7 @@
   "updated": "2026-12-23",
   "intro": [
     "Fresher SQL interviews keep returning to the same few skills: GROUP BY with HAVING, NULLs, subqueries such as the second highest salary, window functions for running totals and ranking, and finding duplicates. The best way to prepare is to run every question on one small dataset, so you can check your own answers. Below is a dataset script and 25 tasks, each run on SQLite 3.45.1 with the real output and a short explanation you can say out loud.",
-    "Most question lists ranking for this search explain SQL terms but show no data and no output, so you cannot test yourself. Here every answer is printed exactly as SQLite returned it."
+    "Every answer below is printed exactly as SQLite returned it, so you can run the same query and check yourself."
   ],
   "takeaways": [
     "All 25 tasks were run on SQLite 3.45.1. The output shown is the real output.",
@@ -304,7 +304,7 @@
         },
         {
           "t": "p",
-          "x": "**Say it like this:** \"I find each city's top salary in a subquery. Then I return everyone whose city and salary both match, so ties are kept.\" The first query is the trap. SQLite allows `name` without grouping on it, and the [SQLite SELECT page](https://www.sqlite.org/lang_select.html) says it then takes the value from a row that has the maximum, but with a tie \"the choice is arbitrary\". Here it showed Asha and missed Fatima. MySQL rejects that query by default: its [GROUP BY handling page](https://dev.mysql.com/doc/refman/8.4/en/group-by-handling.html) says ONLY_FULL_GROUP_BY is on by default and refuses non-grouped columns like this."
+          "x": "**Say it like this:** \"I find each city's top salary in a subquery. Then I return everyone whose city and salary both match, so ties are kept.\" The first query is the trap. SQLite allows `name` without grouping on it, and the [SQLite SELECT page](https://www.sqlite.org/lang_select.html) says it then takes the value from a row that has the maximum, but with a tie \"the choice is arbitrary\". Here it showed Asha and missed Fatima, and nothing says the next run or another SQLite version will pick the same person. MySQL rejects that query by default: its [GROUP BY handling page](https://dev.mysql.com/doc/refman/8.4/en/group-by-handling.html) says ONLY_FULL_GROUP_BY is on by default and refuses non-grouped columns like this."
         },
         {
           "t": "h3",
@@ -569,12 +569,12 @@
         {
           "t": "code",
           "lang": "text",
-          "x": "(1 row changed)\n\nrows_left\n---------\n12",
+          "x": "rows_left\n---------\n12",
           "caption": "Output on SQLite 3.45.1"
         },
         {
           "t": "p",
-          "x": "**Say it like this:** \"For each group of identical rows I keep the smallest id and delete the others.\" The table goes from 13 rows to 12. The NULL trap from task 13 cannot hit here, because `MIN(id)` never returns NULL, and the walk-in sale keeps its row because NULLs group together. In an interview, add that you would run the SELECT from task 24 first, and on real data take a backup or use a transaction before any DELETE."
+          "x": "**Say it like this:** \"For each group of identical rows I keep the smallest id and delete the others.\" The DELETE removes one row, sale 6, so the table goes from 13 rows to 12. The NULL trap from task 13 cannot hit here, because `MIN(id)` never returns NULL, and the walk-in sale keeps its row because NULLs group together. In an interview, add that you would run the SELECT from task 24 first, and on real data take a backup or use a transaction before any DELETE."
         }
       ]
     },
@@ -595,7 +595,7 @@
           "rows": [
             [
               "A column that is neither grouped nor aggregated (task 12)",
-              "Allowed. With MAX or MIN it takes the value from a maximum row, any one of them if tied",
+              "Allowed. With MAX or MIN it takes the value from a maximum row, an arbitrary one if tied",
               "MySQL 8.4 rejects it by default, because ONLY_FULL_GROUP_BY is on"
             ],
             [
@@ -649,7 +649,7 @@
     ],
     [
       "Do freshers get asked window functions?",
-      "They appear on some of the longer question lists ranking for this search. If the role mentions data analysis, learn tasks 16 to 19 well enough to explain how ties are ranked."
+      "It depends on the role. If the job post mentions data analysis or reporting, expect them, and learn tasks 16 to 19 well enough to explain how ties are ranked."
     ],
     [
       "What is the most common SQL trick question?",
@@ -666,27 +666,26 @@
   ],
   "sources": [
     {
-      "title": "Window Functions, SQLite documentation (checked 23 Dec 2026)",
+      "title": "Window Functions, SQLite documentation (stored copy, checked 23 Dec 2026)",
       "url": "https://www.sqlite.org/windowfunctions.html"
     },
     {
-      "title": "SELECT, SQLite documentation (checked 23 Dec 2026)",
+      "title": "SELECT, SQLite documentation (stored copy, checked 23 Dec 2026)",
       "url": "https://www.sqlite.org/lang_select.html"
     },
     {
-      "title": "MySQL Handling of GROUP BY, MySQL 8.4 Reference Manual (checked 23 Dec 2026)",
+      "title": "MySQL Handling of GROUP BY, MySQL 8.4 Reference Manual (stored copy of 24 Oct 2026, checked 23 Dec 2026)",
       "url": "https://dev.mysql.com/doc/refman/8.4/en/group-by-handling.html"
     },
     {
-      "title": "Subquery Expressions, PostgreSQL 19 documentation (checked 23 Dec 2026)",
+      "title": "Subquery Expressions, PostgreSQL 19 documentation (stored copy, checked 23 Dec 2026)",
       "url": "https://www.postgresql.org/docs/19/functions-subquery.html"
     }
   ],
   "related": [
     "sql-for-beginners",
-    "sql-joins-practice-questions",
     "python-interview-questions-freshers",
     "how-to-become-a-data-analyst",
-    "data-analyst-projects-for-resume"
+    "campus-placement-preparation-plan"
   ]
 }
