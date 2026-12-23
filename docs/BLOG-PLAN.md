@@ -12,26 +12,28 @@ Read first: `CLAUDE.md`, `HANDOFF.md`, `docs/ARTICLES.md` (format and quality ba
 | Group | Articles | Work left |
 |---|---|---|
 | Live guides in `content/articles/` from before | 8 | Strengthen and re-check |
-| New, checked and moved to `content/articles/` by 23 Dec | 18 | None |
-| Drafts in `content/drafts/` | 9 | Independent fact-check, then move |
+| New, checked and moved to `content/articles/` by 23 Dec | 26 | None |
+| On hold in `content/drafts/` | 1 | `tally-with-claude-or-chatgpt`: needs a test on a real Tally system |
 | In `content/topics.json`, not written (skip `later`) | 69 (14 business, 55 student) | Write and check |
 | New topics | 96 | Research, choose, write and check |
 
-8 + 18 + 9 + 69 + 96 = 200.
+8 + 26 + 1 + 69 + 96 = 200.
 
 ## Who edits what
 
 - Duet owns `content/articles/`, `content/drafts/`, `content/topics.json` and `content/release.json` until this plan is finished.
-- The one exception is the 18 drafts in step 1. Otherwise Claude Code on the Mac does not touch those files in that time.
+- The one exception is the six topics named in step 2. Otherwise Claude Code on the Mac does not touch those files in that time.
   It keeps the site code, API, infra and design.
 - If an article needs a code change (a new block type, a broken page), write it under "Needs code" in HANDOFF.md.
 - Start by merging `origin/main`, then `origin/claude-code`, into `claude-cloud`. Never push to the other branch or to main.
 
 ## Order of work
 
-1. **Check the remaining drafts.** Claude Code on the Mac took these 18 on 23 Dec 2026, so Duet starts at step 2 and leaves
-   `content/drafts/` files that were there on that date alone.
+1. **Check the remaining drafts.** Done on 23 Dec 2026 by Claude Code on the Mac: 26 passed, 1 is on hold.
 2. **Write the 14 business topics.** They are the closest to a project enquiry. Start with the cost articles and the WhatsApp ones.
+   Claude Code on the Mac took these six on 23 Dec 2026, so Duet leaves them: `custom-software-development-cost-india`,
+   `website-development-cost-small-business-india`, `how-to-choose-software-company-bangalore`, `whatsapp-business-api-charges-india`,
+   `ai-chatbot-cost-india`, `software-agreement-source-code-ownership-india`. Duet takes the other 8.
 3. **Write the 55 student topics**, in this order: scam checks, finding an internship, placement tests, resume and job search,
    interviews, course fees and offers, then the AI, coding, data and project ones.
 4. **Strengthen the 8 older guides** to the same bar.

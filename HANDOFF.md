@@ -11,12 +11,12 @@ it before you stop. The rules are in CLAUDE.md.
 - **Branch:** `claude-code`. The site build is finished and reviewed. 132 API and 63 web tests, types and the production build pass.
 - **Exact next steps:**
   1. **Cloud Claude, branch `claude-cloud`:** follow `docs/BLOG-PLAN.md`. Merge `origin/main` and `origin/claude-code` in first. It owns
-     `content/articles/`, `content/drafts/`, `content/topics.json` and `content/release.json` until the plan is finished. First job: step 2, the 14 business topics.
-     The 18 drafts of step 1 are being fact-checked by Claude Code on the Mac (claimed 23 Dec 2026, 02:20 UTC, 07:50 IST).
+     `content/articles/`, `content/drafts/`, `content/topics.json` and `content/release.json` until the plan is finished. First job: step 2, but only the 8 business topics
+     that the plan leaves to Duet. Claude Code on the Mac is writing the other six (claimed 23 Dec 2026, 02:46 UTC, 08:16 IST).
   2. **Claude Code, branch `claude-code`:** does not edit those files. Watches the cloud pull request, answers "Needs code", and reviews a sample
      and the full build when the pull request says ARTICLES FINISHED. After any page change, run `npm run preview:page`.
-- **Articles:** 18 of 200 checked (plus the 8 older guides, still to be strengthened), 0 on hold, 9 drafted and being checked on the Mac, 69 planned and not written, 96 still to be chosen.
-  `order` in `content/release.json` is now set for these 26. Duet adds new ones at the end.
+- **Articles:** 26 of 200 checked (plus the 8 older guides, still to be strengthened), 1 on hold (`tally-with-claude-or-chatgpt`: test it on a real Tally system, and ask Tally about its own AI connector), 69 planned and not written, 96 still to be chosen.
+  `order` in `content/release.json` lists these 34. Duet adds new ones at the end.
 - **Known and left alone:** sign-up says when an email already has an account; login guesses sent at the same instant can pass the limit of 5;
   old enquiries are never deleted automatically. The deploy has never run on a real AWS account: try one enquiry, login and reset after the first one.
 - **Waits for Anzeyl:** the facts sheet in `docs/GROWTH.md` section 6, the real syllabus, how long to keep enquiries, and a lawyer's look at the

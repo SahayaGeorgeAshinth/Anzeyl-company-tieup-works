@@ -10,9 +10,9 @@
   "service": "website-development",
   "topic": "Hotel booking website",
   "hold": null,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": [
-    "A hotel booking website pays for itself only if it moves enough room nights away from the OTAs (online travel agencies such as MakeMyTrip and Booking.com) to cover its monthly costs. In our 20-room example, the first 26 nights moved each month only pay for ads, software and upkeep. Savings start after that.",
+    "A hotel booking website pays for itself only if it moves enough room nights away from the OTAs (online travel agencies such as MakeMyTrip and Booking.com) to cover its monthly costs. In our 20-room example, about the first 26 nights moved each month only pay for ads, software and upkeep. Savings start after that.",
     "So the question is not \"18% commission or zero?\" It is \"how many guests will really book direct?\" Put your own numbers in the sheet below before you ask anyone for a website quote."
   ],
   "takeaways": [
@@ -72,11 +72,11 @@
         },
         {
           "t": "p",
-          "x": "**GST.** Since 22 September 2025, rooms up to ₹7,500 a night carry [5% GST and the hotel cannot claim input tax credit](https://www.caclubindia.com/news/finance-ministry-clarifies-hotels-up-to-rs-7500-tariff-to-pay-5-percent-gst-without-itc-25462.asp). Some guides still show the old 12%. The OTA adds [18% GST to its commission](https://www.taxaj.com/learn/gst-on-hotel-room-tariff-after-gst-2-0/), and for these rooms that GST normally stays with you: 18% x 1.18 = 21.24%. Above ₹7,500 credit may be available. Ask your accountant which case you are in."
+          "x": "**GST.** Since 22 September 2025, rooms up to ₹7,500 a night carry [5% GST without input tax credit](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2167151), and the hotel cannot choose 18% with credit instead. Some guides still show the old 12%. The OTA adds [18% GST to its commission](https://www.taxaj.com/learn/gst-on-hotel-room-tariff-after-gst-2-0/), and for these rooms that GST is normally your cost: 18% x 1.18 = 21.24%. Above ₹7,500 credit may be available. Ask your accountant which case you are in."
         },
         {
           "t": "p",
-          "x": "**Gateway.** [Razorpay's listed fee](https://razorpay.com/pricing/) is 2% plus GST for most domestic payments, which is 2.36%. It also shows a 90-day free offer for new accounts. Do not build your plan on an offer. Our guide to [payment gateway and UPI charges](/business-guides/upi-payment-gateway-charges-website/) covers the rest."
+          "x": "**Gateway.** [Razorpay's listed fee](https://razorpay.com/pricing/) is 2% plus GST for most domestic payments, which is 2.36%. It also shows a 90-day free offer for new accounts. Do not build your plan on an offer. NPCI, which runs UPI, also plans a 0.4% merchant fee on UPI payments above ₹2,000. It [put this off on 13 October 2026](https://www.npci.org.in/uploads/FA_Qs_Merchant_Discount_Rate_MDR_on_Select_UPI_P2_M_Transactions_Updated_15_October_2026_a1f433513f.pdf) to a date to be announced, and we found no date on 23 December 2026. Ask your gateway if its 2% will change when the fee starts. Our guide to [payment gateway and UPI charges](/business-guides/upi-payment-gateway-charges-website/) covers the rest."
         }
       ]
     },
@@ -195,11 +195,11 @@
         },
         {
           "t": "p",
-          "x": "Each night that moves leaves about ₹420, not the full ₹637 of commission and GST. With ₹11,000 of monthly costs, you need 26 moved nights just to stand still."
+          "x": "Each night that moves leaves about ₹420, not the full ₹637 of commission and GST. With ₹11,000 of monthly costs, you need about 26 moved nights just to stand still."
         },
         {
           "t": "p",
-          "x": "Now drop the ads. At 15% moved, the ₹4,874 becomes ₹10,874, and the build is paid back in about 9 months. This is why repeat guests matter most. They already know you, so they cost nothing to reach."
+          "x": "Now drop the ads. At 15% moved, the ₹4,874 becomes ₹10,874, and the build is paid back in about 9 months. This is why repeat guests matter most. They already know you, so you may not need ads to reach them."
         },
         {
           "t": "note",
@@ -212,7 +212,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Few sellers publish prices. These are the ones we could open. They are single sellers' figures, not market averages."
+          "x": "These are figures from three companies that sell these services, not market averages."
         },
         {
           "t": "table",
@@ -238,7 +238,7 @@
               "[A Lucknow software firm](https://codingclave.com/blog/hotel-channel-manager-software-india-2026)"
             ]
           ],
-          "caption": "Checked 22 December 2026. Taxes are extra."
+          "caption": "Checked 23 December 2026. Ask each seller if GST is extra."
         },
         {
           "t": "p",
@@ -251,7 +251,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Your website and the OTAs must share one count of rooms. There are two ways to connect them. A calendar link (iCal) is free, but one [channel software company](https://www.hostfully.com/blog/sync-booking-com-airbnb-calendars/) says it refreshes only every one to four hours. A channel manager sends changes within seconds or minutes. For a hotel with several rooms of each type on two or more OTAs, use a channel manager."
+          "x": "Your website and the OTAs must share one count of rooms. There are two ways to connect them. A calendar link (iCal) is free, but one [channel software company](https://www.hostfully.com/blog/sync-booking-com-airbnb-calendars/) says it refreshes only every one to four hours. It says a channel manager sends changes in near real time. For a hotel with several rooms of each type on two or more OTAs, use a channel manager."
         },
         {
           "t": "table",
@@ -339,7 +339,7 @@
         },
         {
           "t": "p",
-          "x": "Keep the OTAs. They bring people who have never heard of you, and no small website can replace that."
+          "x": "Keep the OTAs. They bring people who have never heard of you, and a small website is unlikely to replace that."
         }
       ]
     },
@@ -365,7 +365,7 @@
   "faq": [
     [
       "How much commission do OTAs charge hotels in India?",
-      "It depends on your contract, city, offers and paid visibility. Published figures mostly fall between 15% and 30%. Your own monthly statement is the only number to use for a decision. Add GST on the commission if you cannot claim it."
+      "It depends on your contract, city, offers and paid visibility. Cloudbeds puts it at 15% to 30% or more worldwide, not only in India. Your own monthly statement is the only number to use for a decision. Add GST on the commission if you cannot claim it."
     ],
     [
       "Do I need a channel manager if I have a booking engine?",
@@ -373,64 +373,68 @@
     ],
     [
       "Can I offer a lower price on my own website?",
-      "Check the price rules in each OTA contract first. Many hotels give a perk, or a price only for past guests, and avoid a lower public price. If a clause is unclear, ask the OTA in writing."
+      "Check the price rules in each OTA contract first. If they allow it, a perk or a price only for past guests avoids showing a lower public price. If a clause is unclear, ask the OTA in writing."
     ],
     [
       "Will a website bring new guests by itself?",
-      "Rarely at first. In the early months most direct bookings come from past guests, referrals and people who saw you on an OTA or on Google Maps and then looked for your site."
+      "Do not plan on it. A new site needs ads, a good Google listing or people who already know your hotel's name. Start with past guests, and count any new ones as a bonus."
     ]
   ],
   "sources": [
     {
-      "title": "MakeMyTrip fiscal 2027 second quarter results, 26 October 2026, SEC filing (checked 22 Dec 2026)",
+      "title": "MakeMyTrip fiscal 2027 second quarter results, 26 October 2026, SEC filing (checked 23 Dec 2026)",
       "url": "https://www.sec.gov/Archives/edgar/data/0001495153/000119312526430976/mmyt-ex99_1.htm"
     },
     {
-      "title": "A guide to OTA commission rates, Cloudbeds (checked 22 Dec 2026)",
+      "title": "A guide to OTA commission rates, Cloudbeds (checked 23 Dec 2026)",
       "url": "https://www.cloudbeds.com/online-travel-agencies/commissions/"
     },
     {
-      "title": "Hotels up to Rs 7,500 to pay 5% GST without ITC, CAclubindia (checked 22 Dec 2026)",
-      "url": "https://www.caclubindia.com/news/finance-ministry-clarifies-hotels-up-to-rs-7500-tariff-to-pay-5-percent-gst-without-itc-25462.asp"
+      "title": "FAQs-2 on the 56th GST Council decisions, questions 6 and 7, Press Information Bureau (checked 23 Dec 2026)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2167151"
     },
     {
-      "title": "GST on hotel room tariff after GST 2.0, TaxAJ (checked 22 Dec 2026)",
+      "title": "GST on hotel room tariff after GST 2.0, TaxAJ (checked 23 Dec 2026)",
       "url": "https://www.taxaj.com/learn/gst-on-hotel-room-tariff-after-gst-2-0/"
     },
     {
-      "title": "Pricing, Razorpay (checked 22 Dec 2026)",
+      "title": "Pricing, Razorpay (checked 23 Dec 2026)",
       "url": "https://razorpay.com/pricing/"
     },
     {
-      "title": "Hotel and guesthouse website design, Prateeksha Web Design (checked 22 Dec 2026)",
+      "title": "FAQs: MDR on select UPI (P2M) transactions, updated 15 October 2026, NPCI (checked 23 Dec 2026)",
+      "url": "https://www.npci.org.in/uploads/FA_Qs_Merchant_Discount_Rate_MDR_on_Select_UPI_P2_M_Transactions_Updated_15_October_2026_a1f433513f.pdf"
+    },
+    {
+      "title": "Hotel and guesthouse website design, Prateeksha Web Design (checked 23 Dec 2026)",
       "url": "https://prateeksha.com/blog/hotel-guesthouse-website-design-mumbai"
     },
     {
-      "title": "Hotel management software cost in India, MyHotelLine (checked 22 Dec 2026)",
+      "title": "Hotel management software cost in India, MyHotelLine (checked 23 Dec 2026)",
       "url": "https://www.myhotelline.com/blog/how-much-does-hotel-management-software-cost-in-india"
     },
     {
-      "title": "Hotel channel manager software in India, Codingclave (checked 22 Dec 2026)",
+      "title": "Hotel channel manager software in India, Codingclave (checked 23 Dec 2026)",
       "url": "https://codingclave.com/blog/hotel-channel-manager-software-india-2026"
     },
     {
-      "title": "Troubleshooting overbookings, Booking.com Connectivity (checked 22 Dec 2026)",
+      "title": "Troubleshooting overbookings, Booking.com Connectivity (checked 23 Dec 2026)",
       "url": "https://developers.booking.com/connectivity/docs/con-faq-reservations-troubleshooting-overbookings"
     },
     {
-      "title": "How to sync Booking.com and Airbnb calendars, Hostfully (checked 22 Dec 2026)",
+      "title": "How to sync Booking.com and Airbnb calendars, Hostfully (checked 23 Dec 2026)",
       "url": "https://www.hostfully.com/blog/sync-booking-com-airbnb-calendars/"
     },
     {
-      "title": "About hotel free booking links, Google (checked 22 Dec 2026)",
+      "title": "About hotel free booking links, Google (checked 23 Dec 2026)",
       "url": "https://support.google.com/hotelprices/answer/10472393?hl=en"
     },
     {
-      "title": "CCI order on MakeMyTrip, Goibibo and OYO, Press Information Bureau (checked 22 Dec 2026)",
+      "title": "CCI order on MakeMyTrip, Goibibo and OYO, Press Information Bureau (checked 23 Dec 2026)",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1869330"
     },
     {
-      "title": "Delhi High Court on MakeMyTrip and the NCLAT order, Inc42 (checked 22 Dec 2026)",
+      "title": "Delhi High Court on MakeMyTrip and the NCLAT order, Inc42 (checked 23 Dec 2026)",
       "url": "https://inc42.com/buzz/cci-penalty-delhi-hc-dismisses-makemytrip-petition-nclat-order/"
     }
   ],
