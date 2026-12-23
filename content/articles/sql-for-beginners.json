@@ -1,0 +1,112 @@
+{
+  "slug": "sql-for-beginners",
+  "audience": "student",
+  "cluster": "Data analytics",
+  "title": "SQL for beginners: the queries that cover most jobs",
+  "seo": "SQL for Beginners: Queries You Will Use",
+  "description": "Learn the SQL queries analysts and developers use every day: SELECT, WHERE, ORDER BY, GROUP BY and JOIN, with simple examples and practice tips.",
+  "query": "sql for beginners: the queries that cover most jobs",
+  "course": "data-analytics",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-21",
+  "intro": [
+    "SQL is how you ask a database a question. It's one of the most useful skills for data analysts, developers and even managers, and the core of it fits in a single afternoon of reading.",
+    "This guide covers the handful of queries that make up most day-to-day work. The examples use a simple orders table with columns for order id, customer, city, amount and date."
+  ],
+  "takeaways": [
+    "SELECT, WHERE, ORDER BY, GROUP BY and JOIN cover most real queries.",
+    "Always start from the question, then write the query.",
+    "Check row counts after every JOIN so you don't double-count."
+  ],
+  "sections": [
+    {
+      "h": "SELECT: choose the columns",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "SELECT picks which columns you want and FROM says which table. SELECT customer, amount FROM orders returns two columns for every order. Avoid SELECT * in real work; naming columns makes queries faster and clearer."
+        }
+      ]
+    },
+    {
+      "h": "WHERE: filter the rows",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "WHERE keeps only the rows that match a condition. WHERE city = 'Bengaluru' AND amount > 1000 returns large orders from Bengaluru. Use IN for a list of values, BETWEEN for ranges and LIKE for text patterns."
+        }
+      ]
+    },
+    {
+      "h": "ORDER BY and LIMIT: sort and trim",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "ORDER BY amount DESC sorts the biggest orders first, and LIMIT 10 keeps the top ten. Together they answer questions like \"who are our ten biggest customers?\""
+        }
+      ]
+    },
+    {
+      "h": "GROUP BY: totals and averages",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "GROUP BY is where SQL becomes powerful. SELECT city, SUM(amount) FROM orders GROUP BY city gives total sales per city. Swap SUM for COUNT, AVG, MIN or MAX to answer different questions."
+        },
+        {
+          "t": "p",
+          "x": "To filter on a total, use HAVING, not WHERE. HAVING SUM(amount) > 50000 keeps only cities above that total."
+        }
+      ]
+    },
+    {
+      "h": "JOIN: combine tables",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Real data is split across tables: customers in one, orders in another. JOIN connects them on a shared column, such as customer id. An INNER JOIN keeps only rows that match in both tables. A LEFT JOIN keeps every row from the first table, even when there's no match, which is how you find customers who have never ordered."
+        },
+        {
+          "t": "p",
+          "x": "After any JOIN, check the row count. If it suddenly doubled, you've joined on a column that isn't unique, and your totals will be wrong."
+        }
+      ]
+    },
+    {
+      "h": "How to practise",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Write the question in plain English first: \"total sales per city this month\".",
+            "Find the table and columns that hold the answer.",
+            "Build the query one clause at a time, running it after each step.",
+            "Check the result against something you know, like a total from a report."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Our lesson [SQL basics](/study-materials/data-analytics/sql-basics/) has worked examples, and the [data analytics practice questions](/practice/data-analytics/) test you with instant answers."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is SQL hard to learn?",
+      "No. The core commands read almost like English, and most beginners can write useful queries within a week of practice. Joins and grouping take a little longer to feel natural."
+    ],
+    [
+      "Which database should I practise SQL on?",
+      "Any of PostgreSQL, MySQL or SQLite. The basic queries are nearly identical across them. SQLite needs no setup, so it's the easiest place to start."
+    ],
+    [
+      "Do data analysts need SQL?",
+      "Yes. Almost every data analyst job asks for SQL, because most company data lives in databases rather than spreadsheets."
+    ]
+  ],
+  "sources": [],
+  "related": []
+}

@@ -2,7 +2,8 @@
 import { useVisible } from "./useVisible";
 import { useEffect, useRef, useState } from "react";
 
-const STEPS = ["Course enrolled", "128 questions practised", "3 mock tests above 80%", "Internship interview"];
+// A plan a student can follow with what is on this site. It promises no interview, place or result.
+const STEPS = ["Lessons read", "Practice set finished", "Mock test reviewed", "First project finished"];
 export function Pass() {
   const [n, setN] = useState(0);
   const ref = useRef<HTMLDivElement>(null);
@@ -29,10 +30,10 @@ export function Pass() {
   }, [visible]);
   const pct = Math.round((n / STEPS.length) * 100);
   return (
-    <div ref={ref} className="pass" aria-label="Sample internship pass">
-      <div className="top"><span>Anzeyl internship pass</span><span className="ex">Example</span></div>
+    <div ref={ref} className="pass" aria-label="Example study plan">
+      <div className="top"><span>Anzeyl study plan</span><span className="ex">Example</span></div>
       <p className="nm">Priya S.</p><p className="tr">AI and machine learning track</p>
-      <ul>{STEPS.map((s, i) => <li key={s} className={`${i === STEPS.length - 1 ? "last" : ""}${i < n ? " dn" : ""}`}>{s}<em>{i === STEPS.length - 1 ? "Unlocked" : "Done"}</em></li>)}</ul>
+      <ul>{STEPS.map((s, i) => <li key={s} className={`${i === STEPS.length - 1 ? "last" : ""}${i < n ? " dn" : ""}`}>{s}<em>Done</em></li>)}</ul>
       <div className="pp"><span>Progress</span><span>{pct}%</span></div>
       <div className="pm"><i style={{ transform: `scaleX(${pct / 100})` }} /></div>
     </div>

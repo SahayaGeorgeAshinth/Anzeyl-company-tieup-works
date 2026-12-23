@@ -1,0 +1,483 @@
+{
+  "slug": "app-or-website-for-business",
+  "audience": "business",
+  "cluster": "Build or buy",
+  "title": "Do you need an app or a website for your business?",
+  "seo": "App or website for your business? A decision tree",
+  "description": "Five questions to choose between a website, an installable web app and a native app, tried on six business types, with the features that need native.",
+  "query": "app or website for my business",
+  "course": null,
+  "service": "mobile-app-development",
+  "topic": "App or website decision",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "Most small businesses need a website first. Add an installable web app when the same people log in every week. Build a native app, the kind you download from Google Play or the App Store, only when the phone must do something a browser cannot, such as record a driver's route with the screen off.",
+    "Below are five questions that lead to one answer, the same questions applied to six businesses, and a table of the features that truly need a native app."
+  ],
+  "takeaways": [
+    "New customers search, open a link and leave. That is a website's job.",
+    "An installable web app is a website that can sit on the home screen, work offline and send notifications.",
+    "\"We want notifications\" is no longer a reason for a native app. iPhones have allowed them for home screen web apps since iOS 16.4.",
+    "Location with the screen off, and Bluetooth or NFC on iPhones, are real reasons for a native app.",
+    "Test the idea as a web page with a login for four weeks before you pay for an app."
+  ],
+  "sections": [
+    {
+      "h": "The three options in plain words",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "",
+            "Website",
+            "Installable web app",
+            "Native app"
+          ],
+          "rows": [
+            [
+              "How people get it",
+              "Search, link or QR code",
+              "Same link, then \"Add to Home Screen\"",
+              "Download from a store"
+            ],
+            [
+              "Can appear in Google Search",
+              "Yes",
+              "Yes, for pages open without a login",
+              "Mostly the store page, not the screens inside"
+            ],
+            [
+              "Updates",
+              "At once",
+              "At once, or at the next opening",
+              "New version, store review, then users update"
+            ],
+            [
+              "Store account and fee",
+              "No",
+              "No",
+              "Yes"
+            ],
+            [
+              "Best for",
+              "Being found and trusted",
+              "Regular users with a login",
+              "Jobs that need deep phone access"
+            ]
+          ],
+          "caption": "Website, installable web app and native app"
+        },
+        {
+          "t": "p",
+          "x": "Developers call the middle option a progressive web app, or PWA."
+        }
+      ]
+    },
+    {
+      "h": "The decision tree: five questions",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Answer in order. Stop when you get an answer."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "If yes",
+            "If no"
+          ],
+          "rows": [
+            [
+              "**1.** Must new customers find you, or check you, before they call?",
+              "You need a **website**. Now go to 2 for your regular users.",
+              "The users are only staff or existing customers. Go to 2."
+            ],
+            [
+              "**2.** Will the same person open it at least once a week, with their own login or data?",
+              "Go to 3.",
+              "Stop. A **website** with a call button, WhatsApp button or booking form is enough."
+            ],
+            [
+              "**3.** Does a ready-made product already do this job at a price you accept?",
+              "Stop. **Use it**, and link to it from your website.",
+              "Go to 4."
+            ],
+            [
+              "**4.** Does the job need a feature marked \"Yes\" in the native app table below?",
+              "Stop. Build a **native app** for those users only.",
+              "Go to 5."
+            ],
+            [
+              "**5.** Have at least 20 real users asked for it, or do your staff need it to work?",
+              "Build an **installable web app**.",
+              "Not yet. Improve the website and ask again in three months."
+            ]
+          ],
+          "caption": "Decision tree. The weekly use and 20-user marks are our suggested limits, not an industry standard."
+        },
+        {
+          "t": "p",
+          "x": "Two answers can both be right. A company may need a website for customers and a separate app for ten staff. They are different users with different jobs, so decide each one alone."
+        }
+      ]
+    },
+    {
+      "h": "The same questions for six businesses",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Business (example)",
+            "Who returns weekly?",
+            "Answer",
+            "First version"
+          ],
+          "rows": [
+            [
+              "Beauty salon, one branch",
+              "Almost nobody",
+              "**Website**",
+              "Services with prices, photos, map, WhatsApp and booking link"
+            ],
+            [
+              "Dental clinic",
+              "Reception staff, not patients",
+              "**Website**, plus ready-made clinic software",
+              "Doctors, timings, appointment request form"
+            ],
+            [
+              "Coaching institute, 200 students",
+              "Students, most days",
+              "**Website** for parents, and a **ready-made or installable web app** for students",
+              "Timetable, notes, test marks, fee status"
+            ],
+            [
+              "Restaurant with many repeat orders",
+              "Some regulars",
+              "**Website** with menu and ordering. Make it installable later.",
+              "Menu, order form, payment, delivery area"
+            ],
+            [
+              "Parts distributor, 6 sales staff and 80 dealers",
+              "Staff every day, dealers most weeks",
+              "**Website** for new dealers, and an **installable web app** for orders",
+              "Price list by dealer, order entry, dues, order status"
+            ],
+            [
+              "Delivery firm, 15 drivers",
+              "Drivers all day",
+              "**Website** for customers, and a **native Android app** for drivers",
+              "Trip list, route recording, photo and signature on delivery"
+            ]
+          ],
+          "caption": "Six invented examples"
+        },
+        {
+          "t": "h3",
+          "x": "Why the last three differ"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Restaurant:** a person who orders twice a month will rarely keep an app only for you. A fast menu page serves regular and new customers together.",
+            "**Distributor:** staff need login, camera, offline order entry and notifications. A web app handles all four. Our guide to [order management for distributors](/business-guides/order-management-for-distributors/) covers the screens.",
+            "**Delivery firm:** the route must be recorded while the phone is in a pocket. A web page cannot do that. If the firm only needs \"picked up\" and \"delivered\" taps with a photo, a web app is enough and the native app is not needed."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "For the coaching institute, compare the ready-made route first. See [own app or Classplus](/business-guides/coaching-institute-app-vs-classplus/). One feature may push it to native: blocking screenshots of paid content."
+        }
+      ]
+    },
+    {
+      "h": "Features that truly need a native app",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This is question 4. Check each feature on your list."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Feature",
+            "Web app on Android (Chrome)",
+            "Web app on iPhone",
+            "Native app needed?"
+          ],
+          "rows": [
+            [
+              "Camera, photo upload, QR scan",
+              "Yes",
+              "Yes",
+              "No"
+            ],
+            [
+              "Notifications",
+              "Yes",
+              "Only after it is added to the home screen, on iOS 16.4 or later",
+              "Usually no"
+            ],
+            [
+              "Fingerprint or face login (passkeys)",
+              "Yes",
+              "Yes, on iOS 16 or later",
+              "No"
+            ],
+            [
+              "Location while the app is open",
+              "Yes",
+              "Yes",
+              "No"
+            ],
+            [
+              "Fill a form with no network, send later",
+              "Yes, can send in the background",
+              "Yes, but it sends when the app is opened again",
+              "Usually no"
+            ],
+            [
+              "Record location with the screen off or another app open",
+              "No",
+              "No",
+              "**Yes**"
+            ],
+            [
+              "Connect to a Bluetooth Low Energy device",
+              "Yes",
+              "No",
+              "**Yes, if users have iPhones**"
+            ],
+            [
+              "Read NFC tags",
+              "Yes",
+              "No",
+              "**Yes, if users have iPhones**"
+            ],
+            [
+              "Block screenshots",
+              "No",
+              "No",
+              "**Yes, on Android**"
+            ]
+          ],
+          "caption": "Checked on 22 December 2026 against the browser support pages listed under Sources"
+        },
+        {
+          "t": "p",
+          "x": "The location row decides the most projects. The [web location standard](https://w3c.github.io/geolocation/) sends new positions only while the page is visible on screen. Android apps can read location in the background, but Google Play [must approve that use](https://developer.android.com/develop/sensors-and-location/location/background), so write down why you need it."
+        },
+        {
+          "t": "p",
+          "x": "Which phones your users carry matters too. StatCounter shows [Android at 94.75% and iPhone at 5.2%](https://gs.statcounter.com/os-market-share/mobile/india) of mobile web use in India in November 2026. If your staff all use company Android phones, the iPhone column may not matter. If your customers are mostly iPhone users, it does."
+        },
+        {
+          "t": "note",
+          "x": "Offline storage in a browser is not permanent. iPhones [can delete a website's saved data](https://webkit.org/blog/14403/updates-to-storage-policy/) when space is low or the site is not used for some time. Send entries to your server as soon as there is a network."
+        }
+      ]
+    },
+    {
+      "h": "What a store app adds to your work",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The build cost is only the first cost. These are the rules and fees you accept with a store app."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Item",
+            "Google Play",
+            "Apple App Store"
+          ],
+          "rows": [
+            [
+              "Developer account",
+              "[$25, one time](https://support.google.com/googleplay/android-developer/answer/6112435?hl=en) (about ₹2,310)",
+              "[$99 every year](https://developer.apple.com/programs/enroll/) (about ₹9,140)"
+            ],
+            [
+              "Before the first launch",
+              "Personal accounts opened after 13 November 2023 need [12 testers for 14 days in a row](https://support.google.com/googleplay/android-developer/answer/14151465?hl=en)",
+              "Apple reviews the app"
+            ],
+            [
+              "Company account",
+              "Needs a D-U-N-S business number, which is free and can take up to 30 days",
+              "Needs a D-U-N-S number and a working company website"
+            ],
+            [
+              "Regular upkeep",
+              "Must [target a recent Android version](https://support.google.com/googleplay/android-developer/answer/11926878?hl=en), or it stops showing to new users on newer phones",
+              "The yearly fee must be renewed"
+            ],
+            [
+              "Common refusal",
+              "Breaking a Play policy, such as unapproved background location",
+              "An app that is only [a repackaged website](https://developer.apple.com/app-store/review/guidelines/)"
+            ]
+          ],
+          "caption": "Rupee figures use ₹92.35 to a dollar, before tax. The stores may charge a different local price."
+        },
+        {
+          "t": "p",
+          "x": "**If you are a sole proprietor, read this first.** Apple does not accept trade names for company accounts. It asks a sole proprietor to [enrol as an individual](https://developer.apple.com/programs/enroll/), and your personal legal name is then shown as the seller, not your shop's name."
+        },
+        {
+          "t": "p",
+          "x": "Open the accounts yourself, not through the developer. Apple also says apps made with a template or app-building service must be submitted by the business that provides the content. If your vendor offers to publish under its own account, say no."
+        },
+        {
+          "t": "p",
+          "x": "For the build itself, see our guide to [mobile app development cost in India](/business-guides/mobile-app-development-cost-india/)."
+        }
+      ]
+    },
+    {
+      "h": "Test the idea for four weeks first",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Before paying for an app, publish the one most useful screen as a web page with a login. Ask 20 regular users to add it to their home screen."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Android, in Chrome:** open the menu, tap Install and create shortcut, then [tap Install](https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DAndroid).",
+            "**iPhone, in Safari:** tap Share, then Add to Home Screen, and [keep Open as Web App turned on](https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/ios)."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Then count. Example: 20 people were asked, 14 added it, and 5 still open it weekly in week four. That is 25%. The idea is weak, and a native app would not have saved it. If 12 of 20 still open it, build further. These numbers are invented to show the method."
+        },
+        {
+          "t": "copy",
+          "label": "One-page app or website decision",
+          "x": "APP OR WEBSITE: DECISION NOTE\n\nThe user (one type only):\nThe job, in one sentence:\nHow often the same person does it:   daily / weekly / monthly / less\nWhat they use now (WhatsApp, phone, Excel, paper):\n\nMust a new customer find it on Google?            yes / no\nReady-made products checked, with yearly price:\n1.\n2.\n\nFeatures needed. Mark each: web app can do it / native only\n[ ]\n[ ]\n[ ]\nPhones the users carry (count them):  Android ___  iPhone ___\n\nANSWER:  website / ready-made / installable web app / native app\nIf native, the one feature that forces it:\n\nFOUR-WEEK TEST\nAsked: ___   Added to home screen: ___   Still using weekly in week 4: ___\nWe go ahead only if at least ___ of ___ still use it.\n\nQUESTIONS FOR THE DEVELOPER\n1. Which feature here cannot be done in a web app? Show me the source.\n2. Whose name will the store, hosting and domain accounts be in?\n3. What will updates cost each year after launch?\n4. If we start with a web app, what can be reused for a native app?"
+        },
+        {
+          "t": "p",
+          "x": "If the answer is a simple website, you may not need a developer. A website builder and an afternoon can be enough for one branch. If you do want outside help, we build [websites](/services/website-development/) and [mobile apps](/services/mobile-app-development/), and the note above is a good first message to any company."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can I turn my website into an app later?",
+      "Yes. A website with logins can be made installable without starting again. A web app can also be packaged for Google Play. Apple is stricter, and may refuse an app that adds nothing to the website."
+    ],
+    [
+      "Should I build for Android or iPhone first?",
+      "Count your own users' phones. For staff in India it is usually Android. An installable web app covers both, so this question matters only for a native app."
+    ],
+    [
+      "Will an app bring me new customers?",
+      "Rarely by itself. People must know you before they download it. New customers usually meet you through search, maps, social media or a friend's link, and all of these can open a web page."
+    ],
+    [
+      "Can a web app take payments?",
+      "Yes. It can use the same online payment page as any website. Check the charges first in our guide to [payment gateway and UPI charges](/business-guides/upi-payment-gateway-charges-website/)."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Geolocation standard, W3C (checked 22 Dec 2026)",
+      "url": "https://w3c.github.io/geolocation/"
+    },
+    {
+      "title": "Access location in the background, Android Developers (checked 22 Dec 2026)",
+      "url": "https://developer.android.com/develop/sensors-and-location/location/background"
+    },
+    {
+      "title": "Web push for web apps on iOS and iPadOS, WebKit (checked 22 Dec 2026)",
+      "url": "https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/"
+    },
+    {
+      "title": "Updates to storage policy, WebKit (checked 22 Dec 2026)",
+      "url": "https://webkit.org/blog/14403/updates-to-storage-policy/"
+    },
+    {
+      "title": "iOS web app compatibility notes, Maximiliano Firtman (checked 22 Dec 2026)",
+      "url": "https://firt.dev/notes/pwa-ios/"
+    },
+    {
+      "title": "Web Bluetooth support, Can I use (checked 22 Dec 2026)",
+      "url": "https://caniuse.com/web-bluetooth"
+    },
+    {
+      "title": "Web Bluetooth API, MDN (checked 22 Dec 2026)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API"
+    },
+    {
+      "title": "Web NFC support, Can I use (checked 22 Dec 2026)",
+      "url": "https://caniuse.com/webnfc"
+    },
+    {
+      "title": "Background Sync support, Can I use (checked 22 Dec 2026)",
+      "url": "https://caniuse.com/background-sync"
+    },
+    {
+      "title": "Passkeys support, Can I use (checked 22 Dec 2026)",
+      "url": "https://caniuse.com/passkeys"
+    },
+    {
+      "title": "Making web apps installable, MDN (checked 22 Dec 2026)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable"
+    },
+    {
+      "title": "Secure sensitive activities (blocking screenshots), Android Developers (checked 22 Dec 2026)",
+      "url": "https://developer.android.com/security/fraud-prevention/activities"
+    },
+    {
+      "title": "Mobile operating system share in India, November 2026, StatCounter (checked 22 Dec 2026)",
+      "url": "https://gs.statcounter.com/os-market-share/mobile/india"
+    },
+    {
+      "title": "Get started with Play Console, Google (checked 22 Dec 2026)",
+      "url": "https://support.google.com/googleplay/android-developer/answer/6112435?hl=en"
+    },
+    {
+      "title": "Testing requirements for new personal accounts, Google (checked 22 Dec 2026)",
+      "url": "https://support.google.com/googleplay/android-developer/answer/14151465?hl=en"
+    },
+    {
+      "title": "Play Console account information and D-U-N-S numbers, Google (checked 22 Dec 2026)",
+      "url": "https://support.google.com/googleplay/android-developer/answer/13628312?hl=en"
+    },
+    {
+      "title": "Target API level requirements, Google (checked 22 Dec 2026)",
+      "url": "https://support.google.com/googleplay/android-developer/answer/11926878?hl=en"
+    },
+    {
+      "title": "Apple Developer Program enrolment, Apple (checked 22 Dec 2026)",
+      "url": "https://developer.apple.com/programs/enroll/"
+    },
+    {
+      "title": "App Review Guidelines, 4.2 and 4.2.6, Apple (checked 22 Dec 2026)",
+      "url": "https://developer.apple.com/app-store/review/guidelines/"
+    },
+    {
+      "title": "Turn a website into an app in Safari on iPhone, Apple (checked 22 Dec 2026)",
+      "url": "https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/ios"
+    },
+    {
+      "title": "Use web apps in Chrome on Android, Google (checked 22 Dec 2026)",
+      "url": "https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DAndroid"
+    },
+    {
+      "title": "RBI reference rate archive, ₹92.3532 to a dollar on 21 Dec 2026, MSEI (checked 22 Dec 2026)",
+      "url": "https://www.msei.in/markets/Currency/Historical-Data/RBIReferenceRateArchives"
+    }
+  ],
+  "related": [
+    "mobile-app-development-cost-india",
+    "website-development-cost-small-business-india",
+    "coaching-institute-app-vs-classplus",
+    "convert-excel-to-web-application"
+  ]
+}

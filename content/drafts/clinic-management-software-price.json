@@ -1,0 +1,399 @@
+{
+  "slug": "clinic-management-software-price",
+  "audience": "business",
+  "cluster": "Software by industry",
+  "title": "Clinic management software price: what a small clinic needs",
+  "seo": "Clinic software price in India for small clinics",
+  "description": "Real yearly prices for three clinic sizes, the government's ₹299 a month e-Sushrut Clinic and its limits, a needs checklist and a 30-minute demo script.",
+  "query": "clinic management software price for small clinic",
+  "course": null,
+  "service": "custom-software",
+  "topic": "Clinic software",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "A one-doctor clinic in India can pay about ₹3,600 a year for the government-backed e-Sushrut Clinic, or about ₹20,000 a year with GST for a private plan such as Eka Doc Plus. Patient messages, extra logins and setup can add to a private plan.",
+    "Start with the low-cost option and pay more only for a gap you can name. This guide gives the yearly cost for three clinic sizes, the limits of e-Sushrut Clinic, and a script to test any product in 30 minutes."
+  ],
+  "takeaways": [
+    "e-Sushrut Clinic costs ₹299 a month for up to 5 users, GST included. Each extra user is ₹50 a month.",
+    "It has no mobile app, no video consultation and does not work without internet.",
+    "At ₹1 a message, 1,300 WhatsApp messages a month cost ₹15,600 a year. A solo plan can cost about the same.",
+    "Compare the year 2 total with GST, not the monthly figure on the banner.",
+    "Do not sign until you have seen all patient records exported to a file."
+  ],
+  "sections": [
+    {
+      "h": "What three clinics would pay in a year",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "We used prices published by three providers. Many others show a price only after a sales call. The clinics are examples."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Example clinic",
+            "e-Sushrut Clinic",
+            "Eka Care",
+            "Healthray"
+          ],
+          "rows": [
+            [
+              "1 doctor, 2 staff (3 users)",
+              "₹3,588",
+              "₹20,059 (Doc Plus)",
+              "₹35,400 (Starter, up to 10 users)"
+            ],
+            [
+              "2 doctors, 4 staff (6 users)",
+              "₹4,188",
+              "₹40,118 for two Doc Plus plans. Ask if both doctors can share patient records",
+              "₹35,400, plus any charge for the second doctor"
+            ],
+            [
+              "5 doctors, 15 staff (20 users)",
+              "₹12,588",
+              "₹1,18,000 (Clinic Pro)",
+              "Above the 10-user plan. Ask for a quote"
+            ]
+          ],
+          "caption": "A full paid year, GST included, from prices published on 22 December 2026. For Eka Care and Healthray we added 18% GST to the listed price."
+        },
+        {
+          "t": "p",
+          "x": "The sources are the [e-Sushrut Clinic FAQ](https://ehmis-lite.in/AHIMSG5/hissso/faqLogin), the [Eka Care price page](https://www.eka.care/practice-management/plan-pricing) and the [Healthray price page](https://healthray.com/pricing/). These plans do not contain the same features, so the lowest number is not automatically the best buy."
+        },
+        {
+          "t": "p",
+          "x": "[Techjockey's small-clinic list](https://www.techjockey.com/category/clinic-management-software/small-business) shows monthly starting prices from ₹499 to ₹17,988. Other products there are priced by the year or by licence, so convert each one to a yearly total first."
+        },
+        {
+          "t": "h3",
+          "x": "The costs that are not on the banner"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Messages.** Eka Care lists ₹1 per WhatsApp message. Example: 25 patients a day, 26 days a month and 2 messages each is 1,300 messages. That is ₹1,300 a month, or ₹15,600 a year.",
+            "**Another doctor.** Healthray says an additional provider costs extra, with or without a login.",
+            "**Which price applies.** Healthray shows ₹499 per user per month beside ₹30,000 per centre per year. For 10 users the first works out to ₹59,880. Ask which one your invoice will follow.",
+            "**Renewal.** Healthray says yearly charges can be revised for inflation. Ask every vendor for the year 2 price in writing.",
+            "**Add-ons.** Eka Care lists pharmacy from ₹10,999 a year and messages from your own business account from ₹24,999 a year."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "e-Sushrut Clinic: price, eligibility and limits",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "e-Sushrut Clinic is an online clinic system built by C-DAC and supported by the National Health Authority. It covers registration, appointments, prescriptions, lab, pharmacy and billing. You may also see it written as e-Sushrut@Clinic."
+        },
+        {
+          "t": "p",
+          "x": "**Price.** The official FAQ says ₹299 a month for up to 5 users and ₹50 for each extra user, with 18% GST included. News reports of the June 2026 launch explain that the price is ₹499 with a ₹200 subsidy, and that [the first three months are free](https://www.dailyexcelsior.com/nadda-launches-esushrutclinic-hospital-management-information-system/). We found no end date for the subsidy, so ask."
+        },
+        {
+          "t": "note",
+          "x": "The [subscription manual](https://ehmis-lite.in/HIS/hisglobal/cdac_awesome/latest-user-manuals/new-user-manuals/Subscription%20module%20user%20manual.pdf) on the same website shows a Silver plan at ₹3,000 to ₹8,000 a month. Its sample screens are from May 2026, before the launch. Check the billing summary on your own screen before you pay, and call the help desk if it does not say ₹299."
+        },
+        {
+          "t": "p",
+          "x": "**Who can register.** The [National Health Authority page](https://abdm.gov.in/hmis-lite) lists doctors of modern medicine, dentistry, Ayurveda, Unani, Siddha, Sowa-Rigpa and homeopathy, public health centres, and small and medium private facilities. Physiotherapists and psychologists are not named there. If that is you, call before you plan around it."
+        },
+        {
+          "t": "p",
+          "x": "**What you need.** The doctor needs a Healthcare Professional Registry (HPR) ID and the clinic needs a Health Facility Registry (HFR) ID. You can create both during sign-up. Keep these ready:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Aadhaar with a linked mobile number",
+            "Medical council certificate and degree",
+            "Clinic address proof, and photos of the building",
+            "Drug licence, if you have one. The [registration handbook](https://ehmis-lite.in/HIS/hisglobal/cdac_awesome/latest-user-manuals/new-user-manuals/Esushrut%20@lite%20onboarding%20handbook.pdf) lists it without saying what a consultation-only clinic should do, so ask"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Check every line before you submit. The FAQ says facility details cannot be edited afterwards. Receptionists and other non-medical staff do not need an HPR ID."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "What the official FAQ says"
+          ],
+          "rows": [
+            [
+              "Does it work without internet?",
+              "No. It is fully online"
+            ],
+            [
+              "Is there a mobile app?",
+              "No. You use it in a web browser"
+            ],
+            [
+              "Video consultation?",
+              "Not supported at present"
+            ],
+            [
+              "Languages on screen",
+              "Hindi and English"
+            ],
+            [
+              "Can a saved prescription be changed?",
+              "No. You load the last one, change it and save it as new"
+            ],
+            [
+              "Does it connect to other record systems?",
+              "No direct link. Records can be shared through the national health network if the patient agrees"
+            ],
+            [
+              "WhatsApp messages, or export of all patient records",
+              "Not mentioned. Ask the help desk"
+            ]
+          ],
+          "caption": "From the e-Sushrut Clinic FAQ, checked 22 December 2026."
+        },
+        {
+          "t": "p",
+          "x": "The help desk is 1800-111-661, Monday to Saturday, 9 am to 6 pm. Ask it for the name of a clinic near you that uses the system every day. A [government note of 6 July 2026](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202676912801.pdf) counts more than 2,200 facilities signed up but only a little over 1,633 health records created. Signing up is not the same as daily use."
+        }
+      ]
+    },
+    {
+      "h": "What your clinic needs, by size",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Tick only what you will use in the next three months. The rest is a reason to upgrade later, not to pay now."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Need",
+            "1 doctor",
+            "2 to 3 doctors",
+            "4 or more, or with lab or pharmacy"
+          ],
+          "rows": [
+            [
+              "Patient search by phone number",
+              "Must",
+              "Must",
+              "Must"
+            ],
+            [
+              "Prescription on your letterhead",
+              "Must",
+              "Must",
+              "Must"
+            ],
+            [
+              "Bill, receipt and daily cash total",
+              "Must",
+              "Must",
+              "Must"
+            ],
+            [
+              "Export of all records",
+              "Must",
+              "Must",
+              "Must"
+            ],
+            [
+              "Separate queue for each doctor",
+              "No",
+              "Must",
+              "Must"
+            ],
+            [
+              "Staff logins with limited access",
+              "If you have staff",
+              "Must",
+              "Must"
+            ],
+            [
+              "Follow-up reminders",
+              "Useful",
+              "Useful",
+              "Must"
+            ],
+            [
+              "Doctor-wise income report",
+              "No",
+              "Useful",
+              "Must"
+            ],
+            [
+              "Medicine stock with batch and expiry",
+              "No",
+              "If you sell medicine",
+              "Must for a pharmacy"
+            ],
+            [
+              "Lab orders and reports",
+              "No",
+              "If you have a lab",
+              "Must for a lab"
+            ],
+            [
+              "More than one branch",
+              "No",
+              "If you have one",
+              "Decide before buying"
+            ]
+          ],
+          "caption": "Our suggested starting point. Change it to match your clinic."
+        },
+        {
+          "t": "p",
+          "x": "One doctor with a few patients an hour may need nothing more than a prescription pad, a phone calendar and a billing book. Software helps when you often search for old files, when two people need the same record, or when the cash does not match at night."
+        }
+      ]
+    },
+    {
+      "h": "A 30-minute demo script",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A salesperson will show you the best screens. Give them this list instead and use the same list for every product. Never use a real patient's details in a demo."
+        },
+        {
+          "t": "copy",
+          "label": "Clinic software demo script",
+          "x": "CLINIC SOFTWARE DEMO SCRIPT (30 minutes)\nUse only the invented patient below. Your receptionist does steps 1, 2 and 6.\nVendor: ____________  Date: ________  Plan shown: ____________\n\nPatient: Test Patient Asha, 42, mobile 00000 00000, allergy: penicillin\n\n1. Register Asha as a walk-in and give her a token.       Time: ___ sec\n2. Register a second patient with the same mobile number (her son).\n   PASS if both stay as separate patients.                PASS / FAIL\n3. Doctor writes a prescription with 3 medicines and a 7-day follow-up.\n                                                          Time: ___ sec\n4. Print it on our letterhead. Send it to a phone.        PASS / FAIL\n5. Correct a wrong dose after saving.\n   PASS if the old version and the time stay visible.     PASS / FAIL\n6. Bill Rs 500: Rs 300 cash and Rs 200 UPI. Refund Rs 100.\n   Show today's cash total. It should be Rs 200 if the\n   refund was cash.                                       PASS / FAIL\n7. Log in as the receptionist. Can she open the doctor's notes?\n   PASS if you can switch this off.                       PASS / FAIL\n8. Turn off the Wi-Fi. What still works?  ____________________\n9. Bring Asha back after 7 days. Find her last visit.     Time: ___ sec\n10. Export ALL patients, visits and bills to Excel or CSV.\n    Open the file. PASS if the visits and medicines are there.\n                                                          PASS / FAIL\n\nASK, AND GET THE ANSWERS BY EMAIL\n- Total for year 1 and for year 2, with GST:\n- Price of one more doctor, and of one more staff login:\n- Price per WhatsApp message and per SMS:\n- Setup, training and old-data import charges:\n- If we stop paying, how many days can we still download records?\n- Support hours, and the name of the person we call:"
+        },
+        {
+          "t": "p",
+          "x": "Steps 8 and 10 matter most. They show what happens when the internet fails, and whether you can leave."
+        }
+      ]
+    },
+    {
+      "h": "Gaps that justify paying more",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Try the cheapest product that passes your \"must\" rows. Pay for the next one only if one of these is true for you."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Gap",
+            "Why it may be worth money"
+          ],
+          "rows": [
+            [
+              "Your internet fails during clinic hours",
+              "An online-only system stops with it. Ask for offline work, and see it in the demo"
+            ],
+            [
+              "Many patients miss follow-ups",
+              "WhatsApp reminders may bring some back. Count missed visits for a month first"
+            ],
+            [
+              "You consult by video",
+              "e-Sushrut Clinic does not do it"
+            ],
+            [
+              "Your speciality needs its own charts",
+              "Tooth charts, growth charts or eye measurements are slow to type as plain text"
+            ],
+            [
+              "Doctors work from a phone",
+              "You need a proper mobile app, not a desktop page on a small screen"
+            ],
+            [
+              "You run a lab or pharmacy with real volume",
+              "Test the stock and report steps with your own items"
+            ]
+          ],
+          "caption": "Match the extra price to one named problem."
+        },
+        {
+          "t": "p",
+          "x": "Example: a private plan costs ₹16,471 a year more than e-Sushrut Clinic (₹20,059 minus ₹3,588). At a ₹500 consultation fee, that is 33 visits a year. If reminders bring back three extra patients a month, the plan covers its price difference, before message charges."
+        },
+        {
+          "t": "p",
+          "x": "A separate tool can fill a single gap. A [WhatsApp appointment flow](/business-guides/whatsapp-chatbot-for-clinics/) can sit beside your records system without holding medical notes."
+        }
+      ]
+    },
+    {
+      "h": "When custom software makes sense",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "For one small clinic, usually never. A ready product costs less and already has prescriptions, billing and backups."
+        },
+        {
+          "t": "p",
+          "x": "Consider [custom software](/services/custom-software/) if you run several branches with a process no product fits, or if you need to join systems you already use. Read [what custom software costs](/business-guides/custom-software-development-cost-india/) first. Whichever way you go, you hold health details about people, so go through the [data protection checklist](/business-guides/dpdp-checklist-small-business-website/) too."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is there free clinic software in India?",
+      "e-Sushrut Clinic has a free trial, reported as three months at its launch, and then costs ₹299 a month for up to 5 users. Some private products are free at first. Before entering patients, ask for the price after the free period and see the full export work."
+    ],
+    [
+      "Who can use e-Sushrut Clinic?",
+      "Doctors from the recognised systems of medicine, including dentists and AYUSH doctors, public health centres, and small and medium private facilities. The doctor needs an HPR ID and the clinic needs an HFR ID."
+    ],
+    [
+      "Should I pay monthly or yearly?",
+      "Pay monthly for the first two or three months if the vendor allows it, even at a higher rate. Move to yearly after your staff have used it on busy days and you have tested the export."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Frequently asked questions, e-Sushrut Clinic, C-DAC (checked 22 Dec 2026)",
+      "url": "https://ehmis-lite.in/AHIMSG5/hissso/faqLogin"
+    },
+    {
+      "title": "e-Sushrut Clinic, National Health Authority (checked 22 Dec 2026)",
+      "url": "https://abdm.gov.in/hmis-lite"
+    },
+    {
+      "title": "Subscription module user manual, e-Sushrut Clinic (checked 22 Dec 2026)",
+      "url": "https://ehmis-lite.in/HIS/hisglobal/cdac_awesome/latest-user-manuals/new-user-manuals/Subscription%20module%20user%20manual.pdf"
+    },
+    {
+      "title": "HPR and HFR registration handbook, e-Sushrut Clinic (checked 22 Dec 2026)",
+      "url": "https://ehmis-lite.in/HIS/hisglobal/cdac_awesome/latest-user-manuals/new-user-manuals/Esushrut%20@lite%20onboarding%20handbook.pdf"
+    },
+    {
+      "title": "Ayushman Bharat Digital Mission backgrounder, PIB, 6 July 2026 (checked 22 Dec 2026)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202676912801.pdf"
+    },
+    {
+      "title": "Launch report on eSushrut@Clinic, Daily Excelsior, June 2026 (checked 22 Dec 2026)",
+      "url": "https://www.dailyexcelsior.com/nadda-launches-esushrutclinic-hospital-management-information-system/"
+    },
+    {
+      "title": "Plan pricing, Eka Care (checked 22 Dec 2026)",
+      "url": "https://www.eka.care/practice-management/plan-pricing"
+    },
+    {
+      "title": "Plans and pricing, Healthray (checked 22 Dec 2026)",
+      "url": "https://healthray.com/pricing/"
+    },
+    {
+      "title": "Clinic management software for small business, Techjockey (checked 22 Dec 2026)",
+      "url": "https://www.techjockey.com/category/clinic-management-software/small-business"
+    }
+  ],
+  "related": [
+    "whatsapp-chatbot-for-clinics",
+    "dpdp-checklist-small-business-website",
+    "custom-software-development-cost-india",
+    "how-to-choose-software-company-bangalore"
+  ]
+}

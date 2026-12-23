@@ -1,0 +1,370 @@
+{
+  "slug": "coaching-institute-app-vs-classplus",
+  "audience": "business",
+  "cluster": "Software by industry",
+  "title": "Own app or Classplus? A guide for coaching institutes",
+  "seo": "Classplus or your own app? For coaching institutes",
+  "description": "Check who owns your coaching app, student data and fees, compare platform and own-app cost at 100, 500 and 2,000 students, and see when a platform wins.",
+  "query": "classplus alternative own app for coaching institute",
+  "course": null,
+  "service": "mobile-app-development",
+  "topic": "Coaching institute app",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "For most coaching institutes, a platform such as Classplus, Graphy or Learnyst is the better first choice. It is usually live sooner and costs less while you are small. Build your own app when the platform's share of your fees has grown large, when you need something it cannot do, or when losing the app would badly hurt you.",
+    "Price is only half the decision. The other half is what you keep if you leave. This guide has an ownership test, an email to send your vendor, and a cost sheet for your own student count."
+  ],
+  "takeaways": [
+    "Open your app's Play Store page and read \"About the developer\". That company controls the listing.",
+    "A platform that takes a share of each sale gets dearer as you grow. A flat yearly plan does not.",
+    "In our example, an own app beat a 5% plan only after about 917 paying students. It never beat a flat plan on price.",
+    "An own app does not escape store rules. Google can take 15% of recorded courses sold inside the app.",
+    "Test the data export this week, not on the day you leave."
+  ],
+  "sections": [
+    {
+      "h": "The ownership test",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Answer for the platform you use now, or the one you are about to sign. Ask for proof, not a promise on a call."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "You own it if",
+            "You are renting if",
+            "Proof to ask for"
+          ],
+          "rows": [
+            [
+              "Whose name is on the store listing?",
+              "Your institute is the developer",
+              "The platform is the developer",
+              "The live Play Store page"
+            ],
+            [
+              "Can the listing move to you?",
+              "The contract promises a transfer",
+              "\"You can publish a new app\"",
+              "The clause, with the number of days"
+            ],
+            [
+              "Can you export students and parents?",
+              "You download a file yourself, any day",
+              "You must raise a request, or phone numbers are left out",
+              "Do it now and open the file"
+            ],
+            [
+              "Can you export scores, attendance and fees?",
+              "Yes, as Excel or CSV files",
+              "Only as screens or PDF reports",
+              "A sample file with all columns"
+            ],
+            [
+              "Where are the original videos?",
+              "On your own drive as well",
+              "Only inside the platform",
+              "Play one from your drive"
+            ],
+            [
+              "Who receives the fees first?",
+              "Your bank or your own gateway account",
+              "The platform, which pays you later",
+              "A settlement report"
+            ],
+            [
+              "What happens when you stop paying?",
+              "Students keep access for an agreed time",
+              "Everything stops on the last day",
+              "The clause"
+            ],
+            [
+              "Who owns the code, if you had it built?",
+              "You, in writing, with the files in your account",
+              "The developer",
+              "The contract and a login to the code"
+            ]
+          ],
+          "caption": "Count your \"renting\" answers."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**0 to 2 renting:** you are in good shape. Decide on price and features.",
+            "**3 to 5:** stay if it works, but get the missing answers in writing before you renew.",
+            "**6 or more:** you have no safe exit. Start copying your data now, even if you plan to stay."
+          ]
+        },
+        {
+          "t": "h3",
+          "x": "What we found on the Play Store"
+        },
+        {
+          "t": "p",
+          "x": "On 22 December 2026 we opened three coaching apps listed under [one developer name, Education World Media](https://play.google.com/store/apps/developer?id=Education+World+Media&hl=en_IN). Each has an institute's own name and icon. In all three, \"About the developer\" names Bunch Microtechnologies, the company behind Classplus, and gives a Classplus support email. That does not prove every Classplus app works this way, so check yours."
+        },
+        {
+          "t": "p",
+          "x": "This is not unique to Classplus. [Learnyst's price page](https://www.learnyst.com/pricing) says its branded apps are published under Learnyst's developer account."
+        }
+      ]
+    },
+    {
+      "h": "What moves with you if you leave",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "An app listing can move. [Google's transfer process](https://support.google.com/googleplay/android-developer/answer/6230247) carries over users, download numbers, ratings and reviews. [Apple's](https://developer.apple.com/help/app-store-connect/transfer-an-app/overview-of-app-transfer/) keeps ratings, and users go on getting updates. But the account that holds the app has to start it. If the platform refuses, you publish a new app and ask every student to install it."
+        },
+        {
+          "t": "p",
+          "x": "[Classplus's published terms](https://classplusapp.com/terms) say you cannot cancel a subscription early and that no refund is given if you stop using it. Its [privacy policy](https://classplusapp.com/privacyPolicy) says chats and student test attempts are kept for two years, then erased. If you need old test records for longer, export them. Your signed agreement may say something different, so read that too."
+        },
+        {
+          "t": "copy",
+          "label": "Email to a platform or app vendor",
+          "x": "Subject: Questions before we sign or renew\n\nHello [name],\n\nPlease answer these in writing before we go ahead.\n\n1. In whose Google Play and Apple developer accounts will our app be published? Please name the company.\n2. If we leave, will you transfer the app to our accounts using the stores' own transfer process? Is there a fee, and how many days does it take?\n3. Which of these can we export ourselves, at any time, and in what file type: student names and phone numbers, parent contacts, fee records, attendance, test scores, question bank, original videos, notes?\n4. Into whose bank account do student fees go first, and when are they paid to us?\n5. Please list every charge apart from the yearly plan: share of sales, live class credits, storage, video, SMS or WhatsApp, iOS app, setup, renewal.\n6. What will the renewal price be, and how much notice will you give before a change?\n7. How do we cancel, what is refunded, and how long does student access continue after that?\n8. After we leave, when do you delete our students' data, and will you confirm it in writing?\n\nRegards,\n[Your name, institute]"
+        }
+      ]
+    },
+    {
+      "h": "Cost by number of students",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "We found no public price list on Classplus's site on 22 December 2026, so ask for a written quote. Two rivals do publish prices, which lets us show how each pricing style behaves. [Graphy](https://graphy.com/pricing/) charges a yearly fee plus a share of every sale. [Learnyst's](https://www.learnyst.com/pricing) larger plans charge a flat fee."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Yearly cost",
+            "100 students",
+            "500 students",
+            "2,000 students"
+          ],
+          "rows": [
+            [
+              "Graphy Launch: ₹24,999 + 10% of sales",
+              "₹84,999",
+              "₹3,24,999",
+              "₹12,24,999"
+            ],
+            [
+              "Graphy Rise: ₹99,999 + 5% of sales",
+              "₹1,29,999",
+              "₹2,49,999",
+              "₹6,99,999"
+            ],
+            [
+              "Learnyst Premium: ₹14,999 a month, no share",
+              "₹1,79,988",
+              "₹1,79,988",
+              "₹1,79,988"
+            ],
+            [
+              "Own app: example quote",
+              "₹3,26,000",
+              "₹3,50,000",
+              "₹4,40,000"
+            ]
+          ],
+          "caption": "Before GST. Example fee: ₹6,000 per student a year, all paid through the platform. Published plan prices checked 22 December 2026. The Learnyst plan includes a branded Android app on a yearly commitment. Payment gateway fees, extra charges and usage limits are not included."
+        },
+        {
+          "t": "p",
+          "x": "The own-app row is an invented quote: ₹6,00,000 to build, used for three years, ₹1,20,000 a year for upkeep and store accounts, and ₹60 per student a year for hosting and video. Real quotes vary a lot. Our guide to [mobile app development cost](/business-guides/mobile-app-development-cost-india/) shows what is inside one."
+        },
+        {
+          "t": "p",
+          "x": "Three things stand out:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "At 100 and at 500 students, the own app costs the most.",
+            "Against the 5% plan, the own app becomes cheaper after about 917 students. Against the 10% plan, after about 547.",
+            "Against a flat plan, it never wins on price at these numbers. Before you build an app to escape a revenue share, ask about flat plans."
+          ]
+        },
+        {
+          "t": "copy",
+          "label": "Cost sheet for Excel or Google Sheets",
+          "x": "Students paying in a year\t500\nAverage fee per student (Rs)\t6000\nPlatform: yearly charge (Rs)\t99999\nPlatform: share of each sale\t5%\nOwn app: build quote (Rs)\t600000\nOwn app: years you will use it\t3\nOwn app: yearly upkeep and store accounts (Rs)\t120000\nOwn app: hosting and video per student a year (Rs)\t60\nPlatform cost a year\t=B3+B1*B2*B4\nOwn app cost a year\t=B5/B6+B7+B1*B8\nOwn app saves (minus means it costs more)\t=B9-B10\nStudents needed before the own app is cheaper\t=IF(B2*B4>B8,(B5/B6+B7-B3)/(B2*B4-B8),\"Never, on price alone\")"
+        },
+        {
+          "t": "p",
+          "x": "Paste it into cell A1. Change the first eight numbers. The last four rows work themselves out. If you collect fees outside the platform, ask whether its share still applies, and set that line to 0% if it does not."
+        }
+      ]
+    },
+    {
+      "h": "Store fees that apply to an own app too",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Many institutes think their own app will be free of commission. That depends on where the student pays."
+        },
+        {
+          "t": "table",
+          "head": [
+            "How the student pays",
+            "Google Play",
+            "Apple App Store"
+          ],
+          "rows": [
+            [
+              "Buys recorded courses or test series inside the app",
+              "Google's billing is required. Fee: 15% on the first US$1 million a year, for enrolled developers",
+              "Apple's in-app purchase is required"
+            ],
+            [
+              "Pays for a one-to-one live class",
+              "Google's billing is not required if the class cannot be replayed",
+              "Other payment methods are allowed"
+            ],
+            [
+              "Pays for a live group class inside the app",
+              "Check with Google. The one-to-one exception does not cover it",
+              "In-app purchase is required"
+            ],
+            [
+              "Pays at your centre or on your website, then logs in",
+              "Allowed. The app must not sell anything itself",
+              "Allowed in some cases. Read rule 3.1.3 first"
+            ]
+          ],
+          "caption": "From the store rules, checked 22 December 2026."
+        },
+        {
+          "t": "p",
+          "x": "On ₹6,000 of recorded course sales, 15% is ₹900 a student. That is more than the 5% plan above. For most institutes, the simple answer is to collect fees at the desk or on a website and use the app only for learning. See Google's [fee page](https://support.google.com/googleplay/android-developer/answer/112622?hl=en) and [payment rules](https://support.google.com/googleplay/android-developer/answer/10281818?hl=en), and [Apple's guidelines](https://developer.apple.com/app-store/review/guidelines/)."
+        },
+        {
+          "t": "p",
+          "x": "You also need your own store accounts: US$25 once for Google and [US$99 a year for Apple](https://developer.apple.com/programs/whats-included/). Apple's rule 4.2.6 says apps made from a template service must be submitted by the owner of the content. So if a platform offers you an iPhone app, ask whose account it will use."
+        }
+      ]
+    },
+    {
+      "h": "When the platform is the better choice",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "You have fewer than a few hundred online students, or you are not sure online classes will work for you.",
+            "You want live classes, tests, fees and video protection within weeks.",
+            "Nobody on your team can deal with app updates, store rejections or a video that fails during a class.",
+            "A flat plan covers what you need, and you passed the ownership test with 2 or fewer \"renting\" answers.",
+            "Your students come for one short exam season, then leave."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "An own app makes sense when you can name the thing the platform cannot do. Examples: your own test pattern with detailed marking, one login for several branches, or a link to your fee software. \"We want our own brand\" is not enough. A branded platform app already does that. If you do have such a list, our [app development page](/services/mobile-app-development/) shows how a build is planned."
+        },
+        {
+          "t": "p",
+          "x": "There is a middle route. Build a website with student login that opens well on a phone, and keep live classes on a tool you already pay for. There is no store listing to lose. Our comparison of [an app and a website](/business-guides/app-or-website-for-business/) can help you choose."
+        }
+      ]
+    },
+    {
+      "h": "How to leave without losing a batch",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Export students, parents, fees and scores. Open each file and count the rows against the platform.",
+            "Copy original videos, notes and the question bank to a drive you own.",
+            "Read the end date and notice period. Plan the move for the gap between two batches.",
+            "Ask for the app transfer in writing. If the answer is no, prepare the message asking students to install the new app.",
+            "Run one small batch on the new system for two weeks.",
+            "Keep the old system open until fees and scores match on both sides.",
+            "Ask the old vendor to delete student data and confirm it in writing."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Many of your students may be under 18. India's [2025 data protection rules](https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf) treat them as children, and the main duties start in mid-May 2027. Ask your lawyer what parent consent you will need, whichever route you take."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is Classplus good for a small coaching institute?",
+      "It can be. A small institute gets an app, fee collection and classes without hiring a developer. Get the full price in writing, check whose name is on the store listing, and test the data export before you pay for a year."
+    ],
+    [
+      "Can I move my Classplus app to my own developer account?",
+      "The app stores allow transfers, but the account that holds the app must agree and start it. We found no public promise from Classplus about this. Ask in writing, and ask before you sign."
+    ],
+    [
+      "How long does an own coaching app take to build?",
+      "It depends on the first version. Login, notes, recorded video and tests are a much smaller job than live classes with chat and recording. Ask each developer for a list of what is in version one and a date for each part."
+    ],
+    [
+      "Should I build live classes into my own app?",
+      "Usually not in the first version. Live video is costly to build and hard to keep steady. Many institutes can link to a meeting tool and keep recordings, tests and notes in their own system."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Developer page \"Education World Media\" and three app listings, Google Play (checked 22 Dec 2026)",
+      "url": "https://play.google.com/store/apps/developer?id=Education+World+Media&hl=en_IN"
+    },
+    {
+      "title": "Terms of Service, Classplus (checked 22 Dec 2026)",
+      "url": "https://classplusapp.com/terms"
+    },
+    {
+      "title": "Privacy Policy, Classplus (checked 22 Dec 2026)",
+      "url": "https://classplusapp.com/privacyPolicy"
+    },
+    {
+      "title": "Pricing, Graphy (checked 22 Dec 2026)",
+      "url": "https://graphy.com/pricing/"
+    },
+    {
+      "title": "Pricing, Learnyst (checked 22 Dec 2026)",
+      "url": "https://www.learnyst.com/pricing"
+    },
+    {
+      "title": "Transfer apps to a different developer account, Google Play (checked 22 Dec 2026)",
+      "url": "https://support.google.com/googleplay/android-developer/answer/6230247"
+    },
+    {
+      "title": "Service fees, Google Play (checked 22 Dec 2026)",
+      "url": "https://support.google.com/googleplay/android-developer/answer/112622?hl=en"
+    },
+    {
+      "title": "Understanding Google Play's Payments policy (checked 22 Dec 2026)",
+      "url": "https://support.google.com/googleplay/android-developer/answer/10281818?hl=en"
+    },
+    {
+      "title": "App Review Guidelines, Apple (checked 22 Dec 2026)",
+      "url": "https://developer.apple.com/app-store/review/guidelines/"
+    },
+    {
+      "title": "Apple Developer Program: what is included (checked 22 Dec 2026)",
+      "url": "https://developer.apple.com/programs/whats-included/"
+    },
+    {
+      "title": "Overview of app transfer, Apple (checked 22 Dec 2026)",
+      "url": "https://developer.apple.com/help/app-store-connect/transfer-an-app/overview-of-app-transfer/"
+    },
+    {
+      "title": "Digital Personal Data Protection Rules, 2025, Gazette of India (checked 22 Dec 2026)",
+      "url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf"
+    }
+  ],
+  "related": [
+    "mobile-app-development-cost-india",
+    "app-or-website-for-business",
+    "software-agreement-source-code-ownership-india",
+    "dpdp-checklist-small-business-website"
+  ]
+}

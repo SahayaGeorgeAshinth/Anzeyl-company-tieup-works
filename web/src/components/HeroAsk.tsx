@@ -1,10 +1,12 @@
 "use client";
 import { useVisible } from "./useVisible";
 import { useEffect, useRef } from "react";
+import { toEnquiry } from "@/lib/leadContext";
 
 // The hero's "describe your problem" box. It stirs the orb while typing and carries the text
-// into the enquiry form further down (or on /contact/ when there is no form on the page).
-export const PREFILL = "anzeyl_prefill";
+// into the enquiry form further down (or on /contact/ when there is no form on the page). Sent before the script
+// loads, it goes to /contact/?q=, which the form there reads.
+export { PREFILL } from "@/lib/leadContext";
 export function HeroAsk() {
   const input = useRef<HTMLInputElement>(null);
   const visible = useVisible(input);
@@ -31,13 +33,7 @@ export function HeroAsk() {
     <label htmlFor="askIn" className="asklbl">What problem should AI solve for you?</label>
     <form className="askbox" action="/contact/" onSubmit={(e) => {
       e.preventDefault();
-      const q = input.current?.value.trim() ?? "";
-      const pb = document.querySelector<HTMLInputElement>("#lead [name=problem]");
-      const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
-      if (!pb) { try { sessionStorage.setItem(PREFILL, q.slice(0, 300)); } catch {} location.href = "/contact/"; return; }
-      if (q) pb.value = q;
-      document.getElementById("contact")?.scrollIntoView({ behavior: RM ? "auto" : "smooth" });
-      setTimeout(() => document.querySelector<HTMLInputElement>("#lead [name=name]")?.focus({ preventScroll: true }), RM ? 0 : 600);
+      toEnquiry(input.current?.value.trim() ?? "");
     }}>
       <input ref={input} id="askIn" name="q" maxLength={300} autoComplete="off" placeholder="e.g. Invoices typed in by hand" onInput={() => window.dispatchEvent(new Event("anzeyl:stir"))} />
       <button className="btn or" type="submit">Get my free plan</button>

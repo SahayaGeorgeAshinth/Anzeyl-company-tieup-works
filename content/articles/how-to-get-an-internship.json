@@ -1,0 +1,108 @@
+{
+  "slug": "how-to-get-an-internship",
+  "audience": "student",
+  "cluster": "Internships",
+  "title": "How to get an internship in AI or web development as a student",
+  "seo": "How to Get an AI or Web Development Internship",
+  "description": "How students can land an internship in AI, data or web development: the skills to show, projects to build, where to apply and how to stand out.",
+  "query": "how to get an internship in ai or web development as a student",
+  "course": null,
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-21",
+  "intro": [
+    "An internship is the fastest way to turn what you've learned into real experience. But in fields like AI and web development, many applicants send the same resume with the same course certificates.",
+    "What gets you picked is proof that you can build something. Here is how to show that, and how to apply so your application actually gets read."
+  ],
+  "takeaways": [
+    "Two small, finished projects beat a long list of courses.",
+    "Put your work online with a short write-up for each project.",
+    "Apply with a short, specific message, not a generic cover letter."
+  ],
+  "sections": [
+    {
+      "h": "Pick a track",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Choose one direction for now: machine learning, data analytics or web development. Your projects and resume should tell one clear story. You can switch later; trying to show all three at once makes you look unfocused."
+        }
+      ]
+    },
+    {
+      "h": "Build two small projects",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Each project should solve a real, small problem and be finished. Ideas by track:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "AI and ML: a model that predicts something useful from a public dataset, with a short explanation of how well it works.",
+            "Data analytics: a dashboard that answers three business questions from real data.",
+            "Web development: a deployed app with user accounts and a database, like a booking form for a local shop."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Our [study guides](/guides/) and [courses](/courses/) give you a path for each track."
+        }
+      ]
+    },
+    {
+      "h": "Make your work easy to see",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Put your code on GitHub with a README that explains what the project does, how to run it and what you'd improve. Deploy web projects so there's a live link. Recruiters often spend less than a minute on an application, so a link they can click beats a paragraph they have to read."
+        }
+      ]
+    },
+    {
+      "h": "Where to apply",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Your college placement cell and alumni network",
+            "LinkedIn and internship portals, filtered by your city or remote",
+            "Small companies and startups directly; they often hire interns without advertising",
+            "Training programmes that include supervised internship work"
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Write a short, specific message",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Three or four sentences is enough: who you are, the one project most relevant to them, the link, and when you're available. Mention something specific about their work. Generic messages get ignored; specific ones get replies."
+        }
+      ]
+    },
+    {
+      "h": "Prepare for the interview",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Expect to walk through your projects: why you made each choice, what went wrong and how you fixed it. Be honest about what you don't know yet; interviewers value that more than bluffing. For aptitude rounds, see our [placement preparation plan](/guides/campus-placement-preparation-plan/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can first-year students get internships?",
+      "Yes, especially at startups and small companies, if you can show a finished project. Many students also start with short training-plus-internship programmes."
+    ],
+    [
+      "Are unpaid internships worth it?",
+      "Only if you'll do real work with real feedback and can afford the time. Ask what you'll build and who will review your work before you accept."
+    ]
+  ],
+  "sources": [],
+  "related": []
+}

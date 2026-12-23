@@ -1,0 +1,404 @@
+{
+  "slug": "ai-pilot-project-plan",
+  "audience": "business",
+  "cluster": "Starting with AI in a business",
+  "title": "How to run an AI pilot project before spending big",
+  "seo": "AI pilot project: cost, test and pass marks",
+  "description": "A one-page AI pilot plan filled in for sorting support emails: test size, pass and fail marks, owner, stop date, budget limit and the final decision.",
+  "query": "ai pilot project cost and success criteria",
+  "course": null,
+  "service": "workflow-automation",
+  "topic": "AI pilot project",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "A good AI pilot tests one task, on about 200 real examples, against pass and fail marks you wrote down before starting. One named person owns it, and it ends on a fixed date with one of three answers: go, fix once, or stop.",
+    "For a small text task, the AI usage can cost less than ₹100 a month. Staff time and setup cost far more, so work out what the task is worth to you first. That number tells you how much the pilot may cost. Below is a filled one-page plan, a blank copy and a short script that scores the test."
+  ],
+  "takeaways": [
+    "Write the pass mark, the fail mark and the stop date before anyone sees a result.",
+    "Test on about 200 examples. With 25, a score of 92% could really mean anything from 74% to 99%.",
+    "Set a separate limit for the one mistake you cannot afford, such as a missed urgent complaint.",
+    "Cap the whole project at what the task saves in a year. In our example that is about ₹67,800.",
+    "Allow one fix and one retest on fresh examples. Then decide."
+  ],
+  "sections": [
+    {
+      "h": "The one-page pilot plan, filled in",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example: an invented Bengaluru parts distributor gets 60 support emails a day. One person reads each one and forwards it to the right colleague. The owner wants to know if AI can do the sorting."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line",
+            "Filled in"
+          ],
+          "rows": [
+            [
+              "Task",
+              "Put each support email into one of four groups: order status, invoice copy, return or damage, urgent complaint."
+            ],
+            [
+              "Not in this pilot",
+              "Writing replies, giving refunds, changing any order."
+            ],
+            [
+              "Owner",
+              "Support lead. One person, with the power to stop the pilot."
+            ],
+            [
+              "Today's result",
+              "60 emails a day, about 1.5 minutes each. Urgent complaints sometimes wait until evening."
+            ],
+            [
+              "Test set",
+              "200 past emails: 80 order status, 45 invoice copy, 35 return or damage, 40 urgent complaint. Names and phone numbers removed."
+            ],
+            [
+              "Correct answers",
+              "Support lead labels all 200. A second person labels 50 of them without seeing the first answers."
+            ],
+            [
+              "Pass",
+              "At least 180 of 200 right (90%), and no more than 1 of 40 urgent complaints missed."
+            ],
+            [
+              "Fail",
+              "Fewer than 160 of 200 right (80%), or 5 or more urgent complaints missed."
+            ],
+            [
+              "In between",
+              "Fix one thing, then retest once on 200 new emails."
+            ],
+            [
+              "Spending limit",
+              "₹15,000 including outside help. Staff time: 16 hours."
+            ],
+            [
+              "Start and stop",
+              "Monday 4 January to Friday 29 January 2027. No extension."
+            ],
+            [
+              "Decision",
+              "Owner of the business, on 29 January: go, or stop. Reason written in two lines."
+            ]
+          ],
+          "caption": "Example plan. The company and its figures are invented."
+        },
+        {
+          "t": "copy",
+          "label": "Blank one-page pilot plan",
+          "x": "AI PILOT PLAN\n\nTask (one sentence, one task):\nNot in this pilot:\nOwner (one name):\nToday's result (volume, minutes each, usual mistakes):\n\nTest set (how many real examples, how many of each type):\nWho decides the correct answers:\nSecond person checks (how many):\n\nPASS if: ___ of ___ right AND no more than ___ of the worst mistake\nFAIL if: fewer than ___ of ___ right OR ___ or more of the worst mistake\nIn between: fix one thing, retest once on new examples\n\nSpending limit (rupees):          Staff hours limit:\nStart date:                       Stop date (no extension):\n\nWhere the data goes, and who can see it:\nWhat happens to a wrong answer (who catches it, how):\n\nDECISION on stop date:  GO / STOP\nReason in two lines:\nSigned:"
+        }
+      ]
+    },
+    {
+      "h": "How to choose the pass and fail marks",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Do not start from 95% because it sounds good. Start from what happens today."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "**Measure your own staff first.** Compare the 50 emails that two people labelled. If they agree on only 44, your groups are unclear. Fix the group definitions before you blame the AI.",
+            "**Try a simple rule.** Many mailboxes can filter by words such as \"invoice\". If filters sort the test emails well enough, you do not need AI.",
+            "**Name the worst mistake.** Give it its own limit. An invoice request in the wrong folder is a small delay. A missed complaint can lose a customer.",
+            "**Leave a gap between pass and fail.** Without it, people argue over 89% and 90%."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "The 90% and 80% in our example are choices for this invented company, not an industry standard. A task where a person checks every output can pass lower. A task that sends money or messages with no check needs a much higher mark, or should not be your first pilot."
+        }
+      ]
+    },
+    {
+      "h": "How many examples are enough?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A small test can flatter a weak system. The table shows what a score of 92% may really mean. The ranges use the exact binomial method [described in the NIST statistics handbook](https://itl.nist.gov/div898/handbook/prc/section2/prc241.htm), at 95% confidence."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Test size",
+            "Right",
+            "True rate is likely between"
+          ],
+          "rows": [
+            [
+              "25",
+              "23 (92%)",
+              "74% and 99%"
+            ],
+            [
+              "50",
+              "46 (92%)",
+              "81% and 98%"
+            ],
+            [
+              "100",
+              "92 (92%)",
+              "85% and 96%"
+            ],
+            [
+              "200",
+              "184 (92%)",
+              "87% and 95%"
+            ],
+            [
+              "400",
+              "368 (92%)",
+              "89% and 94%"
+            ]
+          ],
+          "caption": "Calculated by us, 22 December 2026."
+        },
+        {
+          "t": "p",
+          "x": "200 is a sensible size for a small firm: one person can label it in a day, and the range is narrow enough to decide on. Going to 400 doubles the work for a small gain."
+        },
+        {
+          "t": "p",
+          "x": "Rare cases need special care. If only 3 of your 200 emails are urgent, the test says almost nothing about urgent ones. Add older urgent emails until you have about 40. Even then, zero missed out of 40 can still hide a true miss rate of up to about 7%, so keep a person watching that group after launch."
+        },
+        {
+          "t": "note",
+          "x": "Keep 30 to 50 other emails for writing and adjusting the instructions. If you adjust the AI using the test emails, the score stops meaning anything."
+        }
+      ]
+    },
+    {
+      "h": "Score the test with a short script",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Save the answers as `results.csv` with three columns: `id`, `correct` and `ai`. This Python script needs no extra packages. It prints the score for each group, the likely range and the decision under the marks you set at the top."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import csv\nfrom math import comb\n\n# Agree these before you look at any result\nPASS, FAIL = 0.90, 0.80          # share of all emails sorted correctly\nCRITICAL = \"urgent complaint\"    # the group you must not miss\nMISS_PASS, MISS_FAIL = 1, 5      # 0-1 missed is fine, 5 or more is a stop\n\ndef tail(n, k, p):               # chance of k or more right, if true rate is p\n    return sum(comb(n, i) * p**i * (1 - p)**(n - i) for i in range(k, n + 1))\n\ndef solve(n, k, target):\n    lo, hi = 0.0, 1.0\n    for _ in range(60):\n        mid = (lo + hi) / 2\n        lo, hi = (mid, hi) if tail(n, k, mid) < target else (lo, mid)\n    return lo\n\ndef likely_range(k, n):          # exact 95% range\n    low = 0.0 if k == 0 else solve(n, k, 0.025)\n    high = 1.0 if k == n else solve(n, k + 1, 0.975)\n    return f\"{low:.0%} to {high:.0%}\"\n\nrows = list(csv.DictReader(open(\"results.csv\")))\ngroups = {}\nfor r in rows:\n    groups.setdefault(r[\"correct\"], []).append(r[\"correct\"] == r[\"ai\"])\n\nfor name, g in groups.items():\n    print(f\"{name:17}{sum(g):4} of {len(g):3}  {sum(g)/len(g):4.0%}\")\n\nright, total = sum(map(sum, groups.values())), len(rows)\nmissed = groups[CRITICAL].count(False)\nprint(f\"{'ALL':17}{right:4} of {total:3}  {right/total:4.1%}  likely {likely_range(right, total)}\")\nprint(f\"{CRITICAL} missed: {missed}\")\n\nif right / total < FAIL or missed >= MISS_FAIL:\n    print(\"Decision: STOP\")\nelif right / total >= PASS and missed <= MISS_PASS:\n    print(\"Decision: GO\")\nelse:\n    print(\"Decision: FIX ONE THING, RETEST ONCE\")",
+          "caption": "score.py"
+        },
+        {
+          "t": "p",
+          "x": "We ran it on an invented set of 200 results that matches the example plan:"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "order status       76 of  80   95%\ninvoice copy       42 of  45   93%\nreturn or damage   30 of  35   86%\nurgent complaint   37 of  40   92%\nALL               185 of 200  92.5%  likely 88% to 96%\nurgent complaint missed: 3\nDecision: FIX ONE THING, RETEST ONCE",
+          "caption": "Output from the invented results"
+        },
+        {
+          "t": "p",
+          "x": "The overall score of 92.5% beats the 90% pass mark. A demo would call that a success. But 3 urgent complaints were missed and the limit was 1, so this pilot has not passed. That is why the worst mistake needs its own line."
+        }
+      ]
+    },
+    {
+      "h": "What an AI pilot costs",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "There are three costs: AI usage, staff time and setup. Usage is the easiest to calculate."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Model and list price per million tokens",
+            "200-email test",
+            "1,560 emails a month"
+          ],
+          "rows": [
+            [
+              "Claude Haiku 5.5: $0.10 in, $0.50 out",
+              "About ₹4",
+              "About ₹32"
+            ],
+            [
+              "Claude Sonnet 5.6: $2 in, $10 out",
+              "About ₹83",
+              "About ₹648"
+            ]
+          ],
+          "caption": "Example with our assumptions: 1,500 tokens (pieces of text) in and 150 out per email, ₹92.35 to a dollar, before tax. Models that reason before answering can use more output."
+        },
+        {
+          "t": "p",
+          "x": "Prices are from [Anthropic's price list](https://platform.claude.com/docs/en/about-claude/pricing). Other companies sell models in a similar range, so test two before you choose."
+        },
+        {
+          "t": "p",
+          "x": "Staff time in the example is about 16 hours: 5 to label 200 emails, 1.5 for the second person, 5 to run the AI beside the normal process for ten days, and the rest for setup and reviews. At an assumed ₹250 an hour, that is ₹4,000."
+        },
+        {
+          "t": "p",
+          "x": "Setup depends on who does it. A pilot can be a spreadsheet and a chat tool on a paid business plan, at almost no extra cost. If you hire someone, ask for a fixed price for the pilot alone, with the test sheet as the finish line. Our guide to [fixed price or time and material](/business-guides/fixed-price-vs-time-and-material/) explains the difference."
+        },
+        {
+          "t": "h3",
+          "x": "Set the ceiling from the saving"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Time spent now: 1,560 emails x 1.5 minutes = 39 hours a month.",
+            "Time spent fixing mistakes later: 10% wrong x 4 minutes = 10.4 hours.",
+            "Time saved: 28.6 hours x ₹250 = ₹7,150 a month.",
+            "Less running cost, assumed at ₹1,500 for hosting and usage: ₹5,650 a month.",
+            "Over 12 months: ₹67,800."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "So the pilot and the full build together must cost less than about ₹67,800 to pay back in a year. A pilot at ₹15,000 fits. A build quoted at ₹3 lakh does not, however good the demo is. At this volume a ready-made help desk feature is probably the better buy. With 600 emails a day, the answer changes."
+        }
+      ]
+    },
+    {
+      "h": "A four-week plan with a stop date",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Accounting firm RCGT suggests [six to twelve weeks and about five people](https://www.rcgt.com/en/insights/expert-advice/Why-do-so-Many-AI-Pilot-Projects-Fail/) for a mid-sized company. One narrow task in a small firm can be shorter."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Week",
+            "Do this",
+            "Finished when"
+          ],
+          "rows": [
+            [
+              "1",
+              "Fill in the plan. Collect and label the 200 emails. Remove personal details.",
+              "Two people agree on the groups."
+            ],
+            [
+              "2",
+              "Write the instructions using the practice emails. Run the test once.",
+              "The script prints a decision."
+            ],
+            [
+              "3",
+              "Run the AI beside the normal process. Staff still sort every email themselves.",
+              "Ten working days are logged, into week 4."
+            ],
+            [
+              "4",
+              "Fix one thing and retest if needed. Compare hours and mistakes with today's result.",
+              "Go or stop is signed on the stop date."
+            ]
+          ],
+          "caption": "Four-week plan"
+        },
+        {
+          "t": "p",
+          "x": "Check where the emails go before week 1. Google, for example, says content sent through the [free tier of its Gemini API](https://aistudio.google.com/docs/pricing) is used to improve its products, and content on the paid tier is not. Use a paid business plan, and set rules with a [staff policy on customer data in AI tools](/business-guides/customer-data-in-chatgpt-staff-policy/)."
+        }
+      ]
+    },
+    {
+      "h": "Go, fix once or stop",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The IGC, a research centre that publishes an AI playbook, also advises agreeing [go, fix and stop rules before the pilot begins](https://aiplaybook.theigc.org/step-4). For a small firm, these are enough:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Decision",
+            "When",
+            "Next step"
+          ],
+          "rows": [
+            [
+              "Go",
+              "Both marks passed, staff would keep using it, and the yearly saving is more than the full cost.",
+              "Start with one team. Check 20 results a week, and rerun the 200-email test whenever the model or instructions change."
+            ],
+            [
+              "Fix once",
+              "The score is between the marks and you can name the cause.",
+              "Change one thing. Retest on 200 new emails, before the stop date."
+            ],
+            [
+              "Stop",
+              "Any fail mark is hit, the retest does not pass, or the saving is too small.",
+              "Keep the labelled emails and notes. They make the next try cheaper."
+            ]
+          ],
+          "caption": "Decision rules"
+        },
+        {
+          "t": "p",
+          "x": "Stopping is a useful result. You spent a small amount to avoid a large mistake."
+        },
+        {
+          "t": "p",
+          "x": "Not sure which task to test? Start with [picking your first AI task](/business-guides/how-to-use-ai-in-small-business-india/). If you want outside help, our [project brief tool](/tools/project-brief/) helps you write down the task, and our [workflow automation page](/services/workflow-automation/) explains that kind of work. You can also run this whole plan without us."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "How much does an AI pilot project cost?",
+      "For a small text task, AI usage may be under ₹100 a month, and staff time may be around 16 hours. Setup by an outside team varies, so ask for a fixed price. Keep the pilot and full build together below one year of savings."
+    ],
+    [
+      "How long should an AI pilot run?",
+      "Four weeks is enough for one narrow task with examples you already have. Larger companies often need six to twelve weeks. Fix the end date before you start."
+    ],
+    [
+      "What accuracy is good enough?",
+      "It depends on how well your staff do now and what a mistake costs. Measure both, then set the mark. Always set a separate limit for the most harmful mistake."
+    ],
+    [
+      "Can we skip the pilot and buy a ready-made tool?",
+      "Yes, if a tool already does the task and has a free trial. Run the same 200 examples through the trial and use the same pass marks."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Confidence intervals for a proportion, NIST/SEMATECH e-Handbook of Statistical Methods (checked 22 Dec 2026)",
+      "url": "https://itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+    },
+    {
+      "title": "Claude API pricing, Anthropic (checked 22 Dec 2026)",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+      "title": "Gemini API pricing and data use by tier, Google (checked 22 Dec 2026)",
+      "url": "https://aistudio.google.com/docs/pricing"
+    },
+    {
+      "title": "RBI reference rate archive, ₹92.3532 to a dollar on 21 Dec 2026, MSEI (checked 22 Dec 2026)",
+      "url": "https://www.msei.in/markets/Currency/Historical-Data/RBIReferenceRateArchives.aspx"
+    },
+    {
+      "title": "Why do so many AI pilot projects fail?, RCGT (checked 22 Dec 2026)",
+      "url": "https://www.rcgt.com/en/insights/expert-advice/Why-do-so-Many-AI-Pilot-Projects-Fail/"
+    },
+    {
+      "title": "AI playbook, step 4: pilot, International Growth Centre (checked 22 Dec 2026)",
+      "url": "https://aiplaybook.theigc.org/step-4"
+    }
+  ],
+  "related": [
+    "how-to-use-ai-in-small-business-india",
+    "customer-data-in-chatgpt-staff-policy",
+    "ai-assistant-for-company-documents",
+    "fixed-price-vs-time-and-material"
+  ]
+}

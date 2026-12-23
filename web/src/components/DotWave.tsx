@@ -3,7 +3,7 @@ import { useEffect, useRef } from "react";
 import { canvasLoop, nearCanvas } from "./canvasLoop";
 
 // The dark section's sign-off: a rolling field of dots ("scattered data") that gathers into the Anzeyl mark,
-// a white "A" with the orange swoosh, as the section scrolls into view, then breathes gently. Once formed it's
+// a white "A" with the rose swoosh, as the section scrolls into view, then breathes gently. Once formed it's
 // interactive: dots scatter away from the cursor or finger and spring back, a tap or click sends a ripple
 // through the mark, and a soft light sweeps across it every few seconds.
 // Same outline as components/Logo.tsx (100 x 100 units).
@@ -45,7 +45,7 @@ function setupWave(cv: HTMLCanvasElement) {
   const measure = () => { dirty = true; };
   window.addEventListener("scroll", measure, { passive: true });
   window.addEventListener("resize", measure, { passive: true });
-  const orange = Array.from({length: 24}, (_, i) => `rgb(255,${90 + i * 5},${43 + Math.max(0, i - 10) * 6})`);
+  const rose = Array.from({ length: 24 }, (_, i) => `rgb(242,${90 + i * 5},${150 + Math.max(0, i - 10) * 4})`);
   const ease = (v: number) => 1 - Math.pow(1 - v, 3);
 
   // Interaction: each dot has a spring offset (ox, oy) pushed by the pointer and by tap ripples.
@@ -92,7 +92,7 @@ function setupWave(cv: HTMLCanvasElement) {
           const a = a0 * (1 - local);
           if (a < 0.01) continue;
           const warm = y > 0.55 && z > 0.5;
-          c.fillStyle = warm ? "#ff6a2b" : "#fff";
+          c.fillStyle = warm ? "#f280a7" : "#fff";
           c.globalAlpha = warm ? a : a * 0.85;
           c.fillRect(wx, wy, s0, s0);
           continue;
@@ -127,10 +127,10 @@ function setupWave(cv: HTMLCanvasElement) {
         const sz = (s0 + (2.3 - s0) * local) * (1 + push * 0.7 + glow * 0.45), a = Math.min(1, a0 + (0.97 - a0) * local);
         const warm = local <= 0.5 && y > 0.55 && z > 0.5;
         c.globalAlpha = local > 0.5 || warm ? a : a * 0.85;
-        c.fillStyle = warm ? "#ff6a2b" : "#fff";
+        c.fillStyle = warm ? "#f280a7" : "#fff";
         if (local > 0.5 && tg.sw) {
           const g = 116 + 30 * Math.sin(tg.x / 14) + 60 * Math.max(push, glow);
-          c.fillStyle = orange[Math.min(23, Math.max(0, Math.round((g - 90) / 5)))]!;
+          c.fillStyle = rose[Math.min(23, Math.max(0, Math.round((g - 90) / 5)))]!;
         }
         c.fillRect(px + ox[k]! - sz / 2, py + oy[k]! - sz / 2, sz, sz);
       }

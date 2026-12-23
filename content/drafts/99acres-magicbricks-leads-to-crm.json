@@ -1,0 +1,369 @@
+{
+  "slug": "99acres-magicbricks-leads-to-crm",
+  "audience": "business",
+  "cluster": "Leads, enquiries and quotes",
+  "title": "Get 99acres and MagicBricks leads into WhatsApp and a CRM",
+  "seo": "99acres and MagicBricks Leads to WhatsApp and CRM",
+  "description": "Four ways to move portal leads into a CRM and WhatsApp, how each one fails, buyer matching rules, an agent table and a message for your account manager.",
+  "query": "99acres magicbricks leads to whatsapp and crm",
+  "course": null,
+  "service": "workflow-automation",
+  "topic": "property portal leads",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "Send the leads to your CRM first, then let the CRM send the WhatsApp message. The usual way is a webhook: a private web address, created by your CRM, that the portal sends each new enquiry to. You normally can't switch it on yourself. **Your 99acres or MagicBricks account manager has to confirm that your account can have it, and then turn it on.**",
+    "While you wait, read the lead-alert emails automatically and check a downloaded lead list every day. Plan for two problems from the start: leads that stop arriving without any error, and one buyer being called by two of your agents."
+  ],
+  "takeaways": [
+    "Ask the portal account manager first. Do not pay for a build before access is confirmed in writing.",
+    "Use the webhook as the main route and a daily count against the portal as the safety check.",
+    "Match buyers by mobile number. Keep one buyer record with many enquiries under it.",
+    "A buyer who already has an agent stays with that agent, whichever portal they use next.",
+    "If you are a solo broker, a ready-made lead app is probably enough."
+  ],
+  "sections": [
+    {
+      "h": "Webhook, CRM sync, email or CSV: which route to use",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Route",
+            "Speed",
+            "How it fails",
+            "How you find out",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "**Webhook:** the portal sends each lead to your CRM",
+              "Near real time",
+              "The address changes, the CRM connection is switched off, or the portal stops sending",
+              "You don't, unless you compare counts. Nothing arrives, so nothing shows an error",
+              "Main route"
+            ],
+            [
+              "**CRM sync:** the CRM collects leads on a timer",
+              "Depends on the timer",
+              "The portal password changes, or a run fails",
+              "The CRM can email someone, if you name that person",
+              "Main route if your CRM offers it, or a backup"
+            ],
+            [
+              "**Email parsing:** software reads the lead-alert email",
+              "Usually minutes",
+              "The portal changes its email layout, or the mail goes to spam",
+              "Leads come in with an empty name or mobile",
+              "A start while you wait, then a backup"
+            ],
+            [
+              "**CSV:** you download a list and import it",
+              "Hours, or whenever someone remembers",
+              "The person forgets, or imports the same file twice",
+              "Gaps in the dates",
+              "Old leads and the daily check"
+            ]
+          ],
+          "caption": "Speeds for webhook, email and CSV are as described by one WhatsApp software vendor. The failure points are our own reading of how each route works."
+        },
+        {
+          "t": "p",
+          "x": "These four routes come from the help pages of CRM and WhatsApp software makers. We could not open a setup page from either portal, so treat your account manager's answer as final. What the software makers say today:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Pabbly says [99acres does not let users add webhooks directly](https://www.pabbly.com/how-to-send-automated-messages-when-a-lead-is-received-via-99acres-using-pabbly-connect/). The account manager adds it.",
+            "Brixi says MagicBricks also [turns on delivery from its own side](https://brixi-docs.pages.dev/integrations/lead-providers/magic-bricks), and usually asks for your CRM's name, the web address and your MagicBricks login ID.",
+            "Privyr tells users to expect activation [within a week](https://help.privyr.com/?p=3647) after the request, for both portals.",
+            "LeadSquared offers both a webhook and a timed sync for 99acres. The sync runs [every 15 minutes by default](https://help.leadsquared.com/?p=16500) and needs your 99acres username and password.",
+            "Zoho CRM users can look at a [marketplace extension by another company](https://marketplace.zoho.com/app/crm/acres99-extension-for-zoho-crm) that collects enquiries from 99acres, MagicBricks and Housing.com."
+          ]
+        },
+        {
+          "t": "note",
+          "x": "The webhook address works like a password. Anyone who has it can put fake leads into your CRM. Share it only with the account manager, and change it if it gets out."
+        }
+      ]
+    },
+    {
+      "h": "What to send your portal account manager",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Look for the account manager's contact in your portal dashboard. Send one message per portal. The questions matter as much as the request, because the answers decide what you build."
+        },
+        {
+          "t": "copy",
+          "label": "Message to the portal account manager",
+          "x": "Hello,\n\nPlease confirm whether our account can send new leads to our CRM automatically, and turn it on if it can.\n\nCompany: [name]\nLogin ID: [portal login ID]\nRegistered email and mobile: [as on the account]\nCRM name: [name]\nType: push (webhook)\nWeb address: [webhook URL from the CRM]\n\nPlease also tell us:\n1. Is this included in our current package? If not, what does it cost?\n2. Which listings and projects will it cover?\n3. Which fields will you send? Is there a unique ID for each enquiry?\n4. Is the mobile number always the buyer's own number?\n5. If our system is down, do you send the lead again? For how long?\n6. Can you send a test lead, and who do we contact if leads stop?\n7. What did the buyer agree to on your enquiry form? Does it name our company?\n\nThank you,\n[name, mobile]"
+        }
+      ]
+    },
+    {
+      "h": "Rules for matching the same buyer",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A buyer may ask about three of your listings on two portals in one evening. Decide these rules before anyone sets up the CRM."
+        },
+        {
+          "t": "table",
+          "head": [
+            "What arrives",
+            "What the system should do"
+          ],
+          "rows": [
+            [
+              "`+91 98765 00001`, `098765 00001` and `9876500001`",
+              "Turn all three into `+919876500001` before comparing"
+            ],
+            [
+              "Same portal and same enquiry ID, by a second route",
+              "Ignore it. The webhook and the email both caught one enquiry"
+            ],
+            [
+              "Same mobile, different project or portal",
+              "Keep one buyer. Add a second enquiry under the same agent"
+            ],
+            [
+              "Same mobile, same project, within 24 hours",
+              "Add the enquiry, but don't send the WhatsApp reply again"
+            ],
+            [
+              "Same mobile, different name",
+              "Keep one record and save both names. Families often share a number"
+            ],
+            [
+              "Same email, different mobile",
+              "Suggest a match to a person. Never merge automatically"
+            ],
+            [
+              "Mobile missing or not valid",
+              "Put it in a \"check by hand\" list. Never throw it away"
+            ],
+            [
+              "Number from another country",
+              "Keep the country code. Do not add +91"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Look closely at your CRM's own duplicate setting. In LeadSquared, for example, you choose [one search field and a second one to try](https://help.leadsquared.com/?p=16722) if the first fails. If the second is email, test what happens when two family members share an email address."
+        }
+      ]
+    },
+    {
+      "h": "Who gets the lead: an agent table",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example, with invented projects and names. Read it from the top and stop at the first row that fits."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Order",
+            "If the lead is",
+            "Give it to",
+            "If not accepted in 15 minutes"
+          ],
+          "rows": [
+            [
+              "1",
+              "From a buyer who already has an agent",
+              "That agent",
+              "Their team lead, and the buyer stays theirs"
+            ],
+            [
+              "2",
+              "For a resale flat with a listing agent",
+              "The listing agent",
+              "Resale team lead"
+            ],
+            [
+              "3",
+              "For Lakeview Residency",
+              "Asha",
+              "Imran"
+            ],
+            [
+              "4",
+              "For Palm Grove",
+              "Imran",
+              "Asha"
+            ],
+            [
+              "5",
+              "For any other project in Whitefield",
+              "Whitefield team, in turn",
+              "Whitefield team lead"
+            ],
+            [
+              "6",
+              "Anything else, or project missing",
+              "Sales manager",
+              "Owner gets an alert"
+            ]
+          ],
+          "caption": "The 15 minutes is an example. Choose a time your team can keep, and use a different one for nights and holidays."
+        },
+        {
+          "t": "p",
+          "x": "Row 1 is there to prevent arguments about commission. Row 6 makes sure that no lead is left without an owner. Also decide what happens when an agent is on leave or leaves the company."
+        }
+      ]
+    },
+    {
+      "h": "The WhatsApp message: what you can send",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "On the WhatsApp Business API, you can write freely only within 24 hours of the buyer's last message or call to you. A portal buyer hasn't messaged you, so [your first message must be a pre-approved template](https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/send-messages)."
+        },
+        {
+          "t": "p",
+          "x": "You also need permission. Meta's rule is that the person gave you their number and [agreed to be contacted by your business](https://developers.facebook.com/docs/whatsapp/overview/getting-opt-in). That is why question 7 above matters. If the portal's form doesn't cover you, call first and ask."
+        },
+        {
+          "t": "copy",
+          "label": "First WhatsApp template",
+          "x": "Hello {{1}}, you asked about {{2}} on {{3}}. I am {{4}} from [company].\n\nWould you like the floor plan, the price details or a site visit?\n\nButtons: Send details | Book a visit | Stop messages"
+        },
+        {
+          "t": "p",
+          "x": "Keep offers and other projects out of this message. Meta charges for a template like this, so estimate the bill with our [WhatsApp cost calculator](/tools/whatsapp-cost-calculator/) and read the [current charges](/business-guides/whatsapp-business-api-charges-india/)."
+        }
+      ]
+    },
+    {
+      "h": "Set it up in this order",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Write the matching rules and the agent table on one page.",
+            "Send the message to both account managers. Wait for a written yes before paying for custom work.",
+            "Start with email parsing if you need something now. Send every email that can't be read to a person.",
+            "When the webhook is on, ask for a test lead. Check the name, mobile, project, agent and WhatsApp message.",
+            "Keep email as the backup for two weeks. Enquiry IDs stop the double entries, but only if the email shows the same ID. If it doesn't, match on mobile, project and time.",
+            "Every evening, compare the number of leads in the portal with the number in the CRM for that day. If they differ, import the day's CSV."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Don't skip step 6. A webhook that has gone quiet shows no error, so the count is how you find out. If you normally get many leads a day, add an alert such as \"no 99acres lead since 10 am\"."
+        }
+      ]
+    },
+    {
+      "h": "For your developer: the rules as a tested script",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This runs on plain Python with invented leads. It covers the mobile number, duplicate and agent rules, but not name or email matching or the 15-minute handover. The real field names and email layout will differ, so copy them from your own test lead. A live version must save its records in a database and check that each request is genuine."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import csv, io, re\n\nAGENTS = {\"Lakeview Residency\": \"Asha\", \"Palm Grove\": \"Imran\"}  # project: owner\nFALLBACK = \"Sales manager\"\nbuyers, seen_ids, last_sent, review = {}, set(), {}, []\n\ndef phone(raw):\n    raw = str(raw or \"\").strip()\n    d = re.sub(r\"\\D\", \"\", raw)\n    if raw.startswith(\"+\") and not d.startswith(\"91\"):\n        return \"+\" + d if len(d) >= 8 else None  # overseas buyer\n    if len(d) == 12 and d.startswith(\"91\"): d = d[2:]\n    if len(d) == 11 and d.startswith(\"0\"): d = d[1:]\n    return \"+91\" + d if re.fullmatch(r\"[6-9]\\d{9}\", d) else None\n\ndef from_email(portal, text):\n    def pick(label):\n        m = re.search(rf\"^{label}\\s*:\\s*(.+)$\", text, re.M | re.I)\n        return m.group(1).strip() if m else \"\"\n    return dict(portal=portal, id=pick(\"Enquiry ID\"), name=pick(\"Name\"),\n                mobile=pick(\"Mobile\"), project=pick(\"Project\"))\n\ndef receive(lead, hour, route):\n    num, project = phone(lead[\"mobile\"]), lead[\"project\"].strip()\n    if not num or not project:\n        review.append((route, lead)); return \"REVIEW: mobile or project missing\"\n    key = (lead[\"portal\"], lead[\"id\"])\n    if lead[\"id\"] and key in seen_ids: return \"SKIP: same enquiry, second route\"\n    seen_ids.add(key)\n    b = buyers.get(num)\n    if not b:\n        b = buyers[num] = dict(name=lead[\"name\"], owner=AGENTS.get(project, FALLBACK), enquiries=[])\n        what = \"NEW buyer\"\n    else:\n        what = \"KNOWN buyer\"\n    b[\"enquiries\"].append((lead[\"portal\"], project))\n    sent = last_sent.get((num, project))\n    reply = sent is None or hour - sent >= 24\n    if reply: last_sent[(num, project)] = hour\n    action = \"no second reply\" if not reply else \"call task\" if route == \"csv\" else \"send reply\"\n    return f\"{what}, owner {b['owner']}, {action}\"\n\nwebhook = dict(portal=\"99acres\", id=\"A-101\", name=\"Example Buyer\", mobile=\"+91 98765 00001\",\n               project=\"Lakeview Residency\")\nmail_ok = \"Name: E. Buyer\\nMobile: 098765 00001\\nProject: Lakeview Residency\\nEnquiry ID: M-552\"\nmail_changed = \"Buyer name - Example Two\\nContact - 98765 00002\\nProject: Palm Grove\"\nexport = \"\"\"id,name,mobile,project\nA-101,Example Buyer,9876500001,Lakeview Residency\nA-102,Example Three,9876500003,Palm Grove\n\"\"\"\nprint(\"webhook:\", receive(webhook, 10, \"webhook\"))\nprint(\"email:\", receive(from_email(\"MagicBricks\", mail_ok), 11, \"email\"))\nprint(\"email, new layout:\", receive(from_email(\"MagicBricks\", mail_changed), 12, \"email\"))\nfor row in csv.DictReader(io.StringIO(export)):\n    print(\"CSV\", row[\"id\"] + \":\", receive({**row, \"portal\": \"99acres\"}, 20, \"csv\"))\nprint(len(buyers), \"buyers,\", len(review), \"for a person to check\")",
+          "caption": "Receives leads from three routes, matches buyers and assigns an agent."
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "webhook: NEW buyer, owner Asha, send reply\nemail: KNOWN buyer, owner Asha, no second reply\nemail, new layout: REVIEW: mobile or project missing\nCSV A-101: SKIP: same enquiry, second route\nCSV A-102: NEW buyer, owner Imran, call task\n2 buyers, 1 for a person to check",
+          "caption": "Real output. The changed email went to a person, and the CSV found A-102, which the webhook had missed."
+        }
+      ]
+    },
+    {
+      "h": "When you don't need a custom build",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**One broker, a few leads a day:** use the portal's alerts or a ready-made lead app that already lists both portals.",
+            "**Your CRM has a working connector:** use it. Spend your time on the matching rules and the agent table.",
+            "**You need custom work when** a buyer must be matched across several portals, walk-ins and channel partners, or your sharing rules don't fit the CRM."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If you do need it, [workflow automation](/services/workflow-automation/) is the kind of work we do. A written version of the two tables above will get you a clearer quote from any company. If you also sell through IndiaMART, see [IndiaMART leads to CRM and WhatsApp](/business-guides/indiamart-leads-to-crm-and-whatsapp/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can I connect 99acres to WhatsApp directly?",
+      "Not usually. The lead goes to a CRM or a connecting tool first, and that tool sends the WhatsApp message. Even then, the portal must agree to send the leads out."
+    ],
+    [
+      "How long does activation take?",
+      "Privyr's help page says within a week for each portal. That is one software maker's guide and not a promise from the portal, so ask your account manager for a date."
+    ],
+    [
+      "Can I bring in old leads?",
+      "Often, through a CSV or a manual sync. LeadSquared's 99acres sync covers up to seven days and 4,000 leads at a time. Import old leads without sending an automatic WhatsApp message to them."
+    ],
+    [
+      "Should I give a CRM my portal password?",
+      "Only if the timed sync needs it and you trust the vendor. Ask the portal if you can have a separate login for it, and change the password when you stop using that CRM."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Integrate 99acres with LeadSquared, LeadSquared Help (checked 22 Dec 2026)",
+      "url": "https://help.leadsquared.com/?p=16500"
+    },
+    {
+      "title": "Integrate MagicBricks with LeadSquared, LeadSquared Help (checked 22 Dec 2026)",
+      "url": "https://help.leadsquared.com/?p=16722"
+    },
+    {
+      "title": "Pull Magic Bricks Leads into Brixi, Brixi Knowledge Base (checked 22 Dec 2026)",
+      "url": "https://brixi-docs.pages.dev/integrations/lead-providers/magic-bricks"
+    },
+    {
+      "title": "Pull 99acres Leads into Brixi, Brixi Knowledge Base (checked 22 Dec 2026)",
+      "url": "https://brixi-docs.pages.dev/integrations/lead-providers/99acres"
+    },
+    {
+      "title": "Connecting to 99acres, Privyr Help (checked 22 Dec 2026)",
+      "url": "https://help.privyr.com/?p=3647"
+    },
+    {
+      "title": "Connecting to MagicBricks, Privyr Help (checked 22 Dec 2026)",
+      "url": "https://help.privyr.com/?p=3656"
+    },
+    {
+      "title": "Automated messages for 99acres leads, Pabbly (checked 22 Dec 2026)",
+      "url": "https://www.pabbly.com/how-to-send-automated-messages-when-a-lead-is-received-via-99acres-using-pabbly-connect/"
+    },
+    {
+      "title": "99acres and MagicBricks leads on WhatsApp, RichAutomate (checked 22 Dec 2026)",
+      "url": "https://richautomate.in/blog/99acres-magicbricks-leads-whatsapp-auto-reply-india-2026"
+    },
+    {
+      "title": "India Property Listing for Zoho CRM, Zoho Marketplace (checked 22 Dec 2026)",
+      "url": "https://marketplace.zoho.com/app/crm/acres99-extension-for-zoho-crm"
+    },
+    {
+      "title": "Send messages: customer service windows, Meta for Developers (checked 22 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/send-messages"
+    },
+    {
+      "title": "Get opt-in for WhatsApp, Meta for Developers (checked 22 Dec 2026)",
+      "url": "https://developers.facebook.com/docs/whatsapp/overview/getting-opt-in"
+    }
+  ],
+  "related": [
+    "indiamart-leads-to-crm-and-whatsapp",
+    "whatsapp-business-api-charges-india",
+    "custom-crm-vs-zoho-crm"
+  ]
+}

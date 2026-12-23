@@ -3,6 +3,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
 import { api } from "@/lib/api";
 import { checkField } from "@/lib/rules";
+import { NoScript, useReady } from "./FormParts";
 
 // Step 1: ask for a reset link by email. The answer is the same whether or not the email has an account.
 export function ForgotForm() {
@@ -10,6 +11,7 @@ export function ForgotForm() {
   const [msg, setMsg] = useState("");
   const [busy, setBusy] = useState(false);
   const [sent, setSent] = useState("");
+  const ready = useReady();
 
   async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -21,7 +23,7 @@ export function ForgotForm() {
     const r = await api("/auth/forgot", { body: { email: el.value } });
     setBusy(false);
     if (r.ok) { setSent(el.value.trim()); return; }
-    if (r.errors?.email) setErr(r.errors.email); else setMsg(r.error);
+    if (r.errors?.email) { setErr(r.errors.email); el.focus(); } else setMsg(r.error);
   }
 
   if (sent) {
@@ -35,13 +37,14 @@ export function ForgotForm() {
     );
   }
   return (
-    <form className="formcard" noValidate onSubmit={submit}>
+    <form className="formcard" method="post" noValidate onSubmit={submit}>
       <h1>Reset your password.</h1>
       <p className="mut">Enter the email you signed up with and we&apos;ll send you a link to choose a new password.</p>
       <label>Email<input name="email" type="email" autoComplete="email" maxLength={254} required aria-invalid={err ? true : undefined} aria-describedby={err ? "err-email" : undefined} />
         {err && <span className="err" id="err-email" style={{ display: "block" }}>{err}</span>}</label>
       {msg && <p className="formerr" role="alert">{msg}</p>}
-      <button className="btn or" type="submit" disabled={busy}>{busy ? "Please wait" : "Send reset link"}</button>
+      <NoScript what="Resetting your password" />
+      <button className="btn or" type="submit" disabled={!ready || busy}>{busy ? "Please wait" : "Send reset link"}</button>
       <p className="mut" style={{ fontSize: 14 }}>Remembered it? <Link href="/login/">Log in</Link>.</p>
     </form>
   );
@@ -57,7 +60,8 @@ export function ResetForm() {
 
   useEffect(() => {
     const t = new URLSearchParams(location.hash.slice(1)).get("t") ?? "";
-    setToken(t);
+    // In development React runs this twice, and by the second run the address is already clean.
+    setToken((p) => p || t);
     // Take the token out of the address bar and history once read.
     if (t) history.replaceState(null, "", location.pathname);
   }, []);
@@ -72,10 +76,10 @@ export function ResetForm() {
     const r = await api("/auth/reset", { body: { token, password: el.value } });
     setBusy(false);
     if (r.ok) { try { localStorage.setItem("anz_li", "1"); } catch {} location.assign("/dashboard/"); return; }
-    if (r.errors?.password) setErr(r.errors.password); else setMsg(r.error);
+    if (r.errors?.password) { setErr(r.errors.password); el.focus(); } else setMsg(r.error);
   }
 
-  if (token === null) return <div className="formcard"><h1>Choose a new password.</h1><p className="mut">Loading.</p></div>;
+  if (token === null) return <div className="formcard"><h1>Choose a new password.</h1><p className="mut">Loading.</p><NoScript what="Choosing a new password" /></div>;
   if (!token) {
     return (
       <div className="formcard">
@@ -86,7 +90,7 @@ export function ResetForm() {
     );
   }
   return (
-    <form className="formcard" noValidate onSubmit={submit}>
+    <form className="formcard" method="post" noValidate onSubmit={submit}>
       <h1>Choose a new password.</h1>
       <p className="mut">You&apos;ll be logged in straight after. Other devices signed in to your account will be logged out.</p>
       <label>New password

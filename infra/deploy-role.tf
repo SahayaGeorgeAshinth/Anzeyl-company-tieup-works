@@ -19,7 +19,13 @@ data "aws_iam_policy_document" "assume_github" {
     condition {
       test     = "StringEquals"
       variable = "token.actions.githubusercontent.com:sub"
-      values   = ["repo:${var.github_repo}:ref:refs/heads/${var.github_branch}"]
+      values   = [var.github_subject]
+    }
+    # The job runs in a GitHub environment, so its subject names the environment and not the branch. Check the branch too.
+    condition {
+      test     = "StringEquals"
+      variable = "token.actions.githubusercontent.com:ref"
+      values   = ["refs/heads/main"]
     }
   }
 }
@@ -34,12 +40,12 @@ data "aws_iam_policy_document" "deploy" {
   statement {
     sid       = "SyncSite"
     actions   = ["s3:ListBucket"]
-    resources = [aws_s3_bucket.failover.arn]
+    resources = [aws_s3_bucket.site.arn]
   }
   statement {
     sid       = "SyncObjects"
     actions   = ["s3:PutObject", "s3:DeleteObject", "s3:GetObject"]
-    resources = ["${aws_s3_bucket.failover.arn}/*"]
+    resources = ["${aws_s3_bucket.site.arn}/*"]
   }
   statement {
     sid       = "Invalidate"

@@ -1,0 +1,421 @@
+{
+  "slug": "trai-rules-automated-ai-calls",
+  "audience": "business",
+  "cluster": "Rules, payments and compliance",
+  "title": "TRAI rules for automated and AI calls: a business checklist",
+  "seo": "TRAI rules for AI and automated calls: checklist",
+  "description": "How to declare AI and automated calls to your operator, which number series to use, how the seven-day enquiry limit works, and what is still unclear.",
+  "query": "trai rules for ai and automated calls for business",
+  "course": null,
+  "service": "ai-chatbot",
+  "topic": "AI calling rules",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "A business in India can use AI or automated calls. But it must first tell its telecom operator, and list the numbers the calls will come from. An automated call from an undeclared number is treated as spam. The rule makes no exception for customers who agreed to be called.",
+    "This is regulation 4 of TRAI's spam rules, as [changed in September 2026](https://egazette.gov.in/WriteReadData/2026/276548.pdf). By either way of counting the dates, it was in force before the end of November 2026. If a customer only sent you an enquiry, you also have just seven days to call them about it."
+  ],
+  "takeaways": [
+    "Declare automated calls and their number ranges to your operator before the first call.",
+    "Autodialled calls count even when your own staff do the talking.",
+    "Sales calls go from the 140 series. An ordinary mobile number is not allowed for telemarketing.",
+    "An enquiry must be written or digital, you must keep proof, and it covers calls for seven days only.",
+    "Repeated complaints can stop outgoing calls on all your numbers for 15 days, not just the one you used."
+  ],
+  "sections": [
+    {
+      "h": "Which calls must be declared",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "TRAI calls them Application-to-Person or A2P calls: voice calls started by software, without a person dialling."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Call",
+            "Declare it?",
+            "Why"
+          ],
+          "rows": [
+            [
+              "AI voice agent phones a lead",
+              "Yes",
+              "Software starts the call and the voice is artificial"
+            ],
+            [
+              "Recorded reminder for a payment or appointment",
+              "Yes",
+              "TRAI says the rule covers all A2P calls, not only sales calls"
+            ],
+            [
+              "Autodialler rings people, then connects your staff",
+              "Yes",
+              "TRAI was asked to leave these out and refused"
+            ],
+            [
+              "Staff member dials each number by hand",
+              "No",
+              "A person dials. If it is a sales call, the other spam rules still apply"
+            ],
+            [
+              "Customer phones you and an AI answers",
+              "Not as we read it",
+              "Your software did not start the call. Ask your operator to confirm"
+            ],
+            [
+              "Staff click a number in the CRM and software places the call",
+              "Unclear",
+              "The rule doesn't say if one click counts as dialling. Declaring is safer"
+            ]
+          ],
+          "caption": "The last three rows are our reading of the definition in regulation 2(ea)."
+        }
+      ]
+    },
+    {
+      "h": "What is in force now",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The rules start 30, 60 or 90 days after they were published in the Gazette. The Gazette issue is dated 18 September 2026, but its reference number carries the date 28 September 2026. TRAI has not published a list of start dates, so we show both counts."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Rule",
+            "Wait",
+            "From 18 Sept",
+            "From 28 Sept",
+            "On 22 Dec 2026"
+          ],
+          "rows": [
+            [
+              "Seven-day enquiry limit and new consent meaning",
+              "30 days",
+              "About 18 Oct",
+              "About 28 Oct",
+              "In force"
+            ],
+            [
+              "Declaring automated calls",
+              "60 days",
+              "About 17 Nov",
+              "About 27 Nov",
+              "In force"
+            ],
+            [
+              "Matching complaints with operators' AI spam flags",
+              "90 days",
+              "About 17 Dec",
+              "About 27 Dec",
+              "In force on one count only"
+            ],
+            [
+              "Charge of up to 5 paise a minute between operators",
+              "Postponed",
+              "No date",
+              "No date",
+              "Not in force"
+            ]
+          ],
+          "caption": "Dates worked out by us from the Gazette text. The Fourth Amendment of 4 November 2026 postponed the 5 paise charge."
+        }
+      ]
+    },
+    {
+      "h": "Checklist before your first automated call",
+      "blocks": [
+        {
+          "t": "copy",
+          "label": "Checklist for automated and AI calls",
+          "x": "REGISTER AND DECLARE\n[ ] We are registered as a sender with a telecom operator (on its DLT platform)\n[ ] We listed every tool that starts calls: AI agent, autodialler, reminder software, outside agency\n[ ] We listed every number each tool calls from\n[ ] We sent the declaration to the operator that gave us those numbers\n[ ] We have the operator's written reply that it is recorded on DLT\n[ ] The software cannot call from any number outside the declared list\n\nCHOOSE THE NUMBER\n[ ] Sales and offers go from a 140 number\n[ ] Service calls go from a series the operator has confirmed in writing\n[ ] No offers are mixed into service calls\n\nCHECK THE PERSON\n[ ] We hold proof of consent, a written enquiry or an application\n[ ] For enquiries, the software stops after day 7\n[ ] Sales lists are checked against customer preferences (DND) through the operator's system\n[ ] A person who says stop is blocked in every tool the same day\n\nWATCH\n[ ] One named person reads complaints and operator notices every working day\n[ ] We pause a campaign at the first complaint and check the record"
+        },
+        {
+          "t": "copy",
+          "label": "Declaration email to your telecom operator",
+          "x": "Subject: Advance declaration of A2P calls under regulation 4, TCCCPR 2018\n\nWe plan to make Application-to-Person (A2P) calls and are declaring this in advance.\n\nBusiness name and GSTIN:\nDLT sender (principal entity) ID:\nType of calls: AI voice agent / autodialler with staff / recorded message\nPurpose: promotional / service / transactional\nNumbers or number ranges (CLI) to be used:\nPlanned start date and calls per day:\nCalling software or agency used:\n\nPlease confirm in writing:\n1. That this declaration is recorded on the DLT platform, with the date.\n2. That these numbers are right for the purpose above.\n3. Whether you need any other form or detail.\n4. How we should tell you when a number is added or removed."
+        },
+        {
+          "t": "p",
+          "x": "The rule asks for the use of A2P calls and the number ranges. The other lines are our additions, to avoid a second round of emails. We found no official TRAI form for this declaration."
+        },
+        {
+          "t": "p",
+          "x": "If an agency or a software company makes the calls from its own numbers, ask to see its declaration. TRAI says action can be taken against the company that owns the numbers, and the business behind the call can still face action too."
+        }
+      ]
+    },
+    {
+      "h": "Which number to call from",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Series",
+            "Use",
+            "Who can get it"
+          ],
+          "rows": [
+            [
+              "140",
+              "Promotional calls",
+              "Registered senders and telemarketers"
+            ],
+            [
+              "1600",
+              "Service and transactional calls",
+              "Banks, financial services, insurance and government"
+            ],
+            [
+              "1601",
+              "Service and transactional calls. Offers are banned",
+              "Utilities, logistics and couriers since August 2026. Since 27 November 2026, also shops, e-commerce, hospitals, labs, travel agencies and some others, mostly with yearly turnover of ₹500 crore or more"
+            ],
+            [
+              "Ordinary 10-digit number",
+              "Not allowed for telemarketing",
+              "Not applicable"
+            ]
+          ],
+          "caption": "From TRAI's September and November 2026 documents and its February 2025 press note."
+        },
+        {
+          "t": "p",
+          "x": "This leaves a gap for a small clinic, shop or coaching centre. It can't get a 1601 number, and 1600 is not for its sector. TRAI's rules also mention the 140 level for service calls, so ask your operator which series it will give you for reminders. Get the answer in writing."
+        }
+      ]
+    },
+    {
+      "h": "The seven-day enquiry window",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A written or digital enquiry lets you contact that person about it for seven days. A phone conversation with no record is not enough. The window closes early if the customer tells you to stop."
+        },
+        {
+          "t": "p",
+          "x": "Example: a customer fills in a website form on Monday, 4 January 2027 at 10:15 am."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Day",
+            "Date",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "1",
+              "Mon 4 Jan",
+              "Save the enquiry with time and page. Call the same day"
+            ],
+            [
+              "2 to 3",
+              "Tue 5 to Wed 6 Jan",
+              "Send the quote. Ask if they agree to hear from you later, and save the answer"
+            ],
+            [
+              "4 to 6",
+              "Thu 7 to Sat 9 Jan",
+              "One follow-up if they have not decided"
+            ],
+            [
+              "7",
+              "Sun 10 Jan",
+              "Last safe day. Set the software to stop tonight"
+            ],
+            [
+              "8",
+              "Mon 11 Jan",
+              "No more calls based on this enquiry, unless you have separate consent or a new enquiry"
+            ]
+          ],
+          "caption": "We count the enquiry day as day 1. This is the careful way to count, because the text can also be read as allowing 11 January."
+        },
+        {
+          "t": "table",
+          "head": [
+            "What the customer did",
+            "How long you can rely on it"
+          ],
+          "rows": [
+            [
+              "Made an enquiry",
+              "7 days"
+            ],
+            [
+              "Applied for a product or service",
+              "3 months"
+            ],
+            [
+              "Bought something and the contract is running",
+              "Until it ends, for service calls about it"
+            ],
+            [
+              "Gave explicit consent for help with an ongoing purchase",
+              "7 days. The customer can renew it"
+            ],
+            [
+              "Gave explicit consent for offers",
+              "Until they withdraw it, if it is registered with the operator"
+            ]
+          ],
+          "caption": "Any of these ends as soon as the customer withdraws."
+        }
+      ]
+    },
+    {
+      "h": "The proof to keep for each person",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "If someone complains, your records are your defence. Here is one filled-in row."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Field",
+            "Example entry"
+          ],
+          "rows": [
+            [
+              "Phone number",
+              "98XXXXXX10"
+            ],
+            [
+              "What they did",
+              "Website form, asked for the price of a 2 kW solar kit"
+            ],
+            [
+              "Date, time and page",
+              "4 Jan 2027, 10:15 am, /solar-kits/"
+            ],
+            [
+              "Exact words shown beside the form",
+              "\"Call me about this enquiry\", with the box not ticked in advance"
+            ],
+            [
+              "Calls allowed until",
+              "10 Jan 2027"
+            ],
+            [
+              "Consent for later offers",
+              "No"
+            ],
+            [
+              "Calls made, with number used",
+              "4 Jan 11:02 am, 6 Jan 4:30 pm, from the declared number"
+            ],
+            [
+              "Asked us to stop",
+              "Date and time, or blank"
+            ]
+          ],
+          "caption": "Example record. The person and business are invented."
+        },
+        {
+          "t": "p",
+          "x": "Consent you collected in the past counts as explicit consent only if you can prove it and it is registered in the operators' consent system. A tick box saved only in your CRM is not enough. After a customer withdraws or opts out, wait 90 days before asking again. The data law has its own duties, covered in our [DPDP checklist for small business websites](/business-guides/dpdp-checklist-small-business-website/)."
+        }
+      ]
+    },
+    {
+      "h": "What happens after complaints",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "For a sender that is not registered, five complaints from different people in ten days lead to a block and an investigation. Under the new rules, three are enough if an operator's AI system has also flagged the number."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**First violation:** outgoing calls stop on all your numbers, at every operator, for 15 days. A separate number for campaigns does not protect your main line.",
+            "**Next violation:** all your numbers are disconnected for a year, you are blacklisted, and the devices used are blocked.",
+            "**Getting back:** you can appeal to the operator and then to TRAI. If TRAI allows it, restoring numbers can cost ₹5,000 each, up to ₹5 lakh in total."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "What is still unclear",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**The exact start day.** The Gazette carries two dates, ten days apart.",
+            "**The declaration process.** We found no TRAI form, fee or time limit for the operator's reply.",
+            "**Calling back a web enquiry by hand from an ordinary mobile.** You have a valid reason to call for seven days. But the rules also say an unregistered sender must not make commercial calls at all. TRAI does not explain how this applies to a small owner returning a call.",
+            "**Service calls by small firms.** Most don't qualify for 1601, as explained above.",
+            "**One-click calling and calls inside apps such as WhatsApp.** The text does not name either."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Ask your operator about these in writing. If calls are a large part of your sales, pay a telecom lawyer for an opinion. This page explains public documents and is not legal advice."
+        },
+        {
+          "t": "p",
+          "x": "You may not need automated calls at all. If you get ten enquiries a day, a person calling back within the hour is simpler. If most customers write to you, compare the [rules for WhatsApp AI chatbots](/business-guides/whatsapp-ai-chatbot-rules/). To budget for calls, see [what an AI calling agent costs](/business-guides/ai-calling-agent-cost-india/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Must the AI say that it is an AI?",
+      "We found no such line in TRAI's rules, including the text updated in November 2026. We still suggest saying it in the first sentence, along with your business name. It is honest, and it may prevent complaints."
+    ],
+    [
+      "Can I use AI to call a phone list I bought?",
+      "Don't. The people on it gave you no consent and made no enquiry, and calls to anyone who has blocked offers count as spam. A few complaints can stop all your phone numbers."
+    ],
+    [
+      "Do I have to pay the 5 paise a minute charge?",
+      "Not now. It is a charge between telecom operators, and TRAI postponed it on 4 November 2026. When it starts, calls from the 140, 1600 and 1601 series are exempt."
+    ],
+    [
+      "Will my business name show on the customer's phone?",
+      "It may. The telecom department told operators to show caller names on 4G and newer networks from 1 November 2026. Operators may let a business use its registered trade mark or its GST trade name. Ask yours how to apply."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "TCCCPR (Third Amendment) Regulations, 2026, Gazette of India No. 561 (checked 22 Dec 2026)",
+      "url": "https://egazette.gov.in/WriteReadData/2026/276548.pdf"
+    },
+    {
+      "title": "The same regulations with TRAI's explanatory note, TRAI (checked 22 Dec 2026)",
+      "url": "https://www.trai.gov.in/sites/default/files/2026-09/Regulation_18092026.pdf"
+    },
+    {
+      "title": "TCCCPR 2018 with all changes, November 2026, TRAI (checked 22 Dec 2026)",
+      "url": "https://www.trai.gov.in/sites/default/files/2026-11/CR_10112026.pdf"
+    },
+    {
+      "title": "TCCCPR (Fourth Amendment) Regulations, 2026, TRAI (checked 22 Dec 2026)",
+      "url": "https://www.trai.gov.in/sites/default/files/2026-11/Regulation_TCCCPR_04112026.pdf"
+    },
+    {
+      "title": "Press Release 119/2026 on the Third Amendment, TRAI (checked 22 Dec 2026)",
+      "url": "https://www.trai.gov.in/sites/default/files/2026-09/PR_No119of2026.pdf"
+    },
+    {
+      "title": "Direction on the 1601 series, Phase II, 27 November 2026, TRAI (checked 22 Dec 2026)",
+      "url": "https://www.trai.gov.in/sites/default/files/2026-11/Direction_27112026.pdf"
+    },
+    {
+      "title": "Press Release 11/2025 on the Second Amendment, TRAI (checked 22 Dec 2026)",
+      "url": "https://www.trai.gov.in/sites/default/files/2025-02/PR_No.11of2025.pdf"
+    },
+    {
+      "title": "Circular on calling name presentation, 13 October 2026, Department of Telecommunications (checked 22 Dec 2026)",
+      "url": "https://www.dot.gov.in/static/uploads/2026/10/d86da4092d50f052becd6113de83d37e.pdf"
+    }
+  ],
+  "related": [
+    "ai-calling-agent-cost-india",
+    "whatsapp-ai-chatbot-rules",
+    "dpdp-checklist-small-business-website"
+  ]
+}

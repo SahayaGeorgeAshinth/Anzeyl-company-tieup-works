@@ -2,6 +2,9 @@
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { captureSource, track } from "@/lib/visitor";
+import { waText } from "@/lib/leadContext";
+import { site, waLink } from "@/site";
+import { AnalyticsChoice } from "./AnalyticsChoice";
 
 // Page-wide progressive enhancements from the v14 preview. Everything still reads fine without JS.
 export function Effects() {
@@ -12,10 +15,12 @@ export function Effects() {
     const hover = matchMedia("(hover:hover)").matches;
     const offs: (() => void)[] = [];
 
-    // GA4 events for call and WhatsApp taps anywhere on the page.
+    // Counts call and WhatsApp taps anywhere on the page. A WhatsApp link with no text (the footer's) gets this page's.
     const onClick = (e: MouseEvent) => {
       const a = (e.target as Element)?.closest?.("[data-ev]");
-      if (a) track(a.getAttribute("data-ev")!, { page: location.pathname });
+      if (!a) return;
+      if (a.getAttribute("href") === waLink()) a.setAttribute("href", waLink(waText(location.pathname)));
+      track(a.getAttribute("data-ev")!, { page: location.pathname });
     };
     document.addEventListener("click", onClick);
     offs.push(() => document.removeEventListener("click", onClick));
@@ -82,5 +87,5 @@ export function Effects() {
     }
     return () => offs.forEach((f) => f());
   }, [path]);
-  return null;
+  return site.gaId ? <AnalyticsChoice /> : null;
 }

@@ -1,24 +1,45 @@
+import type { LeadDetails, LeadPatch, LeadStatus } from "./validate.js";
+export type { LeadDetails, LeadPatch, LeadStatus };
 export interface User { email: string; name: string; phone: string; hash: string; createdAt: string; /** ms epoch of the last password change; older sessions stop working */ pwAt?: number }
-export type LeadStatus = "new" | "contacted" | "won" | "lost";
+export type LeadFlag = "spam" | "volume" | "repeat";
 export interface Lead {
   id: string; createdAt: string; status: LeadStatus;
-  name: string; phone: string; email: string; company: string; area: string; problem: string; page: string; source: string;
+  name: string; phone: string; email: string; company: string; area: string; topic: string; problem: string; page: string; source: string;
+  /** Kept for the team to check, with no email alert: hidden field filled, many from one connection, or one person many times. */ flagged?: LeadFlag;
+  /** Agreed to later messages. consentVersion names the wording they read (CONSENT_WORDING in validate.ts). */
+  consentUpdates: boolean; consentVersion?: string; consentAt?: string;
+  details: LeadDetails;
+  owner?: string; notes?: string; nextFollowUp?: string; /** Set once, on the first move away from "new". */ contactedAt?: string;
 }
+/** A daily counter. Taps use the event type; saved leads use "lead:business", "lead:student" or "lead:flagged". */
+export interface Count { type: string; page: string; source: string; count: number }
 export interface Attempt { slug: string; course: string; at: string; score: number; total: number; seconds: number }
 export interface Progress { practice: Record<string, { answered: number; correct: number }>; attempts: Attempt[] }
 
 export interface Store {
   /** Adds one hit to a fixed window counter and returns the count in this window. */
   rateHit(key: string, windowSec: number): Promise<number>;
+  /** Reads the same counter without adding to it. */
+  rateCount(key: string, windowSec: number): Promise<number>;
+  /** A cheap read, so the health check notices a broken database. */
+  ping(): Promise<void>;
   getUser(email: string): Promise<User | null>;
   /** Returns false when the email is already registered. */
   createUser(u: User): Promise<boolean>;
   putSession(hash: string, email: string, expiresAt: number): Promise<void>;
   getSession(hash: string): Promise<{ email: string; expiresAt: number } | null>;
   deleteSession(hash: string): Promise<void>;
-  putLead(l: Lead): Promise<void>;
+  /** Returns false, changing nothing, when a lead with this id is already saved. */
+  putLead(l: Lead): Promise<boolean>;
+  getLead(id: string): Promise<Lead | null>;
   listLeads(limit: number, cursor?: string): Promise<{ items: Lead[]; cursor?: string }>;
-  updateLeadStatus(id: string, status: LeadStatus): Promise<boolean>;
+  /** Returns the changed lead, or null when there is none. */
+  updateLead(id: string, patch: LeadPatch, now: string): Promise<Lead | null>;
+  /** Adds answers; one already given keeps its first value. False when the lead is unknown or older than `since`. */
+  addLeadDetails(id: string, d: LeadDetails, since: string): Promise<boolean>;
+  /** Adds one to a daily counter. With create false, returns false instead of starting a new counter. */
+  addCount(day: string, c: Omit<Count, "count">, create: boolean): Promise<boolean>;
+  listCounts(days: string[]): Promise<Count[]>;
   addPractice(email: string, course: string, correct: boolean): Promise<void>;
   putAttempt(email: string, a: Attempt): Promise<void>;
   getProgress(email: string): Promise<Progress>;
@@ -32,22 +53,38 @@ export interface Store {
 export function memoryStore(): Store & { _dump(): unknown } {
   const rate = new Map<string, number>(), users = new Map<string, User>(), sessions = new Map<string, { email: string; expiresAt: number }>();
   const resets = new Map<string, { email: string; expiresAt: number }>();
+  const counts = new Map<string, Map<string, Count>>();
+  const windowKey = (key: string, sec: number) => `${key}#${Math.floor(Date.now() / 1000 / sec)}`;
   const leads = new Map<string, Lead>(), practice = new Map<string, Map<string, { answered: number; correct: number }>>(), attempts = new Map<string, Attempt[]>();
   return {
-    async rateHit(key, windowSec) { const w = `${key}#${Math.floor(Date.now() / 1000 / windowSec)}`; const n = (rate.get(w) ?? 0) + 1; rate.set(w, n); return n; },
+    async rateHit(key, windowSec) { const w = windowKey(key, windowSec); const n = (rate.get(w) ?? 0) + 1; rate.set(w, n); return n; },
+    async rateCount(key, windowSec) { return rate.get(windowKey(key, windowSec)) ?? 0; },
+    async ping() {},
     async getUser(e) { return users.get(e) ?? null; },
     async createUser(u) { if (users.has(u.email)) return false; users.set(u.email, u); return true; },
     async putSession(h, email, expiresAt) { sessions.set(h, { email, expiresAt }); },
     async getSession(h) { return sessions.get(h) ?? null; },
     async deleteSession(h) { sessions.delete(h); },
-    async putLead(l) { leads.set(l.id, l); },
+    async putLead(l) { if (leads.has(l.id)) return false; leads.set(l.id, structuredClone(l)); return true; },
+    async getLead(id) { return leads.get(id) ?? null; },
     async listLeads(limit, cursor) {
       const all = [...leads.values()].sort((a, b) => (b.createdAt + b.id).localeCompare(a.createdAt + a.id));
       const start = cursor ? all.findIndex((l) => l.id === cursor) + 1 : 0;
       const items = all.slice(start, start + limit);
       return { items, cursor: start + limit < all.length ? items.at(-1)?.id : undefined };
     },
-    async updateLeadStatus(id, status) { const l = leads.get(id); if (!l) return false; l.status = status; return true; },
+    async updateLead(id, patch, now) {
+      const l = leads.get(id); if (!l) return null;
+      Object.assign(l, patch); if (patch.status && patch.status !== "new") l.contactedAt ??= now;
+      return l;
+    },
+    async addLeadDetails(id, d, since) { const l = leads.get(id); if (!l || l.createdAt < since) return false; l.details = { ...d, ...l.details }; return true; },
+    async addCount(day, c, create) {
+      const m = counts.get(day) ?? new Map<string, Count>(), k = `${c.type}#${c.page}#${c.source}`, old = m.get(k);
+      if (!old && !create) return false;
+      m.set(k, { ...c, count: (old?.count ?? 0) + 1 }); counts.set(day, m); return true;
+    },
+    async listCounts(days) { return days.flatMap((d) => [...(counts.get(d)?.values() ?? [])]); },
     async addPractice(email, course, correct) {
       const m = practice.get(email) ?? new Map(); const c = m.get(course) ?? { answered: 0, correct: 0 };
       c.answered++; if (correct) c.correct++; m.set(course, c); practice.set(email, m);

@@ -1,10 +1,15 @@
 import { JsonLd } from "./Text";
 
 export type QA = [question: string, answer: string];
+export const faqData = (items: QA[]) => ({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: items.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
+});
 
-// Questions people ask before they get in touch. Native <details>, so it works without JS,
-// plus FAQPage structured data for search and AI answer engines.
-export function Faq({ heading, sub, items, note }: { heading: string; sub?: string; items: QA[]; note?: string }) {
+// Questions people ask before they get in touch. Native <details>, so it works without JS.
+// FAQPage data is off unless a page sets `data`: use it only when no answer rests on something Anzeyl has not confirmed.
+export function Faq({ heading, sub, items, note, data = false }: { heading: string; sub?: string; items: QA[]; note?: string; data?: boolean }) {
   return (
     <section className="sec faq-sec" id="faq" aria-labelledby="faq-h"><div className="w">
       <div className="shead"><div className="r"><h2 id="faq-h">{heading}</h2>{sub && <p>{sub}</p>}</div></div>
@@ -17,11 +22,7 @@ export function Faq({ heading, sub, items, note }: { heading: string; sub?: stri
         ))}
       </div>
       {note && <p className="note">{note}</p>}
-      <JsonLd data={{
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: items.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })),
-      }} />
+      {data && <JsonLd data={faqData(items)} />}
     </div></section>
   );
 }

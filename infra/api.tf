@@ -1,5 +1,5 @@
-# Leads, student accounts, scores and the owner leads dashboard. Independent of Hostinger,
-# so the enquiry form and student login keep working during a Hostinger outage.
+# Leads, student accounts, scores and the owner leads dashboard. Pages can come from elsewhere (see cloudfront.tf);
+# the enquiry form and student login always run here.
 resource "aws_dynamodb_table" "main" {
   name         = "anzeyl-site"
   billing_mode = "PAY_PER_REQUEST"
@@ -76,11 +76,11 @@ data "aws_iam_policy_document" "api" {
   statement {
     sid       = "Mail"
     actions   = ["ses:SendEmail"]
-    resources = [aws_sesv2_email_identity.domain.arn]
+    resources = concat([aws_sesv2_email_identity.domain.arn], [for i in aws_sesv2_email_identity.inbox : i.arn])
     condition {
       test     = "StringEquals"
       variable = "ses:FromAddress"
-      values   = [var.mail_from]
+      values   = [local.mail_from]
     }
   }
   statement {
@@ -102,24 +102,28 @@ resource "aws_lambda_function" "api" {
   architectures = ["arm64"]
   handler       = "index.handler"
   filename      = var.lambda_zip
-  memory_size   = 256
-  timeout       = 10
-  # Caps cost and blunts floods: at most 10 requests run at once.
-  reserved_concurrent_executions = 10
+  # Processor speed grows with memory. Password hashing is slow at 256 MB, and slow logins hold up enquiries.
+  memory_size                    = 1024
+  timeout                        = 10
+  reserved_concurrent_executions = var.lambda_reserved_concurrency
   logging_config {
     log_format = "Text"
     log_group  = aws_cloudwatch_log_group.api.name
   }
   environment {
     variables = {
-      TABLE_NAME      = aws_dynamodb_table.main.name
-      MAIL_FROM       = var.mail_from
-      LEAD_TO         = var.lead_to_email
-      ADMIN_EMAILS    = join(",", var.admin_emails)
-      ALLOWED_ORIGINS = "https://${var.domain},https://www.${var.domain}"
-      ORIGIN_SECRET   = random_password.origin_secret.result
-      IP_SALT         = random_password.ip_salt.result
-      SITE_NAME       = "Anzeyl Solutions"
+      TABLE_NAME       = aws_dynamodb_table.main.name
+      MAIL_FROM        = local.mail_from
+      LEAD_TO          = join(",", var.lead_to_emails)
+      LEAD_TO_STUDENTS = join(",", var.lead_to_students_emails)
+      CONFIRM_EMAILS   = var.confirm_emails ? "1" : ""
+      CONTACT_PHONE    = var.contact_phone
+      CONTACT_EMAIL    = var.contact_email
+      ADMIN_EMAILS     = join(",", var.admin_emails)
+      ALLOWED_ORIGINS  = "https://${var.domain},https://www.${var.domain}"
+      ORIGIN_SECRET    = random_password.origin_secret.result
+      IP_SALT          = random_password.ip_salt.result
+      SITE_NAME        = "Anzeyl Solutions"
     }
   }
   # GitHub Actions ships new code after the first apply; don't roll it back on later applies.
@@ -145,7 +149,9 @@ resource "aws_route53_record" "ses_dkim" {
   records = ["${aws_sesv2_email_identity.domain.dkim_signing_attributes[0].tokens[count.index]}.dkim.amazonses.com"]
 }
 
-# Lets the team receive alerts while SES is still in its sandbox (sandbox can only send to verified addresses).
-resource "aws_sesv2_email_identity" "lead_inbox" {
-  email_identity = var.lead_to_email
+# While SES is in its sandbox it only sends to verified addresses. This verifies the lead inboxes, and the owners'
+# addresses because opening /admin/ needs an emailed password link. Each inbox gets a mail from AWS to confirm.
+resource "aws_sesv2_email_identity" "inbox" {
+  for_each       = toset([for e in concat(var.lead_to_emails, var.lead_to_students_emails, var.admin_emails) : lower(e)])
+  email_identity = each.value
 }

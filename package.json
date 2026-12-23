@@ -10,7 +10,8 @@
     "build": "npm run content && npm run build -w api && npm run build -w web",
     "test": "npm run content && npm test -w api && npm test -w web",
     "lint": "npm run lint -w web && npm run typecheck -w api",
-    "preview": "npm run build:local -w api && node api/dist/local.mjs web/out"
+    "preview": "npm run build:local -w api && node api/dist/local.mjs web/out",
+    "preview:page": "npm run content && node scripts/preview/build.mjs"
   },
   "engines": {
     "node": ">=22"

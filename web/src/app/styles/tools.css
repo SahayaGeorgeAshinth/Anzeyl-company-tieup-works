@@ -1,0 +1,72 @@
+/* Business tools: WhatsApp cost calculator (tl-) and project brief builder (bf-). Uses the tokens and radius/padding rules in globals.css. */
+.tl-page textarea{font:inherit;font-size:16px;line-height:1.6;width:100%;padding:14px 18px;border-radius:var(--r-s);border:1.5px solid var(--line);background:var(--paper);color:var(--ink);resize:vertical}
+.tl-page textarea:focus{border-color:var(--ink);background:var(--sf)}
+.tl-page textarea:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.tl-page [tabindex="-1"]{scroll-margin-top:110px;outline:none}
+.tl-page .linkbtn{min-height:44px}
+.tl-help{font-size:13px;line-height:1.5;color:var(--grey)}
+
+/* Calculator: inputs on the left, the bill stays in view on the right */
+.tl-calc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:var(--pad-l);align-items:start}
+.tl-calc h2{font-size:clamp(24px,2.2vw,30px)}
+.tl-in{display:grid;gap:24px;padding:var(--pad-l);border-radius:var(--r-l);box-shadow:inset 0 0 0 1.5px var(--line)}
+.tl-in>.mut{margin-top:-14px}
+.tl-field{display:grid;gap:4px}
+.tl-field label{font-size:15px;color:var(--ink)}
+.tl-field input,.tl-field select{width:100%;margin-top:6px}
+.tl-field .err{margin-top:4px}
+.tl-out{position:sticky;top:92px;display:grid;gap:12px;padding:var(--pad-l);border-radius:var(--r-l);background:var(--dk);color:#fff}
+.tl-out p{color:var(--dgrey);font-size:14px;line-height:1.6}
+.tl-total{display:block;margin-top:8px;font:600 clamp(36px,4vw,52px)/1.05 var(--font-display),sans-serif;letter-spacing:-.04em;overflow-wrap:anywhere}
+.tl-out ul{list-style:none;margin:12px 0;padding:0}
+.tl-out li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--dline);font-size:15px}
+.tl-out li b{flex:none;max-width:60%;font-weight:600;text-align:right;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.tl-out small{display:block;font-size:13px;color:var(--dgrey)}
+.tl-out .sum{border-top-color:var(--dgrey);font-weight:600}
+.tl-out .btn{min-height:52px;height:auto;padding-block:12px;line-height:1.3;text-align:center}
+.tl-out :focus-visible{outline-color:var(--or)}
+.tl-src{margin-top:32px;max-width:52em;font-size:15px;color:var(--grey)}
+.tl-src a{color:var(--ink);text-underline-offset:3px}
+.tl-notes ol{padding-left:22px;margin:20px 0}
+.tl-notes a{text-underline-offset:3px}
+
+/* Brief builder: one question on the screen at a time */
+.bf,.bf-done{max-width:46rem}
+.bf{display:grid;gap:18px;padding:var(--pad-l);border-radius:var(--r-l);box-shadow:inset 0 0 0 1.5px var(--line)}
+.bf h2,.bf-done h2{font-size:clamp(24px,2.6vw,34px)}
+.bf .meterbar{margin:0 0 12px}
+.bf .meterbar i{transition:width .3s ease-out}
+.bf-n{font-size:14px;font-weight:600;color:var(--grey)}
+.bf .pick legend{font-size:13px}
+.bf-clear{justify-self:start;font-size:14px}
+.bf-nav,.bf-acts{display:flex;flex-wrap:wrap;gap:12px}
+.bf-nav{margin-top:10px}
+.bf-nav .btn.or{margin-left:auto}
+.bf-done{display:grid;gap:24px}
+.bf-brief{padding:var(--pad-l);border-radius:var(--r-l);background:var(--paper)}
+.bf-brief dl{margin:28px 0 0}
+.bf-brief dl>div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 24px;padding:16px 0;border-top:1px solid var(--line)}
+.bf-brief dt{font-size:14px;font-weight:600;color:var(--grey)}
+.bf-brief dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.bf-open{padding-top:20px;border-top:1px solid var(--line)}
+.bf-open h3{font-size:18px}
+.bf-open ul{margin:10px 0 0;padding-left:20px}
+.bf-links{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px}
+.bf-send{display:grid;gap:16px;margin-top:24px}
+.bf-send #lead{box-shadow:inset 0 0 0 1.5px var(--line)}
+@media(max-width:980px){.tl-calc{grid-template-columns:minmax(0,1fr);gap:24px}.tl-out{position:static}}
+@media(max-width:640px){
+ .bf-brief dl>div{grid-template-columns:minmax(0,1fr)}
+ .bf-acts .btn{width:100%}
+ .bf-nav .btn{flex:1}
+ .tl-calc h2,.bf h2,.bf-done h2{font-size:24px}
+}
+/* Printing from the brief page gives the brief and the vendor questions, nothing else */
+@media print{
+ body:has(.bf-brief){padding:0;font-size:12pt}
+ body:has(.bf-brief) :is(nav,footer,.dock,.phead,.skip,.noprint,.copyb button){display:none!important}
+ body:has(.bf-brief) .page{padding:0}
+ .bf-brief,.bf-vendor .copyb{padding:0;background:none;box-shadow:none}
+ .bf-brief dl>div{break-inside:avoid}
+ .bf-vendor{break-inside:avoid}
+}

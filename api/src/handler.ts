@@ -3,7 +3,7 @@
 import type { LambdaFunctionURLEvent, LambdaFunctionURLResult } from "aws-lambda";
 import { timingSafeEqual } from "node:crypto";
 import { SESv2Client, SendEmailCommand } from "@aws-sdk/client-sesv2";
-import { handle, type Mailer } from "./app.js";
+import { handle, errText, type Mailer } from "./app.js";
 import { dynamoStore } from "./dynamo.js";
 
 const env = (k: string, d?: string) => {
@@ -14,7 +14,8 @@ const env = (k: string, d?: string) => {
 const list = (v: string) => v.split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
 
 const store = dynamoStore(env("TABLE_NAME"));
-const ses = new SESv2Client({});
+// Short limits: a failed alert is tried twice, and both tries must fit in the Lambda's 10 seconds.
+const ses = new SESv2Client({ maxAttempts: 1, requestHandler: { connectionTimeout: 1000, requestTimeout: 2000, throwOnRequestTimeout: true } });
 const FROM = env("MAIL_FROM");
 const mailer: Mailer = {
   async send(to, subject, text, replyTo) {
@@ -27,7 +28,12 @@ const mailer: Mailer = {
 const config = {
   allowedOrigins: list(env("ALLOWED_ORIGINS")).map((o) => o.replace(/\/$/, "")),
   adminEmails: list(env("ADMIN_EMAILS", "")),
-  leadTo: env("LEAD_TO"),
+  leadTo: list(env("LEAD_TO")),
+  leadToStudents: list(env("LEAD_TO_STUDENTS", "")),
+  confirmEmails: env("CONFIRM_EMAILS", "") === "1",
+  forgotMs: 1500,
+  contactPhone: env("CONTACT_PHONE", ""),
+  contactEmail: env("CONTACT_EMAIL", ""),
   siteName: env("SITE_NAME", "Anzeyl Solutions"),
   ipSalt: env("IP_SALT"),
 };
@@ -36,6 +42,8 @@ const log = (msg: string, extra: object = {}) => console.log(JSON.stringify({ ms
 
 export const handler = async (event: LambdaFunctionURLEvent): Promise<LambdaFunctionURLResult> => {
   const h = Object.fromEntries(Object.entries(event.headers ?? {}).map(([k, v]) => [k.toLowerCase(), v]));
+  // Function URLs deliver cookies in their own list, never in the headers.
+  if (event.cookies?.length) h.cookie = event.cookies.join("; ");
   const given = Buffer.from(h["x-origin-verify"] ?? "");
   if (given.length !== ORIGIN_SECRET.length || !timingSafeEqual(given, ORIGIN_SECRET)) return { statusCode: 403, body: "Forbidden" };
   // CloudFront-Viewer-Address is "ip:port"; fall back to the Function URL's source IP.
@@ -45,7 +53,7 @@ export const handler = async (event: LambdaFunctionURLEvent): Promise<LambdaFunc
     const res = await handle({ method: event.requestContext.http.method, path: event.rawPath, headers: h, body, ip, query: event.queryStringParameters ?? {} }, { store, mailer, config, log });
     return { statusCode: res.status, headers: res.headers, cookies: res.cookies, body: res.body };
   } catch (e) {
-    log("error", { err: String(e) });
+    log("error", { err: errText(e) });
     return { statusCode: 500, headers: { "content-type": "application/json", "cache-control": "no-store" }, body: JSON.stringify({ error: "Something went wrong. Please call or WhatsApp us instead." }) };
   }
 };

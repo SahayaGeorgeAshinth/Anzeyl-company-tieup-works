@@ -1,0 +1,441 @@
+{
+  "slug": "quotation-automation-for-manufacturers",
+  "audience": "business",
+  "cluster": "Leads, enquiries and quotes",
+  "title": "Quotation automation for manufacturers: enquiry to quote",
+  "seo": "Quotation Automation for Manufacturers: An Example",
+  "description": "Follow one example enquiry through missing details, price sheet, margin rule, approval and final quote, with templates and what never to automate.",
+  "query": "quotation automation for manufacturers",
+  "course": null,
+  "service": "workflow-automation",
+  "topic": "quotation automation",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "Quotation automation means software reads the enquiry, asks for missing details, works out the cost from your price sheet, checks the margin and prepares the quote. A person still confirms the drawing, the delivery date and any low price. Automate the typing and the arithmetic, and leave those decisions with your team.",
+    "Start with the price sheet, before any AI. If your rates are old or live in one person's head, software will only send wrong quotes faster. Below is one example enquiry from the first WhatsApp message to the final quote, with every calculation shown."
+  ],
+  "takeaways": [
+    "Let AI read the enquiry. Let fixed formulas calculate the price.",
+    "Give every rate an expiry date, and stop the quote if any rate is out of date.",
+    "Adding 22% to cost does not give a 22% margin. It gives about 18%.",
+    "A quote should not stay valid longer than the rates behind it.",
+    "If you send only a few quotes a week, a shared sheet and two templates may be enough."
+  ],
+  "sections": [
+    {
+      "h": "The example enquiry",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example: the company, people, rates and sizes here are invented. A sheet-metal shop in Peenya gets this on WhatsApp with a photo of a drawing:"
+        },
+        {
+          "t": "note",
+          "x": "\"Need 500 nos MS bracket with black powder coating as per drawing. Pls send best rate urgent.\""
+        },
+        {
+          "t": "p",
+          "x": "The software reads it and fills a form. Beside each field, it shows the words it used, so the sales person can check."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Field",
+            "Read from the message",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Part",
+              "MS bracket, photo of drawing",
+              "Drawing number and revision not readable"
+            ],
+            [
+              "Quantity",
+              "500",
+              "One lot or split? Not said"
+            ],
+            [
+              "Material",
+              "MS (mild steel)",
+              "Grade and thickness missing"
+            ],
+            [
+              "Finish",
+              "Black powder coating",
+              "Shade and sides missing"
+            ],
+            [
+              "Delivery",
+              "\"urgent\"",
+              "Place and date missing"
+            ],
+            [
+              "Buyer",
+              "WhatsApp number only",
+              "Company and GSTIN missing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Step 1: Ask for the missing details once",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Ask everything in one message. A US fabricator's advice to buyers lists the same needs: [drawings, material, finish, packing, inspection, volume and deadline](https://staubmfg.com/resources/six-things-you-need-to-get-fast-accurate-fabrication-quotes/). Even \"white\" powder coating is too vague, it says, because there are many whites."
+        },
+        {
+          "t": "copy",
+          "label": "Missing-details message",
+          "x": "Thank you for the enquiry for [part]. To quote correctly, we need:\n\n1. Drawing as PDF or CAD file, with its number and revision\n2. Material grade and thickness\n3. Quantity: one lot, or split over how many months?\n4. Finish: shade, one side or both sides\n5. Tolerances or inspection report needed?\n6. Packing: loose, or packed piece by piece?\n7. Delivery place, and the date you need it\n8. Company name and GSTIN\n\nIf you are not sure about any point, tell us what the part is used for and our engineer will call you."
+        },
+        {
+          "t": "p",
+          "x": "In our example, the buyer replies: drawing EB-14 revision B, 3 mm mild steel, flat size 240 x 120 mm, four 10 mm holes, two bends, black on both sides, 500 in one lot, delivery to Hosur. The sales person opens the drawing and confirms the sizes. The software must not guess them."
+        }
+      ]
+    },
+    {
+      "h": "Step 2: Look up the price sheet",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Keep one row for each material, process and trip. These are the columns that matter:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Code",
+            "Charged by",
+            "Rate (Rs)",
+            "Charge per lot (Rs)",
+            "Valid until",
+            "Owner"
+          ],
+          "rows": [
+            [
+              "MS-3MM",
+              "kg",
+              "72",
+              "0",
+              "31 Dec 2026",
+              "Purchase"
+            ],
+            [
+              "LASER-3MM",
+              "metre cut",
+              "18",
+              "500",
+              "31 Mar 2027",
+              "Production"
+            ],
+            [
+              "BEND",
+              "bend",
+              "3",
+              "400",
+              "31 Mar 2027",
+              "Production"
+            ],
+            [
+              "POWDER-BLACK",
+              "sq m",
+              "160",
+              "600",
+              "31 Jan 2027",
+              "Purchase"
+            ],
+            [
+              "PACKING",
+              "piece",
+              "1.50",
+              "0",
+              "31 Mar 2027",
+              "Stores"
+            ],
+            [
+              "FREIGHT-HOSUR",
+              "trip",
+              "2,200",
+              "0",
+              "31 Jan 2027",
+              "Dispatch"
+            ]
+          ],
+          "caption": "Example rates, not market rates. Replace every figure with your own."
+        },
+        {
+          "t": "p",
+          "x": "The formulas for this part are fixed. The software fills in the sizes:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Item",
+            "How it is worked out",
+            "Quantity",
+            "Cost (Rs)"
+          ],
+          "rows": [
+            [
+              "Steel",
+              "0.240 x 0.120 x 0.003 m x 7,850 kg per cubic metre, plus 12% waste, x 500",
+              "379.8 kg",
+              "27,347"
+            ],
+            [
+              "Laser cutting",
+              "Outer edge plus four holes, x 500",
+              "422.8 m",
+              "8,111"
+            ],
+            [
+              "Bending",
+              "2 bends x 500",
+              "1,000 bends",
+              "3,400"
+            ],
+            [
+              "Powder coating",
+              "Both faces, x 500",
+              "28.8 sq m",
+              "5,208"
+            ],
+            [
+              "Packing",
+              "500 pieces",
+              "500",
+              "750"
+            ],
+            [
+              "Freight",
+              "One trip to Hosur",
+              "1 trip",
+              "2,200"
+            ],
+            [
+              "**Total**",
+              "",
+              "",
+              "**47,016**"
+            ]
+          ],
+          "caption": "Rs 94.03 a piece before margin and GST. We calculated this with a short script. The density and waste are settings of the example shop."
+        },
+        {
+          "t": "p",
+          "x": "Charges per lot are why one rate per piece doesn't work for every quantity. With the same sheet, the cost is Rs 123.63 a piece for 100 pieces and Rs 90.33 for 1,000."
+        }
+      ]
+    },
+    {
+      "h": "Step 3: Apply the margin rule",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Margin is a share of the selling price, so divide. Don't add a percentage:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Correct:** 94.03 / (1 - 0.22) = Rs 120.55. The margin is 22%.",
+            "**Common mistake:** 94.03 x 1.22 = Rs 114.72. The margin is only 18%. On 500 pieces, that is about Rs 2,917 less."
+          ]
+        },
+        {
+          "t": "table",
+          "head": [
+            "Margin on the quote",
+            "Who can send it"
+          ],
+          "rows": [
+            [
+              "22% or more",
+              "Sales person"
+            ],
+            [
+              "15% to under 22%",
+              "Sales manager must approve"
+            ],
+            [
+              "Under 15%",
+              "Owner must approve"
+            ],
+            [
+              "Any rate past its date",
+              "Nobody. Purchase updates the rate first"
+            ]
+          ],
+          "caption": "Example limits. Yours will differ by product and customer."
+        },
+        {
+          "t": "p",
+          "x": "The shop rounds up and offers Rs 121. That is a 22.3% margin, so the sales person can send it once production confirms the date."
+        }
+      ]
+    },
+    {
+      "h": "Step 4: Get approval for a lower price",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The buyer replies, \"Our target is Rs 112.\" At that price the margin is 16.0%, so the software stops and sends the manager this:"
+        },
+        {
+          "t": "copy",
+          "label": "Approval request",
+          "x": "Quote Q-118, revision 2 (Example)\nCustomer: Example Pumps, new customer\nPart: EB-14 rev B, 500 pieces\nCost: Rs 94.03 | Offered: Rs 121 (22.3%) | Buyer asks: Rs 112 (16.0%)\nTotal at the buyer's price: Rs 56,000 before GST\nFirst rate to expire: MS-3MM, 31 Dec 2026\nReason given by sales: [fill in]\n\nApprove | Reject | Approve at another price: Rs ___"
+        },
+        {
+          "t": "p",
+          "x": "The manager picks Rs 114, a 17.5% margin, on condition that all 500 are made in one lot. The system saves who approved it, when, and at what cost. If the quantity or a rate changes later, the approval is cancelled and the check runs again."
+        }
+      ]
+    },
+    {
+      "h": "Step 5: Send the final quote",
+      "blocks": [
+        {
+          "t": "copy",
+          "label": "Final quote (Example)",
+          "x": "QUOTATION Q-118, revision 2                  Date: 22 Dec 2026\nTo: Example Pumps, Hosur\n\nPart: Bracket, drawing EB-14 revision B\nMaterial: Mild steel, 3 mm, grade [as confirmed]\nFinish: Black powder coating, both sides, shade [as confirmed]\nQuantity: 500, in one lot\nPrice: Rs 114.00 each\nAmount: Rs 57,000.00\nGST: extra. HSN [__] and rate [__] filled by accounts\n\nIncluded: packing, one delivery to Hosur\nNot included: tooling, special gauges, third-party inspection\nDelivery: [date confirmed by production] after PO and advance\nPayment: [terms]\nValid until: 31 Dec 2026\nThis price is for revision B only. A new revision needs a new quote.\n\nPrepared by: [name]   Approved by: [name]"
+        },
+        {
+          "t": "p",
+          "x": "The quote ends on 31 December because the steel rate does. When we ran the same script for 4 January 2027, it stopped and named the steel rate as out of date. A shared Excel sheet can do this too, with one date check."
+        },
+        {
+          "t": "p",
+          "x": "The date matters legally as well. Under the Indian Contract Act, an accepted proposal becomes a promise, and [an offer ends when its time limit passes](https://session.delhi.gov.in/session/indian-contract-act). With no limit, it stays open for a \"reasonable time\", which is easy to argue about. Whether your quote counts as a firm offer depends on its wording, so have a lawyer check your standard terms once."
+        }
+      ]
+    },
+    {
+      "h": "What must never be automated",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**Guessing a missing size, grade or tolerance.** If it isn't on the drawing, ask.",
+            "**Accepting a new drawing revision.** A person compares it with the old one and starts a new costing.",
+            "**Promising a delivery date.** Production confirms it against the real load.",
+            "**Sending a price below your limit,** even to an old customer.",
+            "**Changing a rate in the price sheet** because a supplier's message mentioned one. The owner of that row does it.",
+            "**Accepting the buyer's terms** on penalties, warranty or liability.",
+            "**Quoting parts where failure can hurt someone,** such as lifting, pressure or brake parts, without an engineer's sign-off.",
+            "**Letting an AI model do the arithmetic.** It can read the enquiry, but a formula must set the price."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Which tool you need",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Your situation",
+            "Start with"
+          ],
+          "rows": [
+            [
+              "A few quotes a week, one person quoting",
+              "A shared sheet with the price table above and the two message templates"
+            ],
+            [
+              "Several people quoting mostly standard items",
+              "The quotation module of an ERP or CRM you already have"
+            ],
+            [
+              "Many enquiries by email, PDF and WhatsApp, made to drawing",
+              "Your ERP plus custom reading, costing and approval steps"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "ERPNext is one example of the middle row. Its [quotation](https://docs.frappe.io/erpnext/quotation) holds items, taxes, terms and a validity date, and turns into a sales order. [Pricing rules](https://docs.frappe.io/erpnext/pricing-rule) can set rates by quantity and date. Its [authorization rule](https://docs.frappe.io/erpnext/authorization-rule) can require approval by grand total or discount, but margin is not on the documented list, so check that before you depend on it."
+        },
+        {
+          "t": "p",
+          "x": "You may not need AI at all. Frappe, which makes ERPNext, reports that a Hosur machinery maker cut quotation time [from one day to 15 minutes](https://frappe.io/stories/Udawat%20Engineering%20Company), mainly with reusable product templates. That is the software maker's own customer story, so don't expect the same number."
+        },
+        {
+          "t": "p",
+          "x": "Compare the options in [ERPNext, Odoo or custom ERP](/business-guides/erpnext-vs-odoo-vs-custom-erp/). If the reading and approval steps need building, that is [workflow automation](/services/workflow-automation/), with [document AI](/services/document-ai/) for drawings and PDFs. The [project brief tool](/tools/project-brief/) helps you write down what you want before asking anyone for a price."
+        }
+      ]
+    },
+    {
+      "h": "Test it on old quotes first",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Pick 20 old enquiries, including five messy ones and two you lost money on.",
+            "Run them through the new sheet or software. Send nothing to customers.",
+            "Compare each cost with the old quote and, where you have it, with the actual job cost.",
+            "Fix the price sheet before you touch the software. Repeat until you can explain every difference.",
+            "Then go live with one product family, with a person approving every quote for the first month."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "After that, track three numbers: hours from enquiry to quote, quotes sent back for a missing detail, and the gap between quoted and actual cost. The third one tells you if the quotes are right, and not only fast."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can AI read my engineering drawings?",
+      "It can pull out text such as the part number, material and notes. Treat sizes and tolerances as a draft that a person checks against the drawing, because one wrong digit changes the cost and the part."
+    ],
+    [
+      "Can the quote go out automatically on WhatsApp?",
+      "For standard items with fixed prices and stock, yes, if every rate is current and the margin is above your limit. For parts made to a drawing, keep a person's approval before sending."
+    ],
+    [
+      "How often should I update the price sheet?",
+      "As often as each rate really changes. Give steel a short expiry date and machine rates a longer one. The expiry date forces the update, so nobody has to remember it."
+    ],
+    [
+      "Do I need an ERP first?",
+      "No. You need one agreed price sheet with owners and expiry dates. You can move it into an ERP later."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Six things you need to get fast, accurate fabrication quotes, Staub Manufacturing Solutions (checked 22 Dec 2026)",
+      "url": "https://staubmfg.com/resources/six-things-you-need-to-get-fast-accurate-fabrication-quotes/"
+    },
+    {
+      "title": "Quotation, ERPNext documentation (checked 22 Dec 2026)",
+      "url": "https://docs.frappe.io/erpnext/quotation"
+    },
+    {
+      "title": "Pricing Rule, ERPNext documentation (checked 22 Dec 2026)",
+      "url": "https://docs.frappe.io/erpnext/pricing-rule"
+    },
+    {
+      "title": "Authorization Rule, ERPNext documentation (checked 22 Dec 2026)",
+      "url": "https://docs.frappe.io/erpnext/authorization-rule"
+    },
+    {
+      "title": "Udawat Engineering Company customer story, Frappe (checked 22 Dec 2026)",
+      "url": "https://frappe.io/stories/Udawat%20Engineering%20Company"
+    },
+    {
+      "title": "Indian Contract Act, 1872, sections 2 and 6, Government of Delhi (checked 22 Dec 2026)",
+      "url": "https://session.delhi.gov.in/session/indian-contract-act"
+    }
+  ],
+  "related": [
+    "erpnext-vs-odoo-vs-custom-erp",
+    "indiamart-leads-to-crm-and-whatsapp",
+    "purchase-order-delivery-challan-data-entry"
+  ]
+}

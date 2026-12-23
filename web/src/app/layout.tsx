@@ -1,11 +1,18 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
+import "./styles/articles.css";
+import "./styles/forms.css";
+import "./styles/student.css";
+import "./styles/business.css";
+import "./styles/admin.css";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 import { Dock } from "@/components/Dock";
 import { Effects } from "@/components/Effects";
 import { JsonLd } from "@/components/Text";
+import { fact, has } from "@/lib/facts";
+import { isLive } from "@/lib/guides";
 import { site, ogImage } from "@/site";
 
 // Let Next include preload hints in the initial document and match fallback metrics.
@@ -33,17 +40,25 @@ export const metadata: Metadata = {
   icons: { icon: [{ url: "/favicon.svg", type: "image/svg+xml" }, { url: "/logo.png", type: "image/png", sizes: "256x256" }], apple: "/apple-touch-icon.png" },
   formatDetection: { telephone: false },
 };
-export const viewport: Viewport = { themeColor: "#1a1410", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#24101c", width: "device-width", initialScale: 1 };
 
-const org = {
+// One node each for the company and the site. Other pages point at them by @id instead of repeating them.
+const links = fact<string[]>("profileLinks"), founders = fact<string[]>("founders");
+const graph = {
   "@context": "https://schema.org",
-  "@type": ["EducationalOrganization", "LocalBusiness"],
-  name: site.name, url: site.url, logo: `${site.url}/logo.png`, image: `${site.url}/logo.png`, email: site.email, telephone: site.phone,
-  description: site.description,
-  address: { "@type": "PostalAddress", streetAddress: site.address.street, addressLocality: site.address.city, addressRegion: site.address.region, postalCode: site.address.postal, addressCountry: site.address.country },
-  founder: site.founders.map((name) => ({ "@type": "Person", name })),
-  areaServed: [{ "@type": "City", name: "Bengaluru" }, { "@type": "Country", name: "India" }],
-  knowsAbout: ["Artificial intelligence", "AI chatbots", "WhatsApp automation", "Document AI", "Custom software development", "Website development", "Mobile app development", "AI and machine learning training"],
+  "@graph": [
+    {
+      "@type": ["EducationalOrganization", "LocalBusiness"], "@id": `${site.url}/#org`,
+      name: site.name, url: `${site.url}/`, logo: `${site.url}/logo.png`, image: `${site.url}/logo.png`, email: site.email, telephone: site.phone,
+      description: site.description,
+      address: { "@type": "PostalAddress", streetAddress: site.address.street, addressLocality: site.address.city, addressRegion: site.address.region, postalCode: site.address.postal, addressCountry: site.address.country },
+      ...(founders ? { founder: founders.map((name) => ({ "@type": "Person", name })) } : {}),
+      ...(links ? { sameAs: links } : {}),
+      areaServed: [{ "@type": "City", name: "Bengaluru" }, { "@type": "Country", name: "India" }],
+      knowsAbout: ["Artificial intelligence", "AI chatbots", "WhatsApp automation", "Document AI", "Custom software development", "Website development", ...(has("buildsMobileApps") ? ["Mobile app development"] : []), "AI and machine learning training"],
+    },
+    { "@type": "WebSite", "@id": `${site.url}/#website`, name: site.name, alternateName: `${site.short.charAt(0).toUpperCase()}${site.short.slice(1)}`, url: `${site.url}/`, inLanguage: "en-IN", publisher: { "@id": `${site.url}/#org` } },
+  ],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -53,11 +68,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* Marks JS as available so entrance animations run; content stays visible without it. */}
         <script dangerouslySetInnerHTML={{ __html: 'document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("done")},2600)' }} />
         {site.gaId && <script async src="/ga.js" data-id={site.gaId} />}
-        <JsonLd data={org} />
+        <JsonLd data={graph} />
       </head>
       <body>
         <a className="skip" href="#main">Skip to content</a>
-        <Nav />
+        {/* Nav runs in the browser, so it gets a yes or no and not the articles. */}
+        <Nav bizGuides={isLive("/business-guides/")} />
         <main id="main">{children}</main>
         <Footer />
         <Dock />

@@ -1,0 +1,404 @@
+{
+  "slug": "upi-payment-gateway-charges-website",
+  "audience": "business",
+  "cluster": "Rules, payments and compliance",
+  "title": "Payment gateway and UPI charges for a business website",
+  "seo": "Payment gateway and UPI charges for websites",
+  "description": "What a payment gateway takes from orders of ₹500 to ₹1,00,000, what the one-time setup costs, and where the 0.4% UPI merchant fee stands now.",
+  "query": "payment gateway integration in website cost",
+  "course": null,
+  "service": "website-development",
+  "topic": "website payments",
+  "hold": null,
+  "updated": "2026-12-22",
+  "intro": [
+    "Most gateways in India list about 2% per payment plus 18% GST on that fee. That is ₹2.36 out of every ₹100. Connecting one to your website costs nothing if you share payment links, about ₹5,000 to ₹15,000 with a ready WooCommerce plugin, and about ₹15,000 to ₹75,000 for custom code, going by prices other firms publish.",
+    "The new 0.4% UPI merchant fee has no start date yet, though many pages say it began on 15 October 2026. On 13 October, NPCI, which runs UPI, [moved it to after Diwali](https://www.npci.org.in/uploads/FA_Qs_Merchant_Discount_Rate_MDR_on_Select_UPI_P2_M_Transactions_Updated_15_October_2026_a1f433513f.pdf) on a date to be announced. We found no date when we checked on 22 December 2026."
+  ],
+  "takeaways": [
+    "At 2% plus GST, the gateway keeps ₹11.80 of a ₹500 order and ₹2,360 of a ₹1,00,000 order.",
+    "UPI payments through a gateway are often not free. The bank fee is zero today, but the gateway's own fee still applies.",
+    "When the 0.4% UPI fee starts, it covers payments above ₹2,000 and stops at ₹300 a payment.",
+    "Setup and yearly fees are ₹0 at Razorpay and PayU. The one-time cost is the developer's time.",
+    "For orders near ₹1,00,000, offer bank transfer as well. It can cost far less."
+  ],
+  "sections": [
+    {
+      "h": "What the gateway takes from each order",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Order",
+            "Gateway fee (2%)",
+            "GST on fee (18%)",
+            "You receive today",
+            "Extra when the UPI fee starts"
+          ],
+          "rows": [
+            [
+              "₹500",
+              "₹10",
+              "₹1.80",
+              "₹488.20",
+              "₹0"
+            ],
+            [
+              "₹2,500",
+              "₹50",
+              "₹9",
+              "₹2,441",
+              "₹10"
+            ],
+            [
+              "₹20,000",
+              "₹400",
+              "₹72",
+              "₹19,528",
+              "₹80"
+            ],
+            [
+              "₹1,00,000",
+              "₹2,000",
+              "₹360",
+              "₹97,640",
+              "₹300 (0.4% is ₹400, but the limit is ₹300)"
+            ]
+          ],
+          "caption": "Our calculation at a 2% list price. The last column is for UPI payments only and leaves out any GST on the UPI fee."
+        },
+        {
+          "t": "p",
+          "x": "The last column assumes your gateway adds the UPI fee on top of its own. It may include it instead. If it adds the fee and charges 18% GST on it too, the total taken from a ₹20,000 UPI order goes from ₹472 to ₹566.40. On ₹1,00,000 it goes from ₹2,360 to ₹2,714."
+        },
+        {
+          "t": "p",
+          "x": "If you are registered for GST, ask your accountant whether you can claim back the GST on these fees."
+        },
+        {
+          "t": "h3",
+          "x": "Large orders: offer a bank transfer"
+        },
+        {
+          "t": "p",
+          "x": "A percentage fee hurts most on big orders. Cashfree lists a flat ₹20 for a bank transfer into a virtual account, which is an account number made for matching payments to orders. On ₹1,00,000, that compares with about ₹2,000 before GST. Customers may also hit their UPI limit: NPCI says daily limits are typically ₹1 lakh to ₹5 lakh, depending on the type of payment."
+        }
+      ]
+    },
+    {
+      "h": "The 0.4% UPI fee: what is decided",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This fee is called MDR, the merchant discount rate. The merchant pays it, not the customer. These are the planned rates in NPCI's question-and-answer document, updated on 15 October 2026."
+        },
+        {
+          "t": "table",
+          "head": [
+            "UPI payment",
+            "Planned fee"
+          ],
+          "rows": [
+            [
+              "Up to ₹2,000",
+              "Zero"
+            ],
+            [
+              "Above ₹2,000, most businesses",
+              "0.4%, up to ₹300. The limit is reached at ₹75,000"
+            ],
+            [
+              "Above ₹2,000: railways, telecom, insurance, fuel, electricity, water and piped gas",
+              "Flat ₹5"
+            ],
+            [
+              "School, college and exam fees above ₹2,000",
+              "A flat or capped fee. NPCI gives no exact figure"
+            ],
+            [
+              "Mutual funds, stockbrokers and securities",
+              "0.02%, up to ₹300"
+            ],
+            [
+              "Small sellers receiving up to ₹1 lakh a month by UPI QR, straight into their own account",
+              "Zero, even above ₹2,000"
+            ],
+            [
+              "UPI AutoPay (repeat payments)",
+              "No MDR"
+            ],
+            [
+              "RuPay credit card or credit line used on UPI",
+              "Not covered here. Credit card rules apply"
+            ]
+          ],
+          "caption": "Planned rates. None has a start date as of 22 December 2026."
+        },
+        {
+          "t": "p",
+          "x": "The small-seller rule is written for QR payments that go directly to your bank account. Don't assume it covers a website gateway. Ask your provider. A small seller who crosses ₹1 lakh a month for three months in a row moves to the normal merchant group."
+        },
+        {
+          "t": "p",
+          "x": "You can't add the UPI fee to the customer's bill. NPCI says merchants cannot pass it on."
+        },
+        {
+          "t": "note",
+          "x": "Two things are still open: the start date, and whether each gateway will add the UPI fee to its price or include it. Don't change your prices until your gateway tells you both in writing."
+        }
+      ]
+    },
+    {
+      "h": "What four gateways list today",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Gateway",
+            "Usual cards and netbanking",
+            "UPI from a bank account",
+            "Setup and yearly fee"
+          ],
+          "rows": [
+            [
+              "Razorpay",
+              "2%",
+              "2% platform fee",
+              "₹0 and ₹0"
+            ],
+            [
+              "Cashfree",
+              "1.95%",
+              "Page says charges follow the law. Ask for the rate",
+              "₹0 setup. Yearly charge only for premium services"
+            ],
+            [
+              "PayU",
+              "2%",
+              "Depends on business type and volume",
+              "₹0 and ₹0"
+            ],
+            [
+              "PhonePe",
+              "From 1.99%, limited-period offer",
+              "Not listed separately",
+              "₹0 and ₹0"
+            ]
+          ],
+          "caption": "Public price pages opened on 22 December 2026. GST is extra. Your quote may differ."
+        },
+        {
+          "t": "p",
+          "x": "The government has barred banks and payment system providers from charging for UPI payments up to ₹2,000. Some gateways still list a platform fee on UPI. Razorpay says its fee pays for the dashboard, reports and secure systems. Ask how your small UPI orders will be billed."
+        },
+        {
+          "t": "p",
+          "x": "Some payments cost more. Razorpay lists 2.15% for a RuPay credit card used on UPI and 3% for international cards. Refunds cost you too: Razorpay adds no charge for a normal refund, but it keeps the original fee and GST."
+        },
+        {
+          "t": "p",
+          "x": "New accounts often get an offer. Cashfree waives its platform fee on up to ₹20 lakh of payments, until 31 March 2027. Razorpay does the same for 90 days or ₹5 lakh, whichever comes first. Both still charge GST and exclude some payment types. Compare the price you will pay after the offer ends."
+        }
+      ]
+    },
+    {
+      "h": "What you pay once: the website work",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The gateway gives you the software. You pay a developer to connect it, test it and link it to your orders."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Route",
+            "Good for",
+            "Published prices"
+          ],
+          "rows": [
+            [
+              "Payment link or hosted payment page",
+              "A few orders a day, advances, custom quotes",
+              "₹0 to build"
+            ],
+            [
+              "Ready plugin on WooCommerce",
+              "A normal online shop",
+              "₹5,000 to ₹15,000"
+            ],
+            [
+              "Payment setup on Shopify",
+              "A shop already on Shopify",
+              "₹5,000 to ₹12,000"
+            ],
+            [
+              "Custom website, one gateway",
+              "Bookings, special pricing, your own order system",
+              "₹15,000 to ₹40,000 at one firm, ₹25,000 to ₹75,000 at another"
+            ],
+            [
+              "Subscriptions or repeat billing",
+              "Memberships, monthly fees",
+              "₹40,000 to ₹1,20,000"
+            ]
+          ],
+          "caption": "Asking prices from Webomedia, JK Tech Hub and CodingClave. They are not Anzeyl's prices or a market average."
+        },
+        {
+          "t": "p",
+          "x": "If you get only a few orders a day, start with payment links. You don't need a developer or a new website for that. If you are choosing a shop platform, read [Shopify or a custom shop](/business-guides/shopify-vs-custom-ecommerce-india/) first, because the platform decides how much payment work is left."
+        }
+      ]
+    },
+    {
+      "h": "First-year total: a worked example",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example: an invented Bengaluru shop sells 40 orders a month at ₹2,500 each. It pays a developer ₹20,000 once and uses a 2% gateway with no offer."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Cost",
+            "Sum",
+            "First year"
+          ],
+          "rows": [
+            [
+              "Website work",
+              "One time",
+              "₹20,000"
+            ],
+            [
+              "Gateway fee",
+              "₹12,00,000 × 2%",
+              "₹24,000"
+            ],
+            [
+              "GST on the fee",
+              "₹24,000 × 18%",
+              "₹4,320"
+            ],
+            [
+              "Total",
+              "",
+              "₹48,320"
+            ],
+            [
+              "If the 0.4% UPI fee ran all year and every order was UPI",
+              "480 orders × ₹10",
+              "₹4,800 more, before any GST"
+            ]
+          ],
+          "caption": "Example figures. Change them to match your shop."
+        },
+        {
+          "t": "p",
+          "x": "Moving from 2% to 1.95% would save this shop ₹708 a year with GST. That is too little to choose a gateway on. Refund handling, support and how fast money reaches your bank matter more."
+        },
+        {
+          "t": "copy",
+          "label": "Fee formulas for Google Sheets or Excel",
+          "x": "A2 = order amount\nB2 = gateway rate, for example 2%\nC2 = yes if the UPI fee has started and the customer pays by UPI, otherwise no\n\nD2, gateway fee with 18% GST:\n=ROUND(A2*B2*1.18,2)\n\nE2, UPI fee before any GST:\n=IF(AND(C2=\"yes\",A2>2000),MIN(ROUND(A2*0.004,2),300),0)\n\nF2, what you receive:\n=A2-D2-E2"
+        },
+        {
+          "t": "p",
+          "x": "We checked this logic with the four orders above, plus ₹2,000 and ₹75,000."
+        }
+      ]
+    },
+    {
+      "h": "Ask these before you agree",
+      "blocks": [
+        {
+          "t": "copy",
+          "label": "Questions for the gateway",
+          "x": "Please confirm in writing:\n\n1. What rate will I pay for UPI, debit card, credit card, RuPay credit card on UPI and netbanking?\n2. When the 0.4% UPI fee starts, will you add it to your fee or include it? Will you charge GST on it?\n3. Which merchant category will you put me in? Does it get a flat or zero UPI fee?\n4. What are the setup, yearly, KYC, instant settlement and dispute charges?\n5. When I refund an order, which fees do I get back?\n6. On which working day does the money reach my bank?\n7. When does the new-customer offer end, and what is my rate after that?"
+        },
+        {
+          "t": "copy",
+          "label": "Checks before you pay the developer",
+          "x": "[ ] The gateway account is in my business name and I hold the main login\n[ ] A paid order shows as paid even if the customer closes the browser\n[ ] A failed payment does not create a paid order\n[ ] Paying twice or refreshing the page does not create two orders\n[ ] The server checks the amount, so a customer cannot change it\n[ ] A full refund and a part refund both work\n[ ] One small real payment has reached my bank\n[ ] I can match the gateway's report to my orders, fee and GST included\n[ ] Secret keys are not in the web page or in a chat message"
+        },
+        {
+          "t": "p",
+          "x": "For a fixed quote, write down your platform, payment types, refund rules and whether orders must reach your accounts software. Our free [project brief tool](/tools/project-brief/) can help you list them. If you want us to do the work, see [website development](/services/website-development/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is UPI free for my website?",
+      "Often not, if you use a gateway. The bank fee on UPI is zero today, but gateways charge their own platform fee. Razorpay lists 2% for this. A UPI QR linked directly to your bank account avoids the gateway fee, but you must match each payment to its order yourself."
+    ],
+    [
+      "Did the 0.4% UPI charge start on 15 October 2026?",
+      "No. NPCI postponed it on 13 October 2026 until after Diwali, on a date to be announced. MediaNama reported on 3 December that there was still no date, and we found none on 22 December 2026."
+    ],
+    [
+      "Can I ask UPI customers to pay the 0.4%?",
+      "No. NPCI says merchants cannot pass this fee on to customers who pay by UPI."
+    ],
+    [
+      "Can I split a big order into payments under ₹2,000 to avoid the fee?",
+      "We don't advise it. You get more payments to match and more refund mistakes. On a ₹2,500 order the planned UPI fee is only ₹10."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "FAQs: MDR on Select UPI (P2M) Transactions, updated 15 October 2026, NPCI (checked 22 Dec 2026)",
+      "url": "https://www.npci.org.in/uploads/FA_Qs_Merchant_Discount_Rate_MDR_on_Select_UPI_P2_M_Transactions_Updated_15_October_2026_a1f433513f.pdf"
+    },
+    {
+      "title": "Disclosure of 13 October 2026 on NPCI circular 237 and the postponed UPI fee, Paytm (checked 22 Dec 2026)",
+      "url": "https://paytm.com/document/ir/stock-exchange-submissions/fy2026-27/oct/Disclosure_Reg_30_LODR_13_October_2026.pdf"
+    },
+    {
+      "title": "NPCI may extend UPI market share cap deadline, MediaNama, 3 December 2026 (checked 22 Dec 2026)",
+      "url": "https://www.medianama.com/2026/12/223-npci-may-extend-upi-market-share-cap-deadline/"
+    },
+    {
+      "title": "No charges on UPI payments up to Rs 2,000, Entrackr, 15 September 2026 (checked 22 Dec 2026)",
+      "url": "https://entrackr.com/news/govt-specifies-no-charges-on-upi-rupay-debit-card-payments-up-to-rs-2000-12533397"
+    },
+    {
+      "title": "Pricing, Razorpay (checked 22 Dec 2026)",
+      "url": "https://razorpay.com/pricing/"
+    },
+    {
+      "title": "Payment gateway charges: fees, GST and total cost, Razorpay (checked 22 Dec 2026)",
+      "url": "https://razorpay.com/blog/payment-gateway-quote-to-bill-checklist/"
+    },
+    {
+      "title": "Payment gateway charges and offer terms, Cashfree (checked 22 Dec 2026)",
+      "url": "https://www.cashfree.com/payment-gateway-charges/"
+    },
+    {
+      "title": "Pricing, PayU (checked 22 Dec 2026)",
+      "url": "https://payu.in/pricing/"
+    },
+    {
+      "title": "Payment gateway, PhonePe (checked 22 Dec 2026)",
+      "url": "https://www.phonepe.com/business-solutions/payment-gateway/"
+    },
+    {
+      "title": "Payment gateway integration cost in India, Webomedia (checked 22 Dec 2026)",
+      "url": "https://webomediatechnology.com/blog/web-development/payment-gateway-integration-cost-india/"
+    },
+    {
+      "title": "How to integrate a payment gateway in India, JK Tech Hub (checked 22 Dec 2026)",
+      "url": "https://jktechhub.com/blog/how-to-integrate-payment-gateway-india"
+    },
+    {
+      "title": "API integration services in India, CodingClave (checked 22 Dec 2026)",
+      "url": "https://codingclave.com/blog/api-integration-services-india-2026"
+    }
+  ],
+  "related": [
+    "website-development-cost-small-business-india",
+    "shopify-vs-custom-ecommerce-india",
+    "hotel-direct-booking-website"
+  ]
+}

@@ -53,9 +53,9 @@ resource "aws_route53_record" "www" {
 }
 
 resource "aws_route53_record" "origin" {
-  count   = var.hostinger_ip == "" ? 0 : 1
+  count   = local.use_hostinger ? 1 : 0
   zone_id = aws_route53_zone.site.zone_id
-  name    = var.origin_host
+  name    = local.origin_host
   type    = "A"
   ttl     = 300
   records = [var.hostinger_ip]

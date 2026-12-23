@@ -28,67 +28,15 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
+      - run: npm run lint
       - name: Adapt the build only for the static Pages preview
-        shell: python
-        run: |
-          from pathlib import Path
-          base = "/Anzeyl-company-tieup-works"
-          def edit(name, old, new):
-              p = Path("web/" + name)
-              s = p.read_text()
-              assert old in s, name
-              p.write_text(s.replace(old,new))
-          edit("next.config.ts", 'output: "export",', f'output: "export", basePath: "{base}",')
-          for icon in ["favicon.svg","logo.png","apple-touch-icon.png"]:
-              edit("src/app/layout.tsx", '"/'+icon+'"', '"'+base+'/'+icon+'"')
-          edit("src/app/layout.tsx", '<head>', '<head><meta name="robots" content="noindex,nofollow" />')
-          edit("src/components/HeroAsk.tsx", '"/contact/"', '"'+base+'/contact/"')
-          edit("src/components/Practice.tsx", "Log in to save your progress.", "Progress lasts until you leave this page.")
-          # Server-only features must never accept credentials or send to the GitHub origin.
-          c = Path("web/src/components")
-          for file, names in {"AuthForm":["AuthForm"],"AdminLeads":["AdminLeads"],"Dashboard":["Dashboard"],"PasswordReset":["ForgotForm","ResetForm"],"MockTest":["MockTest"]}.items():
-              msg = "Scored mock tests" if file == "MockTest" else "Accounts and dashboards"
-              content = 'import Link from "next/link";\n'
-              for name in names:
-                  content += 'export function '+name+'(_props: Record<string, unknown>) {return <div className="formcard"><h2>Website preview</h2><p>'+msg+' are unavailable in this preview. You can still study and try practice questions.</p><Link className="btn pri" href="/practice/">Start practising</Link></div>}\n'
-              (c/(file+".tsx")).write_text(content)
-          (c/"LeadForm.tsx").write_text("""'use client';
-          import { site } from "@/site";
-          export function LeadForm({title}: {title?:string; variant?:string}) {
-            return <form id="lead" method="post" action={"mailto:"+site.email} onSubmit={e=>{
-              e.preventDefault();
-              const message = new FormData(e.currentTarget).get("problem");
-              location.href = "mailto:"+site.email+"?subject=Anzeyl%20enquiry&body="+encodeURIComponent(String(message || ""));
-            }}>
-              <h3>{title || "Email Anzeyl"}</h3>
-              <label>How can we help?<input name="problem" maxLength={300} placeholder="Describe your project or ask about a course" /></label>
-              <p className="mut">This preview opens a draft in your email app. Review it there before sending to {site.email}.</p>
-              <button className="btn or" type="submit">Open email draft</button>
-            </form>
-          }
-          """)
+        run: python3 scripts/pages-preview.py adapt
       - run: npm run build -w web
       - name: Check exported pages and links
-        shell: python
         run: |
-          from pathlib import Path
-          import re
-          root = Path('web/out')
-          base = '/Anzeyl-company-tieup-works/'
-          links = set()
-          for page in root.rglob("*.html"):
-              text = page.read_text().replace('rel="preconnect" href="/"','')
-              assert 'type="password"' not in text
-              links.update(re.findall(r'(?:href|src|action)="(/[^"]*)"',text))
-          broken = []
-          for link in links:
-              dest = root/link.split('#')[0].split('?')[0][len(base):]
-              if not link.startswith(base) or not (dest / 'index.html' if dest.is_dir() else dest).is_file():
-                  broken.append(link)
-          print(len(links), "internal paths checked", broken[:20])
-          assert not broken
-          assert not (root/'demo-answers.json').exists()
-          assert not (root/'api').exists()
+          python3 scripts/pages-preview.py check
+          node scripts/check-launch.mjs --words
+          if grep -rq "Recall measures how many real positives" web/out; then echo "answer key leaked into web/out"; exit 1; fi
       - uses: actions/upload-pages-artifact@v4
         with:
           path: web/out

@@ -1,0 +1,54 @@
+/* Leads dashboard (al-). Uses the tokens and radius/padding rules in globals.css. */
+.al{display:grid;gap:72px}
+.al>section{display:grid;gap:20px}
+.al h2{font-size:clamp(24px,2.4vw,32px)}
+.al h3{font-size:20px}
+.al-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px}
+.al-seg{display:flex;flex-wrap:wrap;gap:8px}
+.al-seg button{min-height:44px;padding:0 18px;border:1.5px solid var(--line);border-radius:999px;background:var(--sf);color:var(--ink);font:600 14px/1 var(--font-body),sans-serif;cursor:pointer}
+.al-seg button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.al-seg small{margin-left:4px;font-size:13px;font-weight:500;opacity:.8}
+.al-find{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+.al-find label:first-child{flex:1 1 260px}
+.al-note{font-size:14px}
+.al-warn{padding:10px 14px;border-radius:var(--r-s);background:#fff5f4;color:#b42318;font-size:14px;font-weight:600}
+.al-list{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.al-row{display:grid;grid-template-columns:150px minmax(0,1fr) 240px;gap:16px 28px;padding:var(--pad-s);border-radius:var(--r-m);background:var(--paper)}
+.al-row p{font-size:15px;overflow-wrap:anywhere}
+.al-row .mut{font-size:14px}
+.al-when,.al-who{display:grid;gap:8px;align-content:start;justify-items:start;font-size:14px}
+.al-msg{white-space:pre-line}
+.al-tag{padding:5px 10px;border-radius:999px;background:var(--sf);box-shadow:inset 0 0 0 1px var(--line);font-size:13px;font-weight:600}
+.al-tag.late{background:#fff5f4;box-shadow:inset 0 0 0 1px #f0b8b2;color:#b42318}
+.al-act{display:grid;gap:8px;align-content:start}
+.al-act select{min-height:44px;padding:0 12px;background:var(--sf)}
+.al-act label{gap:4px;margin-top:4px}
+.al-btn{display:flex;align-items:center;justify-content:center;min-height:44px;padding:6px 14px;border-radius:999px;background:var(--sf);box-shadow:inset 0 0 0 1.5px var(--line);font-size:14px;font-weight:600;line-height:1.3;text-align:center;text-decoration:none;overflow-wrap:anywhere;cursor:pointer;list-style:none}
+.al-btn::-webkit-details-marker{display:none}
+.al-btn.pri{background:var(--ink);box-shadow:none;color:#fff}
+.al-wa ul{display:grid;gap:6px;margin:8px 0 0;padding:0;list-style:none}
+.al-wa li a{display:grid;gap:2px;padding:10px 12px;border-radius:var(--r-s);background:var(--sf);font-size:14px;line-height:1.45;text-decoration:none}
+.al-wa li span{color:var(--grey);font-size:13px}
+.al-more{grid-column:1/-1;border-top:1px solid var(--line)}
+.al-more summary{display:flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.al-more form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:center;padding-top:8px}
+.al-more input,.al-more textarea{width:100%;background:var(--sf)}
+.al-more textarea{font:inherit;font-size:16px;padding:12px 18px;border-radius:var(--r-s);border:1.5px solid var(--line);color:var(--ink);resize:vertical}
+.al-more .btn{justify-self:start}
+.al-notes{grid-column:1/-1}
+.al-state{grid-column:1/-1}.al-state:empty{display:none}
+.al-row :is(summary,textarea):focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.al-taps{display:grid;gap:12px;min-width:0}
+.al-taps .gtable{margin:0}
+.al-taps tbody th{overflow-wrap:anywhere}
+.al-taps td{font-variant-numeric:tabular-nums}
+.al .linkbtn{min-height:44px;justify-self:start}
+.al-eh{margin-bottom:16px;color:var(--ink)}
+.empty .btn{margin-top:24px}
+@media(max-width:980px){.al-row{grid-template-columns:minmax(0,1fr) 240px}.al-when{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}}
+@media(max-width:640px){
+ .al{gap:56px}
+ .al-row,.al-more form{grid-template-columns:minmax(0,1fr)}
+ .al-find>*{flex:1 1 100%}
+ .al-foot .btn{width:100%}
+}
