@@ -63,12 +63,13 @@ export async function demoApi<T>(path: string, init: { method?: string; body?: u
     const ans = (b.answers ?? {}) as Record<string, number>;
     const review = k.questions.map((q) => ({ id: q.id, chosen: ans[q.id] ?? null, answer: q.answer, correct: ans[q.id] === q.answer, explain: q.explain }));
     const score = review.filter((x) => x.correct).length;
-    if (me) s.attempts.unshift({ slug: m[1], course: k.course, at: new Date().toISOString(), score, total: review.length, seconds: Number(b.seconds) || 0 });
+    const now = Date.now(), began = Number(b.started), at = new Date(began > now - 7 * 864e5 && began <= now ? began : now).toISOString();
+    if (me) s.attempts = [{ slug: m[1], course: k.course, at, score, total: review.length, seconds: Number(b.seconds) || 0 }, ...s.attempts.filter((a) => a.at !== at || a.slug !== m[1])];
     return r(ok({ score, total: review.length, review, saved: !!me }));
   }
   if (!me) return r(no(401, "Please log in."));
   if (path === "/me") return r(ok({ name: me.name, email: me.email, admin: true }));
-  if (path === "/progress") return r(ok({ practice: s.practice, attempts: s.attempts }));
+  if (path === "/progress") return r(ok({ practice: s.practice, attempts: s.attempts.slice(0, 20), taken: s.attempts.length, best: s.attempts.reduce((x, a) => Math.max(x, Math.round((Number(a.score) / Number(a.total)) * 100) || 0), 0) }));
   if (path === "/practice") { const c = (s.practice[String(b.course)] ??= { answered: 0, correct: 0 }); c.answered++; if (b.correct) c.correct++; return r(ok({ ok: true })); }
   const url = new URL(path, "https://preview.invalid"), id = url.pathname.match(/^\/admin\/leads\/([^/]+)$/)?.[1];
   if (id) {

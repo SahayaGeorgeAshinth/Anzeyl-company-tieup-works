@@ -37,6 +37,19 @@ Read first: `CLAUDE.md`, `HANDOFF.md`, `docs/ARTICLES.md` (format and quality ba
    Claude Code on the Mac wrote these eight on 23 Dec 2026, so Duet leaves them: `fake-internship-offer-letter-check`,
    `how-to-check-company-is-real-india`, `should-you-pay-for-an-internship`, `telegram-task-job-scam`, `aicte-internship-portal-guide`,
    `internship-in-bangalore-with-stipend`, `vtu-internship-rules`, `summer-internship-2027-timeline`. Duet starts with the placement tests.
+
+   **Duet's first batch** (George's request, 23 Dec 2026). Claude Code on the Mac does not write these eight:
+   `tcs-nqt-preparation`, `wipro-nlth-exam-pattern`, `seating-arrangement-questions`, `data-interpretation-questions`,
+   `resume-for-freshers-no-experience`, `cold-email-for-internship`, `off-campus-placement-for-freshers`, `low-cgpa-backlog-placement`.
+   - Before writing, push one commit to `claude-cloud` that says "Duet started batch 1", so the Mac can see it has begun.
+   - Add the passed articles to the end of `order` in `content/release.json`. Leave the first 20 as they are.
+   - Open one pull request from `claude-cloud` to `main` with only this batch. In its description list each article, its result
+     (passed or on hold, and why), and the checks that were run. Then stop and wait: do not merge, deploy or start batch 2.
+   **Duet's second batch** (George's request, 23 Dec 2026). Same steps as batch 1. Claude Code on the Mac does not write these eight:
+   `self-introduction-for-freshers`, `explain-project-in-interview`, `hr-interview-questions-freshers`, `python-interview-questions-freshers`,
+   `sql-interview-questions-freshers`, `machine-learning-course-fees-bangalore`, `placement-guarantee-courses`, `ctc-vs-in-hand-salary`.
+   PR 19 (batch 1) is still open from `claude-cloud`, so this batch joins it instead of a second pull request from the same branch.
+   Left for later in plan order: `internship-for-first-and-second-year-students`, `virtual-internship-with-certificate`, `service-bond-for-freshers`.
 4. **Strengthen the 8 older guides** to the same bar.
 5. **Choose the 96 new topics** (next section), add them to `content/topics.json`, commit that, then write them.
 6. **Editor's pass over everything**, then fill `order` in `content/release.json`.
@@ -137,6 +150,6 @@ Sources that could not be opened: <slug and link>
 Needs code: <anything for Claude Code>
 ```
 
-Open one pull request from `claude-cloud` to `main` after the first group and keep it updated. When everything is done, put
+Open one new pull request from `claude-cloud` to `main` for each batch, holding only that batch. When everything is done, put
 **ARTICLES FINISHED** as the first line of the pull request description. Claude Code looks for that line, then reviews a
 sample, runs the full build and tells George. Never merge or deploy: George decides.

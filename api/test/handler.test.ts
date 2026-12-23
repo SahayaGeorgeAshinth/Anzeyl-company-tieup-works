@@ -3,7 +3,7 @@ import type { LambdaFunctionURLEvent } from "aws-lambda";
 import { memoryStore, type Store } from "../src/store.js";
 import { sha256, SESSION_COOKIE } from "../src/auth.js";
 
-const box = vi.hoisted(() => ({ store: null as unknown, mails: [] as { Destination: { ToAddresses: string[] } }[] }));
+const box = vi.hoisted(() => ({ store: null as unknown, mails: [] as { Destination: { ToAddresses: string[] }; Content: { Simple: { Subject: { Data: string; Charset?: string }; Body: { Text: { Data: string; Charset?: string } } } } }[] }));
 vi.mock("../src/dynamo.js", () => ({ dynamoStore: () => box.store }));
 vi.mock("@aws-sdk/client-sesv2", () => ({
   SESv2Client: class { async send(c: { input: (typeof box.mails)[number] }) { box.mails.push(c.input); } },
@@ -17,7 +17,7 @@ beforeAll(async () => {
   Object.assign(process.env, { TABLE_NAME: "t", MAIL_FROM: "site@example.test", LEAD_TO: "a@example.test, b@example.test", ADMIN_EMAILS: "Owner@example.test", ALLOWED_ORIGINS: "https://example.test/", ORIGIN_SECRET: "s3cret", IP_SALT: "x" });
   handler = (await import("../src/handler.js")).handler as unknown as typeof handler;
   await store.createUser({ email: "owner@example.test", name: "Owner", phone: "", hash: "", createdAt: "", pwAt: 1 });
-  await store.putSession(sha256("tok"), "owner@example.test", Date.now() + 7 * 864e5);
+  await store.putSession(sha256("tok"), "owner@example.test", Date.now() + 7 * 864e5, 1);
 });
 
 // The shape AWS documents for function URLs (payload 2.0): cookies come in their own list, not in the headers.
@@ -49,6 +49,10 @@ describe("lambda handler", () => {
     expect(r.statusCode).toBe(201);
     expect(box.mails.map((m) => m.Destination.ToAddresses[0])).toEqual(["a@example.test", "b@example.test"]);
     expect((await store.listLeads(1)).items[0]!.name).toBe("பிரியா");
+    // Without a charset SES treats the text as ASCII and the name is lost.
+    const { Subject, Body } = box.mails[0]!.Content.Simple;
+    expect([Subject.Charset, Body.Text.Charset]).toEqual(["UTF-8", "UTF-8"]);
+    expect(Subject.Data).toContain("பிரியா");
   });
   it("answers 500 as JSON when the store breaks", async () => {
     const get = store.getSession; store.getSession = async () => { throw new Error("db"); };

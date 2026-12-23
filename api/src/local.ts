@@ -3,24 +3,26 @@
 // To open /admin/: sign up with an admin email, then use "Forgot password" once. The reset link is printed here.
 import { createServer } from "node:http";
 import { readFile, stat } from "node:fs/promises";
-import { join, extname, normalize } from "node:path";
+import { join, extname, normalize, resolve, sep } from "node:path";
 import { handle } from "./app.js";
 import { memoryStore } from "./store.js";
 
-const root = normalize(process.argv[2] ?? "web/out");
+const root = resolve(process.argv[2] ?? "web/out");
 const port = Number(process.env.PORT ?? 4173);
 const origin = `http://localhost:${port}`;
 const store = memoryStore();
 const deps = {
   store,
   mailer: { async send(to: string, subject: string, text: string) { console.log(`\n[email to ${to}] ${subject}\n${text}\n`); } },
-  config: { allowedOrigins: [origin, `http://127.0.0.1:${port}`], adminEmails: (process.env.ADMIN_EMAILS ?? "owner@example.com").split(","), leadTo: ["team@example.com"], siteName: "Anzeyl", ipSalt: "local", confirmEmails: process.env.CONFIRM_EMAILS === "1" },
+  config: { allowedOrigins: [origin, `http://127.0.0.1:${port}`], adminEmails: (process.env.ADMIN_EMAILS ?? "owner@example.com").split(",").map((e) => e.trim().toLowerCase()).filter(Boolean), leadTo: ["team@example.com"], siteName: "Anzeyl", ipSalt: "local", confirmEmails: process.env.CONFIRM_EMAILS === "1" },
   log: (m: string, e?: object) => console.log(m, e ?? ""),
 };
 const types: Record<string, string> = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".json": "application/json", ".txt": "text/plain", ".xml": "application/xml", ".woff2": "font/woff2", ".png": "image/png", ".ico": "image/x-icon" };
 
 createServer(async (req, res) => {
-  const url = new URL(req.url ?? "/", origin);
+  // An address like //x or /%E0 can't be read. Answer it, so one bad request doesn't stop the preview.
+  let url: URL, p: string;
+  try { url = new URL(req.url ?? "/", origin); p = decodeURIComponent(url.pathname); } catch { res.writeHead(400); return res.end("Bad address"); }
   if (url.pathname.startsWith("/api/")) {
     const chunks: Buffer[] = [];
     for await (const c of req) chunks.push(c as Buffer);
@@ -39,10 +41,10 @@ createServer(async (req, res) => {
     res.writeHead(r.status, { ...r.headers, ...(cookies ? { "set-cookie": cookies } : {}) });
     return res.end(r.body);
   }
-  let p = decodeURIComponent(url.pathname);
   if (p.endsWith("/")) p += "index.html";
   const file = normalize(join(root, p));
-  if (!file.startsWith(root)) { res.writeHead(400); return res.end(); }
+  // root + separator, so "web/out" can't reach a sibling folder such as "web/out-old".
+  if (file !== root && !file.startsWith(root + sep)) { res.writeHead(400); return res.end(); }
   try {
     // Folders without a trailing slash (/courses) redirect like the live hosts do.
     if ((await stat(file)).isDirectory()) { res.writeHead(301, { location: `${url.pathname}/${url.search}` }); return res.end(); }

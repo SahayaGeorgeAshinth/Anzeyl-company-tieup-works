@@ -1,0 +1,523 @@
+{
+  "slug": "seating-arrangement-questions",
+  "audience": "student",
+  "cluster": "Placement test practice",
+  "title": "Seating arrangement questions: a drawing method that works",
+  "seo": "Seating Arrangement Questions for Placement Tests",
+  "description": "Solve linear, circular and two-row seating questions by drawing them move by move, with six original practice sets, target times and a skip rule.",
+  "query": "seating arrangement questions for placement",
+  "course": "aptitude-placement-prep",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "To solve a seating arrangement question, draw the empty seats first, then place people one clue at a time. Start with the clue that fixes a seat for certain, not the first clue in the list. When a clue allows two places, draw both as separate cases and cross out the one that breaks a later clue. Take special care with people who face you: their left is your right.",
+    "Below, the method is drawn move by move on a row, a round table and two facing rows. Then come six new practice sets with target times and a rule for when to skip. A script tried every possible arrangement of every set, so each answer is the only one that fits."
+  ],
+  "takeaways": [
+    "Begin with the clue that fixes a seat, such as an end, the middle or 'opposite'.",
+    "When a clue gives two places, draw two cases. Do not guess.",
+    "Facing the centre of a circle: a person's left is clockwise. Facing outward: their left is anticlockwise.",
+    "In facing rows, the row that faces you has left and right reversed.",
+    "Give a set one quick read. If no clue fixes a seat, leave it for later."
+  ],
+  "sections": [
+    {
+      "h": "Where these questions appear",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Seating arrangement often appears in the reasoning section of placement tests. For TCS NQT, TCS's own page gives [Reasoning Ability 25 minutes](https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring) but does not list its topics or the number of questions. Two preparation sites, [PlacementPreparation.io](https://www.placementpreparation.io/tcs-nqt/syllabus-and-test-pattern/) and [PrepInsta](https://prepinsta.com/tcs-nqt/syllabus/), list seating arrangement in that section and put it at 20 questions, which is 75 seconds a question. Patterns change between drives, so trust the pattern in your own test invitation."
+        },
+        {
+          "t": "p",
+          "x": "A seating set usually carries several questions on one arrangement. One clean drawing answers all of them, and one wrong drawing loses all of them."
+        }
+      ]
+    },
+    {
+      "h": "Four rules before you draw",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "**Draw the seats first.** Dashes for a row, a ring of blanks for a table. Number them.",
+            "**Re-order the clues.** Find the clue that fixes a seat for certain (an end, the middle, 'third from the left'). Then use the clues that mention that person.",
+            "**Branch, don't guess.** If a clue allows two places, draw case a and case b on separate lines. A later clue will usually kill one.",
+            "**Fix left and right once.** Decide which way people face, and write it above the drawing before you place anyone."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "For the fourth rule, use this table until it becomes automatic."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Setting",
+            "Their left on your paper",
+            "Their right on your paper"
+          ],
+          "rows": [
+            [
+              "Row facing north (away from you)",
+              "Your left",
+              "Your right"
+            ],
+            [
+              "Row facing south (towards you)",
+              "Your right",
+              "Your left"
+            ],
+            [
+              "Circle, facing the centre",
+              "Clockwise",
+              "Anticlockwise"
+            ],
+            [
+              "Circle, facing outward",
+              "Anticlockwise",
+              "Clockwise"
+            ]
+          ],
+          "caption": "Left and right for each kind of set"
+        },
+        {
+          "t": "p",
+          "x": "A trick for circles: put your first person at the **bottom** of the circle. If they face the centre, they face up the page, the same way you do, so their left and right are your left and right. If a question does not say which way people face in a circle, one common convention is to [assume they face the centre](https://www.geeksforgeeks.org/?p=601033). A well-written question will tell you."
+        }
+      ]
+    },
+    {
+      "h": "Worked example 1: a row of six",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "**Example set.** P, Q, R, S, T and U sit in a row, all facing north."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "P sits immediately to the right of Q.",
+            "S does not sit at an end.",
+            "R sits third from the left end.",
+            "Q does not sit at an end.",
+            "Only two people sit between R and U."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Clue 3 is the only one that fixes a seat, so start there. Then clue 5, because it mentions R."
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "Seats:     1   2   3   4   5   6     (facing north: their left = your left)\nMove 1:    _   _   R   _   _   _     clue 3: R third from the left\nMove 2:    _   _   R   _   _   U     clue 5: two people between R and U.\n                                     Going left from R there is no room, so U is seat 6.\nMove 3a:   Q   P   R   _   _   U     clue 1: Q then P, case a\nMove 3b:   _   _   R   Q   P   U     clue 1, case b\nMove 4:    case a puts Q at an end. Clue 4 says no. Cross out case a.\nMove 5:    T   S   R   Q   P   U     clue 2: S is not at an end, so S is seat 2 and T is seat 1",
+          "caption": "Worked example 1, move by move"
+        },
+        {
+          "t": "p",
+          "x": "**Who sits at the left end?** T. **Who sits between R and P?** Q."
+        }
+      ]
+    },
+    {
+      "h": "Worked example 2: a round table of six",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "**Example set.** A, B, C, D, E and F sit around a round table, all facing the centre."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "A sits second to the right of D.",
+            "B sits opposite D.",
+            "C sits immediately to the right of B.",
+            "E is not next to A."
+          ]
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "Move 1: D at the bottom. D faces up, like you.\n\n              _\n        _           _\n        _           _\n              D\n\nMove 2: A is second to D's right. D's right is your right,\n        so count two seats up the right side.\n\n              _\n        _           A\n        _           _\n              D\n\nMove 3: B is opposite D, so B is at the top.\nMove 4: C is immediately to B's right. B faces down the page,\n        so B's right is YOUR left. C is upper left.\n\n              B\n        C           A\n        _           _\n              D\n\nMove 5: Two seats are left. Lower right is next to A, and E is not\n        next to A, so E is lower left and F is lower right.\n\n              B\n        C           A\n        E           F\n              D",
+          "caption": "Worked example 2, move by move"
+        },
+        {
+          "t": "p",
+          "x": "Move 4 is the trap: if you forget that B faces down, you put C on the right side and find A already there."
+        },
+        {
+          "t": "p",
+          "x": "**Who sits immediately to the left of A?** A faces the centre, so A's left is clockwise: F. **Who sits opposite E?** A."
+        }
+      ]
+    },
+    {
+      "h": "Worked example 3: two rows facing each other",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "**Example set.** P, Q and R sit in the top row facing south. X, Y and Z sit in the bottom row facing north, so each person faces someone in the other row."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Q faces Y.",
+            "Y does not sit at an end.",
+            "P sits immediately to the right of Q.",
+            "Z faces R."
+          ]
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "             faces south (down the page): left and right are reversed\nTop:         _    _    _\nBottom:      _    _    _\n             faces north (up the page): left and right are yours\n\nMove 1: Y is not at an end, so Y is the bottom middle.\nMove 2: Q faces Y, so Q is the top middle.\nMove 3: P is immediately to Q's right. The top row faces you,\n        so Q's right is YOUR left. P is top left, R is top right.\nMove 4: Z faces R, so Z is bottom right and X is bottom left.\n\nTop:         P    Q    R\nBottom:      X    Y    Z",
+          "caption": "Worked example 3, move by move"
+        },
+        {
+          "t": "p",
+          "x": "**Who faces P?** X. **Who sits immediately to the left of Z?** The bottom row faces north, so Z's left is your left: Y."
+        }
+      ]
+    },
+    {
+      "h": "Six practice sets",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "These sets were written for this guide. Time yourself and write your answers down before you read the next section. The target times are our own suggestion: roughly the 75 seconds a question above, with more for the harder sets. On a first try, taking double is normal."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Set",
+            "Type",
+            "Level",
+            "Questions",
+            "Target time"
+          ],
+          "rows": [
+            [
+              "1",
+              "Row of 7, facing north",
+              "Easy",
+              "2",
+              "2 minutes"
+            ],
+            [
+              "2",
+              "Row of 6, facing south",
+              "Easy",
+              "2",
+              "2.5 minutes"
+            ],
+            [
+              "3",
+              "Circle of 8, facing centre",
+              "Medium",
+              "2",
+              "3 minutes"
+            ],
+            [
+              "4",
+              "Circle of 6, some facing out",
+              "Hard",
+              "2",
+              "4 minutes"
+            ],
+            [
+              "5",
+              "Two rows of 4",
+              "Medium",
+              "2",
+              "2.5 minutes"
+            ],
+            [
+              "6",
+              "Two rows of 5",
+              "Medium",
+              "3",
+              "3.5 minutes"
+            ]
+          ]
+        },
+        {
+          "t": "h3",
+          "x": "Set 1: row of seven"
+        },
+        {
+          "t": "p",
+          "x": "A, B, C, D, E, F and G sit in a row, all facing north. D sits exactly in the middle. B and F sit at the two ends. Only one person sits between A and D. G sits immediately to the right of A. C is not next to D. F sits somewhere to the right of E."
+        },
+        {
+          "t": "p",
+          "x": "(a) Who sits second from the left end? (b) How many people sit between G and C?"
+        },
+        {
+          "t": "h3",
+          "x": "Set 2: row of six, facing south"
+        },
+        {
+          "t": "p",
+          "x": "P, Q, R, S, T and U sit in a row, all facing south. Q sits third to the left of S. S sits at the extreme right end. T is not next to Q. P sits second to the left of Q. U sits somewhere between T and Q."
+        },
+        {
+          "t": "p",
+          "x": "(a) Who sits at the extreme left end? (b) Who sits immediately to the right of R?"
+        },
+        {
+          "t": "h3",
+          "x": "Set 3: round table of eight"
+        },
+        {
+          "t": "p",
+          "x": "A, B, C, D, E, F, G and H sit around a round table, all facing the centre, equally spaced. A sits opposite E. B sits second to the left of A. C sits third to the right of B. D is an immediate neighbour of E. G sits immediately to the right of H."
+        },
+        {
+          "t": "p",
+          "x": "(a) Who sits opposite B? (b) Who sits second to the right of D?"
+        },
+        {
+          "t": "h3",
+          "x": "Set 4: round table of six, mixed facing"
+        },
+        {
+          "t": "p",
+          "x": "U, V, W, X, Y and Z sit around a round table, equally spaced. Some face the centre and some face outward. U faces the centre. W sits second to the left of U. X sits opposite U and faces outward. Y sits immediately to the right of X. Z sits immediately to the left of W. V faces the same way as U. The two people next to X face the same way as each other. Exactly three people face the centre."
+        },
+        {
+          "t": "p",
+          "x": "(a) Which three people face outward? (b) Who sits second to the right of V?"
+        },
+        {
+          "t": "h3",
+          "x": "Set 5: two rows of four"
+        },
+        {
+          "t": "p",
+          "x": "P, Q, R and S sit in the top row facing south. A, B, C and D sit in the bottom row facing north. Each person faces someone in the other row. Q sits at the extreme left end of the top row. The person who faces Q sits second to the right of C. A does not sit at an end. S faces A. D sits immediately to the right of A. P does not face B."
+        },
+        {
+          "t": "p",
+          "x": "(a) Who faces R? (b) Who sits second to the left of P?"
+        },
+        {
+          "t": "h3",
+          "x": "Set 6: two rows of five"
+        },
+        {
+          "t": "p",
+          "x": "A, B, C, D and E sit in the top row facing south. P, Q, R, S and T sit in the bottom row facing north. Each person faces someone in the other row. C sits second from the left end of the top row. Q faces the person who sits immediately to the right of C. Only one person sits between Q and T. A sits at one end of the top row and faces T. S sits immediately to the left of P. E sits immediately to the right of C. B faces S."
+        },
+        {
+          "t": "p",
+          "x": "(a) Who faces D? (b) Who sits at the extreme right end of the bottom row? (c) How many people sit between B and C?"
+        }
+      ]
+    },
+    {
+      "h": "Answers and explanations",
+      "blocks": [
+        {
+          "t": "h3",
+          "x": "Set 1: (a) A, (b) 2"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "Seats:   1   2   3   4   5   6   7     facing north\n         _   _   _   D   _   _   _     D in the middle\n         _   A   _   D   _   A   _     A is seat 2 or seat 6 (one person between A and D)\n         _   A   G   D   _   _   _     G right of A: seat 7 is an end and B or F sits there,\n                                       so A is seat 2 and G is seat 3\n         _   A   G   D   E   C   _     C is not next to D, so C is seat 6 and E is seat 5\n         B   A   G   D   E   C   F     F is right of E, so F is seat 7 and B is seat 1"
+        },
+        {
+          "t": "p",
+          "x": "D and E sit between G and C, so the answer to (b) is 2."
+        },
+        {
+          "t": "h3",
+          "x": "Set 2: (a) P, (b) Q"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "They face south, so THEIR right end is YOUR left end.\nSeats on paper:   1   2   3   4   5   6\n                  S   _   _   _   _   _     S at their right end\n                  S   _   _   Q   _   _     Q third to S's left: move right on paper\n                  S   _   _   Q   _   P     P second to Q's left\n                  S   T   _   Q   _   P     T is not next to Q, so T is seat 2\n                  S   T   U   Q   R   P     U between T and Q; R takes the last seat"
+        },
+        {
+          "t": "p",
+          "x": "(a) Their left end is your right end: P. (b) R's right is your left: Q. When a whole row faces one way, the drawing is only a mirror image, so either way works if you treat every clue the same. The mistake is mixing the two: putting S at the correct end and then counting 'third to the left' towards your own left, which runs off the row."
+        },
+        {
+          "t": "h3",
+          "x": "Set 3: (a) H, (b) F"
+        },
+        {
+          "t": "p",
+          "x": "Put A at the bottom as seat 1 and number clockwise. E is opposite, seat 5. B is second to A's left (clockwise), seat 3. C is third to B's right (anticlockwise): seats 2, 1, 8, so C is seat 8. D is next to E: seat 4 or 6. G is one seat anticlockwise from H. Of the free seats 2, 4, 6 and 7, only H in 7 and G in 6 works. So D is seat 4 and F is seat 2."
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "              E\n         D         G\n      B               H\n         F         C\n              A",
+          "caption": "Set 3, final drawing (A at the bottom, clockwise is A F B D E G H C)"
+        },
+        {
+          "t": "p",
+          "x": "(a) B is seat 3, so opposite is seat 7: H. (b) D faces the centre, so D's right is anticlockwise: seat 3 then seat 2. The answer is F."
+        },
+        {
+          "t": "h3",
+          "x": "Set 4: (a) W, X and Y, (b) X"
+        },
+        {
+          "t": "p",
+          "x": "Put U at the bottom as seat 1 and number clockwise. W is second to U's left, seat 3. X is opposite, seat 4, facing outward. Facing outward, right is clockwise, so Y is seat 5. Seats 2 and 6 are left for V and Z."
+        },
+        {
+          "t": "p",
+          "x": "The key step: Z is immediately to W's left. If W faced the centre, W's left would be seat 4, where X sits. So W faces outward, its left is seat 2, and Z sits there. V is seat 6 and faces the centre like U. X's neighbours W and Y face the same way, so Y faces outward. Three face the centre, so Z is the third, with U and V."
+        },
+        {
+          "t": "p",
+          "x": "(b) V faces the centre, so V's right is anticlockwise: seat 5, then seat 4. The answer is X."
+        },
+        {
+          "t": "note",
+          "x": "Set 4 is the kind to skip on a first pass in a real test. No clue fixes anyone's facing except U and X, and you have to test a case to find W's. Come back to it if you have time."
+        },
+        {
+          "t": "h3",
+          "x": "Set 5: (a) B, (b) Q"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "Top (faces south):     R    P    S    Q\nBottom (faces north):  B    C    A    D"
+        },
+        {
+          "t": "p",
+          "x": "The top row faces you, so its left end is your right end: Q is top seat 4. The person facing Q is second to C's right, so C is bottom seat 2. A is not at an end and has D on its right, so A is seat 3, D seat 4 and B seat 1. S faces A, so S is top seat 3. P does not face B, so P is top seat 2 and R top seat 1. (b) P's left is your right: two seats along is Q."
+        },
+        {
+          "t": "h3",
+          "x": "Set 6: (a) P, (b) T, (c) 2"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "Top (faces south):     B    D    E    C    A\nBottom (faces north):  S    P    Q    R    T"
+        },
+        {
+          "t": "p",
+          "x": "The top row faces you, so C, second from its left end, is top seat 4. C's right is your left, so E is top seat 3 and Q, facing E, is bottom seat 3. T is bottom seat 1 or 5, with A facing T. Case T in seat 1: S and P need two side-by-side seats, so they take 4 and 5, and B, facing S, would need top seat 4, where C sits. That case fails. So T is bottom seat 5, A is top seat 5, S and P are bottom seats 1 and 2, R is seat 4, B is top seat 1 and D is top seat 2."
+        },
+        {
+          "t": "p",
+          "x": "(a) D faces P. (b) The bottom row faces north, so its right end is your right end: T. (c) D and E sit between B and C, so 2."
+        }
+      ]
+    },
+    {
+      "h": "When to skip a set",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Skipping a set skips several questions at once, so use a fixed rule."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "**Read all the clues once, in about 30 seconds.** If no clue fixes a seat or a pair for certain, skip the set on your first pass.",
+            "**While drawing, count your open cases.** If you have more than three cases alive, stop and move on. Come back at the end.",
+            "**Stop at double the target time.** With no full drawing by then, guess only if the test instructions say there is no negative marking, and move on.",
+            "**Never abandon a finished drawing.** Once it is complete, each question in the set takes seconds."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Sets with mixed facing (like Set 4), extra attributes (each person also has a city, a colour or a job), or 'no information' clues ('at least two people sit between...') are the ones to leave for later. Sets with ends, a middle seat or 'opposite' give you a fixed start, so do those first."
+        }
+      ]
+    },
+    {
+      "h": "Check your own practice sets with a short script",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "If you doubt a book's answer, let a computer try every arrangement. Seven people have 5,040 orders, which a computer checks in well under a second. This script checks Set 1."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "from itertools import permutations\n\n# Practice set 1: seven friends in a row, all facing north. Seat 0 is the left end.\npeople = \"ABCDEFG\"\nfound = []\nfor seats in permutations(range(7)):\n    p = dict(zip(people, seats))\n    if (p[\"D\"] == 3\n            and {p[\"B\"], p[\"F\"]} == {0, 6}\n            and abs(p[\"A\"] - p[\"D\"]) == 2\n            and p[\"G\"] == p[\"A\"] + 1\n            and abs(p[\"C\"] - p[\"D\"]) != 1\n            and p[\"F\"] > p[\"E\"]):\n        found.append(\"\".join(sorted(p, key=p.get)))\nprint(len(found), \"arrangement(s):\", found)",
+          "caption": "Python 3, standard library only"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "1 arrangement(s): ['BAGDECF']",
+          "caption": "Real output"
+        },
+        {
+          "t": "p",
+          "x": "More than one arrangement means the puzzle needs another clue, unless every arrangement gives the same answer. Zero means two clues contradict. All nine sets in this guide, the three examples and the six practice sets, were checked this way."
+        }
+      ]
+    },
+    {
+      "h": "How to practise",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Redo the three worked examples from a blank page, saying the facing rule out loud before each drawing.",
+            "Then one timed set a day. Write down the time and how many cases you drew, and find the clue where you lost time.",
+            "In the last week, mix seating sets with maths under one clock, using our free [aptitude speed test](/mock-tests/aptitude-speed-test/), the [practice questions](/practice/aptitude-placement-prep/) and the [quantitative aptitude shortcuts](/guides/quantitative-aptitude-shortcuts/)."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "You do not need a paid course for seating arrangement. Free sets and a timer are enough if you trace every wrong answer back to the clue you misread. For chart and table sets, see the [data interpretation guide](/guides/data-interpretation-questions/). For a full plan, our [aptitude course](/courses/aptitude-placement-prep/) covers the whole test."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Do people in a circle face the centre if the question does not say?",
+      "Most questions say it. If one does not, a common convention is that they face the centre. Write your assumption above the drawing so you apply it the same way to every clue."
+    ],
+    [
+      "What does 'second to the left' mean?",
+      "Count two seats to the person's own left. The first seat is their immediate left, the second is one further. One person sits between them."
+    ],
+    [
+      "Is 'between' the number of seats or the number of people?",
+      "In most questions it is the number of people sitting between the two named people, not counting either of them. 'Only two people sit between R and U' means R and U are three seats apart."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "TCS All India NQT hiring, Tata Consultancy Services (checked 23 Dec 2026)",
+      "url": "https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring"
+    },
+    {
+      "title": "TCS NQT syllabus and test pattern 2026, PlacementPreparation.io (checked 23 Dec 2026)",
+      "url": "https://www.placementpreparation.io/tcs-nqt/syllabus-and-test-pattern/"
+    },
+    {
+      "title": "TCS NQT detailed syllabus 2026 and exam pattern, PrepInsta (checked 23 Dec 2026)",
+      "url": "https://prepinsta.com/tcs-nqt/syllabus/"
+    },
+    {
+      "title": "Seating arrangement: aptitude questions and answers, GeeksforGeeks (checked 23 Dec 2026)",
+      "url": "https://www.geeksforgeeks.org/?p=601033"
+    }
+  ],
+  "related": [
+    "data-interpretation-questions",
+    "tcs-nqt-preparation",
+    "quantitative-aptitude-shortcuts",
+    "campus-placement-preparation-plan",
+    "wipro-nlth-exam-pattern"
+  ]
+}

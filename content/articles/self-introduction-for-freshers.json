@@ -1,0 +1,355 @@
+{
+  "slug": "self-introduction-for-freshers",
+  "audience": "student",
+  "cluster": "Interview practice",
+  "title": "Self introduction for freshers: build yours in 10 minutes",
+  "seo": "Self Introduction for Freshers in Interview",
+  "description": "A fill-in builder, five full fresher examples (no project, study gap, non-CS, BCA, regional medium), a weak intro edited, and a record-and-check list.",
+  "query": "self introduction for freshers in interview",
+  "course": "aptitude-placement-prep",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "A good fresher self-introduction takes about one minute and has five parts: your name and town, what you study now, one or two things you have done that fit the job, one short line about you outside class, and why you want this role. Say facts, not adjectives. \"I kept the sales book for my father's shop in Excel for two years\" says more than \"I am hard working\".",
+    "Below: a 10-minute fill-in builder, five full Example introductions, a weak one edited line by line, a record-and-check list, and an AI practice prompt that questions you instead of writing for you."
+  ],
+  "takeaways": [
+    "Aim for about one minute. Write 120 to 160 words, then time yourself saying it.",
+    "Use five parts: who you are, what you study, proof, one personal line, why this role.",
+    "Replace every adjective with a fact the interviewer can ask about.",
+    "Mention a study gap in one honest line, say what you did in it, and move on.",
+    "Mention your project in one line only. Keep the details for the follow-up question.",
+    "Practise the points, not the exact words, and record yourself once before the interview."
+  ],
+  "sections": [
+    {
+      "h": "What the interviewer is listening for",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "\"Introduce yourself\" and \"tell me about yourself\" are the same question. It is often the first one, and the interviewer uses your answer to choose the next questions. So every fact you say is an invitation. Say only things you are happy to be asked about."
+        },
+        {
+          "t": "p",
+          "x": "On length, the guides ranking now agree roughly. Naukri's guide says to [keep it shorter than a minute](https://www.naukri.com/blog/self-introduction-for-freshers/). Apna's guide suggests [60 to 90 seconds](https://apna.co/career-central/self-introduction-for-freshers-interview-tips-examples/). Aim for about one minute. The interviewer can always ask for more."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Part",
+            "What to say",
+            "Time"
+          ],
+          "rows": [
+            [
+              "1. Who you are",
+              "Greeting, name, home town",
+              "5 seconds"
+            ],
+            [
+              "2. What you study now",
+              "Degree, branch, college, year you finish. CGPA if it helps you",
+              "10 seconds"
+            ],
+            [
+              "3. Proof",
+              "One or two things you did that fit the job, with a number or a tool",
+              "25 seconds"
+            ],
+            [
+              "4. One personal line",
+              "A club, sport, teaching, family work or hobby, with a fact",
+              "10 seconds"
+            ],
+            [
+              "5. Why this role",
+              "One reason taken from the job description",
+              "10 seconds"
+            ]
+          ],
+          "caption": "Five parts of a one-minute fresher introduction. The times are our suggestion, not a rule."
+        },
+        {
+          "t": "p",
+          "x": "This is the same present, past and future idea as our free lesson on [answering interview questions](/study-materials/aptitude-placement-prep/interviews/): what you do now, what you have done, and why this job is the next step."
+        }
+      ]
+    },
+    {
+      "h": "The 10-minute builder",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Minutes 1 to 3: on paper, list everything true you could say. Degree, marks, projects, courses, part-time work, family business work, clubs, sports, teaching, languages.",
+            "Minutes 3 to 4: open the job description. Underline two words in it, such as SQL, customer support or Tally.",
+            "Minutes 4 to 7: fill in the template below. For part 3, pick the items from your list that match the underlined words.",
+            "Minutes 7 to 8: cross out every adjective (hard working, passionate, quick learner) and every line you could not talk about for a minute.",
+            "Minutes 8 to 10: say it aloud with your phone's stopwatch. If it runs past about 90 seconds, cut part 3 down to one item."
+          ]
+        },
+        {
+          "t": "copy",
+          "label": "Fill-in self-introduction template",
+          "x": "Good [morning / afternoon]. I am [name], from [town or city].\n\nI am a final-year [degree and branch] student at [college], [city], graduating in [year]. [Optional: My CGPA is [x.x] up to the [n]th semester.]\n\n[Proof 1: one thing you did that fits this job. What you did, the tool, and one number.]\n[Proof 2, optional: a course, a part-time job, a club role or family work. One line.]\n[Your project, in one line only: My main project is [name], which [what it does]. I did the [your part].]\n\nOutside class, I [one activity, with a fact: how long, how many, what you did].\n\nI applied for the [role] at [company] because [one reason from the job description that matches your proof].\n\n[Optional close: I am happy to talk about any of this in more detail.]"
+        },
+        {
+          "t": "note",
+          "x": "The interviewer will usually ask about your project next, so prepare that answer separately with [how to explain your project in an interview](/guides/explain-project-in-interview/)."
+        },
+        {
+          "t": "p",
+          "x": "Our five Example introductions below are 129 to 156 words each, leaving out the word Example. We counted them with a short script. Read one aloud with a timer. That tells you your own speaking pace, which is better than any rule."
+        }
+      ]
+    },
+    {
+      "h": "Five full examples",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "All five people are invented, so these are Examples. Copy the shape, not the facts. Every number must be true for you."
+        },
+        {
+          "t": "h3",
+          "x": "1. No project yet"
+        },
+        {
+          "t": "copy",
+          "label": "Example: BSc Computer Science, no project yet",
+          "x": "Good morning. My name is Arun, and I am from Tiruchirappalli. (Example)\nI am in the final year of BSc Computer Science at a college in Tiruchirappalli, and I will graduate in 2027.\nI have not built a full project yet, so I will be honest about what I do have. I wrote all 30 of our C and Python lab programs myself, and I completed an NPTEL course on Python with a score of 71.\nFor two years I have kept the daily sales book for my father's mobile recharge shop. I moved it from a notebook to Excel, so I can now see each month's total in one minute.\nRight now I am building a small expense tracker in Python, and I plan to put it on GitHub this month.\nI applied for the IT support trainee role because I like fixing problems for people, and the shop taught me to stay calm with customers."
+        },
+        {
+          "t": "p",
+          "x": "Arun does not pretend to have a project. Lab work, a course score and real family-shop work fill the proof part. The line about the tracker shows the next step, so make sure it is true and that you finish it."
+        },
+        {
+          "t": "h3",
+          "x": "2. A study gap"
+        },
+        {
+          "t": "copy",
+          "label": "Example: BE CSE with a one-year gap after Class 12",
+          "x": "Good afternoon. I am Meena, from Salem. (Example)\nI am a final-year BE Computer Science student at an engineering college in Salem, graduating in 2027, with a CGPA of 7.6 up to the sixth semester.\nAfter Class 12, I took one year to prepare for NEET. I did not get the rank I needed. During that year I also learned basic Python from free videos, and I found I enjoyed it more than biology. So I chose engineering.\nIn college, I built a hostel complaint tracker with two classmates. I wrote the database and the login part.\nI also lead the coding club's weekly practice session for first-year students.\nI applied for the software developer trainee role because your job description asks for SQL and Java, and those are the two subjects where I have scored highest."
+        },
+        {
+          "t": "p",
+          "x": "The gap gets one plain sentence, one line on what Meena did in that year, and then the introduction moves on. Do not apologise or explain for a minute. If the reason was health or family, \"a family health matter\" is enough. You do not have to share private details. Never invent a reason, because a follow-up question can expose it."
+        },
+        {
+          "t": "h3",
+          "x": "3. Non-CS branch moving into IT"
+        },
+        {
+          "t": "copy",
+          "label": "Example: BE Mechanical applying for a software trainee role",
+          "x": "Good morning. I am Vignesh, from Hosur. (Example)\nI am a final-year BE Mechanical Engineering student at a college in Krishnagiri district, graduating in 2027.\nIn my third year, I had to clean up readings from a machine lab experiment, and I wrote my first Python script to do it. That is when I started learning programming seriously.\nSince then, I have learned Python and SQL, and I have solved about 120 practice problems on an online coding site.\nFor my mini project, I built a small tool that reads the lab's machine temperature readings from a CSV file and marks the ones above the safe limit.\nI know I am not from a computer science branch, so I have spent the last year proving I can code.\nI applied for the graduate engineer trainee role because it is open to all branches, and I want to work where machines and software meet."
+        },
+        {
+          "t": "p",
+          "x": "Vignesh names the branch openly and answers the hidden question, \"why should we take a mechanical student?\", with what was learned and built. The mini project links the old branch to the new skill. Check that the role is open to your branch before you apply."
+        },
+        {
+          "t": "h3",
+          "x": "4. BCA"
+        },
+        {
+          "t": "copy",
+          "label": "Example: BCA applying for a web developer internship",
+          "x": "Good morning. My name is Fathima, and I live in Bengaluru. (Example)\nI am a final-year BCA student at a college in Bengaluru, and I will finish in 2027.\nI enjoy building websites. With one classmate, I built the website for our college cultural fest using HTML, CSS, JavaScript, PHP and MySQL. I did the registration form and the payment list for the organisers. About 400 students registered through it.\nI also made a personal portfolio site and put it online, and I keep my code on GitHub.\nOutside class, I teach basic computer skills to children in my area on Saturdays.\nI am applying for the web developer internship because your team works with PHP and React, and I want to learn React in real work after using PHP in my projects."
+        },
+        {
+          "t": "p",
+          "x": "Fathima says \"with one classmate\" and then names the part done alone. That is fair to the team and clear about the work. The reason for applying names the company's tools, which shows the job description was read."
+        },
+        {
+          "t": "h3",
+          "x": "5. Regional-medium school"
+        },
+        {
+          "t": "copy",
+          "label": "Example: BCom CA, Tamil medium until Class 12",
+          "x": "Good morning. My name is Selvi. I am from Villupuram. (Example)\nI am in the final year of BCom Computer Applications at a college in Villupuram. I will finish in 2027.\nI studied in Tamil medium until Class 12. In college, I started speaking English every day with my friends. I am still improving, but I can explain my work clearly.\nI know Tally Prime and Excel. Last summer, I entered three months of bills in Tally for a hardware shop near my house. I also matched the stock with the shop's register.\nI like numbers, and I am careful with them.\nI applied for the accounts assistant role because the work is Tally and GST entries, and I have done that work already. I want to grow in accounts."
+        },
+        {
+          "t": "p",
+          "x": "Short sentences are a strength here, not a weakness. Selvi mentions the Tamil-medium schooling once, says what is being done about English, and goes back to the work. Use this if you studied in Tamil, Kannada, Telugu, Hindi or any other medium. Only say you are comfortable in English if you can hold a five-minute conversation."
+        }
+      ]
+    },
+    {
+      "h": "A weak introduction, edited",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Ravi is an invented student. Nothing in this version is false. It just gives the interviewer nothing to ask about."
+        },
+        {
+          "t": "copy",
+          "label": "Example: before",
+          "x": "Myself Ravi. I am from Madurai. (Example)\nMy father is a farmer and my mother is a homemaker. I have one elder sister, she is married.\nI completed my schooling in Madurai with 82 percentage. Currently I am pursuing BE ECE in final year with 7.1 CGPA.\nMy strengths are hard working, quick learner, team player and positive attitude. My weakness is I trust people easily.\nMy hobbies are listening music, watching movies and playing cricket.\nMy short term goal is to get a job in a reputed company. My long term goal is to become a good position in the company.\nThat's all about me."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line in the weak version",
+            "Problem",
+            "Fix"
+          ],
+          "rows": [
+            [
+              "Myself Ravi",
+              "Common in Indian English, but not standard English",
+              "I am Ravi, or My name is Ravi"
+            ],
+            [
+              "Father, mother, sister",
+              "Takes a quarter of the time and says nothing about the job",
+              "Leave it out. Answer briefly if they ask about family"
+            ],
+            [
+              "82 percentage in school",
+              "Old news for a final-year student. Also, say per cent, not percentage",
+              "Give the degree, branch, college, year and CGPA"
+            ],
+            [
+              "Hard working, quick learner, team player",
+              "Claims anyone can make",
+              "One fact that shows it, such as the robot project"
+            ],
+            [
+              "My weakness is I trust people easily",
+              "Answers a question nobody asked yet",
+              "Keep strengths and weaknesses for when they ask"
+            ],
+            [
+              "Listening music, watching movies",
+              "Too common to be remembered, and \"listening to music\" needs \"to\"",
+              "One activity with a fact, such as organising a tournament"
+            ],
+            [
+              "Get a job in a reputed company",
+              "Says nothing about this company",
+              "One reason from the job description"
+            ],
+            [
+              "That's all about me",
+              "A flat ending",
+              "Stop after the reason, or say you are happy to talk about any part"
+            ]
+          ],
+          "caption": "What changes between the weak and the better version"
+        },
+        {
+          "t": "copy",
+          "label": "Example: after",
+          "x": "Good morning. I am Ravi, from Madurai. (Example)\nI am a final-year BE Electronics and Communication student at a college in Madurai, graduating in 2027, with a CGPA of 7.1.\nI like work where hardware and code meet. For my final-year project, our team of three built a line-following robot with two IR sensors. I wrote the control code in C and tuned the motor speed.\nIn the last six months, I have also learned Python and basic SQL, because most of the roles I want ask for them.\nI play cricket for my department team, and I organised our inter-department tournament last year, with eight teams.\nI applied for the embedded trainee role because your job description mentions C and sensors, which is exactly what I worked on in my project."
+        },
+        {
+          "t": "p",
+          "x": "The better version is a little longer, but almost every sentence gives the interviewer a question to ask: the robot, the C code, the tournament. Ravi can answer all of them because, in this Example, they are true."
+        }
+      ]
+    },
+    {
+      "h": "Record yourself and check it",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Apna's guide also suggests you [record yourself](https://apna.co/career-central/self-introduction-for-freshers-interview-tips-examples/) to check your tone, pace and clarity. Here is a checklist to use on the recording."
+        },
+        {
+          "t": "copy",
+          "label": "Record-and-check list",
+          "x": "RECORD AND CHECK (15 minutes)\n1. Prop your phone at eye level. Sit as you would in the interview.\n2. Start the camera, say your introduction once, without notes. Do not stop if you make a mistake.\n3. Watch it once. Then tick each line.\n   [ ] It took between 45 and 90 seconds.\n   [ ] I said my name and degree clearly in the first 15 seconds.\n   [ ] I gave at least one number or tool, not only adjectives.\n   [ ] My project took one line, not a long story.\n   [ ] I said why I want THIS role, using a word from the job description.\n   [ ] I did not say \"Myself\", \"That's all\", or \"basically\" again and again.\n   [ ] I looked at the camera, not down at a paper, for most of it.\n   [ ] My last sentence sounded like an ending, not like I ran out of words.\n   [ ] Every fact I said is true, and I can talk about each one for a minute.\n4. Fix the one worst problem only. Record again.\n5. On the day before the interview, record once more and stop. Too much practice makes it sound memorised."
+        },
+        {
+          "t": "p",
+          "x": "For a video interview, record on the same device, in the same room, to check the light, the sound and where your eyes go."
+        }
+      ]
+    },
+    {
+      "h": "Practise with AI, without letting it write for you",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Do not ask an AI tool to \"write my self-introduction\". It will add words like \"passionate\" and \"results-driven\" and sometimes a skill you don't have. Use it as a practice partner instead. Paste your own introduction into this prompt."
+        },
+        {
+          "t": "copy",
+          "label": "AI practice prompt: interviewer mode",
+          "x": "You are an interviewer for a [role] fresher position at a company in India. I will give you my self-introduction. Rules:\n1. Do not rewrite my introduction.\n2. Ask me 5 follow-up questions an interviewer would ask after hearing it, one at a time. Wait for my answer each time.\n3. After each answer, tell me in one or two lines if it was clear, too long, or vague.\n4. At the end, list any line in my introduction that sounded like a claim without proof, and any line that could lead to a question I struggled with.\n5. Use simple English.\n\nMy introduction:\n[paste your introduction here]"
+        },
+        {
+          "t": "p",
+          "x": "If you have the voice mode of a chat app, speak your answers instead of typing them. That is closer to the real thing. If the AI suggests adding a skill, a course or a number, add it only if it is true."
+        }
+      ]
+    },
+    {
+      "h": "Questions that usually come next",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Whatever you put in your introduction can come back. Prepare a short answer for each item you mention."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Your project: what it does, which part you did, and one problem you solved.",
+            "Your hobby: if you say you read, expect \"what was the last book you read?\". If you say cricket, expect \"what is your role in the team?\".",
+            "Your gap or branch change: \"what did you learn in that year?\" or \"why not a mechanical job?\". Have one honest sentence ready.",
+            "Why this company: something specific you read on its website or in the job description.",
+            "Your marks: if your CGPA is low, see our guide on [low CGPA and backlogs](/guides/low-cgpa-backlog-placement/)."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "You don't need a paid course for this answer. A phone and one friend who asks follow-up questions are enough. For the whole placement process, our [placement preparation course](/courses/aptitude-placement-prep/) covers aptitude and interview practice."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Should I talk about my family in the introduction?",
+      "It is not needed. It takes time and says nothing about your work. If the interviewer asks about your family, answer briefly and politely."
+    ],
+    [
+      "Should I mention my CGPA?",
+      "Say it if it helps you or if the company has a cutoff you meet. It is on your resume anyway. If it is low, let your proof part carry the introduction."
+    ],
+    [
+      "Can I memorise my introduction?",
+      "Memorise the five points, not the exact words. A memorised speech sounds flat, and if you forget one word you may lose the rest. Practise until you can say it in slightly different words each time."
+    ],
+    [
+      "What if my English is not fluent?",
+      "Use short sentences, speak slowly and stick to facts you know well. Clear simple English is better than long sentences you are unsure of. Keep practising aloud every day."
+    ],
+    [
+      "Is the introduction different for the HR and technical rounds?",
+      "Keep the same core. In a technical round, give a little more time to tools and what you built. In an HR round, give a little more to the personal line and why you want the role."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Self Introduction for Freshers: Best Tips, Examples and Sample Answers for Interviews, Naukri.com blog, updated 29 Sep 2025 (checked 23 Dec 2026; only a stored copy of 9 Dec 2026 could be opened)",
+      "url": "https://www.naukri.com/blog/self-introduction-for-freshers/"
+    },
+    {
+      "title": "Self Introduction for Freshers: Best Tips, Examples and Sample Answers for Interviews, apna.co Career Central, 17 Dec 2025 (checked 23 Dec 2026)",
+      "url": "https://apna.co/career-central/self-introduction-for-freshers-interview-tips-examples/"
+    }
+  ],
+  "related": [
+    "explain-project-in-interview",
+    "hr-interview-questions-freshers",
+    "resume-for-freshers-no-experience",
+    "low-cgpa-backlog-placement",
+    "campus-placement-preparation-plan"
+  ]
+}

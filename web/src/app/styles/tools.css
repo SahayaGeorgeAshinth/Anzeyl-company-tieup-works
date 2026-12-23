@@ -64,7 +64,7 @@
 /* Printing from the brief page gives the brief and the vendor questions, nothing else */
 @media print{
  body:has(.bf-brief){padding:0;font-size:12pt}
- body:has(.bf-brief) :is(nav,footer,.dock,.phead,.skip,.noprint,.copyb button){display:none!important}
+ body:has(.bf-brief) :is(nav,footer,.dock,.gabar,.phead,.skip,.noprint,.copyb button){display:none!important}
  body:has(.bf-brief) .page{padding:0}
  .bf-brief,.bf-vendor .copyb{padding:0;background:none;box-shadow:none}
  .bf-brief dl>div{break-inside:avoid}

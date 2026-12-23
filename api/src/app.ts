@@ -87,11 +87,13 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
     return sent.some(Boolean);
   };
 
-  if (method === "GET" && path === "/api/health") {
+  if ((method === "GET" || method === "HEAD") && path === "/api/health") {
     try { await store.ping(); return json(200, { ok: true }); } catch (e) { log("health.failed", { err: errText(e) }); return json(503, { ok: false }); }
   }
 
   // State-changing requests must come from our own site as JSON (blocks CSRF from other origins).
+  // HEAD changes nothing either, but only the health check answers it.
+  if (method === "HEAD") return json(404, { error: "Not found." });
   if (method !== "GET") {
     const origin = req.headers["origin"];
     if (!origin || !config.allowedOrigins.includes(origin)) return json(403, { error: "Forbidden" });
@@ -103,14 +105,22 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
     if (!token || token.length > 100) return null;
     const s = await store.getSession(sha256(token));
     if (!s || s.expiresAt < Date.now()) return null;
-    // Sessions from before a password reset stop working (createdAt = expiresAt - session length).
+    // A session belongs to the password it was opened with, so a reset ends the older ones. Comparing times would miss
+    // a login that was still being checked when the password changed.
     const u = await store.getUser(s.email);
-    if (!u || (u.pwAt && s.expiresAt - SESSION_DAYS * 864e5 <= u.pwAt)) return null;
+    if (!u || s.pwAt !== u.pwAt) return null;
     return { email: s.email, hash: sha256(token), user: u };
   };
   // Sign-up doesn't prove who owns an email, so a listed address is not enough: pwAt is only set by finishing an
   // emailed reset link. Owners sign up, then use "Forgot password" once.
   const isAdmin = (u: User) => config.adminEmails.includes(u.email) && !!u.pwAt;
+
+  /** For just after an account or password is saved. If only the session fails, that is still a success: they log in by hand. */
+  const openSession = async (email: string, pwAt?: number) => {
+    const token = newToken();
+    try { await store.putSession(sha256(token), email, Date.now() + SESSION_DAYS * 864e5, pwAt); } catch (e) { log("session.save_failed", { err: errText(e) }); return undefined; }
+    return [sessionCookie(token, SESSION_DAYS * 86400)];
+  };
 
   // ---- Leads (public) ----
   if (method === "POST" && path === "/api/leads") {
@@ -146,6 +156,8 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
     // If the save failed the email is the only copy, so it goes out even for a busy connection or a repeat.
     if (!flagged || (!saved && flagged !== "spam"))
       mailed = await mail("lead", (student && config.leadToStudents?.length ? config.leadToStudents : config.leadTo), alertEmail(lead, siteUrl, saved), lead.email || undefined);
+    // A filled hidden field never gets a different answer, even when the database is down, so bots learn nothing.
+    if (!saved && trap) return done;
     if (!saved && !mailed) { log("lead.lost", { id }); return json(503, { error: "We couldn't save your enquiry. Please call or WhatsApp us instead." }); }
 
     if (saved) {
@@ -198,10 +210,8 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
     const created = await store.createUser({ email: v.value.email, name: v.value.name, phone: v.value.phone, hash: await hashPassword(v.value.password), createdAt: new Date().toISOString() });
     if (!created) return json(409, { errors: { email: "An account with this email already exists. Try logging in." } });
     await hit(`signup-ok#${ipKey}`, 3600);
-    const token = newToken();
-    await store.putSession(sha256(token), v.value.email, Date.now() + SESSION_DAYS * 864e5);
     log("user.signup", {});
-    return json(201, { name: v.value.name }, [sessionCookie(token, SESSION_DAYS * 86400)]);
+    return json(201, { name: v.value.name }, await openSession(v.value.email));
   }
 
   if (method === "POST" && path === "/api/auth/login") {
@@ -215,10 +225,13 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
     if (fails.some(([, max], i) => soFar[i]! >= max)) return tooMany("login");
     const user = email ? await store.getUser(email) : null;
     const ok = await verifyPassword(typeof body.password === "string" ? body.password.slice(0, 128) : "", user?.hash);
-    if (!user || !ok) await Promise.all(fails.map(([k]) => hit(k, 900)));
+    // Guesses sent all at once pass the check above together, so the counters are read again after the slow part. A right
+    // and a wrong password then get the same answer, or the difference would give the right one away.
+    const after = await Promise.all(fails.map(([k]) => (user && ok ? count(k, 900) : hit(k, 900))));
+    if (fails.some(([, max], i) => (user && ok ? after[i]! >= max : after[i]! > max))) return tooMany("login");
     if (!user || !ok) return json(401, { error: "That email and password don't match." });
     const token = newToken();
-    await store.putSession(sha256(token), user.email, Date.now() + SESSION_DAYS * 864e5);
+    await store.putSession(sha256(token), user.email, Date.now() + SESSION_DAYS * 864e5, user.pwAt);
     return json(200, { name: user.name }, [sessionCookie(token, SESSION_DAYS * 86400)]);
   }
 
@@ -261,16 +274,14 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
     if (!r || r.expiresAt < Date.now() || (before?.pwAt && r.expiresAt - RESET_MIN * 60_000 <= before.pwAt)) return json(400, { error: "This reset link has expired or was already used. Ask for a new one." });
     const now = Date.now();
     if (!(await store.setPassword(r.email, await hashPassword(body.password as string), now))) return json(400, { error: "This reset link isn't valid. Ask for a new one." });
-    const user = await store.getUser(r.email);
-    const t = newToken();
-    await store.putSession(sha256(t), r.email, now + 1 + SESSION_DAYS * 864e5); // created just after pwAt
     log("reset.done", {});
-    return json(200, { name: user?.name ?? "" }, [sessionCookie(t, SESSION_DAYS * 86400)]);
+    return json(200, { name: before?.name ?? "" }, await openSession(r.email, now));
   }
 
   if (method === "POST" && path === "/api/auth/logout") {
-    const s = await session();
-    if (s) await store.deleteSession(s.hash);
+    // The cookie goes even when the database is down, so nobody stays logged in on a shared computer.
+    const token = parseCookies(req.headers["cookie"])[SESSION_COOKIE];
+    if (token && token.length <= 100) await soft("deleteSession", undefined, () => store.deleteSession(sha256(token)));
     return json(200, { ok: true }, [sessionCookie("", 0)]);
   }
 
@@ -292,7 +303,10 @@ export async function handle(req: Req, deps: Deps): Promise<Res> {
       return { id: q.id, chosen, answer: q.answer, correct: chosen === q.answer, explain: q.explain };
     });
     const score = review.filter((r) => r.correct).length, total = review.length;
-    const saved = !!s && await soft("putAttempt", false, async () => { await store.putAttempt(s.email, { slug, course: key.course, at: new Date().toISOString(), score, total, seconds }); return true; });
+    // An attempt is known by its start time, so sending it again after a lost reply doesn't count it twice.
+    const now = Date.now(), began = body?.started;
+    const at = new Date(Number.isInteger(began) && (began as number) <= now && (began as number) > now - 7 * 864e5 ? (began as number) : now).toISOString();
+    const saved = !!s && await soft("putAttempt", false, async () => { await store.putAttempt(s.email, { slug, course: key.course, at, score, total, seconds }); return true; });
     return json(200, { score, total, review, saved });
   }
 

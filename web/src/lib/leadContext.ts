@@ -1,7 +1,7 @@
 // What an enquiry is about, worked out from the page it came from. The dock, the contact cards and the form all use
 // this, so the team can sort chats and leads at a glance. Pure data and small helpers: safe in server and client code.
 // Page text only: never put a visitor's name or number in a link before they choose to send it.
-import { TOPIC_MAX } from "./rules";
+import { PROBLEM_MAX, TOPIC_MAX } from "./rules";
 
 export type Variant = "business" | "student";
 export const AREAS: Record<Variant, string[]> = {
@@ -112,9 +112,16 @@ export const PREFILL = "anzeyl_prefill";
 /** Puts text in the message box of the form on this page, or keeps it for the form on the Contact page. */
 export function toEnquiry(text: string, contact = "/contact/") {
   const box = document.querySelector<HTMLTextAreaElement>("#lead [name=problem]");
-  if (!box) { try { if (text) sessionStorage.setItem(PREFILL, text.slice(0, 2000)); } catch {} location.href = contact; return; }
-  if (text) box.value = text.slice(0, 2000);
+  if (!box) {
+    let to = contact;
+    // With storage blocked or full, the text goes in the address, as it does before this script loads. The form takes it out again.
+    try { if (text) sessionStorage.setItem(PREFILL, text.slice(0, PROBLEM_MAX)); } catch { to += `?${new URLSearchParams({ q: [...text].slice(0, 500).join("") })}`; }
+    location.href = to; return;
+  }
+  if (text) box.value = text.slice(0, PROBLEM_MAX);
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  (document.getElementById("contact") ?? box).scrollIntoView({ behavior: still ? "auto" : "smooth" });
-  setTimeout(() => document.querySelector<HTMLInputElement>("#lead [name=name]")?.focus({ preventScroll: true }), still ? 0 : 600);
+  // Stacked (980px and below), the form is under the contact cards, so scroll to the field itself.
+  const name = document.querySelector<HTMLInputElement>("#lead [name=name]"), stacked = matchMedia("(max-width:980px)").matches;
+  ((stacked ? name : document.getElementById("contact")) ?? box).scrollIntoView({ behavior: still ? "auto" : "smooth", block: stacked ? "center" : "start" });
+  setTimeout(() => name?.focus({ preventScroll: true }), still ? 0 : 600);
 }

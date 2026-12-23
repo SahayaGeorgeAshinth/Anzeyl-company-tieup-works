@@ -1,0 +1,244 @@
+{
+  "slug": "machine-learning-course-fees-bangalore",
+  "audience": "student",
+  "cluster": "Course fees and job offers",
+  "title": "Machine learning course fees in Bangalore: how to compare",
+  "seo": "Machine Learning Course Fees in Bangalore",
+  "description": "A dated table of machine learning course fees in Bangalore with GST, mode, hours and refund terms, a cost-per-hour script, and free options.",
+  "query": "machine learning course fees in bangalore",
+  "course": "ai-machine-learning",
+  "service": null,
+  "topic": null,
+  "hold": "Anzeyl must confirm in writing, before this is public: (1) the fee for its AI and machine learning course and whether GST is included; (2) the refund terms; (3) the mode, the number of live teaching hours and the batch dates. Then add Anzeyl's row to the fee table with those facts and replace the section 'Anzeyl sells courses too' with them. A fee comparison from a company that sells the same course would mislead readers if its own fee and refund terms were missing.",
+  "updated": "2026-12-23",
+  "intro": [
+    "On the institutes' own pages that we opened on 23 December 2026, a machine learning course in or from Bangalore cost from about ₹18,000 to about ₹2,65,000. Free courses also exist, where you pay only for an optional exam. The fee alone does not tell you much. Compare the total with GST, the number of live teaching hours, the mode and the refund rule.",
+    "Anzeyl sells courses too, including one in AI and machine learning, so we have an interest here. Our fee and refund terms are not published yet. The table below shows only fees that other institutes put on their own pages, and says \"not shown\" where a page left something out."
+  ],
+  "takeaways": [
+    "Ask for the total with GST. Two of the pages we opened add 18% GST on top of the fee.",
+    "Divide the total by the live teaching hours. That number is easier to compare than the fee.",
+    "Most course pages we opened did not show the refund rule. Get it in writing before you pay.",
+    "A headline discount is not the price. Check the sum yourself.",
+    "You can learn machine learning for free first and pay later, only if you need a teacher or a certificate."
+  ],
+  "sections": [
+    {
+      "h": "Machine learning course fees in Bangalore, checked 23 December 2026",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Each fee comes from the institute's own course page. Fees change often, so open the page again before you decide. \"Not shown\" means we could not find it on that page, not that it does not exist."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Institute and course",
+            "Fee shown",
+            "GST",
+            "Mode and hours",
+            "Refund terms on the page"
+          ],
+          "rows": [
+            [
+              "IISc Centre for Continuing Education, [From Data to Decisions: Machine Learning and AI](https://cce.iisc.ac.in/courses/from-data-to-decisions-machine-learning-ai-for-real-world-science-engineering-2/) (Sep to Dec 2026 batch)",
+              "₹15,000 course fee plus ₹300 application fee. Total shown: ₹18,054",
+              "18% added (₹2,754)",
+              "Online, Saturdays 10 am to 2 pm. 3 credits; total hours not shown. Needs an engineering or science degree and basic Python",
+              "Not shown"
+            ],
+            [
+              "DataMites, [Machine Learning course in Bangalore](https://datamites.com/machine-learning-course-training-bangalore)",
+              "Live online ₹43,874, classroom ₹49,662, blended ₹26,510 (listed as offer prices)",
+              "Not shown",
+              "5 months and 350 learning hours for live online (100 live online hours) and classroom (48 classroom hours). Blended: hours not shown",
+              "Says the policy depends on when you cancel. The policy itself is on another page"
+            ],
+            [
+              "upGrad, [Data Science course at its Bangalore centre](https://www.upgrad.com/artificial-intelligence-course/machine-learning-course-in-bangalore-city), also called the Advanced Certificate in Gen AI-Powered Data Science and AI-ML",
+              "₹1,49,999",
+              "Not shown",
+              "Classroom, 6 months. Hours not shown",
+              "Not shown"
+            ],
+            [
+              "NIIT, [StackRoute Certified Data Scientist (Entry Level)](https://www.niit.com/india/machine-learning-program-bangalore)",
+              "₹2,25,000",
+              "18% added. Total by our sum: ₹2,65,500",
+              "40 weeks. Mode not clearly stated; the page mentions live mentor-led virtual sessions. Hours not shown",
+              "Not shown on the course page. It points to separate terms"
+            ],
+            [
+              "[NPTEL](https://nptel.ac.in/) machine learning courses, for example [Introduction to Machine Learning, IIT Kharagpur](https://nptel.ac.in/courses/106105152)",
+              "Free to learn. ₹1,000 for the optional proctored exam",
+              "Not shown",
+              "Online videos and assignments. The IIT Kharagpur course is 8 weeks; its last listed run was July to September 2026. The exam is at a test centre",
+              "Not shown for the exam fee. Learning is free"
+            ]
+          ],
+          "caption": "Fees as shown on each page on 23 December 2026. The IISc fee is for the September to December 2026 batch. The same course is listed again for January to March 2027, but that listing did not show a fee. We did not include fees from blog posts or listing sites."
+        },
+        {
+          "t": "p",
+          "x": "Notice two things. First, IISc adds GST to both the course fee and the application fee: 18% of ₹15,300 is ₹2,754. Its [fee rules](https://cce.iisc.ac.in/cce-proficience/fees-guidelines/) say the course fee is ₹5,000 per credit plus 18% GST, with a ₹300 registration fee for each course. Second, the courses are not the same. The IISc course is a single university-level course for graduates. The higher-priced ones are longer programmes with projects and career support. Compare like with like."
+        },
+        {
+          "t": "note",
+          "x": "Some pages call their course machine learning, data science or AI. Read the syllabus, not the name. A data science course may spend most of its time on Excel, SQL and dashboards."
+        }
+      ]
+    },
+    {
+      "h": "Work out the real cost per hour",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A fee means more when you divide it by the hours a teacher is live with you. Recorded videos are useful, but you can find many of them for free. Live hours, feedback on your code and doubt sessions are what you are really paying for."
+        },
+        {
+          "t": "p",
+          "x": "This short script adds GST when the quote leaves it out, adds extra costs such as travel or an exam, and divides by live hours. Change the numbers to match your own quotes. The three quotes in it are Examples, not real institutes."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "# True cost of a course quote. Fill in your own numbers.\ndef true_cost(name, fee, gst_included, live_hours, extras=0, gst_rate=0.18):\n    total = fee if gst_included else fee * (1 + gst_rate)\n    total += extras\n    per_hour = total / live_hours if live_hours else None\n    line = f\"{name}: total Rs {total:,.0f}\"\n    if per_hour:\n        line += f\", Rs {per_hour:,.0f} per live hour\"\n    print(line)\n\n# Example quotes (invented)\ntrue_cost(\"Example A, online\", fee=40000, gst_included=False, live_hours=100)\ntrue_cost(\"Example B, classroom\", fee=55000, gst_included=True, live_hours=48, extras=6000)\ntrue_cost(\"Example C, free course + exam\", fee=0, gst_included=True, live_hours=0, extras=1000)",
+          "caption": "Run with Python 3.13.18 on 23 December 2026. Any Python 3 version gives the same output."
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "Example A, online: total Rs 47,200, Rs 472 per live hour\nExample B, classroom: total Rs 61,000, Rs 1,271 per live hour\nExample C, free course + exam: total Rs 1,000",
+          "caption": "Real output of the script above."
+        },
+        {
+          "t": "p",
+          "x": "Example B looks more expensive per hour even though GST is already included, because it has fewer live hours and ₹6,000 of travel. If a page shows only \"learning hours\", ask how many of them are live with a teacher. On the DataMites page, for example, the course shows 350 learning hours, of which 100 are live online hours."
+        }
+      ]
+    },
+    {
+      "h": "Questions to send before you pay",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Most pages we opened did not show the refund rule or GST next to the fee. Ask by email or chat so the answers are in writing."
+        },
+        {
+          "t": "copy",
+          "label": "Message to any institute",
+          "x": "Hello,\n\nI am interested in [course name]. Before I decide, please reply in writing:\n\n1. What is the total fee including GST? Are there exam, certificate, platform or registration charges?\n2. How many hours are live with a teacher, and how many are recorded or self-study?\n3. Who teaches the live classes? What is their experience?\n4. Is it online, classroom or both? Where is the classroom?\n5. When does the next batch start, and what are the class timings?\n6. If I stop before the start date, after one week, or after one month, how much is refunded and by when? Please send the written refund policy.\n7. If I pay in instalments or by EMI, who is the lender, and what is the interest or processing fee?\n8. Will I get a GST bill in the institute's name?\n9. If you advertise placement figures, how many students joined, how many finished, and how many got jobs?\n\nThank you,\n[Your name]"
+        },
+        {
+          "t": "p",
+          "x": "Watch the EMI question. EMI usually means a loan from a bank or finance company, even when it is called \"no cost\". Ask who the lender is, what the processing fee is, and what happens to the EMIs if you stop the course."
+        },
+        {
+          "t": "p",
+          "x": "A discount on a headline is not the price you pay. On one page we opened, the headline discount was much bigger than the cut shown in the fee table. Work out the percentage yourself: (list fee minus price) divided by list fee."
+        },
+        {
+          "t": "p",
+          "x": "If a course talks about placement, read our guide on [placement guarantee courses](/guides/placement-guarantee-courses/) before you sign."
+        }
+      ]
+    },
+    {
+      "h": "Free ways to learn machine learning first",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "You do not need to pay to learn the basics. Paying makes sense when you need a teacher to check your work, a fixed timetable, or a certificate that your college or employer accepts."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**NPTEL.** Free courses from Indian institutes, such as IIT Kharagpur's Introduction to Machine Learning. [The NPTEL home page](https://nptel.ac.in/) says learning is free and the optional proctored exam costs ₹1,000. Enrolment for the January 2027 semester was open when we checked, but the IIT Kharagpur course page did not list a January 2027 run. Search its catalogue for \"machine learning\" and check which courses run this semester.",
+            "**Google's Machine Learning Crash Course.** Google introduced it as [a free, 15-hour self-study course](https://blog.google/technology/developers/machine-learning-crash-course/) and rebuilt it in November 2024. Its [course page](https://developers.google.com/machine-learning/crash-course) lists 12 modules, from linear regression to large language models and ML fairness, and showed no price when we checked.",
+            "**Our own free lessons.** Start with [What machine learning really is](/study-materials/ai-machine-learning/what-is-ml/) and [Data comes first](/study-materials/ai-machine-learning/data-first/).",
+            "**A plan.** Our guide to [learning machine learning from scratch](/guides/learn-machine-learning-from-scratch/) gives the order to learn things in, and [Python for machine learning](/guides/python-for-machine-learning/) covers the code you need first."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Try a free course for two to four weeks. If you finish it and want feedback on a project, a paid course may be worth it. If you stop after one week, a paid course may not fix that. Time and habit matter more than the fee."
+        }
+      ]
+    },
+    {
+      "h": "Anzeyl sells courses too",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Anzeyl runs paid courses, including [AI and machine learning](/courses/ai-machine-learning/). Our fee, refund terms and batch dates are not published yet. Ask us the same questions above, and do not pay us or anyone else until you have the answers in writing."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is a costlier machine learning course better?",
+      "Not by itself. Compare live hours, who teaches, the projects you build and the refund rule. A higher fee often pays for a longer programme or career support, which you may not need."
+    ],
+    [
+      "Does the fee include GST?",
+      "Ask. Two of the pages we opened add 18% GST on top of the fee, and three did not say. Ask for the total you will actually pay."
+    ],
+    [
+      "Can I learn machine learning without paying?",
+      "Yes. NPTEL courses are free to learn, and Google's crash course showed no price. You pay only if you want a proctored NPTEL certificate, which costs ₹1,000."
+    ],
+    [
+      "Do I need a degree to join?",
+      "It depends on the course. The IISc course we checked asks for an engineering or science degree and basic Python. Private institutes set their own rules, so ask before you apply."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "From Data to Decisions: Machine Learning and AI for Real-World Science and Engineering, CCE PROFICIENCE, IISc (checked 23 Dec 2026)",
+      "url": "https://cce.iisc.ac.in/courses/from-data-to-decisions-machine-learning-ai-for-real-world-science-engineering-2/"
+    },
+    {
+      "title": "PROFICIENCE courses list, Centre for Continuing Education, IISc (checked 23 Dec 2026)",
+      "url": "https://cce.iisc.ac.in/proficience-courses/"
+    },
+    {
+      "title": "Fees and Guidelines, CCE PROFICIENCE, IISc (checked 23 Dec 2026; only a stored copy of unknown date could be opened)",
+      "url": "https://cce.iisc.ac.in/cce-proficience/fees-guidelines/"
+    },
+    {
+      "title": "Machine Learning Course Training in Bangalore, DataMites (checked 23 Dec 2026)",
+      "url": "https://datamites.com/machine-learning-course-training-bangalore"
+    },
+    {
+      "title": "Machine Learning Course in Bangalore (Data Science course, upGrad X Bangalore), upGrad (checked 23 Dec 2026)",
+      "url": "https://www.upgrad.com/artificial-intelligence-course/machine-learning-course-in-bangalore-city"
+    },
+    {
+      "title": "Machine Learning Program in Bangalore, StackRoute Certified Data Scientist, NIIT (checked 23 Dec 2026; only a stored copy of unknown date could be opened)",
+      "url": "https://www.niit.com/india/machine-learning-program-bangalore"
+    },
+    {
+      "title": "NPTEL home page, NPTEL (checked 23 Dec 2026)",
+      "url": "https://nptel.ac.in/"
+    },
+    {
+      "title": "Introduction to Machine Learning, IIT Kharagpur, NPTEL (checked 23 Dec 2026)",
+      "url": "https://nptel.ac.in/courses/106105152"
+    },
+    {
+      "title": "Machine Learning Crash Course, Google for Developers (checked 23 Dec 2026)",
+      "url": "https://developers.google.com/machine-learning/crash-course"
+    },
+    {
+      "title": "Our Machine Learning Crash Course goes in depth on generative AI, Google blog, 12 Nov 2024 (checked 23 Dec 2026; stored copy)",
+      "url": "https://blog.google/technology/developers/machine-learning-crash-course/"
+    }
+  ],
+  "related": [
+    "learn-machine-learning-from-scratch",
+    "python-for-machine-learning",
+    "how-to-become-a-data-analyst",
+    "sql-for-beginners"
+  ]
+}

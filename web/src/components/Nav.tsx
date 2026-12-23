@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { SESSION_ENDED } from "@/lib/api";
 import { Logo } from "./Logo";
 
 const BUSINESS = [
@@ -29,7 +30,13 @@ export function Nav({ bizGuides }: { bizGuides: boolean }) {
   const path = useSyncExternalStore(noSub, () => here, () => (typeof document !== "undefined" && document.getElementById("not-found") ? "/" : here));
   const [open, setOpen] = useState(false);
   const [signedIn, setSignedIn] = useState(false);
-  useEffect(() => { try { setSignedIn(localStorage.getItem("anz_li") === "1"); } catch {} }, [path]);
+  // Read again when the session ends on this page, and when another tab logs in or out.
+  useEffect(() => {
+    const read = () => { try { setSignedIn(localStorage.getItem("anz_li") === "1"); } catch {} };
+    read();
+    window.addEventListener(SESSION_ENDED, read); window.addEventListener("storage", read);
+    return () => { window.removeEventListener(SESSION_ENDED, read); window.removeEventListener("storage", read); };
+  }, [path]);
   useEffect(() => setOpen(false), [path]);
   const menu = useRef<HTMLButtonElement>(null);
   useEffect(() => {
@@ -43,10 +50,14 @@ export function Nav({ bizGuides }: { bizGuides: boolean }) {
   const cta = student
     ? signedIn ? { href: "/dashboard/", label: "My dashboard" } : { href: "/login/", label: "Student login" }
     : { href: "/contact/", label: "Talk to us" };
+  // Focus moving on to the page closes the menu, which would cover it. A tap that focuses nothing (Safari) does not count.
+  const left = (e: React.FocusEvent<HTMLElement>) => { if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) setOpen(false); };
   return (
-    <nav aria-label="Main">
+    <nav aria-label="Main" onBlur={left}>
       <div className="w">
         <Link className="logo" href="/" aria-label="Anzeyl home"><Logo />anzeyl</Link>
+        {/* Before the list, so the next Tab goes into the open menu. CSS puts it last on the screen. */}
+        <button ref={menu} className="menu" type="button" aria-expanded={open} aria-controls="navlist" aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpen((o) => !o)}><span /></button>
         <ul id="navlist" className={open ? "open" : undefined}>
           {links.map((l) => (
             <li key={l.href}>
@@ -56,7 +67,6 @@ export function Nav({ bizGuides }: { bizGuides: boolean }) {
           <li className="mcta"><Link href={cta.href} onClick={() => setOpen(false)}>{cta.label}</Link></li>
         </ul>
         <Link className="btn pri" href={cta.href}>{cta.label}</Link>
-        <button ref={menu} className="menu" type="button" aria-expanded={open} aria-controls="navlist" aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpen((o) => !o)}><span /></button>
       </div>
     </nav>
   );

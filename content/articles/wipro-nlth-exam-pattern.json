@@ -1,0 +1,416 @@
+{
+  "slug": "wipro-nlth-exam-pattern",
+  "audience": "student",
+  "cluster": "Placement test practice",
+  "title": "Wipro NLTH exam pattern and how to write the essay",
+  "seo": "Wipro NLTH Exam Pattern and Essay Guide",
+  "description": "The two Wipro NLTH formats sources report, why your invitation decides, a 20-minute essay plan and two sample essays marked against a rubric.",
+  "query": "wipro nlth exam pattern",
+  "course": "aptitude-placement-prep",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "Wipro does not publish the NLTH test pattern on its careers site (the test is also called Wipro Elite NTH, National Talent Hunt), so every pattern you read is a report. FreshersNow and FACE Prep report a 128-minute test: aptitude for 48 minutes, one essay in 20 minutes and 2 coding problems in 60 minutes. Some sources describe a shorter 60-minute test with only aptitude and the essay. Your own test invitation is the only pattern you should trust.",
+    "This guide puts the reported formats side by side with their dates, gives a 20-minute plan for the essay, and marks two sample essays we wrote against a rubric so you can see what loses marks. Last checked 23 Dec 2026."
+  ],
+  "takeaways": [
+    "Wipro's Early Careers page, checked 23 Dec 2026, describes Elite but gives no test pattern.",
+    "Reported long format: 48 minutes aptitude, 20 minutes essay, 60 minutes for 2 coding problems, 128 minutes in all.",
+    "Reported short format: about 60 minutes, aptitude and essay only, with coding added in some drives.",
+    "Prepare for the long format. If your invitation shows the short one, you have lost little.",
+    "In the essay, take one clear side, give two reasons and leave 2 minutes to correct grammar."
+  ],
+  "sections": [
+    {
+      "h": "The formats sources report, side by side",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "None of these is an official Wipro pattern for the current drive. The one page with Wipro's content is for the 2023 programme. Every page was opened on 23 Dec 2026."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Source (date shown)",
+            "What it reports",
+            "Total"
+          ],
+          "rows": [
+            [
+              "Wipro NTH 2023 page on Superset, \"content provided by Wipro\" (2023 batch)",
+              "Verbal, analytical, quantitative and written communication, followed by coding",
+              "80-minute online assessment, then coding"
+            ],
+            [
+              "FreshersNow (21 Nov 2025)",
+              "Aptitude 48 min, essay 20 min, coding 2 questions in 60 min",
+              "128 min"
+            ],
+            [
+              "FACE Prep NLTH 2026 article (Aug 2026)",
+              "About 36 aptitude questions in 48 min, 1 essay in 20 min, 2 coding problems in 60 min. Says some drives use a 60-minute aptitude and essay test",
+              "About 128 min, or 60 min"
+            ],
+            [
+              "FACE Prep pattern page (no date shown)",
+              "20 aptitude questions and one essay, in a fixed order with no going back. Some tech drives add a coding section",
+              "60 min"
+            ],
+            [
+              "Freshers Hunt (19 Aug 2026)",
+              "Aptitude, essay of about 200 to 250 words in about 20 min, typically 2 coding problems",
+              "Not stated"
+            ],
+            [
+              "GUVI (updated 13 Aug 2026)",
+              "Says no 2026 pattern is confirmed and lists the 80, 128 and 60-minute reports",
+              "Not confirmed"
+            ]
+          ],
+          "caption": "Wipro NLTH pattern reports, checked 23 Dec 2026"
+        },
+        {
+          "t": "p",
+          "x": "The 128-minute total is simply 48 + 20 + 60. The 60-minute version may be a simpler test for some drives, but no source explains why it exists. FACE Prep says only that it \"appears to be a simplified intake version\". We do not know which format a given college or drive will use."
+        },
+        {
+          "t": "p",
+          "x": "Negative marking: [FACE Prep](https://faceprep.in/article/wipro-nlth-2026-registration-dates-and-test-pattern/) says there is none in the aptitude section \"in most reported NLTH formats\". No Wipro page we opened says either way."
+        }
+      ]
+    },
+    {
+      "h": "Trust your invitation, not a coaching page",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The format can change from drive to drive. The pattern that counts is the one on your own test invitation and on the test screen. FACE Prep reports that the invitation lists the exact sections of your test. When it arrives, check three things:"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Which sections are listed: aptitude, written communication (the essay) and coding, or only the first two.",
+            "The time for each section, and whether you can go back to an earlier section.",
+            "Which programming languages are allowed, if coding is included. FreshersNow and Freshers Hunt both report Java, C, C++ and Python."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Then match your practice to it. Until it arrives, prepare for the longest format. Practising coding for a test that turns out to have none costs you little. Skipping coding for a test that has it can cost you the offer."
+        },
+        {
+          "t": "note",
+          "x": "Wipro's 2023 programme page said Wipro does not charge any fee at any stage, and Wipro's careers site warns about people who offer jobs at Wipro by suspicious mail or adverts. Register only through Wipro's own site, and never pay anyone to get a test slot."
+        }
+      ]
+    },
+    {
+      "h": "A 20-minute essay plan",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Three of the reports give the essay 20 minutes. Two suggest about 200 to 250 words. That is advice from coaching sites, not a Wipro rule, so check whether your screen shows a word limit. Use the time like this:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Minutes",
+            "Step",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "0 to 3",
+              "Plan",
+              "Read the topic twice. Choose one side. Write two reasons and one example in a few words each."
+            ],
+            [
+              "3 to 5",
+              "Opening",
+              "Two or three sentences. Say your answer to the topic in the first sentence."
+            ],
+            [
+              "5 to 15",
+              "Two body paragraphs",
+              "One reason per paragraph. Start with the reason, then explain it, then give the example. Add a short paragraph on the other side if time allows."
+            ],
+            [
+              "15 to 18",
+              "Conclusion",
+              "Repeat your answer in new words and add one practical point. No new reasons."
+            ],
+            [
+              "18 to 20",
+              "Check",
+              "Read once only for errors: subject and verb agreement, a and the, tense, spelling of the words in the topic."
+            ]
+          ],
+          "caption": "Example time plan for a 20-minute essay"
+        },
+        {
+          "t": "copy",
+          "label": "Essay skeleton to practise with",
+          "x": "Opening: [My answer to the topic] because [reason 1] and [reason 2].\n\nBody 1: The first reason is [reason 1]. [Explain in two sentences.] For example, [one specific example].\n\nBody 2: The second reason is [reason 2]. [Explain in two sentences.] For example, [one specific example].\n\nOther side: However, [the strongest point against]. This matters only when [condition].\n\nConclusion: In conclusion, [answer in new words]. [One practical suggestion]."
+        }
+      ]
+    },
+    {
+      "h": "Our practice rubric (not Wipro's)",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Wipro has not published how the essay is marked, and we have not seen any official rubric. GUVI's preparation advice lists essay structure, grammar, relevance and concise arguments. We built the practice rubric below from those common points. It is our own, not Wipro's. Use it to mark your practice essays or a friend's."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Criterion",
+            "4 marks",
+            "2 marks",
+            "0 marks"
+          ],
+          "rows": [
+            [
+              "Answers the topic",
+              "Clear position in the first lines, stays on topic",
+              "Talks about the topic but takes no side",
+              "Off topic"
+            ],
+            [
+              "Structure",
+              "Opening, separate body paragraphs, conclusion",
+              "Paragraphs exist but ideas are mixed",
+              "One block of text"
+            ],
+            [
+              "Grammar and spelling",
+              "One or two small errors",
+              "Errors in most sentences, meaning still clear",
+              "Errors hide the meaning"
+            ],
+            [
+              "Clear sentences",
+              "Short sentences, linking words such as however and for example",
+              "Some long or repeated sentences",
+              "Hard to follow"
+            ],
+            [
+              "Length and finish",
+              "In the suggested range and finished",
+              "Well short or no conclusion",
+              "Unfinished"
+            ]
+          ],
+          "caption": "Example practice rubric, 5 criteria, 20 marks in all. Marks 1 and 3 sit between the columns."
+        }
+      ]
+    },
+    {
+      "h": "Sample essay 1, marked 19 out of 20",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example topic: \"Should first-year college students do internships?\" We wrote this essay for practice. It has 228 words in its body, counted by a script."
+        },
+        {
+          "t": "copy",
+          "label": "Sample essay 1",
+          "x": "Should first-year college students do internships?\n\nFirst-year students should do internships, but only short and honest ones that fit around their studies. An early internship teaches things a classroom cannot, as long as it does not cost the student money or marks.\n\nThe first benefit is clarity. Many students choose a branch without knowing what the work looks like. Four weeks in a real office, even a small one, shows them what a normal working day involves. A student who spends a summer helping a local clinic manage its patient records learns whether they enjoy working with data before they choose their electives.\n\nThe second benefit is habit. An internship teaches students to reply to emails on time, to ask questions early and to finish small tasks without being reminded. These habits help in every later job, whatever the field.\n\nHowever, there are real risks. Some companies ask first-year students to pay for an \"internship\" that is only a recorded course. Others give so much work that the student falls behind in college. A first-year internship is worth doing only if it charges no fee, has a named supervisor and leaves time for study.\n\nIn conclusion, an internship in the first year is a good idea when it is short, costs nothing and has a supervisor. Students should treat it as a way to learn about work, not as a race to collect certificates."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Criterion",
+            "Mark",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Answers the topic",
+              "4",
+              "The first sentence gives a clear answer with a condition."
+            ],
+            [
+              "Structure",
+              "4",
+              "Opening, two reasons in separate paragraphs, the other side, conclusion."
+            ],
+            [
+              "Grammar and spelling",
+              "4",
+              "No errors we could find."
+            ],
+            [
+              "Clear sentences",
+              "3",
+              "Mostly short, but a few sentences run past 20 words, such as the clinic example, and could be split."
+            ],
+            [
+              "Length and finish",
+              "4",
+              "228 words, with a conclusion that adds one practical point."
+            ]
+          ],
+          "caption": "Marks for sample essay 1: 19 of 20"
+        }
+      ]
+    },
+    {
+      "h": "Sample essay 2, marked 10 out of 20",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Example topic: \"Is social media good or bad for students?\" We wrote this weaker essay on purpose, with common mistakes left in. It has 125 words in its body."
+        },
+        {
+          "t": "copy",
+          "label": "Sample essay 2 (with mistakes left in)",
+          "x": "Social media is good or bad for students\n\nNow a days every students are using social media like Instagram, Whatsapp and Youtube. Social media have many advantages and also many disadvantages. In this essay I will discuss about it.\n\nSocial media is very useful. We can learn many things from youtube. There are many channels which teaches coding and maths. Also we can talk with friends and family. But students are wasting lot of time in reels. They are not studying properly and they are getting less marks, many students are addicted. Also there is fake news in whatsapp which is spreading very fast and people believes it without checking.\n\nSo social media is both good and bad. It depends on how we use it. Students should use it for good purpose only."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Criterion",
+            "Mark",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Answers the topic",
+              "2",
+              "Stays on topic, but \"both good and bad\" is not a position."
+            ],
+            [
+              "Structure",
+              "2",
+              "It has paragraphs, but good and bad points are mixed in the middle one. The opening only says what the essay will do."
+            ],
+            [
+              "Grammar and spelling",
+              "2",
+              "Errors in most sentences, listed below, but the meaning stays clear."
+            ],
+            [
+              "Clear sentences",
+              "2",
+              "One run-on sentence joins three ideas with a comma."
+            ],
+            [
+              "Length and finish",
+              "2",
+              "Finished, but 125 words is well short of the suggested range."
+            ]
+          ],
+          "caption": "Marks for sample essay 2: 10 of 20"
+        },
+        {
+          "t": "h3",
+          "x": "The errors and their fixes"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "\"Now a days\" should be \"Nowadays\".",
+            "\"every students are\" should be \"every student is\" or \"most students are\".",
+            "\"Social media have\" should be \"Social media has\" in common usage.",
+            "\"discuss about it\" should be \"discuss it\".",
+            "\"channels which teaches\" should be \"channels which teach\".",
+            "\"wasting lot of time\" should be \"wasting a lot of time\", and \"less marks\" should be \"lower marks\".",
+            "\"people believes\" should be \"people believe\".",
+            "\"wasting lot of time in reels\" should be \"on reels\", and \"fake news in whatsapp\" should be \"on WhatsApp\".",
+            "Write brand names as WhatsApp and YouTube, and \"for good purposes\" in place of \"for good purpose\"."
+          ]
+        },
+        {
+          "t": "h3",
+          "x": "How to lift it above 15"
+        },
+        {
+          "t": "p",
+          "x": "Take one side in the first sentence, for example: \"Social media helps students when they use it to learn, but most students need firm limits on reels.\" Then give learning its own paragraph, time wasting its own paragraph with one example, and end with a practical limit such as a fixed hour each evening. Fix the grammar list above, and the same ideas become a 200-word essay that scores well on our rubric."
+        }
+      ]
+    },
+    {
+      "h": "Preparing for the other sections",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "For aptitude, the same topics come up as in most mass recruiter tests: percentages, ratios, time and work, speed and distance, series and reasoning puzzles. Use our [quantitative aptitude shortcuts](/guides/quantitative-aptitude-shortcuts/), then time yourself on the [aptitude speed test](/mock-tests/aptitude-speed-test/). If you are also writing TCS NQT, our [TCS NQT preparation guide](/guides/tcs-nqt-preparation/) has a 21-day plan that covers much of the same ground."
+        },
+        {
+          "t": "p",
+          "x": "For coding, practise easy and medium problems on arrays and strings in one language, with a 30-minute limit for each problem. That matches the reported 2 problems in 60 minutes."
+        },
+        {
+          "t": "p",
+          "x": "You do not need a paid course for any of this. Free practice, a timer and two or three marked essays a week make a workable routine. Our [aptitude placement prep course](/courses/aptitude-placement-prep/) is there if you want a structured routine. No course can promise a Wipro offer."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "How long is the Wipro NLTH test?",
+      "Wipro does not publish it. Most recent reports say about 128 minutes: 48 aptitude, 20 essay and 60 coding. Some report a 60-minute aptitude and essay test. Your invitation shows the real time."
+    ],
+    [
+      "How many words should the Wipro essay be?",
+      "Wipro has not published a word count that we could find. Coaching sites suggest about 200 to 250 words. Follow any limit shown on your test screen."
+    ],
+    [
+      "Is there negative marking in Wipro NLTH?",
+      "FACE Prep reports no negative marking in aptitude in most formats. We found no Wipro page that says so. Read the test instructions before you guess."
+    ],
+    [
+      "Can I go back to an earlier section?",
+      "FACE Prep reports a fixed section order with no going back. Treat each section as final when you leave it, and check the instructions on the day."
+    ],
+    [
+      "What salary does Wipro Elite offer?",
+      "Wipro's 2023 programme page listed joining compensation of ₹3,50,000 for the Project Engineer role, without saying whether that is yearly CTC. We found no official figure for the current drive."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Early Careers, Wipro careers site (checked 23 Dec 2026, cached copy)",
+      "url": "https://careers.wipro.com/content/Early-Careers/"
+    },
+    {
+      "title": "Wipro Elite careers page, Wipro (checked 23 Dec 2026, cached copy from 25 Oct 2026)",
+      "url": "https://careers.wipro.com/elite"
+    },
+    {
+      "title": "Wipro National Talent Hunt 2023, content provided by Wipro on Superset (checked 23 Dec 2026)",
+      "url": "https://app.joinsuperset.com/company/wipro/nth.html"
+    },
+    {
+      "title": "Wipro NLTH 2026 registration dates and test pattern, FACE Prep (checked 23 Dec 2026)",
+      "url": "https://faceprep.in/article/wipro-nlth-2026-registration-dates-and-test-pattern/"
+    },
+    {
+      "title": "Wipro NLTH pattern, eligibility and syllabus, FACE Prep (checked 23 Dec 2026)",
+      "url": "https://www.faceprep.in/article/wipro-nlth-pattern-eligibility-and-syllabus-face-prep/"
+    },
+    {
+      "title": "Wipro Elite NTH syllabus and test pattern, FreshersNow (checked 23 Dec 2026)",
+      "url": "https://www.freshersnow.com/wipro-elite-nlth-syllabus/"
+    },
+    {
+      "title": "Wipro Elite NTH guide, Freshers Hunt (checked 23 Dec 2026)",
+      "url": "https://freshershunt.in/wipro-elite-nth-guide/"
+    },
+    {
+      "title": "What is Wipro Elite NTH, GUVI blog (checked 23 Dec 2026)",
+      "url": "https://www.guvi.in/blog/what-is-wipro-elite-nth/"
+    }
+  ],
+  "related": [
+    "tcs-nqt-preparation",
+    "campus-placement-preparation-plan",
+    "quantitative-aptitude-shortcuts",
+    "hr-interview-questions-freshers"
+  ]
+}

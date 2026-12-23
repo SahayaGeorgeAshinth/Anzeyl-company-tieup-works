@@ -177,6 +177,7 @@ const html = `<!DOCTYPE html>
 .pvbar{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:70;display:flex;align-items:center;gap:6px;padding:10px 6px 10px 16px;border-radius:999px;background:var(--ink);color:#fff;font:500 13px/1.3 "IBM Plex Sans",sans-serif;box-shadow:0 12px 30px -12px rgba(36,16,28,.5);width:max-content;max-width:calc(100% - 24px)}
 .pvbar button{flex:none;width:32px;height:32px;border:0;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font:600 16px/1 sans-serif;cursor:pointer}.pvbar[hidden]{display:none}
 @media(max-width:640px){.pvbar{bottom:92px;font-size:12px}}
+@media(max-width:900px){body:has(nav ul.open) .pvbar{display:none}} /* it would cover the menu's last links */
 </style>
 </head>
 <body>

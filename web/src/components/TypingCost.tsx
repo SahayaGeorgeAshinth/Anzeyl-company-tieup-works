@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import { toEnquiry } from "@/lib/leadContext";
-import { DAYS_MAX, MINUTES_MAX, fmtHours, fmtRupees, typingCost, typingText, type Typing } from "@/lib/typingCost";
+import { DAYS_MAX, MINUTES_MAX, fmtHours, fmtRate, fmtRupees, typingCost, typingText, type Typing } from "@/lib/typingCost";
 import { fmtCount, readNumber } from "@/lib/waCost";
 import { useToolUsed } from "./useToolUsed";
 
@@ -44,7 +44,7 @@ export function TypingCost() {
               <div><dt>A month</dt><dd>{fmtRupees(c.costMonth)}<small>{fmtHours(c.hoursMonth)}</small></dd></div>
               <div><dt>A year</dt><dd>{fmtRupees(c.costYear)}<small>{fmtHours(c.hoursYear)}</small></dd></div>
             </dl>
-            <p>{fmtCount(t.perDay)} a day x {t.minutes.toLocaleString("en-IN")} minutes x {fmtCount(t.days)} days / 60 = {fmtHours(c.hoursMonth)}. Then x {fmtRupees(t.rate)} an hour.</p>
+            <p>{fmtCount(t.perDay)} a day x {t.minutes.toLocaleString("en-IN")} minutes x {fmtCount(t.days)} days / 60 = {fmtHours(c.hoursMonth)}. Then x {fmtRate(t.rate)} an hour.</p>
           </>
         ) : <p>Fill in all four boxes with numbers above 0 to see the hours and rupees. The sum: number a day x minutes x days / 60 x cost an hour.</p>}
         <p>Automation will not remove all of this time. Someone still checks and approves.</p>

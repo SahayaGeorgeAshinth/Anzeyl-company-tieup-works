@@ -2,7 +2,6 @@
 textarea{font:inherit;font-size:16px;line-height:1.5;width:100%;min-height:104px;padding:14px 18px;border-radius:var(--r-s);border:1.5px solid var(--line);background:var(--paper);color:var(--ink);resize:vertical}
 textarea:focus{border-color:var(--ink);background:var(--sf)}
 textarea:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-#lead textarea::placeholder{color:var(--grey);opacity:1}
 /* Grid cells may shrink below their content, and a message under one field doesn't stretch the field beside it */
 #lead label{min-width:0;align-content:start}
 #lead input{min-width:0;width:100%}

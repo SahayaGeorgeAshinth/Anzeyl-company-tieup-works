@@ -1,6 +1,6 @@
 import type { LeadDetails, LeadPatch, LeadStatus } from "./validate.js";
 export type { LeadDetails, LeadPatch, LeadStatus };
-export interface User { email: string; name: string; phone: string; hash: string; createdAt: string; /** ms epoch of the last password change; older sessions stop working */ pwAt?: number }
+export interface User { email: string; name: string; phone: string; hash: string; createdAt: string; /** ms epoch of the last password change; sessions opened with an older one stop working */ pwAt?: number }
 export type LeadFlag = "spam" | "volume" | "repeat";
 export interface Lead {
   id: string; createdAt: string; status: LeadStatus;
@@ -14,7 +14,12 @@ export interface Lead {
 /** A daily counter. Taps use the event type; saved leads use "lead:business", "lead:student" or "lead:flagged". */
 export interface Count { type: string; page: string; source: string; count: number }
 export interface Attempt { slug: string; course: string; at: string; score: number; total: number; seconds: number }
-export interface Progress { practice: Record<string, { answered: number; correct: number }>; attempts: Attempt[] }
+/** `attempts` holds the newest 20. `taken` and `best` (percent) cover every attempt. */
+export interface Progress { practice: Record<string, { answered: number; correct: number }>; attempts: Attempt[]; taken: number; best: number }
+/** Newest first. */
+export const summarise = (all: Attempt[]) => ({
+  attempts: all.slice(0, 20), taken: all.length, best: all.reduce((b, a) => Math.max(b, a.total ? Math.round((a.score / a.total) * 100) : 0), 0),
+});
 
 export interface Store {
   /** Adds one hit to a fixed window counter and returns the count in this window. */
@@ -26,8 +31,9 @@ export interface Store {
   getUser(email: string): Promise<User | null>;
   /** Returns false when the email is already registered. */
   createUser(u: User): Promise<boolean>;
-  putSession(hash: string, email: string, expiresAt: number): Promise<void>;
-  getSession(hash: string): Promise<{ email: string; expiresAt: number } | null>;
+  /** pwAt is the user's own at login, so the session ends when the password changes. */
+  putSession(hash: string, email: string, expiresAt: number, pwAt?: number): Promise<void>;
+  getSession(hash: string): Promise<{ email: string; expiresAt: number; pwAt?: number } | null>;
   deleteSession(hash: string): Promise<void>;
   /** Returns false, changing nothing, when a lead with this id is already saved. */
   putLead(l: Lead): Promise<boolean>;
@@ -41,17 +47,18 @@ export interface Store {
   addCount(day: string, c: Omit<Count, "count">, create: boolean): Promise<boolean>;
   listCounts(days: string[]): Promise<Count[]>;
   addPractice(email: string, course: string, correct: boolean): Promise<void>;
+  /** The same start time and test again replaces the first copy. */
   putAttempt(email: string, a: Attempt): Promise<void>;
   getProgress(email: string): Promise<Progress>;
   /** One-time password reset tokens, stored hashed. */
   putReset(hash: string, email: string, expiresAt: number): Promise<void>;
-  /** Returns and deletes the reset in one step, so a link works once. */
+  /** Returns the reset and uses it up in one step, so a link works once. */
   takeReset(hash: string): Promise<{ email: string; expiresAt: number } | null>;
   setPassword(email: string, hash: string, pwAt: number): Promise<boolean>;
 }
 
 export function memoryStore(): Store & { _dump(): unknown } {
-  const rate = new Map<string, number>(), users = new Map<string, User>(), sessions = new Map<string, { email: string; expiresAt: number }>();
+  const rate = new Map<string, number>(), users = new Map<string, User>(), sessions = new Map<string, { email: string; expiresAt: number; pwAt?: number }>();
   const resets = new Map<string, { email: string; expiresAt: number }>();
   const counts = new Map<string, Map<string, Count>>();
   const windowKey = (key: string, sec: number) => `${key}#${Math.floor(Date.now() / 1000 / sec)}`;
@@ -60,16 +67,19 @@ export function memoryStore(): Store & { _dump(): unknown } {
     async rateHit(key, windowSec) { const w = windowKey(key, windowSec); const n = (rate.get(w) ?? 0) + 1; rate.set(w, n); return n; },
     async rateCount(key, windowSec) { return rate.get(windowKey(key, windowSec)) ?? 0; },
     async ping() {},
-    async getUser(e) { return users.get(e) ?? null; },
+    async getUser(e) { const u = users.get(e); return u ? { ...u } : null; }, // a copy, like DynamoDB, so a later change doesn't show in it
     async createUser(u) { if (users.has(u.email)) return false; users.set(u.email, u); return true; },
-    async putSession(h, email, expiresAt) { sessions.set(h, { email, expiresAt }); },
+    async putSession(h, email, expiresAt, pwAt) { sessions.set(h, { email, expiresAt, pwAt }); },
     async getSession(h) { return sessions.get(h) ?? null; },
     async deleteSession(h) { sessions.delete(h); },
     async putLead(l) { if (leads.has(l.id)) return false; leads.set(l.id, structuredClone(l)); return true; },
     async getLead(id) { return leads.get(id) ?? null; },
     async listLeads(limit, cursor) {
       const all = [...leads.values()].sort((a, b) => (b.createdAt + b.id).localeCompare(a.createdAt + a.id));
-      const start = cursor ? all.findIndex((l) => l.id === cursor) + 1 : 0;
+      // An unknown cursor (an enquiry deleted, or a made-up value) ends the list, like DynamoDB, instead of starting over.
+      const at = cursor ? all.findIndex((l) => l.id === cursor) : -1;
+      if (cursor && at < 0) return { items: [] };
+      const start = at + 1;
       const items = all.slice(start, start + limit);
       return { items, cursor: start + limit < all.length ? items.at(-1)?.id : undefined };
     },
@@ -89,9 +99,9 @@ export function memoryStore(): Store & { _dump(): unknown } {
       const m = practice.get(email) ?? new Map(); const c = m.get(course) ?? { answered: 0, correct: 0 };
       c.answered++; if (correct) c.correct++; m.set(course, c); practice.set(email, m);
     },
-    async putAttempt(email, a) { attempts.set(email, [a, ...(attempts.get(email) ?? [])]); },
+    async putAttempt(email, a) { attempts.set(email, [a, ...(attempts.get(email) ?? []).filter((x) => x.at !== a.at || x.slug !== a.slug)].sort((x, y) => (x.at < y.at ? 1 : x.at > y.at ? -1 : 0))); },
     async getProgress(email) {
-      return { practice: Object.fromEntries(practice.get(email) ?? []), attempts: (attempts.get(email) ?? []).slice(0, 20) };
+      return { practice: Object.fromEntries(practice.get(email) ?? []), ...summarise(attempts.get(email) ?? []) };
     },
     async putReset(h, email, expiresAt) { resets.set(h, { email, expiresAt }); },
     async takeReset(h) { const r = resets.get(h) ?? null; resets.delete(h); return r; },

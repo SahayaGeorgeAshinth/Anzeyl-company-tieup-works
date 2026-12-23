@@ -4,18 +4,22 @@ import * as server from "../../api/src/validate";
 import { safeNext } from "../src/lib/api";
 import data from "../src/generated/content.json";
 import index from "../src/generated/article-index.json";
-import { articles, relatedTo } from "../src/lib/guides";
+import { articles, isLive, relatedTo } from "../src/lib/guides";
 import { services } from "../src/lib/services";
 import { content } from "../src/app/services/_content";
 import { clinics } from "../src/app/services/_content/clinics";
 import { scripts } from "../src/app/services/_content/bot";
 import { AREAS, UPDATES_TEXT, leadContext } from "../src/lib/leadContext";
-import { fmtRupees, typingCost, typingText } from "../src/lib/typingCost";
+import { fmtRate, fmtRupees, typingCost, typingText } from "../src/lib/typingCost";
 import { demoApi } from "../src/lib/demo";
-import { found, mailLink, type Lead } from "../src/components/AdminLeads";
+import { found, mailLink, unsaved, type Lead } from "../src/components/AdminLeads";
 import sitemap from "../src/app/sitemap";
 import { site } from "../src/site";
-import { schedule, SERVICES } from "../../scripts/articles.mjs";
+import { check, schedule, slugify, SERVICES } from "../../scripts/articles.mjs";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { Rich, plain, slugify as pageSlug } from "../src/components/Rich";
+import { Article } from "../src/components/Article";
 
 describe("form rules (mirror of the API)", () => {
   it("accepts Indian mobile numbers in common formats", () => {
@@ -29,9 +33,9 @@ describe("form rules (mirror of the API)", () => {
 });
 
 describe("web and API agree on an enquiry", () => {
-  const PHONES = ["9876543210", "98765 43210", "+91-98765-43210", "09876543210", "919123456789", "080 41234567", "+91 (0)44 2345 6789", "+971 50 123 4567", "00447911123456", "\u096F\u096E\u096D\u096C\u096B\u096A\u0969\u0968\u0967\u0966", "\u0CEF\u0CEE\u0CED\u0CEC\u0CEB\u0CEA\u0CE9\u0CE8\u0CE7\u0CE6", "12345", "5876543210", "+91 12", "98765abc10", ""];
+  const PHONES = ["\uFF0B971 50 123 4567", "\uFF0B91 98765 43210", "9876543210", "98765 43210", "+91-98765-43210", "09876543210", "919123456789", "080 41234567", "+91 (0)44 2345 6789", "+971 50 123 4567", "00447911123456", "\u096F\u096E\u096D\u096C\u096B\u096A\u0969\u0968\u0967\u0966", "\u0CEF\u0CEE\u0CED\u0CEC\u0CEB\u0CEA\u0CE9\u0CE8\u0CE7\u0CE6", "12345", "5876543210", "+91 12", "98765abc10", ""];
   it("on phone numbers", () => { for (const p of PHONES) expect(normPhone(p), p).toBe(server.normPhone(p)); });
-  it("on emails", () => { for (const e of ["a@b.co", "a.b+c@mail.example.in", "a@b", "a b@c.com", "a@-b.com", "a@b..com", "@b.com"]) expect(rules.email!(e) === true, e).toBe(server.normEmail(e) !== null); });
+  it("on emails", () => { for (const e of ["a@b.co", "a.b+c@mail.example.in", "a@b", "a b@c.com", "a@-b.com", "a@b..com", "@b.com", "name.@gmail.com", ".name@gmail.com", "a..b@gmail.com"]) expect(rules.email!(e) === true, e).toBe(server.normEmail(e) !== null); });
   it("on what is required", () => {
     const base = { name: "Asha", phone: "", email: "", company: "", problem: "" };
     for (const [variant, areas] of Object.entries(AREAS)) for (const area of areas) for (const v of [base, { ...base, phone: "9876543210" }, { ...base, email: "a@b.co" }, { ...base, phone: "12" }, { ...base, phone: "9876543210", email: "a@b" }]) {
@@ -89,6 +93,42 @@ describe("articles", () => {
     for (const a of articles) for (const r of relatedTo(a)) inbound.set(r.slug, inbound.get(r.slug)! + 1);
     for (const [s, n] of inbound) expect(n, s).toBeGreaterThanOrEqual(2);
   });
+  it("give every heading its own contents link", () => {
+    for (const s of ["What does it cost?", "GST: 18%", "C++ & C#", "???", " A  b "]) expect(slugify(s)).toBe(pageSlug(s));
+    const s = (h: string) => ({ h, blocks: [{ t: "p", x: "Text." }] });
+    const a = (...hs: string[]) => ({ slug: "a-b", audience: "student", cluster: "C", title: "T", seo: "S", description: "d".repeat(80), query: "q", updated: "2026-12-22", course: null, service: null, hold: null,
+      intro: ["x"], takeaways: ["a", "b", "c"], sections: hs.map(s), faq: [["q", "a"], ["r", "b"]], sources: [], related: [] });
+    const bad = (...hs: string[]) => check(a(...hs), { routes: new Set(), courses: new Set() });
+    expect(bad("One", "Two", "Three")).toEqual([]);
+    for (const h of ["one!", "???", "FAQ", "Sources", "Contact"]) expect(bad("One", "Two", h), h).toHaveLength(1);
+  });
+  it("show links and code inside bold, and bold inside links", () => {
+    const html = (text: string) => renderToStaticMarkup(createElement(Rich, { text }));
+    expect(html("**[A b](https://x.in/2027/):** closed")).toBe('<strong><a href="https://x.in/2027/" rel="noopener">A b</a>:</strong> closed');
+    expect(html("**Use `x`**")).toBe("<strong>Use <code>x</code></strong>");
+    expect(html("[**A** b](https://x.in/)")).toBe('<a href="https://x.in/" rel="noopener"><strong>A</strong> b</a>');
+    expect(html("`**kwargs`")).toBe("<code>**kwargs</code>");
+    expect(plain("**[A b](https://x.in/):** closed")).toBe("A b: closed");
+  });
+  it("never show link markup, in captions or anywhere else on the page", () => {
+    const g = articles.find((a) => a.sections.length > 1)!;
+    const table = { t: "table" as const, head: ["A", "B"], rows: [["1", "2"]], caption: "From [the price page](https://x.in/p/), which says **more**." };
+    const html = renderToStaticMarkup(createElement(Article, { g: { ...g, sections: [{ h: "Prices", blocks: [table] }] } }));
+    expect(html).toContain('<div class="cap">From <a href="https://x.in/p/" rel="noopener">the price page</a>, which says <strong>more</strong>.</div>');
+    expect(html).toContain('aria-label="From the price page, which says more."');
+    for (const a of articles) expect(renderToStaticMarkup(createElement(Article, { g: a })).replace(/<pre[\s\S]*?<\/pre>/g, "").match(/\]\((?:https?:|\/)[^)]*\)/), a.slug).toBeNull();
+  });
+  it("need a real date", () => {
+    const ok = { slug: "a-b", audience: "student", cluster: "C", title: "T", seo: "S", description: "d".repeat(80), query: "q", course: null, service: null, hold: null,
+      intro: ["x"], takeaways: ["a", "b", "c"], sections: ["One", "Two", "Three"].map((h) => ({ h, blocks: [{ t: "p", x: "Text." }] })), faq: [["q", "a"], ["r", "b"]], sources: [], related: [] };
+    const bad = (updated: string) => check({ ...ok, updated }, { routes: new Set(), courses: new Set() });
+    for (const d of ["2026-12-22", "2028-02-29"]) expect(bad(d), d).toEqual([]);
+    for (const d of ["2027-13-45", "2027-02-31", "2027-02-29", "2027-00-10", "22-12-2026"]) expect(bad(d), d).toHaveLength(1);
+  });
+  it("show a link to an article that is not live as words, whatever follows the address", () => {
+    const path = (a: { slug: string; audience: string }) => `/${a.audience === "business" ? "business-guides" : "guides"}/${a.slug}/`;
+    for (const a of index) for (const end of ["", "#faq", "?from=x", "?from=x#faq"]) expect(isLive(path(a) + end), a.slug + end).toBe(a.released);
+  });
   it("release a few at a time", () => {
     const a = Array.from({ length: 7 }, (_, i) => ({ slug: `s${i}`, hold: i === 6 ? "waiting" : null, updated: "2026-12-22", intro: [], takeaways: [], sections: [], faq: [] }));
     const rel = { launchDate: "2027-01-10", initial: 2, perWeek: 2, order: a.map((x) => x.slug) };
@@ -142,6 +182,8 @@ describe("typing cost", () => {
     expect(c).toEqual({ hoursMonth: 52, hoursYear: 624, costMonth: 7800, costYear: 93600 });
     expect(fmtRupees(c.costYear)).toBe("Rs 93,600");
     expect(typingText(t, c)).toContain("52 hours and Rs 7,800 a month");
+    expect(typingText({ ...t, rate: 62.5 }, typingCost({ ...t, rate: 62.5 })!)).toContain("At Rs 62.5 an hour that is about 52 hours and Rs 3,250 a month");
+    expect(fmtRate(1234.567)).toBe("Rs 1,234.57");
   });
   it("shows nothing until all four numbers make sense", () => {
     for (const x of [{ perDay: 0 }, { minutes: 0 }, { days: 32 }, { rate: Number.NaN }, { minutes: 601 }]) expect(typingCost({ perDay: 1, minutes: 1, days: 1, rate: 1, ...x })).toBeNull();
@@ -154,8 +196,35 @@ describe("leads dashboard", () => {
     for (const q of ["98765 43210", "098765-43210", "+91 98765 43210", "919876543210", "43210", "+91 98765", "asha", "ABCDEF"]) expect(found(l, q), q).toBe(true);
     for (const q of ["98765 43211", "ravi"]) expect(found(l, q), q).toBe(false);
   });
+  it("keeps what was typed while a save was running", () => {
+    expect(unsaved({ notes: "called", owner: "Asha" }, { notes: "called" })).toEqual({ owner: "Asha" });
+    expect(unsaved({ notes: "called twice" }, { notes: "called" })).toEqual({ notes: "called twice" });
+    expect(unsaved({ notes: "" }, { notes: "" })).toEqual({});
+  });
   it("can't be made to add recipients to a mail link", () => {
     expect(mailLink("a?bcc=x&body=y@evil.com")).toBe("mailto:a%3Fbcc%3Dx%26body%3Dy@evil.com");
     expect(mailLink("a.b@c.in")).toBe("mailto:a.b@c.in");
+  });
+});
+
+// Edge cases found in the review of 23 Dec 2026.
+import { percent } from "../src/lib/rules";
+describe("review fixes", () => {
+  it("never shows NaN or more than 100 percent", () => {
+    expect(percent(3, 0)).toBe(0);
+    expect(percent(0, 0)).toBe(0);
+    expect(percent(30, 20)).toBe(100);
+    expect(percent(7, 20)).toBe(35);
+    expect(percent(Number.NaN, 20)).toBe(0);
+  });
+  it.each(["\uff0b971 50 123 4567", "\u1049\u1048\u1047\u1046\u1045\u1044\u1043\u1042\u1041\u1040", "+91 98765 43210", "080 41234567", "12345", "+91 12345"])(
+    "reads %s the same way as the server", (typed) => expect(normPhone(typed)).toBe(server.normPhone(typed)));
+  it("has lessons, practice and a timed mock for every course, so no page is empty", () => {
+    for (const c of data.courses) {
+      expect(c.lessons.length).toBeGreaterThan(0);
+      expect(c.practice.length).toBeGreaterThan(0);
+      expect(c.mock.questions.length).toBeGreaterThan(0);
+      expect(c.mock.minutes).toBeGreaterThan(0);
+    }
   });
 });

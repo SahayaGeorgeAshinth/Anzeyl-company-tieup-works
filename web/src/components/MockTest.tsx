@@ -3,8 +3,9 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from "react"
 import Link from "next/link";
 import { api } from "@/lib/api";
 import { track } from "@/lib/visitor";
+import { percent } from "@/lib/rules";
 import type { MockQuestion } from "@/lib/content";
-import { clearAttempt, loadAttempt, saveAttempt, secondsLeft, timeNote, type Attempt, type Result } from "./mockAttempt";
+import { clearAttempt, loadAttempt, saveAttempt, saveState, secondsLeft, timeNote, type Attempt, type Result } from "./mockAttempt";
 
 // "timeup" is time over with nothing submitted yet: answers are locked and the student decides when to try again.
 type Phase = "ready" | "running" | "sending" | "timeup" | "done";
@@ -24,7 +25,7 @@ export function MockTest({ slug, course, minutes, questions, children }: { slug:
   const focusOn = useRef<HTMLElement>(null);
   const next = encodeURIComponent(`/mock-tests/${slug}/`);
   const keep = useCallback((a: Attempt) => { attempt.current = a; saveAttempt(slug, a); }, [slug]);
-  const send = useCallback((a: Attempt) => api<Result>(`/mock/${slug}/submit`, { body: { answers: a.answers, seconds: a.seconds } }), [slug]);
+  const send = useCallback((a: Attempt) => api<Result>(`/mock/${slug}/submit`, { body: { answers: a.answers, seconds: a.seconds, started: a.started } }), [slug]);
 
   const submit = useCallback(async () => {
     if (busy.current) return;
@@ -36,7 +37,7 @@ export function MockTest({ slug, course, minutes, questions, children }: { slug:
     busy.current = false;
     if (r.ok) {
       keep({ ...a, result: r.data });
-      setResult(r.data); setPhase("done");
+      setResult(r.data); setSaving(saveState(r.data, signedIn())); setPhase("done");
       track("tool_used", { tool: "mock_test", page: location.pathname });
       return;
     }
@@ -54,9 +55,11 @@ export function MockTest({ slug, course, minutes, questions, children }: { slug:
     busy.current = true; setSaving("busy");
     const a = attempt.current;
     const r = await send(a);
+    // "Take the test again" was pressed meanwhile, so this reply is about an old attempt and must not touch the new one.
+    if (attempt.current !== a) return;
     busy.current = false;
     if (r.ok) { keep({ ...a, result: r.data }); setResult(r.data); }
-    setSaving(r.ok ? "" : "failed");
+    setSaving(r.ok ? saveState(r.data, signedIn()) : "failed");
   }, [keep, send]);
 
   // Pick up where this tab left off: a finished result, a running test, or one whose time ran out while away.
@@ -120,6 +123,7 @@ export function MockTest({ slug, course, minutes, questions, children }: { slug:
   const again = () => {
     clearAttempt(slug);
     attempt.current = { started: 0, answers: {} };
+    busy.current = false; // A save still on its way belongs to the old attempt and must not block this one.
     setAnswers({}); setResult(null); setErr(null); setConfirming(false); setSaving(""); setLeft(minutes * 60); setPhase("ready");
   };
   const pick = (id: string, i: number) => {
@@ -145,7 +149,7 @@ export function MockTest({ slug, course, minutes, questions, children }: { slug:
     <div className="quiz">
       <section className="score" ref={focusOn} tabIndex={-1} aria-label="Your result">
         <div className="big">{result.score}/{result.total}</div>
-        <div><h2>{Math.round((result.score / result.total) * 100)}%</h2><p>{result.saved ? "Saved to your dashboard. " : ""}Review each question below.</p></div>
+        <div><h2>{percent(result.score, result.total)}%</h2><p>{result.saved ? "Saved to your dashboard. " : ""}Review each question below.</p></div>
       </section>
       {questions.map((q, n) => {
         const r = result.review.find((x) => x.id === q.id);
@@ -166,8 +170,9 @@ export function MockTest({ slug, course, minutes, questions, children }: { slug:
           {saving === "busy" ? <p role="status">Saving your score.</p> : <>
             <p>{saving === "failed" ? "We couldn't save it just now. Your result is still here in this tab." : "Create a free account to save this score to your dashboard. You come straight back here."}</p>
             <p className="qacts">
-              {saving === "failed" && <button className="btn pri" type="button" onClick={() => void saveScore()}>Try saving again</button>}
-              <Link className={saving === "failed" ? "btn gh" : "btn pri"} href={`/signup/?next=${next}`}>Create a free account</Link>
+              {saving === "failed"
+                ? <button className="btn pri" type="button" onClick={() => void saveScore()}>Try saving again</button>
+                : <Link className="btn pri" href={`/signup/?next=${next}`}>Create a free account</Link>}
               <Link className="btn gh" href={`/login/?next=${next}`}>Log in</Link>
             </p>
           </>}

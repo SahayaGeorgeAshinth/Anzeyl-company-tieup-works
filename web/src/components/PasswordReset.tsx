@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState, type FormEvent } from "react";
 import Link from "next/link";
+import { setAddress } from "@/lib/address";
 import { api } from "@/lib/api";
 import { checkField } from "@/lib/rules";
 import { NoScript, useReady } from "./FormParts";
@@ -59,11 +60,19 @@ export function ResetForm() {
   const [show, setShow] = useState(false);
 
   useEffect(() => {
-    const t = new URLSearchParams(location.hash.slice(1)).get("t") ?? "";
-    // In development React runs this twice, and by the second run the address is already clean.
-    setToken((p) => p || t);
-    // Take the token out of the address bar and history once read.
-    if (t) history.replaceState(null, "", location.pathname);
+    const read = () => {
+      const t = new URLSearchParams(location.hash.slice(1)).get("t") ?? "";
+      // In development React runs this twice, and by the second run the address is already clean.
+      setToken((p) => t || p || "");
+      if (!t) return;
+      setErr(""); setMsg("");
+      // Take the token out of the address bar and history once read.
+      setAddress(location.pathname);
+    };
+    read();
+    // A newer link opened in this same tab changes only the part after #, so the page doesn't load again.
+    window.addEventListener("hashchange", read);
+    return () => window.removeEventListener("hashchange", read);
   }, []);
 
   async function submit(e: FormEvent<HTMLFormElement>) {

@@ -1,0 +1,691 @@
+{
+  "slug": "sql-interview-questions-freshers",
+  "audience": "student",
+  "cluster": "Interview practice",
+  "title": "SQL interview questions for freshers on one small dataset",
+  "seo": "SQL Interview Questions for Freshers, With Data",
+  "description": "One dataset script and 25 SQL interview tasks on grouping, subqueries, window functions and ranking, with tested output and what to say.",
+  "query": "sql interview questions for freshers",
+  "course": "data-analytics",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "Fresher SQL interviews keep returning to the same few skills: GROUP BY with HAVING, NULLs, subqueries such as the second highest salary, window functions for running totals and ranking, and finding duplicates. The best way to prepare is to run every question on one small dataset, so you can check your own answers. Below is a dataset script and 25 tasks, each run on SQLite 3.45.1 with the real output and a short explanation you can say out loud.",
+    "Every answer below is printed exactly as SQLite returned it, so you can run the same query and check yourself."
+  ],
+  "takeaways": [
+    "All 25 tasks were run on SQLite 3.45.1. The output shown is the real output.",
+    "COUNT(column) skips NULLs, salary + NULL is NULL, and NOT IN with a NULL in the subquery returns nothing.",
+    "OFFSET skips rows, not values. Use DISTINCT or DENSE_RANK for the Nth highest salary.",
+    "A running total over a date with ties needs a ROWS frame and a tie-break column.",
+    "Say how you handle NULLs and ties before you write the query, and predict the row count."
+  ],
+  "sections": [
+    {
+      "h": "The dataset: one script, two tables",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Every task uses this script. It makes an Example company with 12 employees and 13 sales. The names and figures are invented. Five details are planted on purpose to test the usual traps: tied salaries (85,000 twice and 52,000 twice), missing bonuses, one employee with no department, one sale with no salesperson, and one sale entered twice."
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "CREATE TABLE employees (\n  id        INTEGER PRIMARY KEY,\n  name      TEXT NOT NULL,\n  dept      TEXT,\n  city      TEXT NOT NULL,\n  salary    INTEGER NOT NULL,\n  bonus     INTEGER,\n  join_date TEXT NOT NULL\n);\n\nINSERT INTO employees VALUES\n  (1,  'Asha',    'Engineering', 'Bengaluru', 85000, 5000,  '2022-07-11'),\n  (2,  'Ravi',    'Engineering', 'Chennai',   72000, NULL,  '2023-01-16'),\n  (3,  'Meena',   'Sales',       'Bengaluru', 48000, 8000,  '2021-03-01'),\n  (4,  'Karthik', 'Sales',       'Hyderabad', 52000, 6000,  '2022-11-21'),\n  (5,  'Fatima',  'Engineering', 'Bengaluru', 85000, 4000,  '2020-09-14'),\n  (6,  'Joseph',  'HR',          'Chennai',   45000, NULL,  '2023-06-05'),\n  (7,  'Divya',   'Sales',       'Chennai',   52000, NULL,  '2024-02-12'),\n  (8,  'Arjun',   'Engineering', 'Hyderabad', 98000, 10000, '2019-12-02'),\n  (9,  'Sneha',   'HR',          'Bengaluru', 50000, 2000,  '2021-08-23'),\n  (10, 'Imran',   'Support',     'Hyderabad', 30000, NULL,  '2024-07-01'),\n  (11, 'Lakshmi', 'Support',     'Chennai',   32000, 1500,  '2023-10-09'),\n  (12, 'Rahul',   NULL,          'Bengaluru', 28000, NULL,  '2026-11-04');\n\nCREATE TABLE sales (\n  id        INTEGER PRIMARY KEY,\n  emp_id    INTEGER,\n  sale_date TEXT NOT NULL,\n  amount    INTEGER NOT NULL\n);\n\nINSERT INTO sales VALUES\n  (1,  3,    '2026-01-05', 12000),\n  (2,  4,    '2026-01-09', 8000),\n  (3,  3,    '2026-01-20', 5000),\n  (4,  7,    '2026-02-02', 15000),\n  (5,  4,    '2026-02-14', 9000),\n  (6,  4,    '2026-02-14', 9000),\n  (7,  3,    '2026-02-25', 7000),\n  (8,  7,    '2026-03-03', 4000),\n  (9,  3,    '2026-03-18', 11000),\n  (10, 4,    '2026-03-28', 6000),\n  (11, 7,    '2026-04-08', 13000),\n  (12, 3,    '2026-04-15', 3000),\n  (13, NULL, '2026-04-20', 2500);",
+          "caption": "Dataset script: paste into any SQLite tool"
+        },
+        {
+          "t": "p",
+          "x": "To run it with nothing to install, save the script as `dataset.sql` and this file next to it as `practice.py`, then run `python3 practice.py`. Python's built-in sqlite3 module is enough. Change the query line to try each task."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import sqlite3\n\ncon = sqlite3.connect(\":memory:\")\nwith open(\"dataset.sql\") as f:\n    con.executescript(f.read())\n\nquery = \"SELECT dept, COUNT(*) FROM employees GROUP BY dept ORDER BY dept\"\nfor row in con.execute(query):\n    print(row)\nprint(sqlite3.sqlite_version)",
+          "caption": "practice.py"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "(None, 1)\n('Engineering', 4)\n('HR', 2)\n('Sales', 3)\n('Support', 2)\n3.45.1",
+          "caption": "Output on Python 3.13.18 with SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "The first row shows that SQLite puts NULL before other values when sorting in ascending order. Each task below was run on a fresh copy of this dataset, so the DELETE in task 25 does not change any other answer."
+        }
+      ]
+    },
+    {
+      "h": "Grouping, counting and NULLs (tasks 1 to 8)",
+      "blocks": [
+        {
+          "t": "h3",
+          "x": "1. Headcount in each department"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT dept, COUNT(*) AS headcount\nFROM employees\nGROUP BY dept\nORDER BY headcount DESC, dept;",
+          "caption": "Task 1"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "dept         headcount\n-----------  ---------\nEngineering  4\nSales        3\nHR           2\nSupport      2\nNULL         1",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"I group the rows by department and count the rows in each group. COUNT(*) counts rows, so the person with no department still appears, as one NULL group.\" **Trap:** people expect the NULL row to vanish. The [SQLite SELECT page](https://www.sqlite.org/lang_select.html) says that for grouping, \"NULL values are considered equal\", so all NULLs land in one group. Rahul is an Example new joiner with no department yet."
+        },
+        {
+          "t": "h3",
+          "x": "2. COUNT(*), COUNT(column) and COUNT(DISTINCT)"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT COUNT(*)             AS all_rows,\n       COUNT(bonus)         AS with_bonus,\n       COUNT(dept)          AS with_dept,\n       COUNT(DISTINCT dept) AS departments\nFROM employees;",
+          "caption": "Task 2"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "all_rows  with_bonus  with_dept  departments\n--------  ----------  ---------  -----------\n12        7           11         4",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"COUNT(*) counts rows. COUNT(bonus) counts only rows where bonus is not NULL. COUNT(DISTINCT dept) counts different departments and ignores NULL.\" **Trap:** assuming COUNT(bonus) is the same as COUNT(*). Here it is 7, not 12, because five people have no bonus."
+        },
+        {
+          "t": "h3",
+          "x": "3. Average salary by department"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT dept, ROUND(AVG(salary), 1) AS avg_salary\nFROM employees\nWHERE dept IS NOT NULL\nGROUP BY dept\nORDER BY avg_salary DESC;",
+          "caption": "Task 3"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "dept         avg_salary\n-----------  ----------\nEngineering  85000.0\nSales        50666.7\nHR           47500.0\nSupport      31000.0",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"I remove the person with no department in WHERE, group the rest, take the average and round it to one decimal, highest first.\" Sales is 1,52,000 divided by 3 people, which is 50,666.67, shown as 50666.7."
+        },
+        {
+          "t": "h3",
+          "x": "4. Departments with more than 2 people"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT dept, COUNT(*) AS headcount\nFROM employees\nGROUP BY dept\nHAVING COUNT(*) > 2;",
+          "caption": "Task 4"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "dept         headcount\n-----------  ---------\nEngineering  4\nSales        3",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"WHERE filters rows before grouping. HAVING filters groups after grouping. A count only exists after grouping, so the condition goes in HAVING.\" **Trap:** writing `WHERE COUNT(*) > 2`. SQLite 3.45.1 stops with `misuse of aggregate: COUNT()`."
+        },
+        {
+          "t": "h3",
+          "x": "5. WHERE and HAVING in one query"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT city, SUM(salary) AS salary_bill\nFROM employees\nWHERE join_date < '2023-01-01'\nGROUP BY city\nHAVING SUM(salary) > 150000\nORDER BY salary_bill DESC;",
+          "caption": "Task 5"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "city       salary_bill\n---------  -----------\nBengaluru  268000",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"WHERE first keeps only people who joined before 2023. Then I group by city, and HAVING keeps cities whose salary bill is above 1,50,000.\" Chennai disappears at the WHERE step, because nobody there joined before 2023. Hyderabad's bill is exactly 1,50,000, which is not more than 1,50,000, so HAVING drops it. The dates compare correctly as text only because they are written year first, as YYYY-MM-DD."
+        },
+        {
+          "t": "h3",
+          "x": "6. Salary plus bonus when bonus can be NULL"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT name, salary, bonus,\n       salary + bonus              AS wrong_total,\n       salary + COALESCE(bonus, 0) AS total\nFROM employees\nWHERE dept = 'Engineering'\nORDER BY id;",
+          "caption": "Task 6"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "name    salary  bonus  wrong_total  total\n------  ------  -----  -----------  ------\nAsha    85000   5000   90000        90000\nRavi    72000   NULL   NULL         72000\nFatima  85000   4000   89000        89000\nArjun   98000   10000  108000       108000",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"Any arithmetic with NULL gives NULL, so Ravi's total disappears in the plain sum. COALESCE replaces a NULL bonus with 0.\" **Trap:** the `wrong_total` column. Interviewers ask this to see if you know that NULL means unknown, not zero."
+        },
+        {
+          "t": "h3",
+          "x": "7. Salary bands with CASE"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT CASE\n         WHEN salary < 40000 THEN '1. below 40k'\n         WHEN salary < 70000 THEN '2. 40k to 69,999'\n         ELSE '3. 70k and above'\n       END AS band,\n       COUNT(*) AS people\nFROM employees\nGROUP BY band\nORDER BY band;",
+          "caption": "Task 7"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "band              people\n----------------  ------\n1. below 40k      3\n2. 40k to 69,999  5\n3. 70k and above  4",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"CASE gives each row a band, then I group by that band. I start the labels with a number so they sort in the right order.\" CASE checks conditions from the top and stops at the first true one, so `salary < 70000` only sees salaries of 40,000 or more. If your database refuses the alias `band` in GROUP BY, repeat the whole CASE expression there."
+        },
+        {
+          "t": "h3",
+          "x": "8. Sales total for each month"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT substr(sale_date, 1, 7) AS month,\n       COUNT(*)    AS sales,\n       SUM(amount) AS total\nFROM sales\nGROUP BY month\nORDER BY month;",
+          "caption": "Task 8"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "month    sales  total\n-------  -----  -----\n2026-01  3      25000\n2026-02  4      40000\n2026-03  3      21000\n2026-04  3      18500",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"The dates are stored as text in YYYY-MM-DD form, so the first 7 characters are the year and month. I group on that.\" April's 18,500 includes the Example walk-in sale that has no salesperson. In MySQL or PostgreSQL you would normally store a real DATE column and use that database's own date functions, so check its documentation before you copy this line."
+        }
+      ]
+    },
+    {
+      "h": "Subqueries and CTEs (tasks 9 to 15)",
+      "blocks": [
+        {
+          "t": "h3",
+          "x": "9. Second highest salary"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT MAX(salary) AS second_highest\nFROM employees\nWHERE salary < (SELECT MAX(salary) FROM employees);",
+          "caption": "Task 9"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "second_highest\n--------------\n85000",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"The inner query finds the top salary, 98,000. The outer query takes the biggest salary that is below it.\" This works even with ties: 85,000 appears twice, but MAX returns the value once."
+        },
+        {
+          "t": "h3",
+          "x": "10. Third highest salary with LIMIT and OFFSET"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT salary AS wrong_third FROM employees\nORDER BY salary DESC LIMIT 1 OFFSET 2;\n\nSELECT DISTINCT salary AS third_highest FROM employees\nORDER BY salary DESC LIMIT 1 OFFSET 2;",
+          "caption": "Task 10"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "wrong_third\n-----------\n85000\n\nthird_highest\n-------------\n72000",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"OFFSET skips rows, not values. 85,000 appears twice, so the third row is still 85,000. I take DISTINCT salaries first, then skip two.\" The [SQLite SELECT page](https://www.sqlite.org/lang_select.html) also advises writing `LIMIT 1 OFFSET 2` with the OFFSET keyword rather than the comma form `LIMIT 2, 1`, because the comma form puts the numbers in the reverse order."
+        },
+        {
+          "t": "h3",
+          "x": "11. Employees paid more than their department average"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT e.name, e.dept, e.salary\nFROM employees AS e\nWHERE e.salary > (SELECT AVG(x.salary)\n                  FROM employees AS x\n                  WHERE x.dept = e.dept)\nORDER BY e.dept, e.salary DESC;",
+          "caption": "Task 11"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "name     dept         salary\n-------  -----------  ------\nArjun    Engineering  98000\nSneha    HR           50000\nKarthik  Sales        52000\nDivya    Sales        52000\nLakshmi  Support      32000",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"For each employee e, the inner query works out the average salary of e's own department. This is a correlated subquery, because it uses a column from the outer row and runs again for every row.\" Asha and Fatima earn exactly the Engineering average of 85,000, so they are not above it. Rahul has no department, so that row's comparison is unknown and the row is left out."
+        },
+        {
+          "t": "h3",
+          "x": "12. Highest paid person in each city, ties included"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT city, name, MAX(salary) AS salary\nFROM employees\nGROUP BY city\nORDER BY city;\n\nSELECT city, name, salary\nFROM employees\nWHERE (city, salary) IN (SELECT city, MAX(salary)\n                         FROM employees\n                         GROUP BY city)\nORDER BY city, name;",
+          "caption": "Task 12"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "city       name   salary\n---------  -----  ------\nBengaluru  Asha   85000\nChennai    Ravi   72000\nHyderabad  Arjun  98000\n\ncity       name    salary\n---------  ------  ------\nBengaluru  Asha    85000\nBengaluru  Fatima  85000\nChennai    Ravi    72000\nHyderabad  Arjun   98000",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"I find each city's top salary in a subquery. Then I return everyone whose city and salary both match, so ties are kept.\" The first query is the trap. SQLite allows `name` without grouping on it, and the [SQLite SELECT page](https://www.sqlite.org/lang_select.html) says it then takes the value from a row that has the maximum, but with a tie \"the choice is arbitrary\". Here it showed Asha and missed Fatima, and nothing says the next run or another SQLite version will pick the same person. MySQL rejects that query by default: its [GROUP BY handling page](https://dev.mysql.com/doc/refman/8.4/en/group-by-handling.html) says ONLY_FULL_GROUP_BY is on by default and refuses non-grouped columns like this."
+        },
+        {
+          "t": "h3",
+          "x": "13. Employees with no sales: NOT IN versus NOT EXISTS"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT\n  (SELECT COUNT(*) FROM employees\n   WHERE id NOT IN (SELECT emp_id FROM sales)) AS not_in,\n  (SELECT COUNT(*) FROM employees\n   WHERE id NOT IN (SELECT emp_id FROM sales\n                    WHERE emp_id IS NOT NULL)) AS not_in_fixed,\n  (SELECT COUNT(*) FROM employees AS e\n   WHERE NOT EXISTS (SELECT 1 FROM sales AS s\n                     WHERE s.emp_id = e.id)) AS not_exists;",
+          "caption": "Task 13"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "not_in  not_in_fixed  not_exists\n------  ------------  ----------\n0       9             9",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"One sale has no salesperson, so the subquery returns a NULL. `id NOT IN (3, 4, 7, NULL)` can never be true, so NOT IN returns nothing. NOT EXISTS checks each employee on its own and is not affected.\" The [PostgreSQL documentation](https://www.postgresql.org/docs/19/functions-subquery.html) says the same: with a NULL on the right-hand side and no match, the result of NOT IN \"will be null, not true\". Either filter out NULLs in the subquery or use NOT EXISTS. The right answer is 9: twelve employees minus three salespeople."
+        },
+        {
+          "t": "h3",
+          "x": "14. Department with the biggest salary bill"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT dept, SUM(salary) AS salary_bill\nFROM employees\nGROUP BY dept\nHAVING SUM(salary) = (SELECT MAX(bill)\n                      FROM (SELECT SUM(salary) AS bill\n                            FROM employees\n                            GROUP BY dept));",
+          "caption": "Task 14"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "dept         salary_bill\n-----------  -----------\nEngineering  340000",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"The innermost query makes one total per department, the middle one takes the biggest, and HAVING keeps the department that matches it.\" Comparing with `= MAX` keeps ties if two departments have the same bill. `ORDER BY salary_bill DESC LIMIT 1` would quietly keep only one."
+        },
+        {
+          "t": "h3",
+          "x": "15. Salespeople above the average sales total, with a CTE"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "WITH per_person AS (\n  SELECT emp_id, SUM(amount) AS total\n  FROM sales\n  WHERE emp_id IS NOT NULL\n  GROUP BY emp_id\n)\nSELECT e.name, p.total\nFROM per_person AS p\nJOIN employees AS e ON e.id = p.emp_id\nWHERE p.total > (SELECT AVG(total) FROM per_person)\nORDER BY p.total DESC;",
+          "caption": "Task 15"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "name   total\n-----  -----\nMeena  38000",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"The CTE `per_person` is a named result I can use like a table. I use it twice: once for each person's total and once for the average of those totals.\" The totals are 38,000, 32,000 and 32,000, so the average is 34,000 and only Meena is above it. This is the only join on this page, used just to fetch names. For join practice, see the [SQL joins practice questions](/guides/sql-joins-practice-questions/)."
+        }
+      ]
+    },
+    {
+      "h": "Window functions and ranking (tasks 16 to 23)",
+      "blocks": [
+        {
+          "t": "h3",
+          "x": "16. ROW_NUMBER, RANK and DENSE_RANK side by side"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT name, salary,\n       ROW_NUMBER() OVER (ORDER BY salary DESC, id) AS row_num,\n       RANK()       OVER (ORDER BY salary DESC)     AS rnk,\n       DENSE_RANK() OVER (ORDER BY salary DESC)     AS dense_rnk\nFROM employees\nORDER BY salary DESC, id\nLIMIT 7;",
+          "caption": "Task 16"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "name     salary  row_num  rnk  dense_rnk\n-------  ------  -------  ---  ---------\nArjun    98000   1        1    1\nAsha     85000   2        2    2\nFatima   85000   3        2    2\nRavi     72000   4        4    3\nKarthik  52000   5        5    4\nDivya    52000   6        5    4\nSneha    50000   7        7    5",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"ROW_NUMBER never repeats. RANK gives ties the same number and then skips, so after two 2s comes 4. DENSE_RANK gives ties the same number and does not skip.\" These match the definitions on the [SQLite window functions page](https://www.sqlite.org/windowfunctions.html). I added `id` to ROW_NUMBER's ORDER BY so the order of tied rows is fixed and the result is the same every time."
+        },
+        {
+          "t": "h3",
+          "x": "17. Top 2 salaries in each department"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT dept, name, salary\nFROM (SELECT dept, name, salary,\n             DENSE_RANK() OVER (PARTITION BY dept ORDER BY salary DESC) AS r\n      FROM employees\n      WHERE dept IS NOT NULL)\nWHERE r <= 2\nORDER BY dept, salary DESC, name;",
+          "caption": "Task 17"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "dept         name     salary\n-----------  -------  ------\nEngineering  Arjun    98000\nEngineering  Asha     85000\nEngineering  Fatima   85000\nHR           Sneha    50000\nHR           Joseph   45000\nSales        Divya    52000\nSales        Karthik  52000\nSales        Meena    48000\nSupport      Lakshmi  32000\nSupport      Imran    30000",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"I cannot filter on a window function in the same query's WHERE, so I rank in a subquery and filter outside it.\" In the same query, SQLite 3.45.1 stops with `misuse of window function DENSE_RANK()`. With DENSE_RANK, a tie gives more than two rows: Engineering and Sales show three people each. Ask the interviewer which they want. For exactly two rows, use ROW_NUMBER with a tie-break such as `id`."
+        },
+        {
+          "t": "h3",
+          "x": "18. Running total of sales by date"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT id, sale_date, amount,\n       SUM(amount) OVER (ORDER BY sale_date) AS running_total\nFROM sales\nWHERE sale_date < '2026-03-01'\nORDER BY sale_date, id;",
+          "caption": "Task 18"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "id  sale_date   amount  running_total\n--  ----------  ------  -------------\n1   2026-01-05  12000   12000\n2   2026-01-09  8000    20000\n3   2026-01-20  5000    25000\n4   2026-02-02  15000   40000\n5   2026-02-14  9000    58000\n6   2026-02-14  9000    58000\n7   2026-02-25  7000    65000",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"SUM with OVER and ORDER BY adds up every sale so far.\" **Trap:** sales 5 and 6 are on the same date, so both show 58,000, not 49,000 then 58,000. The [SQLite window functions page](https://www.sqlite.org/windowfunctions.html) says the default frame reads up to \"the current row and its peers\", and rows with the same date are peers."
+        },
+        {
+          "t": "h3",
+          "x": "19. Running total, one row at a time"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT id, sale_date, amount,\n       SUM(amount) OVER (ORDER BY sale_date, id\n                         ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS running_total\nFROM sales\nWHERE sale_date < '2026-03-01'\nORDER BY sale_date, id;",
+          "caption": "Task 19"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "id  sale_date   amount  running_total\n--  ----------  ------  -------------\n1   2026-01-05  12000   12000\n2   2026-01-09  8000    20000\n3   2026-01-20  5000    25000\n4   2026-02-02  15000   40000\n5   2026-02-14  9000    49000\n6   2026-02-14  9000    58000\n7   2026-02-25  7000    65000",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"I add id as a tie-break and use a ROWS frame, so the total grows one row at a time.\" Now sale 5 shows 49,000 and sale 6 shows 58,000. If an interviewer asks for a running total, mention this difference. It shows you have used window functions on real data."
+        },
+        {
+          "t": "h3",
+          "x": "20. Each person's share of the department salary bill"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT dept, name, salary,\n       ROUND(100.0 * salary / SUM(salary) OVER (PARTITION BY dept), 1) AS pct_of_dept,\n       salary / SUM(salary) OVER (PARTITION BY dept) AS integer_division\nFROM employees\nWHERE dept IN ('Sales', 'HR')\nORDER BY dept, salary DESC, name;",
+          "caption": "Task 20"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "dept   name     salary  pct_of_dept  integer_division\n-----  -------  ------  -----------  ----------------\nHR     Sneha    50000   52.6         0\nHR     Joseph   45000   47.4         0\nSales  Divya    52000   34.2         0\nSales  Karthik  52000   34.2         0\nSales  Meena    48000   31.6         0",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"SUM OVER PARTITION BY dept puts the department total on every row without collapsing the rows, so I can divide each salary by it.\" **Trap:** the last column. In SQLite, a whole number divided by a whole number gives a whole number, so 50,000 divided by 95,000 becomes 0. Writing `100.0` makes the division decimal, and it is a safe habit in any database."
+        },
+        {
+          "t": "h3",
+          "x": "21. Month on month change with LAG"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "WITH monthly AS (\n  SELECT substr(sale_date, 1, 7) AS month, SUM(amount) AS total\n  FROM sales\n  GROUP BY month\n)\nSELECT month, total,\n       LAG(total) OVER (ORDER BY month)         AS previous,\n       total - LAG(total) OVER (ORDER BY month) AS change\nFROM monthly\nORDER BY month;",
+          "caption": "Task 21"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "month    total  previous  change\n-------  -----  --------  ------\n2026-01  25000  NULL      NULL\n2026-02  40000  25000     15000\n2026-03  21000  40000     -19000\n2026-04  18500  21000     -2500",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"I total each month in a CTE, then LAG brings the previous month's total onto the current row so I can subtract.\" January has no previous row, so LAG gives NULL, as the [SQLite window functions page](https://www.sqlite.org/windowfunctions.html) describes, and the change is NULL too."
+        },
+        {
+          "t": "h3",
+          "x": "22. Each salesperson's previous sale"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT emp_id, sale_date, amount,\n       LAG(amount) OVER (PARTITION BY emp_id ORDER BY sale_date, id) AS previous_amount\nFROM sales\nWHERE emp_id = 3\nORDER BY sale_date;",
+          "caption": "Task 22"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "emp_id  sale_date   amount  previous_amount\n------  ----------  ------  ---------------\n3       2026-01-05  12000   NULL\n3       2026-01-20  5000    12000\n3       2026-02-25  7000    5000\n3       2026-03-18  11000   7000\n3       2026-04-15  3000    11000",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"PARTITION BY emp_id restarts the window for each salesperson, so LAG only looks at that person's earlier sales.\" The output is cut to salesperson 3 (Meena) to keep it short. WHERE runs before the window here, which is fine because each person's rows form their own partition anyway."
+        },
+        {
+          "t": "h3",
+          "x": "23. Rank salespeople within each month"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT month, emp_id, total,\n       RANK() OVER (PARTITION BY month ORDER BY total DESC) AS rank_in_month\nFROM (SELECT substr(sale_date, 1, 7) AS month, emp_id, SUM(amount) AS total\n      FROM sales\n      WHERE emp_id IS NOT NULL\n      GROUP BY month, emp_id)\nORDER BY month, rank_in_month;",
+          "caption": "Task 23"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "month    emp_id  total  rank_in_month\n-------  ------  -----  -------------\n2026-01  3       17000  1\n2026-01  4       8000   2\n2026-02  4       18000  1\n2026-02  7       15000  2\n2026-02  3       7000   3\n2026-03  3       11000  1\n2026-03  4       6000   2\n2026-03  7       4000   3\n2026-04  7       13000  1\n2026-04  3       3000   2",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"First I total sales per person per month in a subquery. Then RANK, partitioned by month, ranks people inside each month.\" Salesperson 4's February total of 18,000 still includes the duplicate row found in the next task."
+        }
+      ]
+    },
+    {
+      "h": "Duplicates (tasks 24 and 25)",
+      "blocks": [
+        {
+          "t": "h3",
+          "x": "24. Find duplicate sales rows"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "SELECT emp_id, sale_date, amount, COUNT(*) AS copies\nFROM sales\nGROUP BY emp_id, sale_date, amount\nHAVING COUNT(*) > 1;",
+          "caption": "Task 24"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "emp_id  sale_date   amount  copies\n------  ----------  ------  ------\n4       2026-02-14  9000    2",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"I group by every column that should be unique together, leaving out id. Any group with more than one row is a duplicate.\" Sale 5 and sale 6 are the same salesperson, date and amount, entered twice."
+        },
+        {
+          "t": "h3",
+          "x": "25. Delete duplicates and keep the first copy"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "DELETE FROM sales\nWHERE id NOT IN (SELECT MIN(id)\n                 FROM sales\n                 GROUP BY emp_id, sale_date, amount);\n\nSELECT COUNT(*) AS rows_left FROM sales;",
+          "caption": "Task 25"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "rows_left\n---------\n12",
+          "caption": "Output on SQLite 3.45.1"
+        },
+        {
+          "t": "p",
+          "x": "**Say it like this:** \"For each group of identical rows I keep the smallest id and delete the others.\" The DELETE removes one row, sale 6, so the table goes from 13 rows to 12. The NULL trap from task 13 cannot hit here, because `MIN(id)` never returns NULL, and the walk-in sale keeps its row because NULLs group together. In an interview, add that you would run the SELECT from task 24 first, and on real data take a backup or use a transaction before any DELETE."
+        }
+      ]
+    },
+    {
+      "h": "Where MySQL and PostgreSQL behave differently",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Everything above ran on SQLite. Most of it is standard SQL, but check these points if your interview uses another database. We list only differences we checked in each database's own documentation."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Point",
+            "SQLite 3.45.1",
+            "Other database (documented)"
+          ],
+          "rows": [
+            [
+              "A column that is neither grouped nor aggregated (task 12)",
+              "Allowed. With MAX or MIN it takes the value from a maximum row, an arbitrary one if tied",
+              "MySQL 8.4 rejects it by default, because ONLY_FULL_GROUP_BY is on"
+            ],
+            [
+              "NOT IN when the subquery has a NULL (task 13)",
+              "Returns no rows",
+              "PostgreSQL 19 documents the same: the result is null, not true"
+            ],
+            [
+              "Window functions (tasks 16 to 23)",
+              "Supported since SQLite 3.25.0, released 15 Sep 2018",
+              "Not compared here"
+            ]
+          ],
+          "caption": "Checked 23 Dec 2026 in the SQLite, MySQL 8.4 and PostgreSQL 19 documentation"
+        },
+        {
+          "t": "p",
+          "x": "If you are not told which database the test uses, ask. It is a fair question, and it shows you know the dialects differ."
+        }
+      ]
+    },
+    {
+      "h": "How to answer out loud",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Repeat the question in your own words and say what one row of the answer means, for example \"one row per department\".",
+            "Say how you will handle NULLs and ties before you write anything. Most trick questions are about one or the other.",
+            "Write the query in the order it runs: FROM, WHERE, GROUP BY, HAVING, then SELECT and ORDER BY.",
+            "Predict the row count before you run it. If the real count is different, you have found your bug.",
+            "Explain the answer in one or two sentences, like the \"Say it like this\" lines above."
+          ]
+        },
+        {
+          "t": "copy",
+          "label": "Checklist before you say \"done\"",
+          "x": "1. Does a NULL in any column change my answer?\n2. What happens if two rows tie?\n3. Is my filter on rows (WHERE) or on groups (HAVING)?\n4. Did I divide two whole numbers?\n5. Did I predict the number of rows, and does it match?"
+        },
+        {
+          "t": "p",
+          "x": "You do not need a paid course to practise this. SQLite and Python are free, and this page has everything needed to run all 25 tasks. If you are new to SELECT and WHERE, start with [SQL for beginners](/guides/sql-for-beginners/). A course helps if you want someone to review your queries every week. Our [data analytics course](/courses/data-analytics/) covers SQL, and it cannot promise a job, nor can anyone else."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Which database should I practise on for fresher interviews?",
+      "Practise on whatever the job post or test names. If none is named, SQLite is fine for learning because it needs no setup and supports window functions. Then read the short list of differences above before a MySQL or PostgreSQL test."
+    ],
+    [
+      "Do freshers get asked window functions?",
+      "It depends on the role. If the job post mentions data analysis or reporting, expect them, and learn tasks 16 to 19 well enough to explain how ties are ranked."
+    ],
+    [
+      "What is the most common SQL trick question?",
+      "Questions that hinge on NULLs or ties are a favourite: the second or Nth highest salary, COUNT(*) against COUNT(column), and NOT IN with a NULL. Tasks 2, 9, 10 and 13 cover them."
+    ],
+    [
+      "Should I learn joins separately?",
+      "Yes. This page keeps joins to one simple case. Our [SQL joins practice questions](/guides/sql-joins-practice-questions/) use their own dataset and 15 graded tasks."
+    ],
+    [
+      "How do I explain a query in an interview?",
+      "Say what one output row means, how you treat NULLs and ties, and then walk through the clauses in the order they run. Keep it to two or three sentences."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Window Functions, SQLite documentation (stored copy, checked 23 Dec 2026)",
+      "url": "https://www.sqlite.org/windowfunctions.html"
+    },
+    {
+      "title": "SELECT, SQLite documentation (stored copy, checked 23 Dec 2026)",
+      "url": "https://www.sqlite.org/lang_select.html"
+    },
+    {
+      "title": "MySQL Handling of GROUP BY, MySQL 8.4 Reference Manual (stored copy of 24 Oct 2026, checked 23 Dec 2026)",
+      "url": "https://dev.mysql.com/doc/refman/8.4/en/group-by-handling.html"
+    },
+    {
+      "title": "Subquery Expressions, PostgreSQL 19 documentation (stored copy, checked 23 Dec 2026)",
+      "url": "https://www.postgresql.org/docs/19/functions-subquery.html"
+    }
+  ],
+  "related": [
+    "sql-for-beginners",
+    "python-interview-questions-freshers",
+    "how-to-become-a-data-analyst",
+    "campus-placement-preparation-plan"
+  ]
+}

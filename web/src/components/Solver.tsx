@@ -54,8 +54,9 @@ export function Solver() {
     return () => { clearInterval(typer); clearTimeout(a); clearTimeout(b); };
   }, [i, visible, playing]);
 
+  // Reduced motion starts paused. Play still works, without the typing.
+  useEffect(() => { if (matchMedia("(prefers-reduced-motion: reduce)").matches) setPlaying(false); }, []);
   useEffect(() => {
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { setPlaying(false); return; }
     if (!playing || !visible) return;
     const tick = () => { if (!held.current && !document.hidden) setI((x) => (x + 1) % SC.length); };
     auto.current = window.setInterval(tick, 7000);

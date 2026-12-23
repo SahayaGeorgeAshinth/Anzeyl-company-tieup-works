@@ -21,7 +21,8 @@ const mailer: Mailer = {
   async send(to, subject, text, replyTo) {
     await ses.send(new SendEmailCommand({
       FromEmailAddress: FROM, Destination: { ToAddresses: [to] }, ReplyToAddresses: replyTo ? [replyTo] : undefined,
-      Content: { Simple: { Subject: { Data: subject.slice(0, 200) }, Body: { Text: { Data: text } } } },
+      // Without a charset SES reads the text as plain ASCII, which breaks Indian-language names and the rupee sign.
+      Content: { Simple: { Subject: { Data: subject.slice(0, 200), Charset: "UTF-8" }, Body: { Text: { Data: text, Charset: "UTF-8" } } } },
     }));
   },
 };

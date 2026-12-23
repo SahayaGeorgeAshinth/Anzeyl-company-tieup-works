@@ -8,7 +8,8 @@ export interface Estimate { lines: Line[]; meta: number; providerFee: number; be
 
 const LABELS: Record<Category, string> = { marketing: "Marketing", utility: "Utility", authentication: "Authentication", service: "Service" };
 // Every line is rounded to the paisa before adding, so the lines on screen always add up to the total.
-const paise = (n: number) => Math.round((n + Number.EPSILON) * 100) / 100;
+// 350 x 0.8631 comes out as 302.08499999999998, so the stray digits go first and an exact half still rounds up.
+const paise = (n: number) => Math.round(Number((n * 100).toPrecision(14))) / 100;
 const sum = (a: number[]) => a.reduce((x, y) => x + y, 0);
 
 export function estimate(u: Usage): Estimate {

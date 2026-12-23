@@ -6,27 +6,112 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
-- **Who stopped:** Claude Code on George's Mac, handing the articles to the cloud Claude (Duet) at George's request
-- **When:** 22 Dec 2026, about 17:53 UTC (23:23 IST)
-- **Branch:** `claude-code`. The site build is finished and reviewed. 132 API and 63 web tests, types and the production build pass.
-- **Exact next steps:**
-  1. **Cloud Claude, branch `claude-cloud`:** follow `docs/BLOG-PLAN.md`. Merge `origin/main` and `origin/claude-code` in first. It owns
-     `content/articles/`, `content/drafts/`, `content/topics.json` and `content/release.json` until the plan is finished. First job: step 3, from the placement tests on.
-     Claude Code on the Mac has written the first 8 student topics.
-     Whoever goes next writes the names of the topics it takes in the plan first.
-  2. **Claude Code, branch `claude-code`:** does not edit those files. Watches the cloud pull request, answers "Needs code", and reviews a sample
-     and the full build when the pull request says ARTICLES FINISHED. After any page change, run `npm run preview:page`.
-- **Articles:** 43 of 200 checked (plus the 8 older guides, still to be strengthened), 6 on hold, 47 planned and not written (all student), 96 still to be chosen.
-  On hold in `content/drafts/`: `should-you-pay-for-an-internship` (Anzeyl confirms its fee, stipend and refund terms), `how-to-choose-software-company-bangalore`
-  (Anzeyl confirms its own answers), `software-agreement-source-code-ownership-india` and `dpdp-checklist-small-business-website` (a lawyer reads them),
-  `gst-tds-on-software-development-bill` (a chartered accountant reads it), `tally-with-claude-or-chatgpt` (test on a real Tally system).
-  `order` in `content/release.json` lists the other 51. New ones go at the end. Dates to recheck: `vtu-internship-rules` after 4 January 2027,
-  `summer-internship-2027-timeline` from late January, the rupee billing part of `whatsapp-business-api-charges-india` in early January,
-  the country list in `whatsapp-ai-chatbot-rules` just before publishing.
-- **Known and left alone:** sign-up says when an email already has an account; login guesses sent at the same instant can pass the limit of 5;
-  old enquiries are never deleted automatically. The deploy has never run on a real AWS account: try one enquiry, login and reset after the first one.
-- **Waits for Anzeyl:** the facts sheet in `docs/GROWTH.md` section 6, the real syllabus, how long to keep enquiries, and a lawyer's look at the
-  privacy page (students under 18). WhatsApp rates must be rechecked before 21 Feb 2027. `scripts/check-launch.mjs` blocks the live deploy until the facts are done.
+- **Second review, 23 Dec 2026 (15:35 UTC, 21:05 IST), Claude Code on the Mac, branch `claude-code`:** four reviewers and four separate fixers went over
+  the API, forms, learning pages and interface, on top of PR 21. The fixes are in a new pull request to `main`. 169 API and 94 web tests, lint, both builds,
+  the wording check and `npm audit` pass. Not run: Terraform (CI does fmt and validate), a real AWS account, Safari, Firefox, a real phone.
+  - **Before the DNS move:** find out who hosts Anzeyl's mailboxes and copy the CNAME records too (docs/DEPLOY.md Part 3). Read the plan for the DKIM record.
+  - **Left for the content writer:** an article added after the release queue has run out goes live at once with an early date. Fix idea: an optional
+    `from` date in the article file, used by `schedule()` in `scripts/articles.mjs`. It can't happen before launch.
+  - **Left for George:** the practice bar shows the share of right answers. Showing how much of a set is done needs the question id stored by the API.
+
+- **Who stopped:** Claude Code on George's Mac, after the review and bug-fix pass George asked for. **The pass is finished.**
+- **When:** 23 Dec 2026, 15:14 UTC (20:44 IST)
+- **Goal:** review the whole site and API, find the bugs and fix them with edge cases handled. No merge, no deploy.
+- **Branch:** `claude-code`, pull request 21 to `main`. It holds the Mac's fixes (9d4bedb, 83d2cb3) and the cloud's (d8528dd), merged together.
+- **Two reviews ran at once.** The cloud took the same ask because the Mac looked offline. The fixes were mostly different, so both are kept.
+  Pull request 20 (`claude-cloud`) is fully inside 21: only 21 needed merging.
+- **Fixed in the API:** emails go out as UTF-8 (Indian-language names and the rupee sign broke before); logout always clears the cookie;
+  password guesses sent all at once are now limited; a mock test sent twice is saved once; test count and best score cover every attempt,
+  not the newest 20; sign-up and password reset succeed even if only the login session could not be saved; HEAD works on `/api/health`;
+  a malformed address no longer stops the local preview; emails with misplaced dots (`name.@gmail.com`) are refused.
+- **Fixed on the website:** a newer reset link opened in the same tab works; the menu drops "My dashboard" when the session ends; the
+  footer's WhatsApp text names the page it is tapped on; admin notes typed during a save are kept; full-width plus signs work in phone numbers;
+  the typing cost sum shows the hourly rate as typed; links with a query to an unreleased article show as words; the content check refuses
+  headings whose contents links would clash (all articles and drafts pass).
+- **API change to know about:** the mock test submit body has an optional `started` (ms), and `/api/progress` also returns `taken` and `best`.
+- **Checked:** 238 tests on the combined code (api 164, web 74), lint, `RELEASE_ALL=1` build (125 pages), answer-key leak check, wording check, audit (0), normal
+  build (81 pages), a crawl of every built page for broken links and ids, the real API and forms on localhost, and a layout sweep
+  of 76 addresses at 320, 375, 768 and 1280px. Not run here: `terraform validate` (no Terraform on this Mac; CI runs it, and `infra/` is unchanged).
+- **Merged:** pull request 21 went into main as 831bdba on 23 Dec 2026, on George's yes. Pull request 20 closed with it. The Deploy run was
+  skipped, because the AWS settings don't exist yet.
+- **Exact next step:** none from this review. Both Claudes: merge main into your branch before new work.
+- **Open questions for George:** none from this pass. Needs code: none. No content file was changed.
+
+## Review and bug fixes, 23 Dec 2026 (cloud, branch `claude-cloud`)
+
+- **Who stopped:** the cloud Claude (Duet), after George's review and bug-fix ask ("make sure claude to take review that find bugs
+  and fix them all with edge cases handled"), run in the cloud because the Mac was offline. PR 19 was already merged into main.
+- **When:** 23 Dec 2026, about 15:25 UTC (20:55 IST). **Branch and commit:** `claude-cloud`, commit d8528dd plus this handoff.
+  A new pull request from `claude-cloud` to main holds it. Do not merge it; George decides.
+- **Fixed, each with tests:**
+  - `api/src/auth.ts`: a damaged stored hash with an empty key let any password log in; odd scrypt costs crashed login with a 500.
+    Now only the settings this file writes are accepted, and anything else fails closed in the same time.
+  - `api/src/validate.ts`: the easy-password check matched the start of a password, so "password managers are great" was refused.
+    It now matches whole easy passwords only. Phone digits are read from every script the same way as the browser (Myanmar and others were refused by the API but accepted by the form).
+  - `api/src/app.ts`: a filled honeypot got a 503 when the database was down, which told a bot something; now the same 201.
+    HEAD `/api/health` answers 200 for uptime monitors; HEAD anywhere else is 404 and changes nothing.
+  - `api/src/store.ts`: the memory store started the list again at an unknown cursor.
+  - `api/src/local.ts`: `/%E0` stopped the preview server; `web/out-old` style sibling folders could be read; ADMIN_EMAILS not trimmed.
+  - `web/src/lib/rules.ts`: full-width plus read in the browser; new `percent()` so the dashboard and mock result never show NaN or over 100.
+  - `web/src/components/Dashboard.tsx`: the Study link crashed if a course had no lessons; "0 min" now reads "Under 1 min".
+  - `scripts/build-content.mjs`: missing or empty lessons, practice or mock questions, repeated lesson slugs, bad minutes, empty
+    explanations or repeated options now stop the build with a clear message (they crashed it or built empty pages).
+  - `scripts/postbuild-csp.mjs`: a page whose `<head>` had attributes or was missing went out with no CSP; now handled or stops the build.
+- **Full build after the fixes:** `npm ci`, `npm test` (api 157, web 71), `npm run lint` (clean), `RELEASE_ALL=1 npm run build`
+  (125 pages), answer-key leak check (no mock explanation in `web/out`), `node scripts/check-launch.mjs --words` (ok),
+  `npm audit --omit=dev --audit-level=high` (0), `npm run build` (81 pages), `npm run preview:page` (updated). Local preview checked by hand.
+- **Looked at and left as is:** lead dedupe by browser id, session end after a password reset, reset token use, rate limits, CSV formula
+  guard, safe `?next=`, cookie flags, DynamoDB cursor checks, the WhatsApp and typing calculators. They already handle their edge cases.
+  A reset token is used up before the new password is saved, so a database error at that moment means asking for a new link; left as is
+  because the other order would let one link work twice.
+
+## Earlier handoff (cloud, batch 2 and PR 19)
+
+- **Who stopped:** the cloud Claude (Duet), after running the full build for PR 19 at George's request (he approved `npm ci` in the cloud)
+- **When:** 23 Dec 2026, about 11:00 UTC (16:30 IST)
+- **Branch:** `claude-cloud`. Pull request 19 from `claude-cloud` to `main` holds batch 1 and batch 2 (a second pull request from
+  the same branch isn't possible while 19 is open). **Merged on 23 Dec 2026 as c0ead91, on George's yes to all 16 articles; the 3 holds stay in `content/drafts/`.**
+- **Full build, run in the cloud on 23 Dec 2026 (commit e6d8a8d plus this handoff):** `npm ci` (0 vulnerabilities), `npm test` (api 132 passed,
+  web 63 passed), `npm run lint` (clean), `RELEASE_ALL=1 npm run build` (125 pages), the answer-key leak check (none),
+  `node scripts/check-launch.mjs --words` (ok), `npm audit --omit=dev --audit-level=high` (0), then `npm run build` (81 pages; 20 live,
+  44 scheduled). The 5 new batch 2 guides build; the 3 held ones do not, as intended. Nothing broke, so no code was changed.
+- **George's ask for Claude Code on the Mac (23 Dec 2026, his words):** "make sure claude to take review that find bugs and fix them all
+  with edge cases handled". So: on branch `claude-code`, merge `origin/claude-cloud`, review the whole site and API for bugs, fix them all
+  with edge cases handled, add tests for each fix, run the full build above, and open a pull request. Don't edit the content files
+  (Duet owns them under docs/BLOG-PLAN.md); write any content problem under "Needs code" or in the PR.
+- **Done in batch 2:** 4 writer agents (2 articles each), then 4 different checker agents.
+  - Passed and moved to `content/articles/`, added to the end of `order` in `content/release.json` (the first 20 are unchanged):
+    `self-introduction-for-freshers`, `explain-project-in-interview`, `hr-interview-questions-freshers`,
+    `python-interview-questions-freshers`, `sql-interview-questions-freshers`.
+  - On hold in `content/drafts/` (reason in each file's `hold`): `ctc-vs-in-hand-salary` (a chartered accountant must check the tax,
+    PF, professional tax and labour-code points), `machine-learning-course-fees-bangalore` (Anzeyl's own course fee, GST, refund terms,
+    mode, hours and batch dates), `placement-guarantee-courses` (Anzeyl's placement support and refund terms, and a lawyer on whether the
+    2024 coaching advertising guidelines cover skill courses).
+- **Batch 1, done:** `tcs-nqt-preparation`, `wipro-nlth-exam-pattern`, `seating-arrangement-questions`, `data-interpretation-questions`,
+  `resume-for-freshers-no-experience`, `cold-email-for-internship`, `off-campus-placement-for-freshers`, `low-cgpa-backlog-placement`.
+- **Content checks:** `node scripts/articles.mjs` (64 ok) and the pressure and promise patterns over the 8 batch 2 files (no hits, no dashes).
+- **Next for Duet, only when George asks for batch 3:** in plan order, `internship-for-first-and-second-year-students`,
+  `virtual-internship-with-certificate` (left from "finding an internship"), `service-bond-for-freshers` (needs a lawyer), then the AI,
+  coding, data and project topics in `content/topics.json`.
+
+```
+Articles: 56 of 200 checked (plus the 8 older guides, still to be strengthened), 9 on hold, 0 drafted and unchecked
+Next: batch 3 waits for George (slugs above)
+Held: ctc-vs-in-hand-salary (CA), machine-learning-course-fees-bangalore (Anzeyl terms), placement-guarantee-courses (Anzeyl terms, lawyer)
+Sources that could not be opened live: naukri.com self-introduction blog (stored copy of 9 Dec 2026, marked); EPFO site, Karnataka
+  professional tax page and the final Finance Act 2026 text (ctc article, held); the official coaching guidelines PDF on the government
+  site (PIB release and a LiveLaw copy used, placement article, held). Stored copies are marked in source titles.
+Needs code: none.
+```
+
+- **Notes from the checks:** when `sql-joins-practice-questions` is written, it should not repeat task 13 of `sql-interview-questions-freshers`
+  (employees with no sales). The batch 2 interview articles run 3,000 to 4,200 words because of their question lists and code; no padding found.
+- **Dates to recheck:** `tcs-nqt-preparation` uses the 2026 drive page (registration closed 20 Mar 2026); recheck when the next drive opens.
+  `wipro-nlth-exam-pattern` rests on a 2023 Wipro-provided page and coaching sites, because Wipro publishes no current pattern.
+- **Claude Code, branch `claude-code`:** does not edit the content files. Reviews this pull request, runs the full build and answers "Needs code".
+- **Earlier notes still true:** the 6 drafts on hold in `content/drafts/` and their reasons, the dates to recheck for `vtu-internship-rules`,
+  `summer-internship-2027-timeline`, `whatsapp-business-api-charges-india` and `whatsapp-ai-chatbot-rules`, the launch facts that wait for
+  Anzeyl (`docs/GROWTH.md` section 6) and the WhatsApp rate recheck before 21 Feb 2027.
 
 ## Client changes, 22 Dec 2026 (night)
 
@@ -45,11 +130,12 @@ Two Claude sessions were editing this folder on `claude-code` at the same time. 
   smoother motion. `scripts/pages-preview.py` there adapts and checks the build: no accounts or scored tests, and the enquiry form opens WhatsApp.
   **Live** since 23 Dec 2026 and checked: https://sahayageorgeashinth.github.io/Anzeyl-company-tieup-works/ (noindex). George approved adding
   `pages-preview` to the branches the `github-pages` environment allows. To update it: merge main or `claude-code` into `pages-preview` and push.
-  Last update: 3a02ec2, 23 Dec 2026, with everything in 1d621dc (smoother motion, 20 articles showing).
+  Last update: 4dd9187, 23 Dec 2026, from main 5643ea9, with that day's launch set of 20 articles. The private preview matches it.
+  Both show the first 20 in `content/release.json`, so they fall behind whenever that order changes. Ask George before updating the public one.
 - **Smoother motion** (23 Dec 2026, George's request) is now on `claude-code` too, in PR 16. Sections fade in once instead of moving with
   the scroll, there is no blur, and animations stop when out of view. Fonts load through `next/font` in `layout.tsx`: use `var(--font-display)`
   and `var(--font-body)` in CSS, never the font names. The rupee sign is in the two `-ext` files.
-- **PR 16 is on hold.** On 23 Dec 2026 George said to wait for the upcoming articles before merging it.
+- **Merged on 23 Dec 2026:** PRs 16, 17, 18 and 19. George approves each batch of articles separately.
 - **Docs.** `docs/DEPLOY.md` rewritten for AWS only, with no real domain in it. New `docs/dark-pattern-check.md`, which a named person must sign.
   The Claude Doc copy of the deploy guide is out of date.
 

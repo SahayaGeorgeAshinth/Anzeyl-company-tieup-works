@@ -31,6 +31,14 @@ export function texts(a) {
 }
 const words = (a) => texts(a).join(" ").replace(/\]\([^)]*\)/g, "]").split(/\s+/).filter(Boolean).length;
 
+/** The same as slugify in web/src/components/Rich.tsx: how a heading becomes the address its contents link jumps to. */
+export const slugify = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+// Already used by other parts of an article page.
+const TAKEN = ["main", "navlist", "faq", "sources", "rel-h", "contact", "lead", "lgnb", "lgns", "lgfb", "lgfs"];
+
+// Real days only: new Date() moves 31 February to March and makes "Invalid Date" of month 13.
+const isDay = (d) => /^\d{4}-\d\d-\d\d$/.test(d) && !Number.isNaN(Date.parse(d)) && new Date(d).toISOString().startsWith(d);
+
 export function check(a, { routes, courses }) {
   const e = [];
   const need = (ok, m) => { if (!ok) e.push(m); };
@@ -44,7 +52,7 @@ export function check(a, { routes, courses }) {
   need(a.course === null || courses.has(a.course), `unknown course ${a.course}`);
   need(a.service === null || SERVICES.includes(a.service), `unknown service ${a.service}`);
   need(a.hold === null || (typeof a.hold === "string" && a.hold), "hold must be null or a reason");
-  need(/^\d{4}-\d\d-\d\d$/.test(a.updated), "updated must be YYYY-MM-DD");
+  need(isDay(a.updated), "updated must be a real date, YYYY-MM-DD");
   need(Array.isArray(a.intro) && a.intro.length >= 1, "intro needs at least one paragraph");
   need(Array.isArray(a.takeaways) && a.takeaways.length >= 3 && a.takeaways.length <= 6, "3 to 6 takeaways");
   need(Array.isArray(a.sections) && a.sections.length >= 3, "at least 3 sections");
@@ -52,9 +60,11 @@ export function check(a, { routes, courses }) {
   need(Array.isArray(a.sources) && a.sources.every((s) => s.title && /^https:\/\//.test(s.url)), "sources need a title and an https url");
   need(Array.isArray(a.related), "related must be a list");
   if (e.length) return e;
-  const hs = new Set();
+  const hs = new Set(), ids = new Set(TAKEN);
   for (const s of a.sections) {
     need(s.h && !hs.has(s.h), `duplicate or missing heading "${s.h}"`); hs.add(s.h);
+    const id = slugify(s.h ?? "");
+    need(id && !ids.has(id), `heading "${s.h}" needs different words: its contents link would jump to the wrong place`); ids.add(id);
     need(Array.isArray(s.blocks) && s.blocks.length, `section "${s.h}" is empty`);
     for (const b of s.blocks ?? []) {
       const f = BLOCKS[b.t];
