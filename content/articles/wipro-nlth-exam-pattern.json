@@ -12,14 +12,14 @@
   "hold": null,
   "updated": "2026-12-23",
   "intro": [
-    "Wipro does not publish the NLTH (Elite National Talent Hunt) test pattern on its careers site, so every pattern you read is a report. The most common report is a 128-minute test: aptitude for 48 minutes, one essay in 20 minutes and 2 coding problems in 60 minutes. Some sources describe a shorter 60-minute test with only aptitude and the essay. Your own test invitation is the only pattern you should trust.",
+    "Wipro does not publish the NLTH test pattern on its careers site (the test is also called Wipro Elite NTH, National Talent Hunt), so every pattern you read is a report. FreshersNow and FACE Prep report a 128-minute test: aptitude for 48 minutes, one essay in 20 minutes and 2 coding problems in 60 minutes. Some sources describe a shorter 60-minute test with only aptitude and the essay. Your own test invitation is the only pattern you should trust.",
     "This guide puts the reported formats side by side with their dates, gives a 20-minute plan for the essay, and marks two sample essays we wrote against a rubric so you can see what loses marks. Last checked 23 Dec 2026."
   ],
   "takeaways": [
     "Wipro's Early Careers page, checked 23 Dec 2026, describes Elite but gives no test pattern.",
     "Reported long format: 48 minutes aptitude, 20 minutes essay, 60 minutes for 2 coding problems, 128 minutes in all.",
     "Reported short format: about 60 minutes, aptitude and essay only, with coding added in some drives.",
-    "Prepare for the long format. If your invitation shows the short one, you have lost nothing.",
+    "Prepare for the long format. If your invitation shows the short one, you have lost little.",
     "In the essay, take one clear side, give two reasons and leave 2 minutes to correct grammar."
   ],
   "sections": [
@@ -73,7 +73,7 @@
         },
         {
           "t": "p",
-          "x": "The 128-minute total is simply 48 + 20 + 60. The 60-minute version may be a simpler test for some drives, but no source explains why it exists. FACE Prep says only that it \"appears to be\" a simplified version. We do not know which format a given college or drive will use."
+          "x": "The 128-minute total is simply 48 + 20 + 60. The 60-minute version may be a simpler test for some drives, but no source explains why it exists. FACE Prep says only that it \"appears to be a simplified intake version\". We do not know which format a given college or drive will use."
         },
         {
           "t": "p",
@@ -157,11 +157,11 @@
       ]
     },
     {
-      "h": "The rubric we mark against",
+      "h": "Our practice rubric (not Wipro's)",
       "blocks": [
         {
           "t": "p",
-          "x": "Wipro has not published how the essay is marked, and we have not seen any official rubric. Coaching pages list things like structure, grammar, coherence and relevance. We built the practice rubric below from those common points. It is our own, not Wipro's. Use it to mark your practice essays or a friend's."
+          "x": "Wipro has not published how the essay is marked, and we have not seen any official rubric. GUVI's preparation advice lists essay structure, grammar, relevance and concise arguments. We built the practice rubric below from those common points. It is our own, not Wipro's. Use it to mark your practice essays or a friend's."
         },
         {
           "t": "table",
@@ -245,7 +245,7 @@
             [
               "Clear sentences",
               "3",
-              "Mostly short, but the risks paragraph could be split for easier reading."
+              "Mostly short, but a few sentences run past 20 words, such as the clinic example, and could be split."
             ],
             [
               "Length and finish",
@@ -258,11 +258,11 @@
       ]
     },
     {
-      "h": "Sample essay 2, marked 9 out of 20",
+      "h": "Sample essay 2, marked 10 out of 20",
       "blocks": [
         {
           "t": "p",
-          "x": "Example topic: \"Is social media good or bad for students?\" We wrote this weaker essay on purpose, with mistakes we often see in practice essays. It has 125 words in its body."
+          "x": "Example topic: \"Is social media good or bad for students?\" We wrote this weaker essay on purpose, with common mistakes left in. It has 125 words in its body."
         },
         {
           "t": "copy",
@@ -279,18 +279,18 @@
           "rows": [
             [
               "Answers the topic",
-              "3",
+              "2",
               "Stays on topic, but \"both good and bad\" is not a position."
             ],
             [
               "Structure",
-              "1",
-              "Good and bad points are mixed in one paragraph. The opening only says what the essay will do."
+              "2",
+              "It has paragraphs, but good and bad points are mixed in the middle one. The opening only says what the essay will do."
             ],
             [
               "Grammar and spelling",
-              "1",
-              "Errors in most sentences, listed below."
+              "2",
+              "Errors in most sentences, listed below, but the meaning stays clear."
             ],
             [
               "Clear sentences",
@@ -303,7 +303,7 @@
               "Finished, but 125 words is well short of the suggested range."
             ]
           ],
-          "caption": "Marks for sample essay 2: 9 of 20"
+          "caption": "Marks for sample essay 2: 10 of 20"
         },
         {
           "t": "h3",
@@ -319,6 +319,7 @@
             "\"channels which teaches\" should be \"channels which teach\".",
             "\"wasting lot of time\" should be \"wasting a lot of time\", and \"less marks\" should be \"lower marks\".",
             "\"people believes\" should be \"people believe\".",
+            "\"wasting lot of time in reels\" should be \"on reels\", and \"fake news in whatsapp\" should be \"on WhatsApp\".",
             "Write brand names as WhatsApp and YouTube, and \"for good purposes\" in place of \"for good purpose\"."
           ]
         },
@@ -345,7 +346,7 @@
         },
         {
           "t": "p",
-          "x": "You do not need a paid course for any of this. Free practice, a timer and two or three marked essays a week are enough for many students. Our [aptitude placement prep course](/courses/aptitude-placement-prep/) is there if you want a structured routine. No course can promise a Wipro offer."
+          "x": "You do not need a paid course for any of this. Free practice, a timer and two or three marked essays a week make a workable routine. Our [aptitude placement prep course](/courses/aptitude-placement-prep/) is there if you want a structured routine. No course can promise a Wipro offer."
         }
       ]
     }
@@ -369,16 +370,16 @@
     ],
     [
       "What salary does Wipro Elite offer?",
-      "Wipro's 2023 programme page listed joining pay of ₹3,50,000 a year for the Project Engineer role. We found no official figure for the current drive."
+      "Wipro's 2023 programme page listed joining compensation of ₹3,50,000 for the Project Engineer role, without saying whether that is yearly CTC. We found no official figure for the current drive."
     ]
   ],
   "sources": [
     {
-      "title": "Early Careers, Wipro careers site (checked 23 Dec 2026)",
-      "url": "https://careers.wipro.com/content/Early-Careers/?locale=en_US"
+      "title": "Early Careers, Wipro careers site (checked 23 Dec 2026, cached copy)",
+      "url": "https://careers.wipro.com/content/Early-Careers/"
     },
     {
-      "title": "Wipro Elite careers page, Wipro (checked 23 Dec 2026)",
+      "title": "Wipro Elite careers page, Wipro (checked 23 Dec 2026, cached copy from 25 Oct 2026)",
       "url": "https://careers.wipro.com/elite"
     },
     {

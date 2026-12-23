@@ -12,7 +12,7 @@
   "hold": null,
   "updated": "2026-12-23",
   "intro": [
-    "To prepare for TCS NQT, practise for two parts. Part A, Foundation, is 75 minutes: 25 minutes each of Numerical, Verbal and Reasoning Ability. Part B, Advanced, is 115 minutes: 25 minutes of Advanced Quantitative and Reasoning and 90 minutes of Advanced Coding. That makes 190 minutes. This is the pattern on [TCS's own NQT hiring page](https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring) for its 2026 drive.",
+    "To prepare for TCS NQT, practise for two parts. Part A, Foundation, is 75 minutes: 25 minutes each of Numerical, Verbal and Reasoning Ability. Part B, Advanced, is 115 minutes: 25 minutes of Advanced Quantitative and Reasoning and 90 minutes of Advanced Coding. That makes 190 minutes. This is the pattern on [TCS's own NQT hiring page](https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring) for its 2026 drive, whose registration closed on 20 March 2026. Check the same page when the next drive opens.",
     "TCS gives the minutes but not the number of questions. Coaching sites fill that gap, and they do not agree with each other. This guide shows where they differ, gives a 21-day plan built on the official minutes, and has 10 practice questions we wrote ourselves, each with a worked answer."
   ],
   "takeaways": [
@@ -117,7 +117,7 @@
         },
         {
           "t": "p",
-          "x": "Your score decides whether you are called for a Ninja, Digital or Prime interview. The page says the Advanced section is mandatory if you want a Digital or Prime offer, and it gave indicative pay for graduates of 9.09 to 9.66 LPA for Prime, 7.09 to 7.72 LPA for Digital and a minimum of 3.4 LPA for Ninja."
+          "x": "Your score decides whether you are called for a Ninja, Digital or Prime interview. The page says the Advanced section is mandatory if you want a Digital or Prime offer, and it gave CTC for UG graduates with up to 2 years of experience of 9.09 to 9.66 LPA for Prime, 7.09 to 7.72 LPA for Digital and a minimum of 3.4 LPA for Ninja. Postgraduates were listed higher."
         }
       ]
     },
@@ -299,7 +299,7 @@
         },
         {
           "t": "p",
-          "x": "A phone costs ₹16,000. Its price rises by 25%, then falls by 20%. What is the final price? **Answer: ₹16,000.** After the rise it is 16,000 × 1.25 = ₹20,000. After the fall it is 20,000 × 0.8 = ₹16,000. Using a + b + ab/100: 25 − 20 − 5 = 0%. The trap option is ₹16,800, from adding 5%."
+          "x": "A phone costs ₹16,000. Its price rises by 25%, then falls by 20%. What is the final price? **Answer: ₹16,000.** After the rise it is 16,000 × 1.25 = ₹20,000. After the fall it is 20,000 × 0.8 = ₹16,000. Using a + b + ab/100: 25 − 20 − 5 = 0%. A common wrong answer is ₹16,800, from taking 25 − 20 = 5% as the net change."
         },
         {
           "t": "h3",
@@ -387,7 +387,7 @@
         },
         {
           "t": "p",
-          "x": "In the real test you read input from the keyboard instead of a fixed list. Practise both, and always test the empty case (aabbcc) and the one-letter case (z)."
+          "x": "In the real test you read input from the keyboard instead of a fixed list. Practise both, and always test the case with no unique letter (aabbcc) and the one-letter case (z)."
         }
       ]
     },
@@ -396,7 +396,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Many students prepare for the NQT alone with free material, a timer and an honest error log. You do not need a paid course to clear it. A course helps if you keep missing the same type of question and cannot see why, or if you cannot keep a daily routine on your own. Our [aptitude placement prep course](/courses/aptitude-placement-prep/) and free [practice questions](/practice/aptitude-placement-prep/) are there if you want structure. No course can promise you a TCS offer."
+          "x": "Many students prepare for the NQT alone with free material, a timer and an honest error log. You do not need a paid course to prepare well. A course helps if you keep missing the same type of question and cannot see why, or if you cannot keep a daily routine on your own. Our [aptitude placement prep course](/courses/aptitude-placement-prep/) and free [practice questions](/practice/aptitude-placement-prep/) are there if you want structure. No course can promise you a TCS offer."
         },
         {
           "t": "p",
@@ -408,7 +408,7 @@
   "faq": [
     [
       "How many questions are in TCS NQT?",
-      "TCS does not publish a question count. Coaching sites report about 83: 65 in Foundation and 15 to 18 in Advanced. They disagree on whether there are 2 or 3 coding problems, so prepare for both."
+      "TCS does not publish a question count. Coaching sites report about 83: 65 in Foundation and the rest in Advanced, counting the coding problems. They disagree on whether there are 2 or 3 coding problems, so prepare for both."
     ],
     [
       "Is the Advanced section compulsory?",
@@ -429,7 +429,7 @@
   ],
   "sources": [
     {
-      "title": "TCS All India NQT Hiring, Tata Consultancy Services (checked 23 Dec 2026)",
+      "title": "TCS All India NQT Hiring, Tata Consultancy Services, 2026 drive page (checked 23 Dec 2026, cached copy)",
       "url": "https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring"
     },
     {

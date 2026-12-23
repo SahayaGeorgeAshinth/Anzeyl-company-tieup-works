@@ -12,7 +12,7 @@
   "hold": null,
   "updated": "2026-12-23",
   "intro": [
-    "Off-campus placement means you find and apply for fresher jobs yourself, outside your college's placement cell. It works best as a fixed weekly routine: about 8 hours a week while you are still in college, or about 20 hours a week if you have graduated and are not placed yet. Each week you find openings on official pages, read the batch and eligibility lines before you apply, log every application in a tracker, practise for the online test, and check that every drive is real before you share a document."
+    "Off-campus placement means you find and apply for fresher jobs yourself, outside your college's placement cell. It works best as a fixed weekly routine. We suggest about 8 hours a week while you are still in college, or about 20 hours a week if you have graduated and are not placed yet. Each week you find openings on official pages, read the batch and eligibility lines before you apply, log every application in a tracker, practise for the online test, and check that every drive is real before you share a document."
   ],
   "takeaways": [
     "Fix the hours first. A weekly plan you keep beats a long list of applications you send in one night.",
@@ -27,7 +27,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Pick the column that fits you and block the hours in your phone calendar for the next four weeks. These are our suggested splits, not rules from any company. Change them if your tests or semester exams need more time."
+          "x": "Pick your column and block the hours in your calendar for the next four weeks. These are our suggested splits, not rules from any company. Change them around tests and semester exams."
         },
         {
           "t": "table",
@@ -124,7 +124,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Most wasted applications fail on one line: the batch. Read these lines before you read the salary. The quotes below are from company pages as they showed when we opened them on 23 Dec 2026. Some of these pages are for older batches, so they show how the wording works. They are not this year's rules."
+          "x": "Most wasted applications fail on one line: the batch. Read these lines before you read the salary. The quotes below are from company pages we opened on 23 Dec 2026, several only as stored copies. Most are for older batches, so they show how the wording works. They are not this year's rules."
         },
         {
           "t": "table",
@@ -140,9 +140,9 @@
               "You finish your degree in 2025. A 2024 or 2026 pass-out does not fit this drive"
             ],
             [
-              "\"2021 - 2024 pass-outs\"",
+              "\"2021 - 2024 pass-outs with Foreign Language Proficiency in Japanese\"",
               "Accenture India students and graduates page",
-              "Any of those four years of passing fits. A 2025 pass-out does not"
+              "This year range is only for the Japanese-language role. Any of those four years fits it, a 2025 pass-out does not. Check which role a batch line belongs to"
             ],
             [
               "\"0-23 months work experience\"",
@@ -151,7 +151,7 @@
             ],
             [
               "\"Up to 1 pending or active backlog/arrear/ATKT is permitted at the time of appearing for the TCS interview process\"",
-              "TCS BPS hiring page, batch of 2025",
+              "TCS BPS hiring page for arts and commerce graduates, batch of 2025",
               "One uncleared paper is allowed when you take part in the process, but see the next line"
             ],
             [
@@ -175,7 +175,7 @@
               "Use your university's own conversion rule, not a formula from a website"
             ]
           ],
-          "caption": "Real wording, opened 23 Dec 2026. Links are in the sources at the end."
+          "caption": "Real wording, opened 23 Dec 2026, some as stored copies. Links are in the sources at the end."
         },
         {
           "t": "p",
@@ -242,7 +242,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Recruiters and the alumni you message will open your profile before they reply. It should say the same things as your resume, with nothing extra that you cannot explain."
+          "x": "Recruiters and alumni often open your profile before they reply. It should match your resume, with nothing you cannot explain."
         },
         {
           "t": "copy",
@@ -251,7 +251,7 @@
         },
         {
           "t": "p",
-          "x": "LinkedIn lets you show the Open to Work signal to everyone, which adds a green banner to your photo, or only to recruiters, as [this university career centre explains](https://career.pennwest.edu/blog/2025/12/03/should-you-let-recruiters-know-youre-open-to-work-on-linkedin/). As a fresher who is not employed, showing it to everyone is usually fine. For the resume side, see [resume for freshers with no experience](/guides/resume-for-freshers-no-experience/)."
+          "x": "LinkedIn lets you show the Open to Work signal to everyone, which adds a green banner to your photo, or only to recruiters, as [this US university career centre's post explains](https://career.pennwest.edu/blog/2025/12/03/should-you-let-recruiters-know-youre-open-to-work-on-linkedin/). As a fresher who is not employed, showing it to everyone is usually fine. For the resume side, see [resume for freshers with no experience](/guides/resume-for-freshers-no-experience/)."
         }
       ]
     },
@@ -271,7 +271,7 @@
         },
         {
           "t": "p",
-          "x": "We have two step-by-step guides for this, so we will not repeat them here: [how to check if a company is real](/guides/how-to-check-company-is-real-india/) and [how to check a fake internship offer letter](/guides/fake-internship-offer-letter-check/). The second one also says what to do if you have already paid."
+          "x": "For the full checks, see [how to check if a company is real](/guides/how-to-check-company-is-real-india/) and [how to check a fake internship offer letter](/guides/fake-internship-offer-letter-check/). The second one also says what to do if you have already paid."
         }
       ]
     },
@@ -309,7 +309,7 @@
         },
         {
           "t": "p",
-          "x": "Off-campus hiring takes time, and nobody can promise when an offer will come. Keep the weekly hours steady. If you want a structured internship to build a project for your resume, you can look at [our internships](/internships/) and check your readiness with the [internship readiness tool](/tools/internship-readiness/). You do not need us to run this plan. A spreadsheet, the free practice pages and steady weekly hours are enough to start."
+          "x": "Off-campus hiring takes time, and nobody can promise when an offer will come. If you want a structured internship to build a project for your resume, you can look at [our internships](/internships/) and check your readiness with the [internship readiness tool](/tools/internship-readiness/). You do not need us for this plan. A spreadsheet, the free practice pages and steady hours are enough."
         }
       ]
     }
@@ -321,7 +321,7 @@
     ],
     [
       "Should I pay to register for an off-campus drive?",
-      "No. TCS and Infosys say on their own pages that they do not take money from candidates. Some official tests may have their own rules, so check the fee, if any, on the company's or test maker's own site, never through a link in a chat group."
+      "No. TCS and Infosys say on their own pages that they do not take money from candidates. If a test asks for a fee, check it on the company's or test maker's own site, never through a link in a chat group."
     ],
     [
       "How many companies should I apply to each week?",
@@ -334,23 +334,23 @@
   ],
   "sources": [
     {
-      "title": "TCS NQT hiring FAQ, graduating batch of 2025, TCS (checked 23 Dec 2026)",
+      "title": "TCS NQT hiring FAQ, graduating batch of 2025, TCS (stored copy, checked 23 Dec 2026)",
       "url": "https://tcs.com/careers/india/tcs-campus-hiring-dummy"
     },
     {
-      "title": "TCS BPS hiring for batch of 2025, eligibility, TCS (checked 23 Dec 2026)",
+      "title": "TCS BPS hiring for batch of 2025, arts and commerce graduates, eligibility, TCS (stored copy, checked 23 Dec 2026)",
       "url": "https://tcs.com/careers/india/tcs-bps-hiring-batch-2025"
     },
     {
-      "title": "Students and graduates, Accenture India careers (checked 23 Dec 2026)",
+      "title": "Students and graduates, Accenture India careers (stored copy, checked 23 Dec 2026)",
       "url": "https://accenture.com/in-en/careers/students-graduates"
     },
     {
-      "title": "Elite National Talent Hunt 2022, Wipro (checked 23 Dec 2026)",
+      "title": "Elite National Talent Hunt 2022, Wipro (stored copy, checked 23 Dec 2026)",
       "url": "https://wipro.jibeapply.com/elite"
     },
     {
-      "title": "Recruitment fraud alert, Infosys careers (checked 23 Dec 2026)",
+      "title": "Recruitment fraud alert, Infosys careers (stored copy, checked 23 Dec 2026)",
       "url": "https://www.infosys.com/careers/apply/recruitment-fraud-alert.html"
     },
     {
@@ -358,7 +358,7 @@
       "url": "https://www.ncs.gov.in/"
     },
     {
-      "title": "Should you let recruiters know you are open to work on LinkedIn, PennWest career centre, 3 Dec 2025 (checked 23 Dec 2026)",
+      "title": "Should you let recruiters know you are open to work on LinkedIn, PennWest career centre, 3 Dec 2025 (stored copy, checked 23 Dec 2026)",
       "url": "https://career.pennwest.edu/blog/2025/12/03/should-you-let-recruiters-know-youre-open-to-work-on-linkedin/"
     }
   ],

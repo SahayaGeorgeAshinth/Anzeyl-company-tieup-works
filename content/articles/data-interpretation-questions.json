@@ -16,11 +16,12 @@
     "Below are six new DI sets, from easy to hard, using a table, a bar chart, a pie chart, a line chart and a two-chart combination. Every question is solved twice, once exactly and once by estimating, with the number of steps each way. A script checked every number. At the end there is an error log you can copy."
   ],
   "takeaways": [
-    "Estimating saves little on easy, one-number questions. It saves the most on 'which is highest' questions and two-chart sets.",
+    "Estimating saves the most on 'which is highest' questions and little on one-number questions.",
     "Round only as far as the options allow: your rounding error must be less than half the gap to the next option.",
     "Stay in percentages until the last step. Convert to rupees or units only if the question asks.",
     "Use a benchmark. 'Is the margin above 20%?' is one multiplication: profit times 5 against revenue.",
-    "When two candidates are within a few percent, stop estimating and calculate those two exactly."
+    "When two candidates are within a few percent, stop estimating and calculate those two exactly.",
+    "If an earlier question already gave you exact counts, reuse them. That can beat estimating."
   ],
   "sections": [
     {
@@ -36,7 +37,7 @@
         },
         {
           "t": "p",
-          "x": "Even with an on-screen calculator, estimating first helps. Clicking in a long division takes time too, and an estimate tells you which options are already out before you type anything. The target times below are our own suggestion: 75 seconds a question plus time to read the chart."
+          "x": "Even with an on-screen calculator, estimate first. Typing a long division takes time too, and an estimate tells you which options are out before you type anything. The target times below are our own suggestion: 75 seconds a question plus time to read the chart."
         }
       ]
     },
@@ -134,7 +135,7 @@
         },
         {
           "t": "p",
-          "x": "Target time: 2.5 minutes. In an easy table, estimating saves only a step or two. That is fine. Its value grows as sets get harder."
+          "x": "Target time: 2.5 minutes. On an easy table, estimating saves only a step or two."
         }
       ]
     },
@@ -183,13 +184,13 @@
             [
               "Q1",
               "210 - 165 = 45. 45 ÷ 165 = 0.273 (3 digits). **4 steps**",
-              "Gain 45. A quarter of 165 is about 41. 45 is a little more than 41, so a little over 25%. Only (c) is just over 25%. **3 steps**",
+              "Gain 45. A quarter of 165 is about 41, so 41 would be 25%. 45 is about a tenth more than 41, so the answer is about 27%. Only (c) fits. **3 steps**",
               "(c) 27.3%"
             ],
             [
               "Q2",
               "140 + 165 + 210 + 198 + 252 = 965 (4 steps). 965 ÷ 5 = 193 (3 digits). **7 steps**",
-              "Round to tens: 140 + 170 + 210 + 200 + 250 = 970 (4 easy steps). 970 ÷ 5 = 194. Nearest option is 193, and the next is 10 away. **5 steps**",
+              "Round to tens: 140 + 170 + 210 + 200 + 250 = 970 (4 easy steps). 970 ÷ 5 = 194. The nearest option is 193, and the next, 203, is 9 away. **5 steps**",
               "(b) 193"
             ]
           ]
@@ -396,12 +397,12 @@
             [
               "Q1",
               "Women per team: 108, 133, 155, 60, 54 (5 multiplications, 2 steps each). Compare (4 steps). **14 steps**",
-              "Development: a quarter of 620 = 155. Support: about a third of 380, roughly 127 to 135, so below 155. Testing: under half of 240, so under 120. Data and Design each have fewer than 155 people, so they cannot win. **8 steps**",
+              "Development: a quarter of 620 = 155. Support: 35% is just over a third of 380, so about 130, below 155. Testing: under half of 240, so under 120. Data and Design each have fewer than 155 people, so they cannot win. **8 steps**",
               "(c) Development"
             ],
             [
               "Q2",
-              "Women: 108 + 133 + 155 + 60 + 54 = 510 (10 + 4 steps). Headcount: 1,480 (4 steps). 510 ÷ 1,480 = 0.345 (3 digits). **21 steps**",
+              "Reuse the Q1 counts: 108 + 133 + 155 + 60 + 54 = 510 (4 steps). Headcount: 1,480 (4 steps). 510 ÷ 1,480 = 0.345 (3 digits). **11 steps**",
               "Women, rounded: 110 + 130 + 155 + 60 + 55 = 510 (9 steps). Headcount 1,480 (4 steps). A third of 1,480 is about 493. 510 is a bit more, so a bit over 33%. Option (c) would need about 576 women. **15 steps**",
               "(b) 34.5%"
             ]
@@ -409,7 +410,7 @@
         },
         {
           "t": "p",
-          "x": "Target time: 4 minutes. This set is hard because it has two layers, but its percentages are friendly, so the exact way is not much slower. When the numbers are easy, just calculate. Estimation is a tool, not a rule."
+          "x": "Target time: 4 minutes. This set is hard because it has two layers, but its percentages are friendly. Q1 and Q2 together take 25 steps exact and 23 estimating, and Q2 is quicker exact because it reuses the Q1 counts. When the numbers are easy, just calculate. Estimation is a tool, not a rule."
         }
       ]
     },
@@ -471,7 +472,7 @@
             ],
             [
               "Q2",
-              "Android per state: 58,800, 44,000, 33,150, 41,040, 26,880 (10 steps, after the 10 for totals). Add: 2,03,870 (4 steps). **24 steps**",
+              "Reuse the Q1 iPhone counts: 8,400 + 8,800 + 7,650 + 4,560 + 6,720 = 36,130 (4 steps). 2,40,000 - 36,130 = 2,03,870 (1 step). **5 steps**",
               "Reuse Q1: iPhone shares add to about 3.5 + 3.7 + 3.2 + 1.9 + 2.8 = 15.1% (4 steps). Android is about 85%. 85% of 2,40,000 is 2,04,000 (2 steps). Option (c) is 130 away, and every other option is more than 7,500 away. **7 steps**",
               "(c) 2,03,870"
             ]
@@ -479,7 +480,7 @@
         },
         {
           "t": "p",
-          "x": "Target time: 4 minutes. Q1 shows the limit of estimating. Tamil Nadu (3.5%) and Karnataka (about 3.67%) are less than 5% apart, so a rough estimate could pick the wrong one. Use estimation to cut five candidates to two, then do the exact check on those two only."
+          "x": "Target time: 4 minutes. Q1 shows the limit of estimating. Tamil Nadu (3.5%) and Karnataka (about 3.67%) are less than 5% apart, so a rough estimate could pick the wrong one. Use estimation to cut five candidates to two, then do the exact check on those two only. Q2 shows the other limit: once you have exact iPhone counts from Q1, subtracting their total is quicker than any estimate."
         }
       ]
     },
@@ -517,22 +518,22 @@
             [
               "5 Hard table",
               "14 / 8",
-              "21 / 15"
+              "11 / 15"
             ],
             [
               "6 Hard two charts",
               "24 / 11",
-              "24 / 7"
+              "5 / 7"
             ]
           ],
-          "caption": "All 12 questions: 156 steps exact, 92 steps estimating"
+          "caption": "All 12 questions: 127 steps exact, 92 steps estimating"
         },
         {
           "t": "ul",
           "items": [
             "On one-number questions with friendly data, estimating saves one or two steps. Do whichever you trust more.",
             "On 'which is highest' questions, estimating saves the most, because you skip exact values for items that are clearly out.",
-            "On two-chart sets, the saving comes from staying in percentages and reusing earlier answers."
+            "When an earlier question has already given you exact counts, reuse them. In Sets 5 and 6, Q2 is quicker done exactly for that reason."
           ]
         },
         {
@@ -546,7 +547,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Fixing a mistake you keep repeating saves more time than doing extra sets. After each practice session, write one line for every wrong or slow question. After a week, count the codes. The most common code is what you practise next."
+          "x": "Fixing a mistake you keep repeating saves more time than doing extra sets. After each session, write one line for every wrong or slow question. After a week, count the codes and practise the most common one next."
         },
         {
           "t": "copy",

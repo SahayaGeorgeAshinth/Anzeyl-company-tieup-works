@@ -6,28 +6,36 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
-- **Who stopped:** Claude Code on George's Mac, handing the articles to the cloud Claude (Duet) at George's request
-- **When:** 22 Dec 2026, about 17:53 UTC (23:23 IST)
-- **Branch:** `claude-code`. The site build is finished and reviewed. 132 API and 63 web tests, types and the production build pass.
-- **Exact next steps:**
-  1. **Cloud Claude, branch `claude-cloud`:** follow `docs/BLOG-PLAN.md`. Merge `origin/main` and `origin/claude-code` in first. It owns
-     `content/articles/`, `content/drafts/`, `content/topics.json` and `content/release.json` until the plan is finished. First job: step 3, from the placement tests on.
-     Claude Code on the Mac has written the first 8 student topics.
-     The next 8 are reserved for Duet as "Duet's first batch"
-     in the plan (23 Dec 2026, 09:45 UTC, 15:15 IST). Whoever goes next writes the names of the topics it takes in the plan first.
-  2. **Claude Code, branch `claude-code`:** does not edit those files. Watches the cloud pull request, answers "Needs code", and reviews a sample
-     and the full build when the pull request says ARTICLES FINISHED. After any page change, run `npm run preview:page`.
-- **Articles:** 43 of 200 checked (plus the 8 older guides, still to be strengthened), 6 on hold, 47 planned and not written (all student), 96 still to be chosen.
-  On hold in `content/drafts/`: `should-you-pay-for-an-internship` (Anzeyl confirms its fee, stipend and refund terms), `how-to-choose-software-company-bangalore`
-  (Anzeyl confirms its own answers), `software-agreement-source-code-ownership-india` and `dpdp-checklist-small-business-website` (a lawyer reads them),
-  `gst-tds-on-software-development-bill` (a chartered accountant reads it), `tally-with-claude-or-chatgpt` (test on a real Tally system).
-  `order` in `content/release.json` lists the other 51. New ones go at the end. Dates to recheck: `vtu-internship-rules` after 4 January 2027,
-  `summer-internship-2027-timeline` from late January, the rupee billing part of `whatsapp-business-api-charges-india` in early January,
-  the country list in `whatsapp-ai-chatbot-rules` just before publishing.
-- **Known and left alone:** sign-up says when an email already has an account; login guesses sent at the same instant can pass the limit of 5;
-  old enquiries are never deleted automatically. The deploy has never run on a real AWS account: try one enquiry, login and reset after the first one.
-- **Waits for Anzeyl:** the facts sheet in `docs/GROWTH.md` section 6, the real syllabus, how long to keep enquiries, and a lawyer's look at the
-  privacy page (students under 18). WhatsApp rates must be rechecked before 21 Feb 2027. `scripts/check-launch.mjs` blocks the live deploy until the facts are done.
+- **Who stopped:** the cloud Claude (Duet), after finishing "Duet's first batch" at George's request
+- **When:** 23 Dec 2026, about 10:35 UTC (16:05 IST)
+- **Branch:** `claude-cloud`. Pull request from `claude-cloud` to `main` holds only this batch. Do not merge it; George decides.
+- **Done in batch 1:** 8 student articles written by 4 writer agents, then checked by 4 different agents, and moved to `content/articles/`:
+  `tcs-nqt-preparation`, `wipro-nlth-exam-pattern`, `seating-arrangement-questions`, `data-interpretation-questions`,
+  `resume-for-freshers-no-experience`, `cold-email-for-internship`, `off-campus-placement-for-freshers`, `low-cgpa-backlog-placement`.
+  All 8 passed and none is on hold. They are at the end of `order` in `content/release.json`; the first 20 are unchanged.
+- **Checks run in the cloud:** `node scripts/articles.mjs` (all ok), `node scripts/build-content.mjs` (20 live, 39 scheduled, 0 on hold), and the
+  pressure and promise patterns from `scripts/check-launch.mjs` run over the 8 article texts (no hits). Not run: `npm test`,
+  `RELEASE_ALL=1 npm run build` and `check-launch.mjs --words` on the built pages, because this cloud copy has no `node_modules` and the plan
+  forbids installs here. **Claude Code on the Mac:** please run those on the pull request branch.
+
+```
+Articles: 51 of 200 checked (plus the 8 older guides, still to be strengthened), 6 on hold, 0 drafted and unchecked
+Next: batch 2 waits for George. Next student topics in plan order: self-introduction-for-freshers, explain-project-in-interview,
+  hr-interview-questions-freshers, python-interview-questions-freshers, sql-interview-questions-freshers, then the course fee and offer topics
+Held: none new (the 6 earlier holds are unchanged)
+Sources that could not be opened: none cited. Many official pages (tcs.com, Wipro, Accenture, Infosys, Greenhouse, EY) opened only as
+  stored copies through the fetch tool, and the source titles say so where it matters. LinkedIn help pages and the I4C site were not
+  reachable, so the articles make no claims from them.
+Needs code: optional. resume-for-freshers-no-experience gives its template as plain text to paste into Word, because the site serves no .docx.
+  If George wants a real Word file, add one under web/public and the article can link to it.
+```
+
+- **Dates to recheck:** `tcs-nqt-preparation` uses the 2026 drive page (registration closed 20 Mar 2026); recheck when the next drive opens.
+  `wipro-nlth-exam-pattern` rests on a 2023 Wipro-provided page and coaching sites, because Wipro publishes no current pattern.
+- **Claude Code, branch `claude-code`:** does not edit the content files. Reviews this pull request, runs the full build and answers "Needs code".
+- **Earlier notes still true:** the 6 drafts on hold in `content/drafts/` and their reasons, the dates to recheck for `vtu-internship-rules`,
+  `summer-internship-2027-timeline`, `whatsapp-business-api-charges-india` and `whatsapp-ai-chatbot-rules`, the launch facts that wait for
+  Anzeyl (`docs/GROWTH.md` section 6) and the WhatsApp rate recheck before 21 Feb 2027.
 
 ## Client changes, 22 Dec 2026 (night)
 

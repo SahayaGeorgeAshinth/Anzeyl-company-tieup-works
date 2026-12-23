@@ -13,7 +13,7 @@
   "updated": "2026-12-23",
   "intro": [
     "With no work experience, your projects do the job that experience would do. Keep it to one page in this order: name and contact, a two-line summary, education, projects, skills, then courses and activities. Write each project as what you built, what you built it with, and one result you can prove. Leave out anything you can't explain in an interview.",
-    "Below you get a plain-text template to paste into Word or Google Docs, a full Example resume before and after, project bullets for CSE, ECE and BCom students, a 5-minute test that shows whether software can read your file, and AI prompts that improve the wording without making things up."
+    "Below: a template to paste into Word or Google Docs, an Example resume before and after, project bullets for CSE, ECE and BCom, a 5-minute test that shows whether software can read your file, and AI prompts that tighten wording without making things up."
   ],
   "takeaways": [
     "Projects replace experience. Give each one 2 or 3 bullets with a real number.",
@@ -51,7 +51,7 @@
             [
               "Education",
               "Degree, college, years, CGPA; Class 12 and 10 marks",
-              "Write \"up to 5th semester\" if the CGPA is not final"
+              "Write \"up to 6th semester\" if the CGPA is not final"
             ],
             [
               "Projects",
@@ -73,7 +73,7 @@
         },
         {
           "t": "p",
-          "x": "Leave out a photo, date of birth, father's name, religion, marital status and a declaration, unless the company's form asks for them. They take space and say nothing about your work. If you have an internship, a paid tutoring job or a family business role you really did, add an Experience section above Projects."
+          "x": "Our advice: leave out a photo, date of birth, father's name, religion, marital status and a declaration, unless the company's form asks for them. They take space and say nothing about your work. If you have an internship, a paid tutoring job or a family business role you really did, add an Experience section above Projects."
         }
       ]
     },
@@ -87,13 +87,13 @@
         {
           "t": "copy",
           "label": "One-page fresher resume template (plain text)",
-          "x": "FULL NAME\nCity, State | Phone | Email | GitHub or portfolio link | LinkedIn link\n\nSUMMARY\nFinal-year [degree and branch] student ([batch year]) who [what you build or do, in a few words]. Looking for a [role] internship or fresher role.\n\nEDUCATION\n[Degree, branch], [College name], [City] | [Start year] to [End year] | CGPA [x.x] (up to [n]th semester)\nClass 12 ([Board]), [School name] | [Year] | [Marks]%\nClass 10 ([Board]), [School name] | [Year] | [Marks]%\n\nPROJECTS\n[Project name] | [Tools used] | [Link]\n- [Verb] [what you made] that [what it does, for whom].\n- [What you changed or added], which [result you measured, with the number].\n- [Who used or tested it, how many, for how long, or what you learned].\n\n[Project name] | [Tools used] | [Link]\n- [Verb] [what you made] that [what it does].\n- [A number you can prove: users, rows, hours saved, bugs fixed, accuracy on a test set].\n\nSKILLS\nLanguages: [only ones you can answer questions on]\nTools: [Git, Excel, Tally, VS Code, and so on]\nOther: [one or two, such as SQL queries or circuit simulation]\n\nCERTIFICATIONS AND ACTIVITIES\n- [Course name], [Platform], [Year]\n- [Role], [Event or club], [Year]: [one line on what you did]\n\nLANGUAGES\n[English, Tamil, Hindi, and so on]"
+          "x": "FULL NAME\nCity, State | Phone | Email | GitHub or portfolio link | LinkedIn link\n\nSUMMARY\nFinal-year [degree and branch] student ([batch year]) who [what you build or do, in a few words]. Looking for a [role] internship or fresher role.\n\nEDUCATION\n[Degree, branch], [College name], [City] | [Start year] to [End year] | CGPA [x.x] (up to [n]th semester)\nClass 12 ([Board]), [School name] | [Year] | [Marks]%\nClass 10 ([Board]), [School name] | [Year] | [Marks]%\n\nPROJECTS\n[Project name] | [Tools used] | [Link]\n- [Verb] [what you made] that [what it does, for whom].\n- [What you changed or added], which [result you measured, with the number].\n- [Who used or tested it, how many, for how long, or what you learned].\n\n[Project name] | [Tools used] | [Link]\n- [Verb] [what you made] that [what it does].\n- [A number you can prove: users, rows, hours saved, bugs fixed, accuracy on a test set].\n\nSKILLS\nLanguages: [only ones you can answer questions on]\nTools: [Git, Excel, Tally, VS Code, and so on]\nOther: [one or two, such as SQL queries or circuit simulation]\n\nCOURSES AND ACTIVITIES\n- [Course name], [Platform], [Year]\n- [Role], [Event or club], [Year]: [one line on what you did]\n\nLANGUAGES\n[English, Tamil, Hindi, and so on]"
         },
         {
           "t": "ol",
           "items": [
-            "Select all and set one plain font, such as Arial or Calibri, at 10.5 to 11 point. Make the name 14 to 16 point and the headings bold.",
-            "Set the margins to about 1.5 to 2 cm so it fits one page. Don't go below 10 point to squeeze it in. Cut a line instead.",
+            "Select all and set one plain font, such as Arial or Calibri. We suggest 10.5 to 11 point for the text, 14 to 16 point for the name, and bold headings.",
+            "Margins of about 1.5 to 2 cm usually fit one page. If it still spills over, cut a line rather than shrinking the font below 10 point.",
             "Use the bullet button for the dashes, or keep them as plain dashes. Both are fine.",
             "Save two copies: a .docx and a PDF. Name them like `Karthik-R-Resume.pdf`, not `resume final new 2.pdf`."
           ]
@@ -129,11 +129,11 @@
         {
           "t": "copy",
           "label": "Example: after",
-          "x": "KARTHIK R  (Example)\nCoimbatore, Tamil Nadu | +91 9XXXX XXXXX | karthik.r@example.com | github.com/example-karthik\n\nSUMMARY\nFinal-year BE Computer Science student (2027 batch) who builds small web apps with React, Node.js and MySQL. Looking for a software developer internship or fresher role.\n\nEDUCATION\nBE Computer Science and Engineering, Example College of Engineering, Coimbatore | 2023 to 2027 | CGPA 7.2 (up to 5th semester)\nClass 12 (State Board), Example Higher Secondary School | 2023 | 86%\nClass 10 (State Board), Example Higher Secondary School | 2021 | 91%\n\nPROJECTS\nLibrary book finder | React, Node.js, MySQL | github.com/example-karthik/book-finder\n- Built a web app that lets students search the department library by title, author or subject.\n- Added an index on the title column, which cut search time from about 2 seconds to under 0.3 seconds on 5,000 test rows.\n- Five classmates used it for a week. Fixed the 7 bugs they reported.\n\nAttendance alert script | Python, Google Sheets API | github.com/example-karthik/attendance-alert\n- Wrote a script that reads the class attendance sheet and emails students who fall below 75%.\n- Ran it for our class of 62 students for one semester.\n\nSKILLS\nLanguages: Java, Python, JavaScript, SQL\nWeb: React, Node.js, Express, HTML, CSS\nTools: Git, GitHub, VS Code, Postman\n\nCERTIFICATIONS AND ACTIVITIES\n- Online course: Programming in Java, NPTEL, 2025\n- Team member, college 24-hour hackathon, 2025: built a lost-and-found page with 3 teammates\n- Taught basic Python to 20 first-year students in a weekly club session, 2025\n\nLANGUAGES\nEnglish, Tamil"
+          "x": "KARTHIK R  (Example)\nCoimbatore, Tamil Nadu | +91 9XXXX XXXXX | karthik.r@example.com | github.com/example-karthik\n\nSUMMARY\nFinal-year BE Computer Science student (2027 batch) who builds small web apps with React, Node.js and MySQL. Looking for a software developer internship or fresher role.\n\nEDUCATION\nBE Computer Science and Engineering, Example College of Engineering, Coimbatore | 2023 to 2027 | CGPA 7.2 (up to 6th semester)\nClass 12 (State Board), Example Higher Secondary School | 2023 | 86%\nClass 10 (State Board), Example Higher Secondary School | 2021 | 91%\n\nPROJECTS\nLibrary book finder | React, Node.js, Express, MySQL | github.com/example-karthik/book-finder\n- Built a web app that lets students search the department library by title, author or subject.\n- Loaded the library's 5,000-book catalogue from an Excel sheet into MySQL and added a \"due back\" list for the librarian.\n- Five classmates used it for a week. Fixed the 7 bugs they reported.\n\nAttendance alert script | Python, Google Sheets API | github.com/example-karthik/attendance-alert\n- Wrote a script that reads the class attendance sheet and emails students who fall below 75%.\n- Ran it for our class of 62 students for one semester.\n\nSKILLS\nLanguages: Java, Python, JavaScript, SQL\nWeb: React, Node.js, Express, HTML, CSS\nTools: Git, GitHub, VS Code, Postman\n\nCOURSES AND ACTIVITIES\n- Online course: Programming in Java, NPTEL, 2025\n- Team member, college 24-hour hackathon, 2025: built a lost-and-found page with 3 teammates\n- Taught basic Python to 20 first-year students in a weekly club session, 2025\n\nLANGUAGES\nEnglish, Tamil"
         },
         {
           "t": "p",
-          "x": "The skills list got shorter, but the page got stronger. Every skill left now appears in a project. The numbers (5,000 test rows, 7 bugs, 62 students) are the kind an interviewer can ask about, and Karthik can answer, because they are true in this example. Yours must be true too."
+          "x": "The skills list got shorter, but the page got stronger. Every skill left is one Karthik used in a project or a course. The numbers (5,000 books, 7 bugs, 62 students) are the kind an interviewer asks about, and Karthik can answer because they are true in this example. Yours must be true too."
         }
       ]
     },
@@ -181,7 +181,7 @@
           "items": [
             "Analysed 12 months of sales for a family-run medical shop in Excel. Built a pivot table that listed the 10 slowest-moving items.",
             "Entered 3 months of sales and purchase vouchers in Tally Prime for a family-run hardware shop and matched the closing stock with the shop's register.",
-            "Built a budget sheet in Google Sheets for our college fest that tracked Rs 1.2 lakh of spending under 9 heads with SUMIF formulas."
+            "Built a budget sheet in Google Sheets for our college fest that tracked ₹1.2 lakh of spending under 9 heads with SUMIF formulas."
           ]
         },
         {
@@ -195,7 +195,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "When a company uses an applicant tracking system, your file goes into it, and the system pulls the text out into fields. Greenhouse, one such system, lists what makes its [resume parsing fail](https://support.greenhouse.io/hc/en-us/articles/200989175-Unsuccessful-resume-parse): files over 2.5 MB, resumes uploaded as an image, graphics or photos, tables, headers and footers, contact details in a header, footer or text box, columns, and spaces between letters. You can't see inside each company's system, but you can run this rough test yourself."
+          "x": "When a company uses an applicant tracking system, your file goes into it, and the system pulls the text out into fields. Greenhouse, one such system, lists what makes its [resume parsing fail](https://support.greenhouse.io/hc/en-us/articles/200989175-Unsuccessful-resume-parse): files over 2.5 MB, resumes uploaded as an image, graphics or photos, tables, headers and footers, contact details in a header, footer or text box, columns, and spaces between letters. You can't see inside each company's system, but you can run this rough test."
         },
         {
           "t": "copy",
@@ -204,17 +204,17 @@
         },
         {
           "t": "p",
-          "x": "We ran a small version of this on 23 December 2026. We made a two-column page and a one-column page with the same words, saved both as PDF, and pulled the text out with pdftotext, a free text extractor. It is not a tracking system, but it shows the problem. In its layout mode, the two-column page came out read straight across:"
+          "x": "We ran a small version of this on 23 December 2026. We made a two-column page and a one-column page with the same words in LibreOffice, saved both as PDF, and pulled the text out with pdftotext, a free text extractor. It is not a tracking system, but it shows the problem. In its layout mode, the two-column page came out read straight across:"
         },
         {
           "t": "code",
           "lang": "text",
-          "x": "SKILLS                  PROJECTS\nJava                    Library book finder\nPython                  Built a web app to search the library.\nSQL                     Cut search time to 0.3 seconds.\n\nCONTACT                 EDUCATION\nkarthik.r@example.com   BE CSE, 2023 to 2027",
-          "caption": "Real output of pdftotext -layout on the two-column test page"
+          "x": "SKILLS                  PROJECTS\nJava                    Library book finder\nPython                  Built a web app to search the library.\nSQL                     Loaded a 5,000-book catalogue.\n\nCONTACT                 EDUCATION\nkarthik.r@example.com   BE CSE, 2023 to 2027",
+          "caption": "Real output of pdftotext -layout (version 24.02) on the two-column test page"
         },
         {
           "t": "p",
-          "x": "A program reading that line by line sees \"Java Library book finder\" and \"CONTACT EDUCATION\". In another mode the same tool read it in the right order. That is the point: tools differ, and you can't know which one a company uses. Roche warns that [some systems read columns straight across](https://careers.roche.com/global/en/resume-parsing-faq). One column is the safe choice."
+          "x": "A program reading that line by line sees \"Java Library book finder\" and \"CONTACT EDUCATION\". In its default mode the same tool kept each section's lines together, but put Contact after Projects. The one-column page came out in the right order in both modes. Tools differ, and you can't know which one a company uses. Roche warns that [some systems read columns straight across](https://careers.roche.com/global/en/resume-parsing-faq). One column is the safe choice."
         },
         {
           "t": "table",
@@ -254,7 +254,7 @@
         },
         {
           "t": "p",
-          "x": "Passing this test does not mean a company will shortlist you. It only means your words reach the reader. Online \"ATS score out of 100\" sites are run by private companies, and their score is their own guess. No company has told you it uses that number."
+          "x": "Passing this test does not mean a company will shortlist you. It only means your words reach the reader. Online \"ATS score out of 100\" sites are run by private companies. Their score is their own estimate, not a number any employer has said it uses."
         }
       ]
     },
@@ -267,7 +267,7 @@
         },
         {
           "t": "p",
-          "x": "That last point is real. Large employers in India check candidates before and after they join. In its 2025 report on background checks, [EY says 32% of the IT and ITeS candidates it flagged](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/newsroom/2025/05/ey-the-first-firewall-background-checks-as-india-inc-s-frontline-defense.pdf) had sent fake documents from companies that do not exist, or whose employer denied issuing them. Those figures are about job history, not freshers, but the lesson is the same: what you write will be checked."
+          "x": "Employers do check. In the IT and ITeS part of [EY India's 2025 report on background checks](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/newsroom/2025/05/ey-the-first-firewall-background-checks-as-india-inc-s-frontline-defense.pdf), EY says \"32% candidates were flagged\" for fake documents from companies that do not exist, or whose employer denied issuing them. EY lists it among the problems it found, so it is not a share of everyone checked, and it is about job history, not freshers. Still, what you write can be checked."
         },
         {
           "t": "copy",
@@ -286,7 +286,7 @@
         },
         {
           "t": "p",
-          "x": "Run Prompt 3 in a new chat after every edit. AI tools often add words like \"improved performance by 40%\" that look harmless and are not true. Read the final version aloud and ask: can I explain this line for two minutes?"
+          "x": "Run Prompt 3 in a new chat after every edit. AI tools can add words like \"improved performance by 40%\" that look harmless and are not true. Read the final version aloud and ask: can I explain this line for two minutes?"
         }
       ]
     },
@@ -319,7 +319,7 @@
     ],
     [
       "Should I upload PDF or Word?",
-      "Follow what the form asks. If you can choose, a one-column PDF made from Word or Docs usually works. Run the copy-paste test on the exact file before you upload it."
+      "Follow what the form asks. If you can choose, Roche's careers site says .docx is read most accurately and PDF keeps the layout best. Either way, run the copy-paste test on the exact file before you upload it."
     ],
     [
       "Is a college mini project good enough?",
@@ -332,7 +332,7 @@
       "url": "https://support.greenhouse.io/hc/en-us/articles/200989175-Unsuccessful-resume-parse"
     },
     {
-      "title": "Resume Parsing FAQ, Roche Careers (checked 23 Dec 2026)",
+      "title": "Resume Parsing FAQ, Roche (checked 23 Dec 2026)",
       "url": "https://careers.roche.com/global/en/resume-parsing-faq"
     },
     {
@@ -340,7 +340,7 @@
       "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/newsroom/2025/05/ey-the-first-firewall-background-checks-as-india-inc-s-frontline-defense.pdf"
     },
     {
-      "title": "Resume with no work experience, Naukri Campus (checked 23 Dec 2026)",
+      "title": "How to Write a Resume With No Experience: Examples, Tips, Naukri Campus (checked 23 Dec 2026)",
       "url": "https://www.naukri.com/campus/career-guidance/resume-with-no-work-experience"
     }
   ],

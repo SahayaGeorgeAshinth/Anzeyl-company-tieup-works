@@ -28,11 +28,11 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Seating arrangement often appears in the reasoning section of placement tests. For TCS NQT, TCS's own page gives [Reasoning Ability 25 minutes](https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring) but does not list its topics or the number of questions. Two preparation sites list seating arrangement in that section and put it at [20 questions](https://www.placementpreparation.io/tcs-nqt/syllabus-and-test-pattern/), and [PrepInsta](https://prepinsta.com/tcs-nqt/syllabus/) agrees. That would be about 75 seconds a question. Patterns change between drives, so trust the pattern in your own test invitation."
+          "x": "Seating arrangement often appears in the reasoning section of placement tests. For TCS NQT, TCS's own page gives [Reasoning Ability 25 minutes](https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring) but does not list its topics or the number of questions. Two preparation sites, [PlacementPreparation.io](https://www.placementpreparation.io/tcs-nqt/syllabus-and-test-pattern/) and [PrepInsta](https://prepinsta.com/tcs-nqt/syllabus/), list seating arrangement in that section and put it at 20 questions, which is 75 seconds a question. Patterns change between drives, so trust the pattern in your own test invitation."
         },
         {
           "t": "p",
-          "x": "A seating set usually carries several questions on one arrangement, so one clean drawing answers all of them, and one wrong drawing loses all of them."
+          "x": "A seating set usually carries several questions on one arrangement. One clean drawing answers all of them, and one wrong drawing loses all of them."
         }
       ]
     },
@@ -187,7 +187,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "These are new sets written for this guide. Time yourself and write your answers down before you read the next section. The target times are our own suggestion, built from the 75 seconds a question figure above plus time to draw. On your first try, taking double is normal."
+          "x": "These sets were written for this guide. Time yourself and write your answers down before you read the next section. The target times are our own suggestion: roughly the 75 seconds a question above, with more for the harder sets. On a first try, taking double is normal."
         },
         {
           "t": "table",
@@ -421,7 +421,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Skipping a set skips several questions at once, so use a fixed rule:"
+          "x": "Skipping a set skips several questions at once, so use a fixed rule."
         },
         {
           "t": "ol",
@@ -443,7 +443,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "If you doubt a book's answer, let a computer try every arrangement. Seven people have 5,040 orders, which takes well under a second. This script checks Set 1."
+          "x": "If you doubt a book's answer, let a computer try every arrangement. Seven people have 5,040 orders, which a computer checks in well under a second. This script checks Set 1."
         },
         {
           "t": "code",
@@ -459,7 +459,7 @@
         },
         {
           "t": "p",
-          "x": "More than one arrangement means the puzzle needs another clue, unless every arrangement gives the same answer. Zero means two clues contradict. All nine sets in this guide were checked this way."
+          "x": "More than one arrangement means the puzzle needs another clue, unless every arrangement gives the same answer. Zero means two clues contradict. All nine sets in this guide, the three examples and the six practice sets, were checked this way."
         }
       ]
     },
