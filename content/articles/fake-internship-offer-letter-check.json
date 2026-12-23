@@ -1,0 +1,388 @@
+{
+  "slug": "fake-internship-offer-letter-check",
+  "audience": "student",
+  "cluster": "Internship and job scam checks",
+  "title": "Is this internship offer letter fake? A 10-minute check",
+  "seo": "Fake Internship Offer Letter? A 10-Minute Check",
+  "description": "A 10-step check for an internship offer letter, two sample letters explained line by line, a message to send the company, and what to do if you paid.",
+  "query": "fake internship offer letter check",
+  "course": null,
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "You can't tell from the letter alone, because a logo, a stamp and a signature are easy to copy. Find the company's website yourself, contact it through the phone number or email there, and ask if it sent your letter. Don't pay anything, and don't send documents until it says yes.",
+    "If you have already sent money, don't read the rest now. Call **1930** and then go to [what to do if you paid](#if-you-already-paid)."
+  ],
+  "takeaways": [
+    "Contact the company through details you found yourself, never through the ones in the letter.",
+    "A request to pay before you get the letter or the joining date is a reason to stop.",
+    "A Gmail address or a missing number is a reason to ask, not proof of fraud.",
+    "A clean letter can still be a copy, so make the call even when everything looks right.",
+    "If you paid, call 1930 and your bank first. Collect the screenshots after that."
+  ],
+  "sections": [
+    {
+      "h": "The 10-minute check",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The times are our estimates, without the wait for a reply."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Step",
+            "Do this",
+            "Time"
+          ],
+          "rows": [
+            [
+              "1",
+              "Don't pay, sign, or send Aadhaar, PAN, bank details or an OTP yet.",
+              "30 sec"
+            ],
+            [
+              "2",
+              "Look at the full sender address, not only the name shown. Search for the company's website yourself and compare the part after the @.",
+              "1 min"
+            ],
+            [
+              "3",
+              "Ask yourself: did I apply here, and did anyone interview me?",
+              "30 sec"
+            ],
+            [
+              "4",
+              "Search the letter and chat for fee, deposit, refundable, kit, laptop, training and UPI. Read each line you find.",
+              "1 min"
+            ],
+            [
+              "5",
+              "Tick off six details: role, tasks, dates and hours, place, stipend (or the word unpaid), and a supervisor's name.",
+              "1 min"
+            ],
+            [
+              "6",
+              "Compare the company name in the letter, on the website and on any payment request. If they differ, ask why.",
+              "1 min"
+            ],
+            [
+              "7",
+              "Look for a registration number and check it. The GST search needs no login.",
+              "2 min"
+            ],
+            [
+              "8",
+              "Search the company name with the words scam, fraud and complaint. Then search one full sentence of the letter in quotation marks.",
+              "1 min"
+            ],
+            [
+              "9",
+              "Take a phone number or email from the website you found, not from the letter. Call, or send the message below.",
+              "1.5 min"
+            ],
+            [
+              "10",
+              "Decide: go ahead, wait or stop. Save the letter, chat and email either way.",
+              "30 sec"
+            ]
+          ],
+          "caption": "10 steps, 10 minutes in total"
+        },
+        {
+          "t": "p",
+          "x": "For step 7, our guide on [how to check if a company is real](/guides/how-to-check-company-is-real-india/) shows each government site, including what to do when a small business is not on the company register."
+        }
+      ]
+    },
+    {
+      "h": "How to read what you found",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "**Stop if you see even one of these:**"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "They want money to release the letter, confirm your seat or start the internship. Calling it a refundable deposit changes nothing, because you can't control the refund.",
+            "They ask you to tell them an OTP, a UPI PIN or a card number, or to install an app that lets them see your screen.",
+            "The company, contacted through its own website, says it did not send the letter.",
+            "They tell you not to call the office, or not to tell your college or parents."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "The Home Ministry's cybercrime centre, I4C, described a similar pattern for jobs in its 2022 [advisory on fake job offers](https://i4c.mha.gov.in/theme/resources/advisories/FraudsterssendingFakeJobOfferSMSstoperpetrateCybercrime.pdf): a message says your CV is selected, the chat moves to WhatsApp, you fill in a form, and then you are asked to add money for registration."
+        },
+        {
+          "t": "p",
+          "x": "**Ask more questions if you see these.** Honest small companies do them too:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "The email comes from Gmail, not from the company's own domain. Ask through the phone number on its website or shop listing if the address is theirs.",
+            "The letter has no CIN, the number given to every registered company. By law a company must print its [name, registered address and CIN on its business letters](https://www.incometaxindia.gov.in/w/section-12-144). But a sole proprietorship or a partnership firm has no CIN, and an LLP has an LLPIN instead.",
+            "The letter has spelling mistakes, or does not mention the stipend."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**Two cases are different.** VTU allows some fee-based internships, but the fee is [paid only through its portal](https://vtu.internyet.in/terms-and-conditions), never to the company. And a training course can have a price, if you were told before you applied. See [should you pay for an internship](/guides/should-you-pay-for-an-internship/)."
+        }
+      ]
+    },
+    {
+      "h": "Sample letter A: a sound one",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "We made up both sample letters. The companies don't exist."
+        },
+        {
+          "t": "table",
+          "head": [
+            "What the letter says",
+            "What it tells you"
+          ],
+          "rows": [
+            [
+              "From: hr@company-a.example",
+              "The part after the @ matches the website you found on your own"
+            ],
+            [
+              "Sample Company A Private Limited, with CIN, registered address and phone",
+              "You can look these up"
+            ],
+            [
+              "\"After your interview on 8 December 2026 with our web team\"",
+              "You remember this interview"
+            ],
+            [
+              "\"Web development intern. You will test pages and fix small errors in our booking app\"",
+              "One role, with tasks you can ask about"
+            ],
+            [
+              "\"4 January to 26 February 2027, Monday to Friday, 10 am to 4 pm, at our office\"",
+              "Clear dates, hours and place"
+            ],
+            [
+              "\"Stipend: Rs 8,000 a month, by bank transfer, by the 5th of the next month\"",
+              "How much, how and when. If it is unpaid, that should be written"
+            ],
+            [
+              "\"You will report to (name), senior developer\"",
+              "A person you can ask for when you call"
+            ],
+            [
+              "\"There is no fee or deposit at any stage\"",
+              "You have this in writing"
+            ],
+            [
+              "Dated 11 December. \"Please reply by 18 December\"",
+              "A week to think and check"
+            ]
+          ],
+          "caption": "Sample letter A, invented for this guide"
+        },
+        {
+          "t": "p",
+          "x": "Still make the call. Someone can copy a real company's letter and change only the phone number."
+        }
+      ]
+    },
+    {
+      "h": "Sample letter B: a suspicious one",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "What the letter says",
+            "What it tells you"
+          ],
+          "rows": [
+            [
+              "From: companyb.selection@freemail.example, and a WhatsApp number",
+              "A free address alone proves nothing. Check whether the real website lists it"
+            ],
+            [
+              "Sample Company B Global, with a logo but no address or number",
+              "There is nothing you can look up"
+            ],
+            [
+              "\"You are selected from 4,500 applicants based on your profile\"",
+              "Nobody interviewed you"
+            ],
+            [
+              "\"Role: Software, AI, HR or Marketing Intern\"",
+              "It does not say what work you would do"
+            ],
+            [
+              "\"Stipend: Rs 35,000 to Rs 60,000 a month\"",
+              "A big number, with no hours, tasks or payment date"
+            ],
+            [
+              "\"Pay a refundable deposit of Rs 2,999 within 3 hours\"",
+              "**Stop here.** It is money first, with no time to check"
+            ],
+            [
+              "\"Pay to this UPI ID\", in a person's name",
+              "A one-owner business may use the owner's name, so a name alone proves nothing. Here it comes with a deposit and a deadline, so don't pay"
+            ],
+            [
+              "\"Government approved, AICTE and MSME certified\"",
+              "Ask for proof and look it up. MSME registration is free and [based on self-declaration](https://udyamregistration.gov.in/). It is not approval of an internship"
+            ],
+            [
+              "\"Send Aadhaar, PAN, passbook photo and the OTP you receive\"",
+              "**Never share an OTP.** Real joining papers can wait until you have checked the company"
+            ]
+          ],
+          "caption": "Sample letter B, invented for this guide"
+        },
+        {
+          "t": "p",
+          "x": "If the letter says it came through AICTE's internship portal, log in to the portal and look for it there. The portal's [terms](https://internship.aicte-india.org/terms-and-conditions) tell companies never to charge students for applying, selection or placement. See our [AICTE portal guide](/guides/aicte-internship-portal-guide/)."
+        }
+      ]
+    },
+    {
+      "h": "Message to send the company",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Send it to the email or phone on the website you found yourself. Attach the letter, but no ID documents."
+        },
+        {
+          "t": "copy",
+          "label": "Message to the company",
+          "x": "Subject: Please confirm my internship offer letter\n\nHello,\n\nI received an internship offer letter in your company's name. Before I reply, please confirm that you sent it.\n\nMy name: ____________\nRole in the letter: ____________\nDate on the letter: ____________\nIt came from (email or phone): ____________\nPerson who signed it: ____________\n\nPlease tell me:\n1. Did your company send this letter?\n2. Does the person who signed it work with you?\n3. Is there any fee, deposit or paid training, now or later?\n4. Who will be my supervisor, and what is the stipend?\n\nThe letter is attached. I will reply to the offer after I hear from you.\n\nThank you,\n(Your name, college and year)"
+        },
+        {
+          "t": "p",
+          "x": "A genuine company may take a day or two. If the sender threatens to cancel the offer because you asked, stop. Show the letter to your placement officer too."
+        }
+      ]
+    },
+    {
+      "h": "If you already paid",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Do these in order. You can still report it if some days have passed."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "**Call 1930 now.** This is the national helpline for money lost to online fraud. I4C says to give [your name, mobile number, address and the transaction details](https://i4c.mha.gov.in/FAQ.aspx).",
+            "**Call your bank** on the number on your card or in its app. Report the payment as fraud and write down the complaint number.",
+            "**File the full complaint within 24 hours** at [cybercrime.gov.in](https://cybercrime.gov.in/). Choose Register a Complaint and use the acknowledgement number that comes by SMS after your 1930 call.",
+            "**Save everything:** the letter, chats, phone numbers, UPI ID, payment screenshots and web links. Don't delete the chat.",
+            "**Don't pay again,** even to \"release your refund\".",
+            "**Tell your parents and your college.** If 1930 is busy, file on the website first and keep calling. If neither works, go to the nearest police station with the same details."
+          ]
+        },
+        {
+          "t": "copy",
+          "label": "Notes to keep ready for 1930, the bank and the portal",
+          "x": "Date and time I paid: ____________\nAmount: Rs ____________\nMy bank or UPI app: ____________\nTransaction or UTR number: ____________\nPaid to (UPI ID, or account number and name): ____________\nThey contacted me from (phone, email, profile): ____________\nWhat they said the money was for: ____________\n1930 acknowledgement number: ____________\nBank complaint number: ____________"
+        },
+        {
+          "t": "p",
+          "x": "Nobody can promise your money back, but speed matters. The 1930 system was set up for [immediate reporting, to stop the money before it is moved on](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290377)."
+        },
+        {
+          "t": "note",
+          "x": "For payments made from 1 January 2027, [new RBI rules](https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0) allow part compensation, once in a lifetime, for some frauds of up to Rs 50,000. You must tell your bank, and 1930 or the portal, within five calendar days. The rules don't clearly cover a fee you paid yourself because of a lie, so ask your bank."
+        }
+      ]
+    },
+    {
+      "h": "If you sent documents but no money",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**OTP, PIN, password or card details:** call your bank now and change the password.",
+            "**Aadhaar copy:** UIDAI lets you [lock your Aadhaar or biometrics](https://www.uidai.gov.in/images/pressrelease/Press_Release_30.12.22.pdf). You can also see the last six months of use on its website or app. Its helpline is 1947.",
+            "**Only a call, SMS or WhatsApp message:** report it on [Chakshu](https://sancharsaathi.gov.in/sfc/), the telecom department's page, within 30 days. Then block the number."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Check us the same way",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Anzeyl is a small, new company, so use these 10 steps on any letter that carries our name. Contact us through our [contact page](/contact/), not through the letter. Ask us, or any company, to put four things in writing before you accept: any fee, the stipend, the work, and who will review it."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Does a stamp, signature or QR code prove the letter is real?",
+      "No. All three are easy to copy. A QR code may open a page made by the same person."
+    ],
+    [
+      "I said yes, and now I think it is fake. Will I get into trouble?",
+      "Saying yes is not a reason to pay anyone. Stop replying and save the chat. If they threaten you with a legal notice or a penalty, show the message to your parents and college. Don't pay to make the threat go away. If you signed something, ask a lawyer to read it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Fraudsters sending fake job offer SMSs, advisory of 29 August 2022, I4C, Ministry of Home Affairs (checked 23 Dec 2026)",
+      "url": "https://i4c.mha.gov.in/theme/resources/advisories/FraudsterssendingFakeJobOfferSMSstoperpetrateCybercrime.pdf"
+    },
+    {
+      "title": "Frequently asked questions on 1930 and the reporting portal, I4C (checked 23 Dec 2026)",
+      "url": "https://i4c.mha.gov.in/FAQ.aspx"
+    },
+    {
+      "title": "National Cyber Crime Reporting Portal, Ministry of Home Affairs (checked 23 Dec 2026)",
+      "url": "https://cybercrime.gov.in/"
+    },
+    {
+      "title": "Reply in the Lok Sabha on cyber fraud reporting, Press Information Bureau (checked 23 Dec 2026)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290377"
+    },
+    {
+      "title": "Commercial Banks Responsible Business Conduct, Third Amendment Directions 2026, RBI (checked 23 Dec 2026)",
+      "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0"
+    },
+    {
+      "title": "Terms and conditions, last updated 15 September 2026, AICTE National Internship Portal (checked 23 Dec 2026)",
+      "url": "https://internship.aicte-india.org/terms-and-conditions"
+    },
+    {
+      "title": "Terms and conditions, last updated 3 September 2025, VTU internship portal (checked 23 Dec 2026)",
+      "url": "https://vtu.internyet.in/terms-and-conditions"
+    },
+    {
+      "title": "Section 12, registered office of company, Income Tax Department law library (checked 23 Dec 2026)",
+      "url": "https://www.incometaxindia.gov.in/w/section-12-144"
+    },
+    {
+      "title": "Udyam Registration portal, Ministry of MSME (checked 23 Dec 2026)",
+      "url": "https://udyamregistration.gov.in/"
+    },
+    {
+      "title": "Use Aadhaar confidently, press release of 30 December 2022, UIDAI (checked 23 Dec 2026)",
+      "url": "https://www.uidai.gov.in/images/pressrelease/Press_Release_30.12.22.pdf"
+    },
+    {
+      "title": "Chakshu, report suspected fraud communication, Department of Telecommunications (checked 23 Dec 2026)",
+      "url": "https://sancharsaathi.gov.in/sfc/"
+    }
+  ],
+  "related": [
+    "how-to-check-company-is-real-india",
+    "should-you-pay-for-an-internship",
+    "aicte-internship-portal-guide",
+    "how-to-get-an-internship"
+  ]
+}

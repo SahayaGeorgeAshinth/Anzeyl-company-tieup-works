@@ -1,0 +1,380 @@
+{
+  "slug": "internship-in-bangalore-with-stipend",
+  "audience": "student",
+  "cluster": "Finding the right internship",
+  "title": "Internships in Bangalore with stipend: where to look",
+  "seo": "Internship in Bangalore With Stipend: Where to Look",
+  "description": "Where to find internships in Bangalore with a stipend, what current listings pay, a monthly budget worksheet, and the pay questions to ask before you join.",
+  "query": "internship in bangalore with stipend for college students",
+  "course": null,
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "Start with three places: Internshala's Bangalore page, the AICTE internship portal, and your own college placement cell. If you study science or engineering, add the research institutes in the city. One of them, the Raman Research Institute, publishes its stipend: Rs 15,000 a month for full-time visiting students.",
+    "Then check whether the stipend covers your costs. If you live at home, most advertised stipends will. If you must rent a room, many will not. The worksheet below helps you find your own number."
+  ],
+  "takeaways": [
+    "In 84 Bangalore listings with a monthly amount, counted on 23 December 2026, the middle stipend was Rs 14,000.",
+    "Rent decides a lot. In our example, a student who rents needs Rs 16,700 a month and one who lives at home needs Rs 4,300.",
+    "Keep money for the first month. Rent and deposit usually come before your first stipend does.",
+    "Get the amount, the pay date and any conditions in writing before you join."
+  ],
+  "sections": [
+    {
+      "h": "Where to look",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Where",
+            "Good for",
+            "What it says about pay",
+            "Before you apply"
+          ],
+          "rows": [
+            [
+              "[Internshala, Bangalore page](https://internshala.com/internships/internship-in-bangalore/)",
+              "Most streams, office and part-time roles",
+              "[Its terms](https://internshala.com/terms/) set a minimum of Rs 2,000 a month for office internships and Rs 1,000 for work from home. Employers may not charge applicants.",
+              "Read the pay line. \"Performance Based\" is not a fixed stipend."
+            ],
+            [
+              "[AICTE internship portal](https://internship.aicte-india.org/)",
+              "Students who want a government portal; it has a Bengaluru filter",
+              "[Its terms](https://internship.aicte-india.org/terms-and-conditions) say no fee for applying, selection or placement. They also say that applying does not guarantee a stipend.",
+              "Check the pay on the listing itself. See our [AICTE portal guide](/guides/aicte-internship-portal-guide/)."
+            ],
+            [
+              "College placement cell and seniors",
+              "Companies that already know your college",
+              "Ask what last year's interns were really paid",
+              "Ask if the internship counts for credit. VTU students: see [VTU internship rules](/guides/vtu-internship-rules/)."
+            ],
+            [
+              "[Raman Research Institute](https://www.rri.res.in/careers/visiting-students)",
+              "Science and engineering students within one or two years of finishing. 4 weeks to 6 months, all year",
+              "Rs 15,000 a month full time, plus sleeper-class train fare both ways if you come from outside the city. Bengaluru students who work part time, at least two days a week, get Rs 1,000 a week. No accommodation.",
+              "Email the scientist you want to work with. The institute advises applying two months ahead."
+            ],
+            [
+              "[IIIT Bangalore summer internship](https://www.iiitb.ac.in/summer-internship)",
+              "Engineering students who have finished, or are finishing, second year",
+              "Stipend only \"where available\", stated in the offer letter",
+              "The page still showed 2025 dates on 23 December 2026. No 2027 dates were announced there."
+            ],
+            [
+              "[NATS apprenticeships](https://nats.education.gov.in/)",
+              "Graduates, diploma holders and students on sandwich courses",
+              "Has a legal minimum. The [2025 rules](https://boatwr.education.gov.in/wp-content/uploads/2023/08/Circular-29-10-2025.pdf) say Rs 12,300 a month for graduates and Rs 10,900 for diploma holders.",
+              "This is a contract for apprenticeship training, not a short college internship."
+            ],
+            [
+              "Small companies directly",
+              "Students with one finished project to show",
+              "Often not advertised, so ask",
+              "Send a short email. See [how to get an internship](/guides/how-to-get-an-internship/) and our [email examples](/guides/cold-email-for-internship/)."
+            ]
+          ],
+          "caption": "Checked on 23 December 2026. Listings and terms change, so open the page before you rely on it."
+        }
+      ]
+    },
+    {
+      "h": "What Bangalore listings pay now",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "We counted the first two pages of Internshala's Bangalore internships on 23 December 2026. The pages showed 90 entries, but five were repeats, so we counted 85 listings. One was \"Performance Based\" and 84 showed a monthly amount. Where a listing gave a range, we used the lower figure, because that is the safer one to plan with."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Lowest monthly stipend shown",
+            "Listings out of 84"
+          ],
+          "rows": [
+            [
+              "Below Rs 10,000",
+              "13"
+            ],
+            [
+              "Rs 10,000 to Rs 14,999",
+              "31"
+            ],
+            [
+              "Rs 15,000 to Rs 19,999",
+              "26"
+            ],
+            [
+              "Rs 20,000 or more",
+              "14"
+            ]
+          ],
+          "caption": "Middle value: Rs 14,000. Lowest: Rs 4,000. Highest: Rs 30,000. A small sample in the site's own order, all fields together."
+        },
+        {
+          "t": "p",
+          "x": "Use this as a rough guide, not as your expected pay. These are advertised amounts, not what students were paid. Going by the titles, about 30 of the 85 were sales, calling or client-finding roles, and none named software development. Filter by your own field and count again. Some listings covered several cities, so check that the Bangalore seat is still open."
+        }
+      ]
+    },
+    {
+      "h": "Will the stipend cover your month?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "These two students are invented examples, to show the method. A blank worksheet for your own numbers is below. If a free bus pass covers your route, write Rs 0 for travel."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Monthly cost",
+            "Example: rents a shared room",
+            "Example: lives at home"
+          ],
+          "rows": [
+            [
+              "Rent for a bed",
+              "Rs 9,000",
+              "Rs 0"
+            ],
+            [
+              "Food not included in the rent",
+              "Rs 3,500",
+              "Rs 2,000"
+            ],
+            [
+              "Bus pass or metro",
+              "Rs 1,500",
+              "Rs 1,500"
+            ],
+            [
+              "Phone and data",
+              "Rs 300",
+              "Rs 300"
+            ],
+            [
+              "Laundry, medicine, other",
+              "Rs 1,200",
+              "Rs 500"
+            ],
+            [
+              "**A. Monthly total**",
+              "**Rs 15,500**",
+              "**Rs 4,300**"
+            ],
+            [
+              "B. One-time costs you will not get back, divided by the number of months",
+              "Rs 3,600 for 3 months = Rs 1,200",
+              "Rs 0"
+            ],
+            [
+              "**C. Stipend you need to break even (A + B)**",
+              "**Rs 16,700**",
+              "**Rs 4,300**"
+            ]
+          ],
+          "caption": "The one-time cost in the first example is Rs 1,600 for train tickets and Rs 2,000 in room joining charges."
+        },
+        {
+          "t": "p",
+          "x": "With a stipend of Rs 14,000, the first student is short by Rs 2,700 a month, or Rs 8,100 over three months. The second student has Rs 9,700 left each month."
+        },
+        {
+          "t": "copy",
+          "label": "Monthly budget worksheet",
+          "x": "MONTHLY COSTS\nRent for a bed: Rs ______\nFood not included in the rent: Rs ______\nBus pass or metro: Rs ______\nPhone and data: Rs ______\nLaundry, medicine, other: Rs ______\nA. Monthly total: Rs ______\n\nONE-TIME COSTS I WILL NOT GET BACK\nTravel to Bangalore and home: Rs ______\nRoom joining charges: Rs ______\nB. Total, divided by number of months: Rs ______\n\nC. Stipend I need to break even (A + B): Rs ______\nStipend offered, fixed part only: Rs ______\nLeft over or short each month: Rs ______\n\nCASH I NEED BEFORE THE FIRST STIPEND\nA + all one-time costs + refundable deposit: Rs ______"
+        },
+        {
+          "t": "p",
+          "x": "**Check the first month too.** If the room also needs a refundable deposit of Rs 9,000, the first student needs Rs 28,100 before the first stipend arrives: Rs 15,500 for the month, Rs 3,600 in one-time costs and the deposit."
+        }
+      ]
+    },
+    {
+      "h": "Rent and travel figures to start with",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Rent depends on the area and on how many people share the room. These are guide prices [published by Colive](https://www.colive.com/blog/locality-wise-pg-rent-in-bangalore-2026-guide/), a company that rents out such rooms, in January 2026. Get three real quotes, and ask each one if food, electricity and joining charges are included."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Area",
+            "Two sharing, per bed",
+            "Three sharing, per bed"
+          ],
+          "rows": [
+            [
+              "HSR Layout",
+              "Rs 10,000 to 15,000",
+              "Rs 8,000 to 12,000"
+            ],
+            [
+              "Koramangala",
+              "Rs 10,000 to 15,000",
+              "Rs 8,000 to 11,000"
+            ],
+            [
+              "Whitefield",
+              "Rs 9,500 to 13,500",
+              "Rs 7,000 to 10,000"
+            ],
+            [
+              "Marathahalli",
+              "Rs 8,000 to 11,000",
+              "Rs 6,000 to 9,000"
+            ],
+            [
+              "Electronic City",
+              "Rs 7,500 to 10,500",
+              "Rs 6,000 to 9,000"
+            ]
+          ]
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Bus pass:** BMTC raised its prices on 5 November 2026. A non-AC monthly pass is now Rs 1,500 and a weekly pass Rs 420, [The South First reported](https://thesouthfirst.com/karnataka/karnataka-a-day-after-fare-hike-bmtc-bus-pass-rates-raised-by-up-to-25-bjp-stages-protest-at-majestic/). Older guides still say Rs 1,200 or less.",
+            "**Student pass:** [BMTC's page](https://mybmtc.karnataka.gov.in/51/student-pass/en) says 2026-27 student passes are free, and it links to a refund form for students who paid. Apply online or at a Bangalore One counter. Ask at the pass counter if your pass can cover the route to your office, not only to your college.",
+            "**Free travel for women:** women, including students, and transgender people of Karnataka travel free on ordinary, non-AC BMTC buses [under the Shakti scheme](https://mybmtc.karnataka.gov.in/uploads/Write%20up%20Shakti%20eng_1780401289.pdf). Carry an accepted ID that shows your address.",
+            "**Metro:** check the fare between your two stations with Namma Metro, then multiply by two and by your working days."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Before you pay a room deposit, make the trip once at office time. A cheaper bed far from the office can cost you hours each day."
+        }
+      ]
+    },
+    {
+      "h": "Pay questions to ask before you say yes",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Send these after you are selected and before you accept. They are normal questions, and a clear company can answer them in one email."
+        },
+        {
+          "t": "copy",
+          "label": "Stipend questions to send",
+          "x": "Dear [name],\n\nThank you for selecting me for the [role] internship. Before I accept, please confirm these points by email:\n\n1. Is the stipend a fixed amount? How much is it each month?\n2. On which date is it paid, and is it paid by bank transfer?\n3. Is any training or trial period unpaid? How long is it?\n4. Does the stipend depend on targets, attendance or finishing the full term?\n5. Do I have to pay anything at any stage, including for training, documents or a certificate?\n6. What are the working days, hours and office address? Can I work from home on some days?\n7. If I must leave early for exams, am I paid for the days I worked?\n\nPlease also include the stipend and dates in the offer letter.\n\nThank you,\n[Your name, college, phone number]"
+        },
+        {
+          "t": "table",
+          "head": [
+            "If they say",
+            "What it means for you"
+          ],
+          "rows": [
+            [
+              "\"Performance based\" or \"up to Rs 20,000\"",
+              "Plan for Rs 0 fixed pay. Ask what the lowest-paid intern got last month."
+            ],
+            [
+              "\"Paid at the end of the internship\"",
+              "You pay for every month yourself first. Ask for monthly payment."
+            ],
+            [
+              "\"First month is training\"",
+              "Ask if that month is unpaid. Three months with one unpaid month at Rs 12,000 is Rs 24,000, or Rs 8,000 a month."
+            ],
+            [
+              "\"Pay a deposit, refunded with your stipend\"",
+              "Stop. Money should not go from you to them for a selection. Read [should you pay for an internship](/guides/should-you-pay-for-an-internship/)."
+            ],
+            [
+              "\"We will discuss it after you join\"",
+              "Do not book a room or travel until you have it in writing."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If the offer came quickly or without an interview, also do our [offer letter check](/guides/fake-internship-offer-letter-check/) and [company check](/guides/how-to-check-company-is-real-india/)."
+        }
+      ]
+    },
+    {
+      "h": "What about Anzeyl's own internships?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Anzeyl is a small software and training company in HSR Layout, so treat us like any other company on your list. This guide does not state our openings, stipend or fee. Ask us the same seven questions, and wait for the answers in writing before you decide."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can first or second year students get a stipend in Bangalore?",
+      "It depends on the listing, so read the eligibility line first. For example, IIIT Bangalore's page asks for students who have finished or are finishing second year. See our guide for [first and second year students](/guides/internship-for-first-and-second-year-students/)."
+    ],
+    [
+      "Should I refuse an unpaid internship?",
+      "Not always. A short one near home, with real work and a named person who reviews it, can be worth your time. If you must rent a room for it, work out the full cost first."
+    ],
+    [
+      "Is a work from home internship better if I live outside Bangalore?",
+      "It often leaves you with more money. A Rs 6,000 stipend at home can beat Rs 14,000 in the city if a room costs you more than the difference. The office gives you people to learn from, so ask how often a mentor will review your work."
+    ],
+    [
+      "Can I do an internship during the semester?",
+      "Yes, if the hours fit your classes and your college allows it. Search with the part-time filter, and agree on exam weeks in writing."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Internships in Bangalore, pages 1 and 2, Internshala (counted 23 Dec 2026)",
+      "url": "https://internshala.com/internships/internship-in-bangalore/"
+    },
+    {
+      "title": "Terms and conditions, Internshala (checked 23 Dec 2026)",
+      "url": "https://internshala.com/terms/"
+    },
+    {
+      "title": "Terms and conditions, updated 15 Sep 2026, AICTE internship portal (checked 23 Dec 2026)",
+      "url": "https://internship.aicte-india.org/terms-and-conditions"
+    },
+    {
+      "title": "Visiting Students, Raman Research Institute (checked 23 Dec 2026)",
+      "url": "https://www.rri.res.in/careers/visiting-students"
+    },
+    {
+      "title": "Summer internship, IIIT Bangalore (checked 23 Dec 2026)",
+      "url": "https://www.iiitb.ac.in/summer-internship"
+    },
+    {
+      "title": "Apprenticeship (Amendment) Rules, 2025, Ministry of Skill Development circular with gazette copy (checked 23 Dec 2026)",
+      "url": "https://boatwr.education.gov.in/wp-content/uploads/2023/08/Circular-29-10-2025.pdf"
+    },
+    {
+      "title": "NATS portal, Ministry of Education (checked 23 Dec 2026)",
+      "url": "https://nats.education.gov.in/"
+    },
+    {
+      "title": "Student Pass 2026-27, BMTC (checked 23 Dec 2026)",
+      "url": "https://mybmtc.karnataka.gov.in/51/student-pass/en"
+    },
+    {
+      "title": "Shakti Scheme note, BMTC (checked 23 Dec 2026)",
+      "url": "https://mybmtc.karnataka.gov.in/uploads/Write%20up%20Shakti%20eng_1780401289.pdf"
+    },
+    {
+      "title": "BMTC bus pass rates raised, The South First, 5 Nov 2026 (checked 23 Dec 2026)",
+      "url": "https://thesouthfirst.com/karnataka/karnataka-a-day-after-fare-hike-bmtc-bus-pass-rates-raised-by-up-to-25-bjp-stages-protest-at-majestic/"
+    },
+    {
+      "title": "PG rent in Bangalore, locality-wise, Colive, 14 Jan 2026 (checked 23 Dec 2026)",
+      "url": "https://www.colive.com/blog/locality-wise-pg-rent-in-bangalore-2026-guide/"
+    }
+  ],
+  "related": [
+    "how-to-get-an-internship",
+    "should-you-pay-for-an-internship",
+    "summer-internship-2027-timeline",
+    "fake-internship-offer-letter-check"
+  ]
+}

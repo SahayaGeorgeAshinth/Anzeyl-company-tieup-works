@@ -12,14 +12,17 @@ it before you stop. The rules are in CLAUDE.md.
 - **Exact next steps:**
   1. **Cloud Claude, branch `claude-cloud`:** follow `docs/BLOG-PLAN.md`. Merge `origin/main` and `origin/claude-code` in first. It owns
      `content/articles/`, `content/drafts/`, `content/topics.json` and `content/release.json` until the plan is finished. First job: step 3, from the placement tests on.
-     Claude Code on the Mac is writing the first 8 student topics named in the plan (claimed 23 Dec 2026, 08:45 UTC, 14:15 IST).
+     Claude Code on the Mac has written the first 8 student topics.
+     Whoever goes next writes the names of the topics it takes in the plan first.
   2. **Claude Code, branch `claude-code`:** does not edit those files. Watches the cloud pull request, answers "Needs code", and reviews a sample
      and the full build when the pull request says ARTICLES FINISHED. After any page change, run `npm run preview:page`.
-- **Articles:** 36 of 200 checked (plus the 8 older guides, still to be strengthened), 5 on hold, 55 planned and not written (all student), 96 still to be chosen.
-  On hold in `content/drafts/`: `tally-with-claude-or-chatgpt` (test on a real Tally system), `how-to-choose-software-company-bangalore`
+- **Articles:** 43 of 200 checked (plus the 8 older guides, still to be strengthened), 6 on hold, 47 planned and not written (all student), 96 still to be chosen.
+  On hold in `content/drafts/`: `should-you-pay-for-an-internship` (Anzeyl confirms its fee, stipend and refund terms), `how-to-choose-software-company-bangalore`
   (Anzeyl confirms its own answers), `software-agreement-source-code-ownership-india` and `dpdp-checklist-small-business-website` (a lawyer reads them),
-  `gst-tds-on-software-development-bill` (a chartered accountant reads it). `order` in `content/release.json` lists the other 44. New ones go at the end.
-  Recheck early January 2027: the rupee billing part of `whatsapp-business-api-charges-india`. Just before publishing: the country list in `whatsapp-ai-chatbot-rules`.
+  `gst-tds-on-software-development-bill` (a chartered accountant reads it), `tally-with-claude-or-chatgpt` (test on a real Tally system).
+  `order` in `content/release.json` lists the other 51. New ones go at the end. Dates to recheck: `vtu-internship-rules` after 4 January 2027,
+  `summer-internship-2027-timeline` from late January, the rupee billing part of `whatsapp-business-api-charges-india` in early January,
+  the country list in `whatsapp-ai-chatbot-rules` just before publishing.
 - **Known and left alone:** sign-up says when an email already has an account; login guesses sent at the same instant can pass the limit of 5;
   old enquiries are never deleted automatically. The deploy has never run on a real AWS account: try one enquiry, login and reset after the first one.
 - **Waits for Anzeyl:** the facts sheet in `docs/GROWTH.md` section 6, the real syllabus, how long to keep enquiries, and a lawyer's look at the

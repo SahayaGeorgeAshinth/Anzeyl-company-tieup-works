@@ -1,0 +1,359 @@
+{
+  "slug": "vtu-internship-rules",
+  "audience": "student",
+  "cluster": "Finding the right internship",
+  "title": "VTU internship rules and portal: a plain student guide",
+  "seo": "VTU Internship Rules and Portal: Student Guide",
+  "description": "VTU final-year internship steps from current circulars: portal registration dates, 15-week rule, documents, fees, refunds and how to complain.",
+  "query": "vtu internship rules and portal",
+  "course": null,
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "If your final-year internship is in the 8th (even) semester, register at [vtu.internyet.in](https://vtu.internyet.in/). Registration opened on 21 December 2026, and the last date is 4 January 2027. VTU calls that date tentative, so it can change. The rule applies to autonomous, non-autonomous and constituent engineering colleges.",
+    "After that, four rules matter most: choose an internship listed on the portal, complete at least 15 weeks, write your diary, and never pay a company directly. We read the circulars and the portal's public pages on 23 December 2026. We did not log in, so some screens may look different to you."
+  ],
+  "takeaways": [
+    "Register by Monday 4 January 2027, even if you have not found a company yet.",
+    "On the portal, the label Paid means you pay a fee. The label Stipend means the company pays you.",
+    "If you withdraw after accepting an offer, the fee is not returned.",
+    "A small company or startup must register itself on the portal. Under VTU's December 2026 rules, your coordinator cannot add it for you."
+  ],
+  "sections": [
+    {
+      "h": "Steps from registration to viva",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "**Meet your college internship coordinator.** Confirm that you are in the 2022 scheme and doing Scheme A or Scheme B (explained below).",
+            "**Register on the portal by 4 January 2027.** Type vtu.internyet.in and tap Register, not Register as Employer. You need your name, mobile number and an email address you can open, because it sends an OTP. Some older VTU circulars give internships.vtu.ac.in, which did not open for us on 23 December.",
+            "**Search and apply.** Check the fee, dates, work mode and total weeks on each listing.",
+            "**Read the offer before you accept it on the portal.** Use the questions below. Accepting has a cost if there is a fee.",
+            "**Pay only on the portal,** if the listing has a fee. Keep the receipt.",
+            "**Get your mentor's consent letter.** VTU's format is on college letterhead.",
+            "**Write your diary every day,** in a book and on the portal.",
+            "**Collect your certificate, finish the report and give the viva.** Check the dates on the certificate before you leave the company."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "The dates come from VTU's [registration circular of 11 December 2026](https://vtu.ac.in/2026/12/42267/). It gives a last date for registration, but no last date for choosing the company. Ask your coordinator. Last year VTU moved that date to 10 January and then to [20 January 2026](https://vtu.ac.in/2026/01/38785/), and internships started from 2 February. Do not count on the same extra time."
+        }
+      ]
+    },
+    {
+      "h": "Scheme A or Scheme B: how long you must work",
+      "blocks": [
+        {
+          "t": "table",
+          "caption": "From VTU's January 2026 circulars on duration.",
+          "head": [
+            "",
+            "Scheme A",
+            "Scheme B"
+          ],
+          "rows": [
+            [
+              "Length",
+              "At least 15 weeks (90 days)",
+              "At least 30 weeks (180 days)"
+            ],
+            [
+              "When",
+              "8th semester, or 7th if you swap",
+              "7th and 8th semesters"
+            ],
+            [
+              "Project work",
+              "Done separately",
+              "Comes out of the internship"
+            ],
+            [
+              "If you fall short",
+              "Second internship or VTU Skill Enhancement Courses",
+              "Skill Enhancement Courses are not allowed to cover the gap"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Count weeks, not months. 3 months is about 13 weeks, which is less than 15. Several listings on the portal showed 3 months on 23 December 2026. Do not read 90 days as 3 calendar months either: 15 weeks is 105 calendar days, so the 90 seems to mean working days. Ask the company to write the start and end dates."
+        },
+        {
+          "t": "p",
+          "x": "VTU also has [a way to cover a shorter internship](https://vtu.ac.in/2026/01/38897/) under Scheme A. It was written for reputed organisations that offer fewer weeks. With 8 weeks done, you take Skill Enhancement Courses worth 5 credits, or 7 more weeks at a different company. With 6 weeks done, it is 6 credits or 9 more weeks. Ask your coordinator before you depend on this."
+        }
+      ]
+    },
+    {
+      "h": "If your company is not on the portal",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "VTU says students must choose [only from organisations on its platform](https://vtu.ac.in/wp-content/uploads/2025/07/Mandetory-Guidelines-for-Internship-V3_watermark-1.pdf). The portal's own FAQ still says your coordinator can ask VTU to add a missing company. A newer [circular of 21 December 2026](https://vtu.ac.in/2026/12/42324/) says coordinators may add only four kinds:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Central or state government bodies and public sector companies",
+            "A Centre of Excellence inside your own college",
+            "A company that already selected you for a full-time job in a campus drive and is training you before you join",
+            "Listed or large, well-known companies whose policy stops them from registering"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Every other private company, startup, agency or training institute must register itself and wait for VTU's review. If a coordinator puts a small company in the wrong group, VTU can reject it, and your credits can be at risk. So ask the company one question first: are you already approved on the VTU portal, and what is your listing called?"
+        },
+        {
+          "t": "note",
+          "x": "VTU does not permit internships where a company promises placement after training, according to a [January 2026 circular](https://vtu.ac.in/2026/01/38735/). Training after a real campus selection is different. For that you upload the job offer letter and a statement signed by you and your principal, and the January circular also asks for a training letter. If the job is only a possibility, the company must register itself like any other."
+        }
+      ]
+    },
+    {
+      "h": "Fees, stipends and refunds",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Look at the label on each listing. **Paid** shows a fee that you pay. **Free** means there is no fee. **Stipend** means the company pays you. The Filters button lets you pick Stipend, and there is also a Paid & Stipend group. Get the stipend amount and date in writing."
+        },
+        {
+          "t": "p",
+          "x": "A fee on the portal is allowed, so it is not a sign of a scam by itself. The portal's [terms](https://vtu.internyet.in/terms-and-conditions) say fees are collected only through the portal, and companies must not collect money from students directly or indirectly. VTU keeps 25% of the fee and the company gets 75%. On an example fee of ₹10,000, that is ₹2,500 and ₹7,500."
+        },
+        {
+          "t": "table",
+          "caption": "From the portal's refund policy, last updated on 3 September 2025.",
+          "head": [
+            "What happened",
+            "What the policy says"
+          ],
+          "rows": [
+            [
+              "Company cancels before the start",
+              "100% refund"
+            ],
+            [
+              "Company gives less time or work than promised",
+              "Part refund after VTU reviews it. VTU's own 25% is not returned in this case"
+            ],
+            [
+              "You withdraw after the status shows Offer Accepted or Ongoing",
+              "No refund"
+            ],
+            [
+              "You are removed for breaking rules",
+              "No refund"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Ask for a refund on the portal within 15 days of the problem. Approved refunds are processed within 20 working days. Read the [full refund policy](https://vtu.internyet.in/refund-policy) before you accept, because VTU can change it."
+        },
+        {
+          "t": "p",
+          "x": "You do not have to take an internship with a fee. Compare free listings first, and read [should you pay for an internship](/guides/should-you-pay-for-an-internship/) if you are not sure."
+        }
+      ]
+    },
+    {
+      "h": "Document checklist",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "When",
+            "Keep this",
+            "Why"
+          ],
+          "rows": [
+            [
+              "To apply",
+              "Resume, cover letter, marks cards",
+              "The portal says these are usually needed"
+            ],
+            [
+              "Before you start",
+              "Offer on the portal, fee receipt if any",
+              "Proof of dates, work and payment"
+            ],
+            [
+              "Before you start",
+              "Mentor consent letter on college letterhead",
+              "VTU's Appendix I format"
+            ],
+            [
+              "Every day",
+              "Diary, in a book and online. Company guide signs daily, or at least twice a week",
+              "It is marked. In 2025 VTU said no hall ticket without diary entries"
+            ],
+            [
+              "Last week",
+              "Completion certificate with start and end dates, signature and seal. VTU's format also has a score out of 100",
+              "Must show your total duration"
+            ],
+            [
+              "After",
+              "Report signed by the internship supervisor",
+              "Needed for internal marks and the final exam"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Your diary and report together carry 50% of the marks, the presentation 25% and the questions 25%. This is the same for the internal marks and the semester exam. Our [internship report and daily diary guide](/guides/internship-report-and-daily-diary/) shows how to write entries."
+        }
+      ]
+    },
+    {
+      "h": "Questions to ask before you accept",
+      "blocks": [
+        {
+          "t": "copy",
+          "label": "Message to any company offering a VTU internship",
+          "x": "Hello, I am a VTU final-year student in [branch]. Before I accept, please reply to these points:\n\n1. Is your company approved on vtu.internyet.in? What is the exact name of the listing?\n2. What are the start and end dates? Is it at least 15 weeks (90 days)?\n3. What work will I do each week, and who will guide me?\n4. Is it at your office, online or both? How many hours a day?\n5. Is there a stipend? How much, and on which date is it paid?\n6. Is there any fee, deposit, laptop charge or certificate charge? Will every payment be on the VTU portal only?\n7. Will my guide sign my diary at least twice a week and give a certificate with dates?\n\nThank you,\n[name, USN, college]"
+        },
+        {
+          "t": "p",
+          "x": "Ask Anzeyl the same questions. This guide is general help, and it does not say that Anzeyl is approved by VTU. For any company, trust the listing on the portal, not a website or a message."
+        },
+        {
+          "t": "p",
+          "x": "If the letter or the sender looks strange, use our [fake offer letter check](/guides/fake-internship-offer-letter-check/)."
+        }
+      ]
+    },
+    {
+      "h": "If something goes wrong",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "**Save proof today.** Keep the listing, offer, chats, receipts and diary pages.",
+            "**Write to your college coordinator and copy the principal.** VTU has told colleges that students should come to them first, not to university officials.",
+            "**Raise a refund request on the portal** within 15 days, if you paid there.",
+            "**Write to internships@vtu.ac.in,** the address on the portal, if the college does not solve it. Do this quickly if a company asks for money outside the portal, because the terms do not allow it and VTU can remove the company.",
+            "**If you were cheated in an online payment,** call [1930](https://i4c.mha.gov.in/ncrp.aspx) at once and report it at cybercrime.gov.in. Tell your bank too."
+          ]
+        },
+        {
+          "t": "copy",
+          "label": "Sample complaint email",
+          "x": "To: [college internship coordinator]\nCc: [principal]\nSubject: Internship problem, [name], [USN]\n\nRespected Sir/Madam,\n\nI accepted the internship [listing name] at [company] on [date] through the VTU portal.\n\nThe problem: [one or two facts, for example: on [date] the company asked me to pay Rs [amount] directly by UPI].\n\nI have attached the listing, the offer and the messages.\n\nPlease help me with: [stopping the demand / a refund / changing the company]. Please also tell me by [date] if I should write to the university.\n\nThank you,\n[name, branch, phone number]"
+        }
+      ]
+    },
+    {
+      "h": "MCA students",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "MCA 4th semester students also need 90 days (15 weeks) and must register on the portal. Last year they had [their own dates](https://vtu.ac.in/2026/01/38694/), 5 to 31 January 2026, and VTU later gave them until 11 February to fix the company. We found no MCA circular for 2027 on 23 December 2026. Ask your department, and check VTU's website every week in January."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "What is the last date for VTU internship registration?",
+      "For final-year students in the even semester, it is 4 January 2027. VTU's circular of 11 December 2026 calls it tentative. Check vtu.ac.in for a newer circular."
+    ],
+    [
+      "Can I do Skill Enhancement Courses in place of an internship?",
+      "Yes, through online.vtu.ac.in, which is the only platform VTU approves for this. In August 2025 the fee for a 12-credit programme was ₹5,000 plus ₹2,000 for two exams. Ask your coordinator for the current fee, dates and credits."
+    ],
+    [
+      "Can I do the internship in the 7th semester?",
+      "Yes. VTU designed the 7th and 8th semesters so that they can be swapped. Your college plans who goes in which semester, so ask before you accept an offer."
+    ],
+    [
+      "Can my college force me to join one company?",
+      "VTU told principals in December 2025 not to compel or pressure students to take internships arranged by the college. You can choose your own from the portal."
+    ],
+    [
+      "Is a remote internship accepted by VTU?",
+      "VTU's portal lists remote internships, and online internship is one of its types. Check that the exact listing is approved and covers 15 weeks."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Circular: Registration for Internship (Even Semester, Final Year Students), 11 Dec 2026, VTU (checked 23 Dec 2026)",
+      "url": "https://vtu.ac.in/2026/12/42267/"
+    },
+    {
+      "title": "Circular: Standard Operating Guidelines for College Internship Coordinators, 21 Dec 2026, VTU (checked 23 Dec 2026)",
+      "url": "https://vtu.ac.in/2026/12/42324/"
+    },
+    {
+      "title": "Mandatory Internship Guidelines for the 2022 scheme (PDF), VTU (checked 23 Dec 2026)",
+      "url": "https://vtu.ac.in/wp-content/uploads/2025/07/Mandetory-Guidelines-for-Internship-V3_watermark-1.pdf"
+    },
+    {
+      "title": "Terms and conditions, VTU Internship Portal (checked 23 Dec 2026)",
+      "url": "https://vtu.internyet.in/terms-and-conditions"
+    },
+    {
+      "title": "Refund policy, VTU Internship Portal (checked 23 Dec 2026)",
+      "url": "https://vtu.internyet.in/refund-policy"
+    },
+    {
+      "title": "Internship listings, filters and fees, VTU Internship Portal (checked 23 Dec 2026)",
+      "url": "https://vtu.internyet.in/internships"
+    },
+    {
+      "title": "FAQs, VTU Internship Portal (checked 23 Dec 2026)",
+      "url": "https://vtu.internyet.in/faqs"
+    },
+    {
+      "title": "Circular: Internship 8th Semester, 6 Jan 2026, VTU (checked 23 Dec 2026)",
+      "url": "https://vtu.ac.in/2026/01/38735/"
+    },
+    {
+      "title": "Circular: Short duration internship and skill enhancement courses, 30 Jan 2026, VTU (checked 23 Dec 2026)",
+      "url": "https://vtu.ac.in/2026/01/38897/"
+    },
+    {
+      "title": "Circular: Daily diary for students on internship, 13 Nov 2025, VTU (checked 23 Dec 2026)",
+      "url": "https://vtu.ac.in/2025/11/38291/"
+    },
+    {
+      "title": "Circular: Internship for Mechanical and Civil students, 13 Dec 2025, VTU (checked 23 Dec 2026)",
+      "url": "https://vtu.ac.in/2025/12/38483/"
+    },
+    {
+      "title": "Circular: Last date for selecting an organisation extended to 10 Jan 2026, VTU (checked 23 Dec 2026)",
+      "url": "https://vtu.ac.in/2025/12/38589/"
+    },
+    {
+      "title": "Circular: Last date extended again to 20 Jan 2026, dated 10 Jan 2026, VTU (checked 23 Dec 2026)",
+      "url": "https://vtu.ac.in/2026/01/38785/"
+    },
+    {
+      "title": "Circular: Skill Enhancement Courses in place of internship, VTU (checked 23 Dec 2026)",
+      "url": "https://vtu.ac.in/2025/10/38044/"
+    },
+    {
+      "title": "Circular: Registration for internship, MCA 4th semester, VTU (checked 23 Dec 2026)",
+      "url": "https://vtu.ac.in/2026/01/38694/"
+    },
+    {
+      "title": "Circular: Finalising the organisation, MCA 4th semester, 6 Feb 2026, VTU (checked 23 Dec 2026)",
+      "url": "https://vtu.ac.in/2026/02/38975/"
+    },
+    {
+      "title": "National Cybercrime Reporting Portal and helpline 1930, I4C, Ministry of Home Affairs (checked 23 Dec 2026)",
+      "url": "https://i4c.mha.gov.in/ncrp.aspx"
+    }
+  ],
+  "related": [
+    "should-you-pay-for-an-internship",
+    "fake-internship-offer-letter-check",
+    "internship-report-and-daily-diary",
+    "summer-internship-2027-timeline"
+  ]
+}

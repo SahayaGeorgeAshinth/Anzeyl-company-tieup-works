@@ -12,12 +12,12 @@ Read first: `CLAUDE.md`, `HANDOFF.md`, `docs/ARTICLES.md` (format and quality ba
 | Group | Articles | Work left |
 |---|---|---|
 | Live guides in `content/articles/` from before | 8 | Strengthen and re-check |
-| New, checked and moved to `content/articles/` by 23 Dec | 36 | None |
-| On hold in `content/drafts/` | 5 | The reason is in each file's `hold` |
-| In `content/topics.json`, not written (skip `later`) | 55 (all student) | Write and check |
+| New, checked and moved to `content/articles/` by 23 Dec | 43 | None |
+| On hold in `content/drafts/` | 6 | The reason is in each file's `hold` |
+| In `content/topics.json`, not written (skip `later`) | 47 (all student) | Write and check |
 | New topics | 96 | Research, choose, write and check |
 
-8 + 36 + 5 + 55 + 96 = 200.
+8 + 43 + 6 + 47 + 96 = 200.
 
 ## Who edits what
 
@@ -34,7 +34,7 @@ Read first: `CLAUDE.md`, `HANDOFF.md`, `docs/ARTICLES.md` (format and quality ba
    Claude Code on the Mac wrote all 14 on 23 Dec 2026, so Duet starts at step 3.
 3. **Write the 55 student topics**, in this order: scam checks, finding an internship, placement tests, resume and job search,
    interviews, course fees and offers, then the AI, coding, data and project ones.
-   Claude Code on the Mac took these eight on 23 Dec 2026, so Duet leaves them: `fake-internship-offer-letter-check`,
+   Claude Code on the Mac wrote these eight on 23 Dec 2026, so Duet leaves them: `fake-internship-offer-letter-check`,
    `how-to-check-company-is-real-india`, `should-you-pay-for-an-internship`, `telegram-task-job-scam`, `aicte-internship-portal-guide`,
    `internship-in-bangalore-with-stipend`, `vtu-internship-rules`, `summer-internship-2027-timeline`. Duet starts with the placement tests.
 4. **Strengthen the 8 older guides** to the same bar.
