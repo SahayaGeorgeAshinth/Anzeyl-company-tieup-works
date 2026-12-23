@@ -2,16 +2,16 @@ import Link from "next/link";
 import { Fragment, type ReactNode } from "react";
 import { isLive } from "@/lib/guides";
 
-// Plain text with inline [text](/path/) links, **bold** and `code`. Links to articles that are not live yet show as words.
+// Plain text with inline [text](/path/) links, **bold** and `code`, also inside each other. Links to articles that are not live yet show as words.
 export function Rich({ text }: { text: string }) {
   return <>{text.split(/(\[[^\]]+\]\([^)\s]+\)|\*\*[^*]+\*\*|`[^`]+`)/g).map((p, i): ReactNode => {
     const m = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(p);
     if (m) {
-      const [, label, href] = m;
-      if (!href!.startsWith("/")) return <a key={i} href={href} rel="noopener">{label}</a>;
-      return isLive(href!) ? <Link key={i} href={href!}>{label}</Link> : <Fragment key={i}>{label}</Fragment>;
+      const label = <Rich text={m[1]!} />, href = m[2]!;
+      if (!href.startsWith("/")) return <a key={i} href={href} rel="noopener">{label}</a>;
+      return isLive(href) ? <Link key={i} href={href}>{label}</Link> : <Fragment key={i}>{label}</Fragment>;
     }
-    if (/^\*\*[^*]+\*\*$/.test(p)) return <strong key={i}>{p.slice(2, -2)}</strong>;
+    if (/^\*\*[^*]+\*\*$/.test(p)) return <strong key={i}><Rich text={p.slice(2, -2)} /></strong>;
     if (/^`[^`]+`$/.test(p)) return <code key={i}>{p.slice(1, -1)}</code>;
     return <Fragment key={i}>{p}</Fragment>;
   })}</>;

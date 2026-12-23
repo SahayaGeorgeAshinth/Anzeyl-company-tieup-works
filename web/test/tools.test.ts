@@ -1,8 +1,14 @@
-import { describe, it, expect } from "vitest";
+import { afterEach, describe, it, expect, vi } from "vitest";
 import { estimate, readNumber, whatsappText, type Usage } from "../src/lib/waCost";
 import { waRates, ratesProblem } from "../src/lib/waRates";
 import { EMPTY, LIMITS, STEPS, briefRows, briefText, leadMessage, openRows, readSaved, MESSAGE_MAX, type Brief } from "../src/lib/brief";
-import { countEvents, isLate, mergeLeads, needsConsent, tabOf, toCsv, type Lead } from "../src/components/AdminLeads";
+import { countEvents, isLate, mergeLeads, needsConsent, notStale, tabOf, toCsv, type Lead } from "../src/components/AdminLeads";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { LeadForm } from "../src/components/LeadForm";
+import { setAddress } from "../src/lib/address";
+import { afterPress } from "../src/lib/afterPress";
+import { PREFILL, toEnquiry } from "../src/lib/leadContext";
 
 const use = (u: Partial<Usage> = {}): Usage => ({ marketing: 0, utility: 0, authentication: 0, service: [0], providerFee: 0, ...u });
 const service = (...n: number[]) => estimate(use({ service: n })).lines.find((l) => l.key === "service")!;
@@ -21,6 +27,16 @@ describe("WhatsApp cost", () => {
     const e = estimate(use({ marketing: 2000, utility: 1000, authentication: 500, service: [1500], providerFee: 2500 }));
     expect(e.lines.map((l) => l.amount)).toEqual([1726.2, 115, 57.5, 57.5]);
     expect(e).toMatchObject({ meta: 1956.2, beforeTax: 4456.2, gst: 802.12, total: 5258.32 });
+  });
+  it("rounds an exact half paisa up, on every line and in the tax", () => {
+    expect(estimate(use({ marketing: 350 }))).toMatchObject({ meta: 302.09, gst: 54.38, total: 356.47 });
+    expect(estimate(use({ utility: 263 }))).toMatchObject({ meta: 30.25, gst: 5.45 });
+    // Checked against whole-number sums, up to the largest count the page accepts.
+    const half = (n: bigint, d: bigint) => Number((2n * n + d) / (2n * d)) / 100;
+    for (const from of [0, 1_000_000, 99_990_000]) for (let m = from; m < from + 9999; m++) {
+      const n = BigInt(m), meta = (2n * n * 8631n + 100n) / 200n, e = estimate(use({ marketing: m }));
+      if (e.meta !== Number(meta) / 100 || e.gst !== half(meta * 18n, 100n)) expect.fail(`${m} messages: ${e.meta}, GST ${e.gst}`);
+    }
   });
   it("is zero when nothing is sent", () => expect(estimate(use()).total).toBe(0));
   it("reads numbers the way people type them", () => {
@@ -100,6 +116,12 @@ describe("leads dashboard", () => {
     const a = lead(), b = lead({ id: "b", createdAt: "2026-12-23T06:00:00.000Z" });
     expect(mergeLeads([a, b], [{ ...a, status: "won" }]).map((l) => [l.id, l.status])).toEqual([["b", "new"], [a.id, "won"]]);
   });
+  it("keeps a change saved here when an older copy arrives after it", () => {
+    const a = lead(), b = lead({ id: "b" }), c = lead({ id: "c" });
+    const saves = new Map([["b", 50], ["c", Infinity]]); // b was saved at 50, c is still saving
+    expect(notStale([a, b, c], saves, 40).map((l) => l.id)).toEqual([a.id]);
+    expect(notStale([a, b, c], saves, 60).map((l) => l.id)).toEqual([a.id, "b"]);
+  });
   it("exports every column and disarms formulas", () => {
     const [head, row] = toCsv([lead({ name: "=HYPERLINK(1)", topic: "WhatsApp chatbot", notes: 'Said "yes"' })]).split("\r\n");
     expect(head!.split(",")).toHaveLength(25);
@@ -111,5 +133,68 @@ describe("leads dashboard", () => {
     const e = [{ type: "call", page: "/", source: "google", count: 2 }, { type: "call", page: "/", source: "", count: 1 }, { type: "whatsapp", page: "/contact/", source: "google", count: 9 }];
     expect(countEvents(e, "page")).toEqual([["/contact/", { whatsapp: 9 }], ["/", { call: 3 }]]);
     expect(countEvents(e, "source")).toEqual([["google", { call: 2, whatsapp: 9 }], ["direct", { call: 1 }]]);
+  });
+});
+
+describe("the enquiry form in the browser", () => {
+  afterEach(() => { vi.unstubAllGlobals(); vi.useRealTimers(); });
+  const pointer = (type: string, button = 0) => Object.assign(new Event(type), { button });
+  it("checks a field left by pressing send only after the click, so the button doesn't move away", () => {
+    vi.useFakeTimers();
+    const page = new EventTarget(), p = afterPress(page), done: string[] = [];
+    p.run(() => done.push("tab key"));
+    expect(done).toEqual(["tab key"]);
+    // With a mouse the field is left on the way down, on a touch screen only after the finger is up.
+    page.dispatchEvent(pointer("pointerdown"));
+    p.run(() => done.push("mouse"));
+    page.dispatchEvent(pointer("pointerup"));
+    p.run(() => done.push("touch"));
+    vi.advanceTimersByTime(100);
+    done.push("click");
+    page.dispatchEvent(pointer("click"));
+    vi.advanceTimersByTime(0);
+    expect(done).toEqual(["tab key", "click", "mouse", "touch"]);
+    page.dispatchEvent(pointer("pointerdown")); p.run(() => done.push("slid off")); page.dispatchEvent(pointer("pointerup")); vi.runAllTimers();
+    expect(done.at(-1)).toBe("slid off");
+    p.run(() => done.push("later"));
+    expect(done.at(-1)).toBe("later");
+  });
+  it("isn't held up by a right click or a cancelled touch, and stops when the form goes", () => {
+    vi.useFakeTimers();
+    const page = new EventTarget(), p = afterPress(page), job = vi.fn();
+    page.dispatchEvent(pointer("pointerdown", 2)); p.run(job);
+    expect(job).toHaveBeenCalledTimes(1);
+    page.dispatchEvent(pointer("pointerdown")); p.run(job); page.dispatchEvent(pointer("pointercancel")); vi.runAllTimers();
+    expect(job).toHaveBeenCalledTimes(2);
+    p.stop(); page.dispatchEvent(pointer("pointerdown")); p.run(job);
+    expect(job).toHaveBeenCalledTimes(3);
+  });
+  it("changes the address only once Next looks after history.state, so Back still works", () => {
+    vi.useFakeTimers();
+    const early = vi.fn(), patched = vi.fn(), history = { replaceState: early };
+    vi.stubGlobal("history", history);
+    setAddress("/contact/");
+    history.replaceState = patched; // what Next does at the end of the page's first effects
+    vi.runAllTimers();
+    expect(early).not.toHaveBeenCalled();
+    expect(patched).toHaveBeenCalledWith(null, "", "/contact/");
+  });
+  it("puts a finished brief in the message box without using storage", () => {
+    expect(renderToStaticMarkup(createElement(LeadForm, { message: leadMessage(full) }))).toMatch(/<textarea[^>]*name="problem"[^>]*>The problem: Orders are lost\./);
+  });
+  it("carries text to the Contact page, in the address when storage is blocked or full", () => {
+    const go = (setItem: (k: string, v: string) => void, text: string) => {
+      const location = { href: "" };
+      vi.stubGlobal("document", { querySelector: () => null }); vi.stubGlobal("location", location); vi.stubGlobal("sessionStorage", { setItem });
+      toEnquiry(text);
+      return location.href;
+    };
+    const full = () => { throw new Error("QuotaExceededError"); }, kept = vi.fn();
+    expect(go(kept, "Orders & bills")).toBe("/contact/");
+    expect(kept).toHaveBeenCalledWith(PREFILL, "Orders & bills");
+    expect(new URL(go(full, "Orders & bills"), "https://x.in").searchParams.get("q")).toBe("Orders & bills");
+    expect(go(full, "")).toBe("/contact/");
+    // Kannada takes nine characters a letter in an address, and servers refuse very long ones.
+    expect(go(full, "\u0c95".repeat(2000)).length).toBeLessThan(6000);
   });
 });

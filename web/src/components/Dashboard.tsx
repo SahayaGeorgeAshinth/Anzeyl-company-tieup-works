@@ -32,12 +32,19 @@ export function Dashboard() {
     await loadProg();
   }, [loadProg]);
   useEffect(() => { void load(); }, [load]);
+  // The Back button can bring this page back exactly as it was left, so check the session again before showing anything.
+  useEffect(() => {
+    const on = (e: PageTransitionEvent) => { if (e.persisted) { setOut(""); void load(); } };
+    addEventListener("pageshow", on);
+    return () => removeEventListener("pageshow", on);
+  }, [load]);
   // Leaving the page after a failed logout would hide that the session is still open, which matters on a shared computer.
   const logout = async () => {
     setOut("busy");
     const r = await api("/auth/logout", { body: {} });
     if (!r.ok && r.status !== 401) { setOut("failed"); return; }
     try { localStorage.removeItem("anz_li"); } catch {}
+    setState("loading"); // Takes the name and scores off the page before the browser keeps a copy of it for Back.
     location.assign("/");
   };
 
@@ -67,13 +74,13 @@ export function Dashboard() {
         <div className="grid3">
           {courses.map((c) => {
             const p = prog?.practice[c.slug];
-            const pct = p ? percent(p.answered, c.practice.length) : 0;
+            const pct = p ? percent(p.correct, p.answered) : 0;
             const first = c.lessons[0];
             return (
               <div key={c.slug} className="ccard" style={{ minHeight: 0 }}>
                 <span className="t">{c.level}</span><h3>{c.title}</h3>
                 {progState === "ok" && <p>{p ? `${p.correct} of ${p.answered} practice answers right` : "Not started yet"}</p>}
-                {progState === "ok" && <div className="meterbar" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct} aria-label={`${c.title}: ${pct}% of practice done`}><i style={{ width: `${pct}%` }} /></div>}
+                {progState === "ok" && <div className="meterbar" role="meter" aria-valuemin={0} aria-valuemax={100} aria-valuenow={pct} aria-label={`${c.title}: ${pct}% of practice answers right`}><i style={{ width: `${pct}%` }} /></div>}
                 <div className="meta"><Link className="tag" href={first ? `/study-materials/${c.slug}/${first.slug}/` : `/courses/${c.slug}/`}>Study</Link><Link className="tag" href={`/practice/${c.slug}/`}>Practise</Link><Link className="tag" href={`/mock-tests/${c.mock.slug}/`}>Mock test</Link></div>
               </div>
             );

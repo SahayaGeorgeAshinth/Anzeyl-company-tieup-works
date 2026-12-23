@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach } from "vitest";
-import { handle, ipGroup, indiaDay, errText, type Req, type Deps } from "../src/app.js";
+import { handle, ipGroup, indiaDay, errText, type Req, type Res, type Deps } from "../src/app.js";
 import { memoryStore } from "../src/store.js";
 import { hashPassword, verifyPassword, sha256 } from "../src/auth.js";
 import answers from "../src/generated/answers.json" with { type: "json" };
@@ -271,8 +271,10 @@ describe("owner dashboard", () => {
     await handle(req("POST", "/api/leads", goodLead), deps);
     const student = cookieOf(await handle(req("POST", "/api/auth/signup", { name: "Not Owner", email: "x@example.com", password: "another-long-one", consent: true }), deps));
     expect((await handle(req("GET", "/api/admin/leads", undefined, { cookie: student }), deps)).status).toBe(403);
-    const owner = cookieOf(await handle(req("POST", "/api/auth/signup", { name: "Nagoor Meeran", email: "owner@anzeylsolutions.in", password: "owner-long-pass", consent: true }), deps));
-    (await deps.store.getUser("owner@anzeylsolutions.in"))!.pwAt = 1; // as after a password reset
+    const login = { email: "owner@anzeylsolutions.in", password: "owner-long-pass" };
+    await handle(req("POST", "/api/auth/signup", { ...login, name: "Nagoor Meeran", consent: true }), deps);
+    await deps.store.setPassword(login.email, (await deps.store.getUser(login.email))!.hash, 1); // as after a password reset
+    const owner = cookieOf(await handle(req("POST", "/api/auth/login", login), deps));
     const list = JSON.parse((await handle(req("GET", "/api/admin/leads", undefined, { cookie: owner }), deps)).body);
     expect(list.items).toHaveLength(1);
     const id = list.items[0].id;
@@ -316,6 +318,27 @@ describe("password reset", () => {
     expect((await handle(req("POST", "/api/auth/reset", { token, password: "third long passphrase" }), deps)).status).toBe(400);
     expect((await handle(req("POST", "/api/auth/login", { email: signup.email, password: signup.password }), deps)).status).toBe(401);
     expect((await handle(req("POST", "/api/auth/login", { email: signup.email, password: "second long passphrase" }), deps)).status).toBe(200);
+  });
+
+  // Two orders of the same race: the change is saved while the old password is being checked, and a login starts
+  // while the change is being saved. Neither may leave a session open.
+  it.each(["getUser", "setPassword"] as const)("ends a login with the old password that overlaps the reset (%s)", async (step) => {
+    await setup();
+    await handle(req("POST", "/api/auth/forgot", { email: signup.email }), deps);
+    const reset = () => handle(req("POST", "/api/auth/reset", { token: tokenOf(mails[0]!.text), password: "second long passphrase" }), deps);
+    const login = () => handle(req("POST", "/api/auth/login", { email: signup.email, password: signup.password }), deps);
+    const { getUser, setPassword } = deps.store;
+    let old: Res, fresh: Res;
+    if (step === "getUser") {
+      deps.store.getUser = async (e) => { const u = await getUser(e); deps.store.getUser = getUser; fresh = await reset(); return u; };
+      old = await login();
+    } else {
+      deps.store.setPassword = async (...a) => { old = await login(); return setPassword(...a); };
+      fresh = await reset();
+    }
+    expect([old!.status, fresh!.status]).toEqual([200, 200]);
+    expect((await handle(req("GET", "/api/me", undefined, { cookie: cookieOf(old!) }), deps)).status).toBe(401);
+    expect((await handle(req("GET", "/api/me", undefined, { cookie: cookieOf(fresh!) }), deps)).status).toBe(200);
   });
 
   it("ends every other reset link once the password is changed", async () => {

@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import type { Metadata } from "next";
 import { clip, fit, list, mid, rupees, spread } from "../src/components/studentText";
-import { parseAttempt, secondsLeft, timeNote } from "../src/components/mockAttempt";
+import { parseAttempt, saveState, secondsLeft, timeNote } from "../src/components/mockAttempt";
 import { QUESTIONS, SELF, plan, readiness, type ReadyTrack, type SelfAnswer } from "../src/components/readiness";
 import { CLOSED, checkRole, internshipRows, jobPosting } from "../src/app/internships/data";
 import { forCourse } from "../src/app/courses/courseFacts";
@@ -73,6 +73,15 @@ describe("mock test attempt", () => {
   it("speaks at 5 minutes, 1 minute and 10 seconds only", () => {
     const heard = new Set(Array.from({ length: 900 }, (_, i) => timeNote(900 - i, 15)).filter(Boolean));
     expect([...heard]).toEqual(["5 minutes left.", "1 minute left.", "10 seconds left."]);
+  });
+});
+
+describe("unsaved mock score", () => {
+  it("offers a retry to a signed-in student and an account to a guest", () => {
+    const r = { score: 1, total: 2, review: [], saved: false };
+    expect(saveState(r, true)).toBe("failed");
+    expect(saveState(r, false)).toBe("");
+    expect(saveState({ ...r, saved: true }, true)).toBe("");
   });
 });
 

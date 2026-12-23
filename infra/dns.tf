@@ -67,5 +67,7 @@ resource "aws_route53_record" "extra" {
   name     = each.value.name == "" ? var.domain : "${each.value.name}.${var.domain}"
   type     = each.value.type
   ttl      = each.value.ttl
-  records  = each.value.records
+  # Route 53 takes at most 255 characters in one quoted string, and a 2048-bit DKIM key is longer. A closing and an
+  # opening quote every 255 characters splits it; mail servers read the parts as one value.
+  records = [for r in each.value.records : each.value.type == "TXT" ? join("\"\"", regexall(".{1,255}", r)) : r]
 }

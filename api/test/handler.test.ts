@@ -17,7 +17,7 @@ beforeAll(async () => {
   Object.assign(process.env, { TABLE_NAME: "t", MAIL_FROM: "site@example.test", LEAD_TO: "a@example.test, b@example.test", ADMIN_EMAILS: "Owner@example.test", ALLOWED_ORIGINS: "https://example.test/", ORIGIN_SECRET: "s3cret", IP_SALT: "x" });
   handler = (await import("../src/handler.js")).handler as unknown as typeof handler;
   await store.createUser({ email: "owner@example.test", name: "Owner", phone: "", hash: "", createdAt: "", pwAt: 1 });
-  await store.putSession(sha256("tok"), "owner@example.test", Date.now() + 7 * 864e5);
+  await store.putSession(sha256("tok"), "owner@example.test", Date.now() + 7 * 864e5, 1);
 });
 
 // The shape AWS documents for function URLs (payload 2.0): cookies come in their own list, not in the headers.

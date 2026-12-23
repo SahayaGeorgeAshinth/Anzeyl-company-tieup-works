@@ -1,3 +1,4 @@
+import { randomUUID } from "node:crypto";
 import { DynamoDBClient, ConditionalCheckFailedException } from "@aws-sdk/client-dynamodb";
 import { DynamoDBDocumentClient, GetCommand, PutCommand, DeleteCommand, UpdateCommand, QueryCommand } from "@aws-sdk/lib-dynamodb";
 import { summarise, type Store, type Lead, type User, type Attempt, type Count } from "./store.js";
@@ -50,12 +51,12 @@ export function dynamoStore(table: string, client = DynamoDBDocumentClient.from(
         return true;
       } catch (e) { if (e instanceof ConditionalCheckFailedException) return false; throw e; }
     },
-    async putSession(hash, email, expiresAt) {
-      await client.send(new PutCommand({ TableName: table, Item: { pk: `SESSION#${hash}`, sk: "SESSION", email, expiresAt, ttl: Math.ceil(expiresAt / 1000) } }));
+    async putSession(hash, email, expiresAt, pwAt) {
+      await client.send(new PutCommand({ TableName: table, Item: { pk: `SESSION#${hash}`, sk: "SESSION", email, expiresAt, pwAt, ttl: Math.ceil(expiresAt / 1000) } }));
     },
     async getSession(hash) {
       const r = await client.send(new GetCommand({ TableName: table, Key: { pk: `SESSION#${hash}`, sk: "SESSION" }, ConsistentRead: true }));
-      return r.Item ? { email: r.Item.email as string, expiresAt: r.Item.expiresAt as number } : null;
+      return r.Item ? { email: r.Item.email as string, expiresAt: r.Item.expiresAt as number, pwAt: r.Item.pwAt as number | undefined } : null;
     },
     async deleteSession(hash) {
       await client.send(new DeleteCommand({ TableName: table, Key: { pk: `SESSION#${hash}`, sk: "SESSION" } }));
@@ -161,8 +162,15 @@ export function dynamoStore(table: string, client = DynamoDBDocumentClient.from(
       await client.send(new PutCommand({ TableName: table, Item: { pk: `RESET#${hash}`, sk: "RESET", email, expiresAt, ttl: Math.ceil(expiresAt / 1000) } }));
     },
     async takeReset(hash) {
-      const r = await client.send(new DeleteCommand({ TableName: table, Key: { pk: `RESET#${hash}`, sk: "RESET" }, ReturnValues: "ALL_OLD" }));
-      return r.Attributes ? { email: r.Attributes.email as string, expiresAt: r.Attributes.expiresAt as number } : null;
+      try {
+        // Marked instead of deleted (the TTL removes it): the same usedBy is the SDK repeating this very write after a
+        // lost reply. A repeated delete would find nothing and call a good link used.
+        const r = await client.send(new UpdateCommand({
+          TableName: table, Key: { pk: `RESET#${hash}`, sk: "RESET" }, UpdateExpression: "SET usedBy = :u",
+          ConditionExpression: "attribute_exists(pk) AND (attribute_not_exists(usedBy) OR usedBy = :u)", ExpressionAttributeValues: { ":u": randomUUID() }, ReturnValues: "ALL_NEW",
+        }));
+        return { email: r.Attributes?.email as string, expiresAt: r.Attributes?.expiresAt as number };
+      } catch (e) { if (e instanceof ConditionalCheckFailedException) return null; throw e; }
     },
     async setPassword(email, hash, pwAt) {
       try {

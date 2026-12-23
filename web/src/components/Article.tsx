@@ -21,8 +21,8 @@ function BlockView({ b }: { b: Block }) {
     case "table": return (
       <div className="gtable">
         {/* The caption sits outside the scrolling part, so it stays whole when a wide table is scrolled on a phone. */}
-        {b.caption && <div className="cap" aria-hidden="true">{b.caption}</div>}
-        <div className="gts" tabIndex={0} role="region" aria-label={b.caption ?? "Table"}><table>
+        {b.caption && <div className="cap"><Rich text={b.caption} /></div>}
+        <div className="gts" tabIndex={0} role="region" aria-label={b.caption ? plain(b.caption) : "Table"}><table>
           <thead><tr>{b.head.map((h, i) => <th key={i} scope="col"><Rich text={h} /></th>)}</tr></thead>
           <tbody>{b.rows.map((r, i) => <tr key={i}>{r.map((c, j) => (j === 0 ? <th key={j} scope="row"><Rich text={c} /></th> : <td key={j}><Rich text={c} /></td>))}</tr>)}</tbody>
         </table></div>

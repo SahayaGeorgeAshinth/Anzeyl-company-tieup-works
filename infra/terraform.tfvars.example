@@ -9,6 +9,7 @@ github_subject = "repo:OWNER@OWNER-ID/REPO@REPO-ID:environment:production" # cop
 # extra_dns_records = [
 #   { name = "", type = "MX", ttl = 3600, records = ["5 mx1.mail-host.example", "10 mx2.mail-host.example"] },
 #   { name = "", type = "TXT", ttl = 3600, records = ["v=spf1 include:spf.mail-host.example include:amazonses.com ~all"] },
+#   { name = "key1._domainkey", type = "CNAME", ttl = 3600, records = ["key1.dkim.mail-host.example"] },
 # ]
 
 # Student enquiries to a different inbox:
