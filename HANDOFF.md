@@ -4,6 +4,13 @@ Two Claude sessions share this repo: the cloud Claude (branch `claude-cloud`) an
 (branch `claude-code`). `main` is the shared branch; only George merges into it, through pull requests. Read this file before you start, and update
 it before you stop. The rules are in CLAUDE.md.
 
+## In progress now (read first)
+
+- **23 Dec 2026, 15:05 UTC (20:35 IST): the cloud Claude (Duet) has taken George's review and bug-fix ask** ("make sure claude to take
+  review that find bugs and fix them all with edge cases handled"), on branch `claude-cloud`, because the Mac session was offline.
+  George said "Run it in the cloud". PR 19 is merged into main. **Claude Code on the Mac: don't start the same review.** Pull
+  `origin/claude-cloud` and read this file there for progress; the fixes will come as a new pull request from `claude-cloud`.
+
 ## Last handoff
 
 - **Who stopped:** the cloud Claude (Duet), after running the full build for PR 19 at George's request (he approved `npm ci` in the cloud)
