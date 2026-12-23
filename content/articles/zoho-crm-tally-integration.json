@@ -10,13 +10,13 @@
  "service": "workflow-automation",
  "topic": "Zoho CRM and Tally integration",
  "hold": null,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "intro": [
   "Yes, Zoho CRM can be connected to TallyPrime. You need a paid connector or a custom link, plus a small program running where Tally runs. We found one ready connector on Zoho Marketplace, and its developer lists it at Rs 2,500 a month. If you raise fewer than about 280 invoices a month, the typing time saved may not cover that.",
   "The hard part is the mapping, not the connection. A wrong place of supply or a mistyped GSTIN can still produce an entry that looks normal. Use the table below to agree every field before you pay anyone."
  ],
  "takeaways": [
-  "Send customers, items and approved invoices from CRM to Tally. Send only payment status back.",
+  "Send customers, items and approved orders or invoices from CRM to Tally. Send back only the invoice number and payment status.",
   "Decide which system issues the invoice number. Never let both do it.",
   "Keep place of supply as its own field. Do not copy it from the shipping address.",
   "The ready connector creates memorandum vouchers from CRM invoices. These do not affect your books until someone converts them.",
@@ -139,7 +139,7 @@
     {
      "t": "ul",
      "items": [
-      "**Place of supply.** If your customer asks you to deliver goods to someone else, [section 10 of the IGST Act](https://www.mahagst.gov.in/public/uploads/mvatservices/1760513935IGST_Act.pdf) looks at your customer's principal place of business, not the delivery address. A sync that copies the shipping state gets this wrong. Services have separate rules, so ask your accountant.",
+      "**Place of supply.** If your customer asks you to deliver goods to someone else, [section 10 of the IGST Act](https://www.mahagst.gov.in/public/uploads/mvatservices/1760513935IGST_Act.pdf) looks at your customer's principal place of business, not the delivery address. A sync that copies the shipping state gets this wrong. Services and sales to unregistered buyers have separate rules, so ask your accountant.",
       "**Invoice number.** [Rule 46](https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html) allows up to 16 characters, using letters, numbers, hyphen and slash. It must run in sequence and be unique in the financial year.",
       "**HSN.** [Notification 78/2020](https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-78-central-tax-english-2020.pdf) asks for 4 digits if turnover last year was up to Rs 5 crore and 6 digits above that. Smaller firms may leave it out on invoices to unregistered buyers."
      ]
@@ -266,26 +266,27 @@
       ],
       [
        "**Buy a connector**",
-       "One company, simple items, standard invoices",
+       "Simple items, standard invoices, and a trial that passes the test below",
        "Voucher type created, GST fields covered, and your Zoho edition"
       ],
       [
        "**Build a link**",
-       "Several GSTINs or Tally companies, your own approval steps, or special pricing",
+       "Your own approval steps, special pricing, or GST rules the connector does not cover",
        "Someone must maintain it when Zoho, Tally or your process changes"
       ]
      ]
     },
     {
      "t": "p",
-     "x": "The connector we found is [Tally Sync for Zoho CRM](https://marketplace.zoho.com/app/crm/tally-sync-for-zoho-crm), by EasyToCheck Software Solutions. We have not used it. On 22 December 2026 its pages said:"
+     "x": "The connector we found is [Tally Sync for Zoho CRM](https://marketplace.zoho.com/app/crm/tally-sync-for-zoho-crm), by EasyToCheck Software Solutions. We have not used it. On 23 December 2026 its pages said:"
     },
     {
      "t": "ul",
      "items": [
-      "The price is [Rs 2,500 a month per organisation](https://www.easytocheck.com/zoho-tally-integration), with a 10-day trial. That is Rs 30,000 a year. Ask if GST is extra.",
+      "The price is [Rs 2,500 a month per organisation](https://www.easytocheck.com/zoho-tally-integration), with a 10-day trial. That is Rs 30,000 a year. The Zoho Marketplace page shows the price as $25 a month per organisation instead, with GST extra. Ask which price you will pay.",
       "It works with the Enterprise, Ultimate, CRM Plus and Zoho One editions. Standard and Professional are not listed.",
       "CRM contacts become ledgers, products become stock items, and invoices become memorandum vouchers.",
+      "Sales vouchers typed in Tally can come back into CRM as invoices, and one organisation can link several Tally companies. The developer says syncing from Tally to CRM is only in some plans, so ask which.",
       "Neither page mentions GSTIN, HSN or place of supply. Ask before you pay.",
       "It had no user reviews yet."
      ]
@@ -300,7 +301,7 @@
     },
     {
      "t": "p",
-     "x": "**What a custom link may cost:** [one Indian agency](https://codingclave.com/blog/custom-software-development-cost-india) quotes Rs 30,000 to 60,000 to connect a clean, documented system and Rs 1 to 3 lakh for a difficult one, plus GST. That is one firm's price, not a market average. Our guides to [connecting Tally with other software](/business-guides/tally-integration-with-other-software/) and [custom CRM or Zoho CRM](/business-guides/custom-crm-vs-zoho-crm/) cover the wider choice. If you only need approved deals to reach accounts, a small [workflow automation](/services/workflow-automation/) may be enough."
+     "x": "**What a custom link may cost:** [one Indian agency](https://codingclave.com/blog/custom-software-development-cost-india) quotes Rs 30,000 to 1.5 lakh for each integration and names Tally and Zoho among its examples. It says a system that is hard to connect can cost Rs 1 to 3 lakh. GST is extra. That is one firm's price, not a market average. Our guides to [connecting Tally with other software](/business-guides/tally-integration-with-other-software/) and [custom CRM or Zoho CRM](/business-guides/custom-crm-vs-zoho-crm/) cover the wider choice. If you only need approved deals to reach accounts, a small [workflow automation](/services/workflow-automation/) may be enough."
     },
     {
      "t": "copy",
@@ -358,11 +359,11 @@
  "faq": [
   [
    "Is there an official Zoho CRM connector for Tally?",
-   "We did not find one made by Zoho or Tally. Zoho lists a [Tally connector for Zoho Inventory](https://www.zoho.com/in/inventory/tally-connector/), made by Octfis Techno. It moves data from Zoho Inventory to Tally. The Zoho CRM connector described here is from a different company."
+   "We did not find one made by Zoho or Tally. Zoho lists a [Tally connector for Zoho Inventory](https://www.zoho.com/in/inventory/tally-connector/), made by Octfis Techno. It moves data from Zoho Inventory to Tally. The Zoho CRM connector described here is from a different company. Other sellers may exist, so compare before you buy."
   ],
   [
    "Should the sync work in both directions?",
-   "Start with one direction, CRM to Tally, plus payment status coming back. If both systems can edit the same customer, you need a rule for which edit wins."
+   "Start with one direction, CRM to Tally, plus the invoice number and payment status coming back. If both systems can edit the same customer, you need a rule for which edit wins."
   ],
   [
    "Would Zoho Books be simpler?",
@@ -371,59 +372,59 @@
  ],
  "sources": [
   {
-   "title": "Tally Sync for Zoho CRM, Zoho Marketplace (checked 22 Dec 2026)",
+   "title": "Tally Sync for Zoho CRM, Zoho Marketplace (checked 23 Dec 2026)",
    "url": "https://marketplace.zoho.com/app/crm/tally-sync-for-zoho-crm"
   },
   {
-   "title": "Tally Integration with Zoho, EasyToCheck Software Solutions (checked 22 Dec 2026)",
+   "title": "Tally Integration with Zoho, EasyToCheck Software Solutions (checked 23 Dec 2026)",
    "url": "https://www.easytocheck.com/zoho-tally-integration"
   },
   {
-   "title": "Tally and Zoho CRM integrations, Zapier (checked 22 Dec 2026)",
+   "title": "Tally and Zoho CRM integrations, Zapier (checked 23 Dec 2026)",
    "url": "https://zapier.com/apps/tally/integrations/zoho-crm"
   },
   {
-   "title": "Pre-requisites for integrations, TallyHelp (checked 22 Dec 2026)",
+   "title": "Pre-requisites for integrations, TallyHelp (checked 23 Dec 2026)",
    "url": "https://help.tallysolutions.com/pre-requisites-for-integrations/"
   },
   {
-   "title": "Secure WebSocket integration with TallyPrime, TallyHelp (checked 22 Dec 2026)",
+   "title": "Secure WebSocket integration with TallyPrime, TallyHelp (checked 23 Dec 2026)",
    "url": "https://help.tallysolutions.com/secure-websocket-integration-with-tallyprime/"
   },
   {
-   "title": "Sample XML, TallyHelp (checked 22 Dec 2026)",
+   "title": "Sample XML, TallyHelp (checked 23 Dec 2026)",
    "url": "https://help.tallysolutions.com/sample-xml/"
   },
   {
-   "title": "Memorandum voucher, TallyHelp (checked 22 Dec 2026)",
+   "title": "Memorandum voucher, TallyHelp (checked 23 Dec 2026)",
    "url": "https://help.tallysolutions.com/create-memorandum-voucher/"
   },
   {
-   "title": "Voucher numbering methods, TallyHelp (checked 22 Dec 2026)",
+   "title": "Voucher numbering methods, TallyHelp (checked 23 Dec 2026)",
    "url": "https://help.tallysolutions.com/use-voucher-numbering-methods/"
   },
   {
-   "title": "Importing data into TallyPrime, TallyHelp (checked 22 Dec 2026)",
+   "title": "Importing data into TallyPrime, TallyHelp (checked 23 Dec 2026)",
    "url": "https://help.tallysolutions.com/getting-started-with-importing-data-into-tallyprime/"
   },
   {
-   "title": "IGST Act 2017, section 10, Maharashtra GST Department (checked 22 Dec 2026)",
+   "title": "IGST Act 2017, section 10, Maharashtra GST Department (checked 23 Dec 2026)",
    "url": "https://www.mahagst.gov.in/public/uploads/mvatservices/1760513935IGST_Act.pdf"
   },
   {
-   "title": "CGST Rules, rule 46, CBIC (checked 22 Dec 2026)",
+   "title": "CGST Rules, rule 46, CBIC (checked 23 Dec 2026)",
    "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule46_v1.00.html"
   },
   {
-   "title": "Notification 78/2020 Central Tax, GST Council (checked 22 Dec 2026)",
+   "title": "Notification 78/2020 Central Tax, GST Council (checked 23 Dec 2026)",
    "url": "https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-78-central-tax-english-2020.pdf"
   },
   {
-   "title": "Zoho Inventory Tally connector, Zoho (checked 22 Dec 2026)",
+   "title": "Zoho Inventory Tally connector, Zoho (checked 23 Dec 2026)",
    "url": "https://www.zoho.com/in/inventory/tally-connector/"
   },
   {
-   "title": "Custom software development cost in India, CodingClave (checked 22 Dec 2026)",
+   "title": "Custom software development cost in India, CodingClave (checked 23 Dec 2026)",
    "url": "https://codingclave.com/blog/custom-software-development-cost-india"
   }
  ],

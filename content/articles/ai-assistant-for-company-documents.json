@@ -10,7 +10,7 @@
   "service": "ai-chatbot",
   "topic": "AI assistant for company documents",
   "hold": null,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": [
     "If your files are clean and already in Google Drive or Microsoft 365, start with the AI in those plans. List prices are about ₹1,080 to ₹1,955 per user a month before GST. Two Indian companies publish custom build prices that start near ₹1.5 lakh for one document set and go past ₹6 lakh when roles, languages and more sources are added.",
     "The AI model is rarely the big cost. Checking scanned pages, setting access rules and testing answers cost more. This guide has a document checklist, an access table by role and a 25-question test you can use before you pay the final bill."
@@ -54,11 +54,11 @@
               "You already have Office apps. They are not included, so ask which base plan you need."
             ]
           ],
-          "caption": "List prices per user a month, before GST, on yearly terms. Checked 22 December 2026."
+          "caption": "List prices per user a month, before GST, on yearly terms. Checked 23 December 2026."
         },
         {
           "t": "p",
-          "x": "These come from [Google's India price page](https://workspace.google.com/intl/en_in/pricing?region=IN) and [Microsoft's India price page](https://www.microsoft.com/en-in/microsoft-365-copilot/pricing). Both show first-year discounts. Budget with the list price, because that is what you pay later."
+          "x": "These come from [Google's India price page](https://workspace.google.com/intl/en_in/pricing?region=IN) and [Microsoft's India price page](https://www.microsoft.com/en-in/copilot/pricing/business). Both show first-year discounts on some plans. Budget with the list price, because that is what you pay later. Microsoft also bills some advanced AI features by use, on top of the plan, so ask which ones your staff will need."
         },
         {
           "t": "p",
@@ -68,7 +68,7 @@
           "t": "ul",
           "items": [
             "[Innovative AI Solutions](https://www.innovativeais.com/blog/rag-chatbot-development-guide/): ₹1.5 to 2.5 lakh for one document set, and ₹6 to 10 lakh or more with several sources, languages and roles.",
-            "[Decipher](https://decipherconsultancy.in/ai-chatbot-cost-in-india-guide.html): ₹1.5 to 3 lakh for a prototype on 500 to 5,000 documents, ₹6 to 15 lakh for the full build, then ₹40,000 to 60,000 a month."
+            "[Decipher](https://decipherconsultancy.in/ai-chatbot-cost-in-india-guide.html): ₹1.5 to 3 lakh for a prototype, for 500 to 5,000 documents, ₹6 to 15 lakh for the full build, then ₹40,000 to 60,000 a month."
           ]
         },
         {
@@ -180,7 +180,7 @@
               "₹0.50 a page, before GST"
             ]
           ],
-          "caption": "Text reading support, from each company's own pages. Checked 22 December 2026."
+          "caption": "Text reading support, from each company's own pages. Checked 23 December 2026."
         },
         {
           "t": "p",
@@ -339,7 +339,7 @@
         },
         {
           "t": "note",
-          "x": "Watch for this: Google says Drive files added to Gemini Notebook are copied, and that Drive file sharing settings do not apply to the copy. Do not put restricted files in a notebook you plan to share."
+          "x": "Watch for this: Google's own pages do not agree about Gemini Notebook. Its privacy page says Drive files are copied and your file sharing settings do not apply to the copy. Its [admin page](https://knowledge.workspace.google.com/admin/generative-ai/notebooklm/turn-notebooklm-on-or-off-for-users) says your sharing settings do apply. Until you have tested it with two logins, do not put restricted files in a notebook you plan to share."
         },
         {
           "t": "p",
@@ -570,60 +570,64 @@
   ],
   "sources": [
     {
-      "title": "Google Workspace pricing, India (checked 22 Dec 2026)",
+      "title": "Google Workspace pricing, India (checked 23 Dec 2026)",
       "url": "https://workspace.google.com/intl/en_in/pricing?region=IN"
     },
     {
-      "title": "Microsoft 365 Copilot pricing, India (checked 22 Dec 2026)",
-      "url": "https://www.microsoft.com/en-in/microsoft-365-copilot/pricing"
+      "title": "Microsoft 365 Copilot pricing, India (checked 23 Dec 2026)",
+      "url": "https://www.microsoft.com/en-in/copilot/pricing/business"
     },
     {
-      "title": "RAG chatbot development guide, Innovative AI Solutions (checked 22 Dec 2026)",
+      "title": "RAG chatbot development guide, Innovative AI Solutions (checked 23 Dec 2026)",
       "url": "https://www.innovativeais.com/blog/rag-chatbot-development-guide/"
     },
     {
-      "title": "AI chatbot cost in India guide, Decipher (checked 22 Dec 2026)",
+      "title": "AI chatbot cost in India guide, Decipher (checked 23 Dec 2026)",
       "url": "https://decipherconsultancy.in/ai-chatbot-cost-in-india-guide.html"
     },
     {
-      "title": "Document AI pricing, Google Cloud (checked 22 Dec 2026)",
+      "title": "Document AI pricing, Google Cloud (checked 23 Dec 2026)",
       "url": "https://cloud.google.com/document-ai/pricing"
     },
     {
-      "title": "Document AI language support, Google Cloud (checked 22 Dec 2026)",
+      "title": "Document AI language support, Google Cloud (checked 23 Dec 2026)",
       "url": "https://docs.cloud.google.com/document-ai/docs/languages"
     },
     {
-      "title": "Language support for Read and Layout, Azure Document Intelligence (checked 22 Dec 2026)",
+      "title": "Language support for Read and Layout, Azure Document Intelligence (checked 23 Dec 2026)",
       "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/language-support/ocr"
     },
     {
-      "title": "Document AI Parse, Sarvam (checked 22 Dec 2026)",
+      "title": "Document AI Parse, Sarvam (checked 23 Dec 2026)",
       "url": "https://www.sarvam.ai/products/document-ai/parse"
     },
     {
-      "title": "API pricing, Sarvam (checked 22 Dec 2026)",
+      "title": "API pricing, Sarvam (checked 23 Dec 2026)",
       "url": "https://www.sarvam.ai/api-pricing"
     },
     {
-      "title": "Claude API pricing, Anthropic (checked 22 Dec 2026)",
+      "title": "Claude API pricing, Anthropic (checked 23 Dec 2026)",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing"
     },
     {
-      "title": "RBI reference rate archive, ₹92.3532 to a dollar on 21 Dec 2026, MSEI (checked 22 Dec 2026)",
+      "title": "RBI reference rate archive, ₹92.3532 to a dollar on 21 Dec 2026, MSEI (checked 23 Dec 2026)",
       "url": "https://www.msei.in/markets/Currency/Historical-Data/RBIReferenceRateArchives.aspx"
     },
     {
-      "title": "Vector and embedding weaknesses, OWASP 2026 list for LLM applications (checked 22 Dec 2026)",
+      "title": "Vector and embedding weaknesses, OWASP 2026 list for LLM applications (checked 23 Dec 2026)",
       "url": "https://genai.owasp.org/llm2026/llm092026-vector-and-embedding-weaknesses/"
     },
     {
-      "title": "Data, privacy and security for Microsoft Copilot, Microsoft Learn (checked 22 Dec 2026)",
+      "title": "Data, privacy and security for Microsoft Copilot, Microsoft Learn (checked 23 Dec 2026)",
       "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy"
     },
     {
-      "title": "Generative AI in Google Workspace privacy hub, Google (checked 22 Dec 2026)",
+      "title": "Generative AI in Google Workspace privacy hub, Google (checked 23 Dec 2026)",
       "url": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
+    },
+    {
+      "title": "Turn Gemini Notebook on or off for users, Google Workspace admin help (checked 23 Dec 2026)",
+      "url": "https://knowledge.workspace.google.com/admin/generative-ai/notebooklm/turn-notebooklm-on-or-off-for-users"
     }
   ],
   "related": [

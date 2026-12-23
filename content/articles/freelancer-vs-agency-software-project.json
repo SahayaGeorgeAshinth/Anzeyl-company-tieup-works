@@ -97,7 +97,7 @@
         },
         {
           "t": "p",
-          "x": "If a ready-made app does the job, you may need neither."
+          "x": "You may need neither. If the job is a simple form, a shared list, basic billing or a booking page, try a free or low-cost ready-made tool with your real data for two weeks first. Hire someone only for the part it can't do."
         }
       ]
     },
@@ -146,7 +146,7 @@
         },
         {
           "t": "p",
-          "x": "To do this with your own quotes, divide the gap between them by the extra hours you'd spend managing the freelancer. Here that is Rs 1,20,000 divided by 60 hours, or Rs 2,000. If an hour of your time is worth less than that, the freelancer is still cheaper."
+          "x": "To do this with your own quotes, divide the gap between them by the extra hours you'd spend managing the freelancer. Here that is Rs 1,20,000 divided by 60 hours, or Rs 2,000. If an hour of your time is worth less than that, the freelancer is still cheaper. The sum doesn't price the risk of delay, so read it with the table above."
         },
         {
           "t": "p",
@@ -167,7 +167,7 @@
         },
         {
           "t": "p",
-          "x": "The paper also looked at 8,571 fixed-price jobs on one freelance marketplace. When a client hired someone they had used before, the risk of failure was less than half. So create that experience cheaply: pay for one small part of the real project first."
+          "x": "The paper also looked at 8,571 fixed-price jobs above 1,000 US dollars on one freelance marketplace. When a client hired someone they had used before, the risk of failure was less than half of what it was otherwise. You can get some of that experience cheaply: pay for one small part of the real project first."
         },
         {
           "t": "ol",
@@ -181,7 +181,7 @@
         },
         {
           "t": "note",
-          "x": "A paid trial is a filter, not a guarantee. In a [2021 experiment with 36 freelancers who passed a two-hour test](https://nva.sikt.no/registration/019e690c87cd-a7af229e-4666-4c05-983d-b1bb443734f8), the test may have kept out weak developers, but scores among those selected did not predict how well they did on the project."
+          "x": "A paid trial is a filter, not a guarantee. In a [2021 experiment](https://nva.sikt.no/registration/019e690c87cd-a7af229e-4666-4c05-983d-b1bb443734f8), 57 freelancers were invited to do a two-hour test, 36 passed and 16 were given the project. The test may have kept out weak developers, but the scores of those selected did not predict how well they did on the project."
         }
       ]
     },
@@ -212,11 +212,11 @@
       "blocks": [
         {
           "t": "p",
-          "x": "This catches people with both freelancers and agencies. Under [sections 17 to 19 of the Copyright Act](https://copyright.gov.in/Copyright_Act_1957/chapter_iv.html), the person who creates a work is normally its first owner. The main exception is an employee, whose employer owns it. A freelancer is not your employee, and neither is an agency's staff."
+          "x": "This applies to both freelancers and agencies. Under [sections 17 to 19 of the Copyright Act](https://copyright.gov.in/Copyright_Act_1957/chapter_iv.html), the person who creates a work is normally its first owner. The main exception is an employee, whose employer owns it. A freelancer is not your employee, and neither is an agency's staff."
         },
         {
           "t": "p",
-          "x": "Ownership moves to you through a written assignment signed by the owner or their authorised agent. It must name the work, the rights, the period and the territory. If the period is missing, the law treats it as five years. If the territory is missing, it is taken as India only."
+          "x": "Ownership moves to you through a written assignment signed by the owner or their authorised agent. It must name the work, the rights, the period and the territory. If the period is missing, the law treats it as five years. If the territory is missing, it is taken as India only. Rights you don't use within one year of the assignment can also lapse, unless the document says otherwise, so ask your lawyer to cover all three points."
         },
         {
           "t": "p",
@@ -229,7 +229,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Make this plan in the first week, while everyone is friendly. Start with accounts, because they are the hardest to get back. On GitHub, for example, [only someone with admin access can transfer a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository). For an iPhone app, the [Account Holder of the current account has to start the transfer](https://developer.apple.com/help/app-store-connect/transfer-an-app/overview-of-app-transfer). For Android, [both developer accounts must be active](https://support.google.com/googleplay/android-developer/answer/6230247?hl=en-GB). If the developer owns the account and stops replying, you are stuck."
+          "x": "Make this plan in the first week, while everyone is friendly. Start with accounts, because they are the hardest to get back. On GitHub, for example, [only someone with admin access can transfer a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository). For an iPhone app, the [Account Holder of the current account has to start the transfer](https://developer.apple.com/help/app-store-connect/transfer-an-app/overview-of-app-transfer). For Android, [both developer accounts must be active](https://support.google.com/googleplay/android-developer/answer/6230247?hl=en-GB). If the developer owns the account and stops replying, you may have no simple way to move it."
         },
         {
           "t": "table",
@@ -307,7 +307,7 @@
   "faq": [
     [
       "Is a freelancer always cheaper than an agency?",
-      "The quote is often lower, but add your own hours, a code review and anything the quote leaves out, such as testing or hosting set-up. For small, clear jobs the freelancer usually stays cheaper. For longer jobs the gap can close."
+      "The quote is often lower, but add your own hours, a code review and anything the quote leaves out, such as testing or hosting set-up. For small, clear jobs the freelancer often stays cheaper. For longer jobs the gap can close."
     ],
     [
       "Can I start with a freelancer and move to an agency later?",

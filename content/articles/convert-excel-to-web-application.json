@@ -16,7 +16,7 @@
     "This guide takes one stock register through every step. It also covers when to stay in Excel, because many sheets only need better sharing."
   ],
   "takeaways": [
-    "A calculator sheet can be published. A register needs a database.",
+    "A calculator sheet can be published as it is. A register that many people fill in works better as a database.",
     "Do not copy the sheet's layout. Copy its facts: items, parties, movements and people.",
     "Never import a typed balance as the truth. Calculate it, then compare it with the shelf.",
     "Put rules in the database, not only on the screen. Excel's own validation does not stop pasted data.",
@@ -39,7 +39,7 @@
           "rows": [
             [
               "Only one person can open the file at a time",
-              "Save it to OneDrive or SharePoint and use [co-authoring](https://support.microsoft.com/en-us/excel/get-started/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring). Several people can then edit together, if everyone has a supported version of Excel."
+              "Save it to OneDrive or SharePoint and use [co-authoring](https://support.microsoft.com/en-us/excel/get-started/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring). Several people can then edit together. Anyone without a supported version of Excel can edit in the browser."
             ],
             [
               "Nobody knows who changed a number",
@@ -93,12 +93,12 @@
             [
               "Converter tool, such as [SpreadsheetWeb](https://spreadsheetweb.com/excel-to-web-app/)",
               "Calculators: quotes, loan or material estimates. Your formulas keep running and users see only inputs and results.",
-              "Macros may need separate work. It is a poor match for a daily register."
+              "Macros need separate work. It is a poor match for a daily register."
             ],
             [
               "No-code app, such as AppSheet",
               "A register with simple rules and a small team.",
-              "You pay per user, every month. Moving away later means rebuilding the screens."
+              "You usually pay per user, every month. Moving away later means rebuilding the screens."
             ],
             [
               "Ready-made software",
@@ -115,7 +115,7 @@
         },
         {
           "t": "p",
-          "x": "A quick price check for the no-code way: AppSheet's [price list](https://about.appsheet.com/pricing/) shows $5, $10 and $20 per user a month, and testing with up to 10 users is free. For 5 users on the $10 plan, that is $600 a year, or about ₹55,400 before tax at ₹92.35 to a dollar. Compare that yearly figure with any custom quote. Our guide to [custom software cost in India](/business-guides/custom-software-development-cost-india/) covers the other side."
+          "x": "A quick price check for the no-code way: AppSheet's [price list](https://about.appsheet.com/pricing/) shows $5, $10 and $20 per user a month, and testing with up to 10 users is free. The $10 plan, AppSheet Core, is included in most paid Google Workspace plans, so check yours first. You may already have it. If you don't, 5 users on the $10 plan cost $600 a year, or about ₹55,400 before tax at ₹92.35 to a dollar. Compare that yearly figure with any custom quote. Our guide to [custom software cost in India](/business-guides/custom-software-development-cost-india/) covers the other side."
         }
       ]
     },
@@ -497,11 +497,11 @@
   "faq": [
     [
       "Can I convert Excel to a web application for free?",
-      "You can test for free. AppSheet allows up to 10 test users at no cost. Daily use of an app usually brings a monthly fee or a hosting bill."
+      "You can test for free. AppSheet allows up to 10 test users at no cost, and most paid Google Workspace plans already include AppSheet Core. Otherwise, daily use of an app usually brings a monthly fee or a hosting bill."
     ],
     [
       "Will my Excel formulas work in the web application?",
-      "In a converter tool, most common formulas keep working, but macros may not. In a custom application, each formula is rewritten. Test it with old figures where you already know the correct answer."
+      "In a converter tool, most common formulas keep working, but macros need separate work. SpreadsheetWeb, for example, says it supports over 500 Excel formulas. In a custom application, each formula is rewritten. Test it with old figures where you already know the correct answer."
     ],
     [
       "Can I still use Excel after moving?",

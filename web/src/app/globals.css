@@ -3,7 +3,8 @@
    sections, blush grounds (--bg page, --paper panels, --sf cards), burgundy (--or) as the one action colour, mauve (--vi)
    as the quiet second. The names --or and .btn.or are kept from the old theme. Dark areas swap --or to a light rose so it
    stays readable; text on the accent is always --onor. Green is kept only to mark right answers and strong results. */
-:root{color-scheme:light;--ink:#24101c;--ink2:#43293a;--grey:#674d5e;--paper:#f2e8ed;--line:#e2d3da;--lav:#eddfe6;--peach:#f1e0e7;--or:#9c1c50;--or2:#e9a3bd;--vi:#7a3b69;--dk:#210d18;--dk2:#34182a;--dline:#4c2a3e;--dgrey:#d0b6c4;--bg:#faf6f8;--sf:#fffafc;--onor:#fff;--orh:#b32660}
+:root{color-scheme:light;--ink:#24101c;--ink2:#43293a;--grey:#674d5e;--paper:#f2e8ed;--line:#e2d3da;--lav:#eddfe6;--peach:#f1e0e7;--or:#9c1c50;--or2:#e9a3bd;--vi:#7a3b69;--dk:#210d18;--dk2:#34182a;--dline:#4c2a3e;--dgrey:#d0b6c4;--bg:#faf6f8;--sf:#fffafc;--onor:#fff;--orh:#b32660;
+  --font-display:var(--font-display-ext),var(--font-display-latin);--font-body:var(--font-body-ext),var(--font-body-latin)} /* from layout.tsx */
 .dark,.band,footer,.card.dk,.ccard.dk,.chat,.pass,.solver .res,.timer,.score,.tl-out{--or:#f280a7;--onor:#210d18;--orh:#f799b8}
 /* Call-to-action tile: burgundy with white text even on dark sections (its text uses --ink) */
 .cell.cta{--or:#9c1c50;--onor:#fff;--orh:#b32660;--ink:#fff}
@@ -547,6 +548,7 @@ nav .btn{white-space:nowrap}
 .io .steps:after{content:"";position:absolute;left:0;right:0;top:-1px;height:2px;background:var(--or);transform-origin:0 50%;transform:scaleX(0);transition:transform 1.4s cubic-bezier(.2,0,0,1) .2s}
 .io .steps.seen:after{transform:none}
 .io .seen{opacity:1!important;transform:none!important;filter:none!important}
+@media print{.io :is(.shead h2,.shead p,.band h2,.connect h2,.gridx>*,.step,.bento .card,.rows div,.courses a,.wave,.statement .sw,.faq details){opacity:1!important;transform:none!important;transition:none!important}} /* sections not scrolled to yet */
 }
 @media(max-width:980px){.io .steps:after{display:none}}
 /* Marquee pause control */

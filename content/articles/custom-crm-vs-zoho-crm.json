@@ -10,10 +10,10 @@
   "service": "custom-software",
   "topic": "custom CRM or Zoho CRM",
   "hold": null,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": [
     "For most small sales teams, Zoho CRM is cheaper and safer than a custom CRM. In the example below, five years for 15 users costs Rs 13.4 lakh on Zoho's Professional plan and Rs 17.4 lakh for a custom CRM, before GST. Custom wins when you would need one of Zoho's higher plans for many users, and the build stays close to its quote.",
-    "The Zoho prices are its own list prices, read on 22 December 2026. The custom figures are assumptions, not market rates or Anzeyl's prices. You can change every one of them in the sheet."
+    "The Zoho prices are its own list prices, read on 23 December 2026. The custom figures are assumptions, not market rates or Anzeyl's prices. You can change every one of them in the sheet."
   ],
   "takeaways": [
     "The Zoho plan matters as much as the number of users. Work out which plan you need first.",
@@ -74,12 +74,12 @@
         },
         {
           "t": "p",
-          "x": "These come from [Zoho's pricing page](https://www.zoho.com/crm/zohocrm-pricing.html), set to rupees. Two cheaper options are easy to miss:"
+          "x": "These come from [Zoho's pricing page](https://www.zoho.com/crm/zohocrm-pricing.html), set to rupees. Its [feature list](https://www.zoho.com/crm/complete-feature-list.html) shows the same prices. Two cheaper options are easy to miss:"
         },
         {
           "t": "ul",
           "items": [
-            "**Zoho CRM Free** covers up to 3 users.",
+            "**Zoho CRM Free** covers up to 3 users. It has no custom modules, custom fields or free data backups.",
             "**Bigin**, Zoho's simpler CRM, costs [Rs 400, Rs 720 or Rs 1,080 per user per month](https://www.bigin.com/pricing.html), paid yearly. Five users on the Rs 720 plan come to Rs 2,16,000 over five years."
           ]
         }
@@ -388,17 +388,17 @@
               "2 a month"
             ]
           ],
-          "caption": "Read on 22 December 2026."
+          "caption": "Read on 23 December 2026."
         },
         {
           "t": "p",
-          "x": "Enterprise removes most of these limits, so \"Zoho can't do it\" is often really \"our plan can't do it\". Custom is worth a quote when at least two of these are true:"
+          "x": "Enterprise removes most of these limits, so \"Zoho can't do it\" can really mean \"our plan can't do it\". Custom is worth a quote when at least two of these are true:"
         },
         {
           "t": "ul",
           "items": [
             "Your main record isn't a customer or a deal. For example, a broker tracks flats, blocks, buyers and channel partners together.",
-            "Many people need a small part of the system, such as 200 dealers who only check order status, and paying per user makes no sense. Check Zoho's portals and team user licences first.",
+            "Many outside people need their own screens and rules, and a portal can't handle it. Check this carefully: Zoho Professional and higher plans include 1,000 free portal invites, so 200 dealers who only check order status don't need a paid user licence each.",
             "The CRM must work closely with your own stock, production or pricing software all day.",
             "You have tried a ready-made CRM and can name the steps where it failed."
           ]
@@ -433,7 +433,7 @@
     ],
     [
       "Can I move my data out of Zoho CRM later?",
-      "Yes. Zoho's feature list shows exports of up to 200,000 records per module on every plan, and two free backups a month on the main paid plans. Your records can move. Your automations, screens and reports have to be built again."
+      "Yes. Zoho's feature list shows exports of up to 200,000 records per module on every plan, and at least two free backups a month on the paid plans. Your records can move. Your automations, screens and reports have to be built again."
     ],
     [
       "Will Zoho raise its prices?",
@@ -446,19 +446,19 @@
   ],
   "sources": [
     {
-      "title": "Zoho CRM pricing, Zoho, prices shown in rupees (checked 22 Dec 2026)",
+      "title": "Zoho CRM pricing, Zoho, prices shown in rupees (checked 23 Dec 2026)",
       "url": "https://www.zoho.com/crm/zohocrm-pricing.html"
     },
     {
-      "title": "Zoho CRM complete feature list, Zoho: modules, fields, Blueprint, export and backup limits (checked 22 Dec 2026)",
+      "title": "Zoho CRM complete feature list, Zoho: modules, fields, Blueprint, export and backup limits (checked 23 Dec 2026)",
       "url": "https://www.zoho.com/crm/complete-feature-list.html"
     },
     {
-      "title": "Bigin pricing, Zoho (checked 22 Dec 2026)",
+      "title": "Bigin pricing, Zoho (checked 23 Dec 2026)",
       "url": "https://www.bigin.com/pricing.html"
     },
     {
-      "title": "Custom CRM development cost in India, innovativeais.com, an agency's own published ranges (checked 22 Dec 2026)",
+      "title": "Custom CRM development cost in India, innovativeais.com, an agency's own published ranges (checked 23 Dec 2026)",
       "url": "https://innovativeais.com/blog/custom-crm-development-cost-india/"
     }
   ],

@@ -10,7 +10,7 @@
   "service": "workflow-automation",
   "topic": "quotation automation",
   "hold": null,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": [
     "Quotation automation means software reads the enquiry, asks for missing details, works out the cost from your price sheet, checks the margin and prepares the quote. A person still confirms the drawing, the delivery date and any low price. Automate the typing and the arithmetic, and leave those decisions with your team.",
     "Start with the price sheet, before any AI. If your rates are old or live in one person's head, software will only send wrong quotes faster. Below is one example enquiry from the first WhatsApp message to the final quote, with every calculation shown."
@@ -242,7 +242,7 @@
           "t": "ul",
           "items": [
             "**Correct:** 94.03 / (1 - 0.22) = Rs 120.55. The margin is 22%.",
-            "**Common mistake:** 94.03 x 1.22 = Rs 114.72. The margin is only 18%. On 500 pieces, that is about Rs 2,917 less."
+            "**Common mistake:** 94.03 x 1.22 = Rs 114.72. The margin is only 18%. On 500 pieces, that is about Rs 2,915 less."
           ]
         },
         {
@@ -361,7 +361,7 @@
         },
         {
           "t": "p",
-          "x": "You may not need AI at all. Frappe, which makes ERPNext, reports that a Hosur machinery maker cut quotation time [from one day to 15 minutes](https://frappe.io/stories/Udawat%20Engineering%20Company), mainly with reusable product templates. That is the software maker's own customer story, so don't expect the same number."
+          "x": "You may not need AI at all. Frappe, which makes ERPNext, reports that a Hosur machinery maker cut quotation time [from a full day to 10 to 15 minutes](https://frappe.io/stories/Udawat%20Engineering%20Company), mainly with reusable product templates. That is the software maker's own customer story, so don't expect the same number."
         },
         {
           "t": "p",
@@ -409,27 +409,27 @@
   ],
   "sources": [
     {
-      "title": "Six things you need to get fast, accurate fabrication quotes, Staub Manufacturing Solutions (checked 22 Dec 2026)",
+      "title": "Six things you need to get fast, accurate fabrication quotes, Staub Manufacturing Solutions (checked 23 Dec 2026)",
       "url": "https://staubmfg.com/resources/six-things-you-need-to-get-fast-accurate-fabrication-quotes/"
     },
     {
-      "title": "Quotation, ERPNext documentation (checked 22 Dec 2026)",
+      "title": "Quotation, ERPNext documentation (checked 23 Dec 2026)",
       "url": "https://docs.frappe.io/erpnext/quotation"
     },
     {
-      "title": "Pricing Rule, ERPNext documentation (checked 22 Dec 2026)",
+      "title": "Pricing Rule, ERPNext documentation (checked 23 Dec 2026)",
       "url": "https://docs.frappe.io/erpnext/pricing-rule"
     },
     {
-      "title": "Authorization Rule, ERPNext documentation (checked 22 Dec 2026)",
+      "title": "Authorization Rule, ERPNext documentation (checked 23 Dec 2026)",
       "url": "https://docs.frappe.io/erpnext/authorization-rule"
     },
     {
-      "title": "Udawat Engineering Company customer story, Frappe (checked 22 Dec 2026)",
+      "title": "Udawat Engineering Company customer story, Frappe (checked 23 Dec 2026)",
       "url": "https://frappe.io/stories/Udawat%20Engineering%20Company"
     },
     {
-      "title": "Indian Contract Act, 1872, sections 2 and 6, Government of Delhi (checked 22 Dec 2026)",
+      "title": "Indian Contract Act, 1872, sections 2 and 6, Government of Delhi (checked 23 Dec 2026)",
       "url": "https://session.delhi.gov.in/session/indian-contract-act"
     }
   ],

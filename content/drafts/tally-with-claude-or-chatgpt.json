@@ -2,8 +2,8 @@
   "audience": "business",
   "cluster": "Tally, accounts and document work",
   "course": null,
-  "hold": "Not run yet: needs a licensed TallyPrime (Windows) test company. Enter the 14 vouchers, connect Claude and ChatGPT with write tools blocked, then add the real answers, including wrong ones, before publishing.",
-  "updated": "2026-12-22",
+  "hold": "Not run yet: needs a licensed TallyPrime (Windows) test company. Enter the 14 vouchers, connect Claude and ChatGPT with write tools blocked, then add the real answers, including wrong ones, before publishing. Also ask Tally (or log in to TallyHelp) about its own TallyPrime MCP: who can get it, cost, whether it can write. If it is open to all customers, rewrite the guide around it.",
+  "updated": "2026-12-23",
   "slug": "tally-with-claude-or-chatgpt",
   "title": "Connect Tally to Claude or ChatGPT without risking your books",
   "seo": "Connect Tally to Claude or ChatGPT Safely",
@@ -12,10 +12,11 @@
   "service": "workflow-automation",
   "topic": "Using AI with Tally data",
   "intro": [
-    "Yes, you can connect TallyPrime to Claude or ChatGPT. The usual route is a free, open-source program called [Tally MCP Server](https://github.com/dhananjay1405/tally-mcp-server), which runs on your computer and passes data between Tally and the AI. It is made by an independent chartered accountant, not by Tally, Anthropic or OpenAI. It can also change your books unless you block that, so block it first.",
+    "Yes, you can connect TallyPrime to Claude or ChatGPT. Ask Tally first, because it now lists [its own TallyPrime MCP tools](https://help.tallysolutions.com/tallyprime-mcp-tools/) for AI assistants. The details are behind a login, so we could not check them. This guide covers a free, open-source program called [Tally MCP Server](https://github.com/dhananjay1405/tally-mcp-server), which runs on your computer and passes data between Tally and the AI. It is made by a chartered accountant, not by Tally, Anthropic or OpenAI. It can also change your books unless you block that, so block it first.",
     "This guide is based on reading the documentation and source code of version 7.15, dated 15 December 2026. We have not yet run it against a live TallyPrime company, so the test answers below are worked out separately for you to compare with."
   ],
   "takeaways": [
+    "Ask Tally or your Tally partner about its own MCP tools before you install someone else's.",
     "Connect the AI to a restored copy of your company, not the live one.",
     "Set BLOCK_WRITE to 1, then confirm that six named tools have disappeared.",
     "Customer names and the figures the AI looks up do leave your computer.",
@@ -78,7 +79,7 @@
             "**Back up the company.** In recent releases this is under Alt+Y (Data) > Backup & Restore.",
             "**Restore it to a different folder.** Open only this copy in Tally. If something goes wrong, your real books are untouched.",
             "**Turn on Tally's port.** Go to F1 (Help) > Settings > Connectivity > Client/Server configuration. Set TallyPrime to act as Server, on port 9000.",
-            "**Install Node.js, then download the server** from the link on its GitHub page. Extract the folder.",
+            "**Install Node.js, then download the server** from the link on its GitHub page. The link opens the developer's own site, excelkida.com. Extract the folder.",
             "**Add the settings below to Claude Desktop.** Open the Extensions page in its settings, click Edit config, paste, and correct the folder path.",
             "**Close Claude Desktop fully and open it again.**",
             "**Check the tool list.** None of the six names above should appear. If you see even one, stop and fix the setting."
@@ -92,7 +93,7 @@
         },
         {
           "t": "p",
-          "x": "There is also a one-click extension for Claude Desktop, which the developer recommends. It has no BLOCK_WRITE box, and the project's notes say to use Claude's own switches to turn off each write tool instead. We prefer the settings file: the code checks BLOCK_WRITE each time it starts, so the tools should never be offered at all. Do not install both: the developer says [loading it twice causes problems](https://github.com/dhananjay1405/tally-mcp-server/issues/34)."
+          "x": "There is also a one-click extension for Claude Desktop, which the developer recommends. It has no BLOCK_WRITE box. The project's notes say BLOCK_WRITE is not meant for Claude Desktop, because Claude has its own switch for each tool. We still prefer the settings file: the code reads BLOCK_WRITE each time it starts, whichever app opens it, so the write tools should never be offered. Step 7 is how you confirm that. Do not install both: the developer says [loading it twice causes problems](https://github.com/dhananjay1405/tally-mcp-server/issues/34)."
         },
         {
           "t": "h3",
@@ -374,7 +375,7 @@
   "faq": [
     [
       "Is there an official Claude or ChatGPT connector from Tally?",
-      "We did not find one in Tally's integration pages when we checked on 22 December 2026. The server described here is an independent open-source project."
+      "Tally's help site lists TallyPrime MCP tools for AI assistants, in a page dated 18 September 2026. The contents need a login, and its linked page on setting up Claude Desktop did not open when we checked on 23 December 2026. So we can't say who can use it, what it costs or whether it can change entries. Ask Tally or your partner. The server in this guide is a separate, independent project."
     ],
     [
       "Is it free?",
@@ -391,55 +392,59 @@
   ],
   "sources": [
     {
-      "title": "Tally MCP Server README, version 7.15, GitHub (checked 22 Dec 2026)",
+      "title": "TallyPrime MCP Tools, TallyHelp (public summary only, details need a login; checked 23 Dec 2026)",
+      "url": "https://help.tallysolutions.com/tallyprime-mcp-tools/"
+    },
+    {
+      "title": "Tally MCP Server README, version 7.15, GitHub (checked 23 Dec 2026)",
       "url": "https://github.com/dhananjay1405/tally-mcp-server"
     },
     {
-      "title": "Tally MCP Server source code (mcp.mts), GitHub (checked 22 Dec 2026)",
+      "title": "Tally MCP Server source code (mcp.mts), GitHub (checked 23 Dec 2026)",
       "url": "https://github.com/dhananjay1405/tally-mcp-server/blob/main/src/mcp.mts"
     },
     {
-      "title": "Tally MCP Server release history, GitHub (checked 22 Dec 2026)",
+      "title": "Tally MCP Server release history, GitHub (checked 23 Dec 2026)",
       "url": "https://github.com/dhananjay1405/tally-mcp-server/blob/main/docs/CHANGELOG.md"
     },
     {
-      "title": "Issue 28: repeated ledger lines dropped, GitHub (checked 22 Dec 2026)",
+      "title": "Issue 28: repeated ledger lines dropped, GitHub (checked 23 Dec 2026)",
       "url": "https://github.com/dhananjay1405/tally-mcp-server/issues/28"
     },
     {
-      "title": "Issue 34: empty results and double loading, GitHub (checked 22 Dec 2026)",
+      "title": "Issue 34: empty results and double loading, GitHub (checked 23 Dec 2026)",
       "url": "https://github.com/dhananjay1405/tally-mcp-server/issues/34"
     },
     {
-      "title": "Issue 60: request for a setting to hide personal data, GitHub (checked 22 Dec 2026)",
+      "title": "Issue 60: request for a setting to hide personal data, GitHub (checked 23 Dec 2026)",
       "url": "https://github.com/dhananjay1405/tally-mcp-server/issues/60"
     },
     {
-      "title": "Issue 65: blank voucher fields in version 7.15, GitHub (checked 22 Dec 2026)",
+      "title": "Issue 65: blank voucher fields in version 7.15, GitHub (checked 23 Dec 2026)",
       "url": "https://github.com/dhananjay1405/tally-mcp-server/issues/65"
     },
     {
-      "title": "Connect to local MCP servers, Model Context Protocol (checked 22 Dec 2026)",
+      "title": "Connect to local MCP servers, Model Context Protocol (checked 23 Dec 2026)",
       "url": "https://modelcontextprotocol.io/docs/develop/connect-local-servers"
     },
     {
-      "title": "Is my data used for model training? (consumer plans), Anthropic (checked 22 Dec 2026)",
+      "title": "Is my data used for model training? (consumer plans), Anthropic (checked 23 Dec 2026)",
       "url": "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training"
     },
     {
-      "title": "Connected apps in ChatGPT, OpenAI (checked 22 Dec 2026)",
+      "title": "Connected apps in ChatGPT, OpenAI (checked 23 Dec 2026)",
       "url": "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"
     },
     {
-      "title": "Building Tunnel-Based Connectivity (port settings), TallyHelp (checked 22 Dec 2026)",
+      "title": "Building Tunnel-Based Connectivity (port settings), TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/building-tunnel-based-connectivity-for-tallyprime-integrations/"
     },
     {
-      "title": "Backup and schedule backup, TallyHelp (checked 22 Dec 2026)",
+      "title": "Backup and schedule backup, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/setup-for-backup-restore/"
     },
     {
-      "title": "Create Optional Voucher, TallyHelp (checked 22 Dec 2026)",
+      "title": "Create Optional Voucher, TallyHelp (checked 23 Dec 2026)",
       "url": "https://help.tallysolutions.com/create-optional-voucher/"
     }
   ],

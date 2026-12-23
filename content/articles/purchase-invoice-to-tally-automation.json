@@ -10,9 +10,9 @@
  "service": "document-ai",
  "topic": "Purchase bills into Tally",
  "hold": null,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "intro": [
-  "Buy a tool. Ordinary purchase bill entry rarely needs a custom build. Tally's own Docs by Ira reads printed bills and creates draft vouchers, and it costs Rs 500 plus GST for 500 pages at today's offer price. Other tools start at about Rs 400 to 500 a month.",
+  "Buy a tool. Ordinary purchase bill entry rarely needs a custom build. Tally's own Docs by Ira reads printed bills and creates draft vouchers, and it costs Rs 500 plus GST for 500 pages at the offer price we saw on 23 December 2026. Other tools start at about Rs 400 to 500 a month.",
   "No seller can tell you how well a tool reads your suppliers' bills. So test it on 50 of your own before you pay for a year. The scoring sheet is below."
  ],
  "takeaways": [
@@ -28,7 +28,7 @@
    "blocks": [
     {
      "t": "p",
-     "x": "These are yearly costs before GST, worked out from each seller's page on 22 December 2026. We assumed one page per bill. We have not tested these tools."
+     "x": "These are yearly costs before GST, worked out from each seller's page on 23 December 2026. We assumed one page per bill and did not count free pages. We have not tested these tools."
     },
     {
      "t": "table",
@@ -66,7 +66,7 @@
        "Rs 2 lakh or more",
        "Rs 2 lakh or more",
        "Rs 2 lakh or more",
-       "One-time, plus upkeep. [One agency's range](https://codingclave.com/blog/custom-software-development-cost-india) for an invoice reading module is Rs 2 to 12 lakh"
+       "One-time, plus upkeep. [One agency's range](https://codingclave.com/blog/custom-software-development-cost-india) for an invoice reading add-on is Rs 2 to 12 lakh"
       ]
      ]
     },
@@ -78,9 +78,10 @@
      "t": "ul",
      "items": [
       "Tally's prices are marked as a limited 50% offer. At the full price, its three figures become Rs 2,000, Rs 8,000 and Rs 19,998.",
-      "Docs by Ira needs an active Tally subscription (TSS). If yours has lapsed, [renewal for Silver](https://tallysolutions.com/renew-tss/) is Rs 4,500 a year plus GST.",
+      "Tally's price page was not steady when we checked. Some visits showed other packs: 200 pages for Rs 200 and 3,000 pages for Rs 3,000, with no unlimited pack. That is still Re 1 a page, but 1,000 bills a month would then cost Rs 12,000 a year. We used the packs that match Tally's help page. Check the price in your cart.",
+      "Docs by Ira needs an active Tally subscription (TSS) and TallyPrime release 7.1 or later. If yours has lapsed, [renewal for Silver](https://tallysolutions.com/renew-tss/) is Rs 4,500 a year plus GST.",
       "Tally and TrulyInvoice count pages, so a three-page bill costs three. TaskAutomate counts bills.",
-      "The lowest price is not always the best. TaskAutomate takes bills on WhatsApp and checks that the bill carries your GSTIN. That may matter more to you."
+      "The lowest price is not always the best. TaskAutomate takes bills on WhatsApp and [checks that the bill carries your GSTIN](https://taskautomate.io/features/gst-checks). That may matter more to you."
      ]
     },
     {
@@ -104,7 +105,7 @@
      "t": "ul",
      "items": [
       "Handwritten bills and languages other than English are not supported.",
-      "Tally's checklist says the file should not be a photograph or blurred. That rules out many bills sent on WhatsApp.",
+      "Tally's checklist says the file should not be a photograph or blurred. That may rule out many phone photos sent on WhatsApp.",
       "All files in one import must be the same voucher type.",
       "After the voucher is saved in your books, [you cannot open the imported file from Tally](https://help.tallysolutions.com/docs-by-ira-faq/). Keep your own copy.",
       "Tally's pages disagree on some points. One accepts a PDF with many invoices and files up to 20 MB. Another says one bill per file and 3 MB. Try one before planning around it."
@@ -139,7 +140,11 @@
     },
     {
      "t": "p",
-     "x": "Run them in a copy of your Tally company, so test entries do not reach your real books. Mark each field with one letter:"
+     "x": "Docs by Ira's 100 free pages will cover this test if your 50 bills add up to 100 pages or fewer. TrulyInvoice has a 14-day trial. TaskAutomate gives 10 free bills, so 50 would need its Rs 499 plan for a month."
+    },
+    {
+     "t": "p",
+     "x": "Run the bills in a copy of your Tally company, so test entries do not reach your real books. Mark each field with one letter:"
     },
     {
      "t": "ul",
@@ -308,7 +313,7 @@
    "blocks": [
     {
      "t": "p",
-     "x": "Reading the bill is now a cheap, solved step for most printed bills. The work around it may not be. Consider custom work if one of these is true:"
+     "x": "Ready tools now read printed bills at a low price. They may not handle the steps around the bill. Consider custom work if one of these is true:"
     },
     {
      "t": "ul",
@@ -364,47 +369,51 @@
  ],
  "sources": [
   {
-   "title": "TallyIra and Docs by Ira: packs and prices, Tally Solutions (checked 22 Dec 2026)",
+   "title": "TallyIra and Docs by Ira: packs and prices, Tally Solutions (checked 23 Dec 2026)",
    "url": "https://tallysolutions.com/tally-ira/"
   },
   {
-   "title": "Docs by Ira for voucher creation, TallyHelp (checked 22 Dec 2026)",
+   "title": "Docs by Ira for voucher creation, TallyHelp (checked 23 Dec 2026)",
    "url": "https://help.tallysolutions.com/docs-by-ira/"
   },
   {
-   "title": "Docs by Ira FAQ, TallyHelp (checked 22 Dec 2026)",
+   "title": "Docs by Ira FAQ, TallyHelp (checked 23 Dec 2026)",
    "url": "https://help.tallysolutions.com/docs-by-ira-faq/"
   },
   {
-   "title": "Renew TSS, Tally Solutions (checked 22 Dec 2026)",
+   "title": "Renew TSS, Tally Solutions (checked 23 Dec 2026)",
    "url": "https://tallysolutions.com/renew-tss/"
   },
   {
-   "title": "GST purchases, TallyHelp (checked 22 Dec 2026)",
+   "title": "GST purchases, TallyHelp (checked 23 Dec 2026)",
    "url": "https://help.tallysolutions.com/gst-purchases-tally/"
   },
   {
-   "title": "GSTR-2B reconciliation, TallyHelp (checked 22 Dec 2026)",
+   "title": "GSTR-2B reconciliation, TallyHelp (checked 23 Dec 2026)",
    "url": "https://help.tallysolutions.com/gstr-2b-reconciliation/"
   },
   {
-   "title": "Importing data into TallyPrime, TallyHelp (checked 22 Dec 2026)",
+   "title": "Importing data into TallyPrime, TallyHelp (checked 23 Dec 2026)",
    "url": "https://help.tallysolutions.com/getting-started-with-importing-data-into-tallyprime/"
   },
   {
-   "title": "Pricing, TaskAutomate (checked 22 Dec 2026)",
+   "title": "Pricing, TaskAutomate (checked 23 Dec 2026)",
    "url": "https://taskautomate.io/pricing"
   },
   {
-   "title": "Pricing, TrulyInvoice (checked 22 Dec 2026)",
+   "title": "GST checks, TaskAutomate (checked 23 Dec 2026)",
+   "url": "https://taskautomate.io/features/gst-checks"
+  },
+  {
+   "title": "Pricing, TrulyInvoice (checked 23 Dec 2026)",
    "url": "https://www.trulyinvoice.com/pricing"
   },
   {
-   "title": "Home page and FAQ, TrulyInvoice (checked 22 Dec 2026)",
+   "title": "Home page and FAQ, TrulyInvoice (checked 23 Dec 2026)",
    "url": "https://www.trulyinvoice.com/"
   },
   {
-   "title": "Custom software development cost in India, CodingClave (checked 22 Dec 2026)",
+   "title": "Custom software development cost in India, CodingClave (checked 23 Dec 2026)",
    "url": "https://codingclave.com/blog/custom-software-development-cost-india"
   }
  ],

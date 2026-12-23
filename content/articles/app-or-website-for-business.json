@@ -267,7 +267,7 @@
         },
         {
           "t": "p",
-          "x": "The location row decides the most projects. The [web location standard](https://w3c.github.io/geolocation/) sends new positions only while the page is visible on screen. Android apps can read location in the background, but Google Play [must approve that use](https://developer.android.com/develop/sensors-and-location/location/background), so write down why you need it."
+          "x": "The location row decides the most projects. The [web location standard](https://w3c.github.io/geolocation/) sends new positions only while the page is visible on screen. Android apps can read location in the background, but Google Play [limits it to apps whose main job needs it, and may refuse](https://developer.android.com/develop/sensors-and-location/location/background), so write down why you need it."
         },
         {
           "t": "p",
@@ -361,7 +361,7 @@
         },
         {
           "t": "p",
-          "x": "If the answer is a simple website, you may not need a developer. A website builder and an afternoon can be enough for one branch. If you do want outside help, we build [websites](/services/website-development/) and [mobile apps](/services/mobile-app-development/), and the note above is a good first message to any company."
+          "x": "If the answer is a simple website, you may not need a developer. For one branch, a [free Google Business Profile](https://business.google.com/in/business-profile/) with your timings, photos and phone number can be enough to start. Add a page made with a website builder when you need one. If you do want outside help, we build [websites](/services/website-development/) and [mobile apps](/services/mobile-app-development/), and the note above is a good first message to any company."
         }
       ]
     }
@@ -369,7 +369,7 @@
   "faq": [
     [
       "Can I turn my website into an app later?",
-      "Yes. A website with logins can be made installable without starting again. A web app can also be packaged for Google Play. Apple is stricter, and may refuse an app that adds nothing to the website."
+      "Yes. A website with logins can be made installable without starting again. A web app can also be [packaged for Google Play](https://developer.chrome.com/docs/android/trusted-web-activity). Apple is stricter, and may refuse an app that adds nothing to the website."
     ],
     [
       "Should I build for Android or iPhone first?",
@@ -381,7 +381,7 @@
     ],
     [
       "Can a web app take payments?",
-      "Yes. It can use the same online payment page as any website. Check the charges first in our guide to [payment gateway and UPI charges](/business-guides/upi-payment-gateway-charges-website/)."
+      "Yes. It can use the same online payment page as any website. Check the charges first in our guide to [payment gateway and UPI charges](/business-guides/upi-payment-gateway-charges-website/). The planned 0.4% merchant fee on UPI payments above ₹2,000 has not started. NPCI, which runs UPI, [put it off on 13 October 2026](https://www.npci.org.in/uploads/FA_Qs_Merchant_Discount_Rate_MDR_on_Select_UPI_P2_M_Transactions_Updated_15_October_2026_a1f433513f.pdf), and we found no new date on 22 December 2026."
     ]
   ],
   "sources": [
@@ -472,6 +472,18 @@
     {
       "title": "RBI reference rate archive, ₹92.3532 to a dollar on 21 Dec 2026, MSEI (checked 22 Dec 2026)",
       "url": "https://www.msei.in/markets/Currency/Historical-Data/RBIReferenceRateArchives"
+    },
+    {
+      "title": "Business Profile, Google (checked 22 Dec 2026)",
+      "url": "https://business.google.com/in/business-profile/"
+    },
+    {
+      "title": "Trusted Web Activity, Chrome for Developers (checked 22 Dec 2026)",
+      "url": "https://developer.chrome.com/docs/android/trusted-web-activity"
+    },
+    {
+      "title": "FAQs: MDR on Select UPI (P2M) Transactions, updated 15 October 2026, NPCI (checked 22 Dec 2026)",
+      "url": "https://www.npci.org.in/uploads/FA_Qs_Merchant_Discount_Rate_MDR_on_Select_UPI_P2_M_Transactions_Updated_15_October_2026_a1f433513f.pdf"
     }
   ],
   "related": [

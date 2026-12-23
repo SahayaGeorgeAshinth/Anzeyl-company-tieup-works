@@ -10,7 +10,7 @@
   "service": "custom-software",
   "topic": "ERP for a small factory",
   "hold": null,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": [
     "If you send material out for job work and want no fee per user, try ERPNext first. If you care most about a ready-made screen for shop floor workers, and can pay per user, try Odoo Enterprise. Don't start with a custom ERP. Build only the part that neither of them handles, and connect it.",
     "In our example factory with 12 office users and 8 shop floor workers, the first year costs about Rs 2.9 lakh on ERPNext, Rs 4.4 lakh on Odoo and Rs 19.4 lakh for a custom system, before GST. That includes your own staff's time, which many quotes leave out."
@@ -82,7 +82,7 @@
               "Only if a customer needs a special report"
             ]
           ],
-          "caption": "Read on 22 December 2026. Odoo pages are for version 20."
+          "caption": "Read on 23 December 2026. Odoo pages are for version 20."
         }
       ]
     },
@@ -91,13 +91,13 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Many small factories send parts out for plating, coating, dyeing or machining. GST law asks you to report those goods in Form ITC-04. The [GST portal's manual](https://tutorial.gst.gov.in/userguide/inputtaxcredit/Manual_itc04.htm) says to file every half-year if your turnover is above Rs 5 crore, and once a year if it isn't."
+          "x": "Many small factories send parts out for plating, coating, dyeing or machining. GST law asks you to report those goods in Form ITC-04. The [GST portal's manual](https://tutorial.gst.gov.in/userguide/inputtaxcredit/Manual_itc04.htm) says to file every half-year if last year's turnover was above Rs 5 crore, and once a year if it wasn't. The due dates are 25 October and 25 April for half-yearly filing, and 25 April for yearly."
         },
         {
           "t": "ul",
           "items": [
             "**ERPNext:** the India Compliance app [links goods that come back to the challan that sent them](https://docs.indiacompliance.app/docs/configuration/job_work), and exports the ITC-04 file for the GST portal.",
-            "**Odoo:** the India guide shows how to print a delivery challan from a delivery order. We searched that page on 22 December 2026 and found no mention of ITC-04. It may still be possible, so ask the vendor to show it and say whether it is standard or an extra module."
+            "**Odoo:** the India guide shows how to print a delivery challan from a delivery order. We searched that page on 23 December 2026 and found no mention of ITC-04. It may still be possible, so ask the vendor to show it and say whether it is standard or an extra module."
           ]
         },
         {
@@ -119,7 +119,7 @@
           "rows": [
             [
               "Software",
-              "Free, with [no per-user fee](https://frappe.io/erpnext/pricing)",
+              "Free, with [no per-user fee](https://frappe.io/erpnext/pricing). You can also set it up yourself",
               "[Standard Rs 725, Custom Rs 1,350](https://www.odoo.com/pricing) per user per month, paid yearly. New customers pay Rs 580 or Rs 1,080 for the first 12 months"
             ],
             [
@@ -134,7 +134,7 @@
             ],
             [
               "Setup help",
-              "[Manufacturing starter pack](https://frappe.io/starter-pack): Rs 1,00,000 for 50 hours, under 50 users, no custom development",
+              "[Manufacturing starter pack](https://frappe.io/starter-pack): Rs 1,00,000 for 50 hours, used within 60 days, under 50 users, no custom development. If you set it up yourself, 5 hours of advice cost Rs 10,000",
               "[Success pack](https://www.odoo.com/pricing-packs): Rs 1,86,150 for 50 hours, or Rs 1,58,227.50 as a new customer's first pack"
             ],
             [
@@ -143,7 +143,7 @@
               "Not on Odoo Online. You need the Custom plan, with Odoo.sh or your own server"
             ]
           ],
-          "caption": "Published prices before GST, read on 22 December 2026."
+          "caption": "Published prices before GST, read on 23 December 2026."
         },
         {
           "t": "p",
@@ -198,7 +198,7 @@
               "Rs 19,44,400"
             ]
           ],
-          "caption": "Before GST. ERPNext's 25 extra hours use the pack's rate of Rs 2,000 an hour. Odoo's use its Basic pack at the full price."
+          "caption": "Before GST. The 25 extra hours are Frappe's 25-hour pack and Odoo's 25-hour Basic pack, both at full price."
         },
         {
           "t": "p",
@@ -332,7 +332,7 @@
         },
         {
           "t": "p",
-          "x": "Count the Cs and Ds. Every C is a cost that comes back at each upgrade. A D on something you do daily rules the system out."
+          "x": "Count the Cs and Ds. Every C can cost you again at each upgrade. A D on something you do daily rules the system out."
         }
       ]
     },
@@ -392,83 +392,83 @@
   ],
   "sources": [
     {
-      "title": "ERPNext pricing, Frappe (checked 22 Dec 2026)",
+      "title": "ERPNext pricing, Frappe (checked 23 Dec 2026)",
       "url": "https://frappe.io/erpnext/pricing"
     },
     {
-      "title": "ERPNext Starter Pack, Frappe (checked 22 Dec 2026)",
+      "title": "ERPNext Starter Pack, Frappe (checked 23 Dec 2026)",
       "url": "https://frappe.io/starter-pack"
     },
     {
-      "title": "ERPNext manual, Bill of Materials (checked 22 Dec 2026)",
+      "title": "ERPNext manual, Bill of Materials (checked 23 Dec 2026)",
       "url": "https://docs.frappe.io/erpnext/bill-of-materials"
     },
     {
-      "title": "ERPNext manual, Production Plan (checked 22 Dec 2026)",
+      "title": "ERPNext manual, Production Plan (checked 23 Dec 2026)",
       "url": "https://docs.frappe.io/erpnext/production-plan"
     },
     {
-      "title": "ERPNext manual, Subcontracting (checked 22 Dec 2026)",
+      "title": "ERPNext manual, Subcontracting (checked 23 Dec 2026)",
       "url": "https://docs.frappe.io/erpnext/subcontracting"
     },
     {
-      "title": "ERPNext manual, Subcontracting Inward (checked 22 Dec 2026)",
+      "title": "ERPNext manual, Subcontracting Inward (checked 23 Dec 2026)",
       "url": "https://docs.frappe.io/erpnext/subcontracting-inward"
     },
     {
-      "title": "ERPNext manual, Job Card (checked 22 Dec 2026)",
+      "title": "ERPNext manual, Job Card (checked 23 Dec 2026)",
       "url": "https://docs.frappe.io/erpnext/job-card"
     },
     {
-      "title": "ERPNext manual, Quality Inspection (checked 22 Dec 2026)",
+      "title": "ERPNext manual, Quality Inspection (checked 23 Dec 2026)",
       "url": "https://docs.frappe.io/erpnext/quality-inspection"
     },
     {
-      "title": "India Compliance documentation, Resilient Tech (checked 22 Dec 2026)",
+      "title": "India Compliance documentation, Resilient Tech (checked 23 Dec 2026)",
       "url": "https://docs.indiacompliance.app/"
     },
     {
-      "title": "India Compliance documentation, Resilient Tech: job work and ITC-04 (checked 22 Dec 2026)",
+      "title": "India Compliance documentation, Resilient Tech: job work and ITC-04 (checked 23 Dec 2026)",
       "url": "https://docs.indiacompliance.app/docs/configuration/job_work"
     },
     {
-      "title": "Odoo pricing, shown in rupees (checked 22 Dec 2026)",
+      "title": "Odoo pricing, shown in rupees (checked 23 Dec 2026)",
       "url": "https://www.odoo.com/pricing"
     },
     {
-      "title": "Odoo Success Packs, shown in rupees (checked 22 Dec 2026)",
+      "title": "Odoo Success Packs, shown in rupees (checked 23 Dec 2026)",
       "url": "https://www.odoo.com/pricing-packs"
     },
     {
-      "title": "Compare Odoo editions, Odoo (checked 22 Dec 2026)",
+      "title": "Compare Odoo editions, Odoo (checked 23 Dec 2026)",
       "url": "https://www.odoo.com/page/editions"
     },
     {
-      "title": "Odoo 20 documentation, India localisation (checked 22 Dec 2026)",
+      "title": "Odoo 20 documentation, India localisation (checked 23 Dec 2026)",
       "url": "https://www.odoo.com/documentation/20.0/applications/finance/fiscal_localizations/india.html"
     },
     {
-      "title": "Odoo 20 documentation, bill of materials (checked 22 Dec 2026)",
+      "title": "Odoo 20 documentation, bill of materials (checked 23 Dec 2026)",
       "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/basic_setup/bill_configuration.html"
     },
     {
-      "title": "Odoo 20 documentation, Shop Floor (checked 22 Dec 2026)",
+      "title": "Odoo 20 documentation, Shop Floor (checked 23 Dec 2026)",
       "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/shop_floor/shop_floor_overview.html"
     },
     {
-      "title": "Odoo 20 documentation, quality control points (checked 22 Dec 2026)",
+      "title": "Odoo 20 documentation, quality control points (checked 23 Dec 2026)",
       "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/quality/quality_management/quality_control_points.html"
     },
     {
-      "title": "Odoo 20 documentation, subcontracting (checked 22 Dec 2026)",
+      "title": "Odoo 20 documentation, subcontracting (checked 23 Dec 2026)",
       "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/subcontracting.html"
     },
     {
-      "title": "Odoo 20 documentation, Odoo Online and custom modules (checked 22 Dec 2026)",
+      "title": "Odoo 20 documentation, Odoo Online and custom modules (checked 23 Dec 2026)",
       "url": "https://www.odoo.com/documentation/20.0/administration/odoo_online.html"
     },
     {
-      "title": "Form GST ITC-04 manual, GST portal (checked 22 Dec 2026)",
+      "title": "Form GST ITC-04 manual, GST portal (checked 23 Dec 2026)",
       "url": "https://tutorial.gst.gov.in/userguide/inputtaxcredit/Manual_itc04.htm"
     }
   ],

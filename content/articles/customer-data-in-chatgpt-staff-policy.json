@@ -10,7 +10,7 @@
   "service": null,
   "topic": "Using AI safely with customer data",
   "hold": null,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": [
     "Not in a personal account. On ChatGPT Free, Plus and Pro, chats can be used to train OpenAI's models [unless you turn that setting off](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt). A business plan is safer: OpenAI does not train on it by default and can sign a data processing agreement. Even there, staff should remove any detail the task does not need.",
     "Most tasks do not need the customer's identity at all. Below is a one-page policy you can copy, a red, amber and green list, and examples of cleaning a prompt."
@@ -117,7 +117,7 @@
       "blocks": [
         {
           "t": "table",
-          "caption": "From OpenAI's own pages, checked 22 December 2026. Terms change, so check again before you buy.",
+          "caption": "From OpenAI's own pages, checked 23 December 2026. Terms change, so check again before you buy.",
           "head": [
             "Question",
             "ChatGPT Free, Plus or Pro",
@@ -152,7 +152,7 @@
             [
               "Listed price in India",
               "Rs 0 for Free. We did not compare Plus and Pro",
-              "[Rs 2,250 per standard seat a month](https://openai.com/business/pricing/), or Rs 1,800 if paid yearly"
+              "[Rs 2,250 per standard seat a month](https://openai.com/business/pricing/), or Rs 1,800 if paid yearly. The page does not say if GST is included"
             ]
           ]
         },
@@ -193,8 +193,8 @@
         {
           "t": "ul",
           "items": [
-            "**Now:** under section 43A of the IT Act, a business that is careless with sensitive personal data can be liable to pay compensation if that causes someone wrongful loss. The list includes passwords, payment details, health information and biometrics. [Taxmann's explanation](https://www.taxmann.com/post/blog/spdi-rules-vs-dpdp-act) notes that sole proprietorships are covered.",
-            "**From 13 May 2027:** the main duties of the Digital Personal Data Protection Act start, and they cover all digital personal data. [Section 8](https://www.dpdpa.com/dpdpa2023/chapter-2/section8.html) keeps your business responsible when another company processes data for you, and requires a valid contract with that company.",
+            "**Until 13 May 2027:** under section 43A of the IT Act, a business that is careless with sensitive personal data can be liable to pay compensation if that causes someone wrongful loss. The list includes passwords, payment details, health information and biometrics. [Taxmann's explanation](https://www.taxmann.com/post/blog/spdi-rules-vs-dpdp-act) notes that sole proprietorships are covered. Section 43A is dropped when the new law below takes over.",
+            "**From 13 May 2027:** the main duties of the Digital Personal Data Protection Act start, and they cover all digital personal data. (Some law firms count the date as 14 May.) [Section 8](https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf) keeps your business responsible when another company processes data for you, and requires a valid contract with that company.",
             "**Size:** there is [no small-business threshold](https://www.taxmann.com/post/blog/dpdp-act-compliance-checklist-for-businesses) in the Act. The government can exempt some groups by notification."
           ]
         },
@@ -241,7 +241,7 @@
         },
         {
           "t": "p",
-          "x": "**Look at what it missed:** the name and the full address are still there. Patterns catch numbers, not people. It can also hide too much, such as an amount followed by a date. A person must read the result before pasting it."
+          "x": "**Look at what it missed:** the name and the full address are still there. It also does not catch passport numbers or IFSC codes. It can also hide too much, such as an amount followed by a date. A person must read the result before pasting it."
         },
         {
           "t": "p",
@@ -270,60 +270,60 @@
   ],
   "sources": [
     {
-      "title": "Data controls in ChatGPT, OpenAI (checked 22 Dec 2026)",
+      "title": "Data controls in ChatGPT, OpenAI (checked 23 Dec 2026)",
       "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt"
     },
     {
-      "title": "How your data is used to improve model performance, OpenAI (checked 22 Dec 2026)",
+      "title": "How your data is used to improve model performance, OpenAI (checked 23 Dec 2026)",
       "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"
     },
     {
-      "title": "Enterprise privacy, OpenAI (checked 22 Dec 2026)",
+      "title": "Enterprise privacy, OpenAI (checked 23 Dec 2026)",
       "url": "https://openai.com/enterprise-privacy/"
     },
     {
-      "title": "ChatGPT Business pricing, OpenAI (checked 22 Dec 2026)",
+      "title": "ChatGPT Business pricing, OpenAI (checked 23 Dec 2026)",
       "url": "https://openai.com/business/pricing/"
     },
     {
-      "title": "Temporary chat in ChatGPT, OpenAI (checked 22 Dec 2026)",
+      "title": "Temporary chat in ChatGPT, OpenAI (checked 23 Dec 2026)",
       "url": "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt"
     },
     {
-      "title": "Chat and file retention in ChatGPT, OpenAI (checked 22 Dec 2026)",
+      "title": "Chat and file retention in ChatGPT, OpenAI (checked 23 Dec 2026)",
       "url": "https://help.openai.com/en/articles/8983778-chat-and-file-retention-in-chatgpt"
     },
     {
-      "title": "Sharing conversations in ChatGPT, OpenAI (checked 22 Dec 2026)",
+      "title": "Sharing conversations in ChatGPT, OpenAI (checked 23 Dec 2026)",
       "url": "https://help.openai.com/en/articles/7925741-sharing-conversations-and-scheduled-tasks-in-chatgpt"
     },
     {
-      "title": "Gemini Apps Privacy Hub, Google (checked 22 Dec 2026)",
+      "title": "Gemini Apps Privacy Hub, Google (checked 23 Dec 2026)",
       "url": "https://support.google.com/gemini/answer/13594961?hl=en"
     },
     {
-      "title": "Generative AI in Google Workspace Privacy Hub, Google (checked 22 Dec 2026)",
+      "title": "Generative AI in Google Workspace Privacy Hub, Google (checked 23 Dec 2026)",
       "url": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=en"
     },
     {
-      "title": "Is my data used for model training? Consumer products, Anthropic (checked 22 Dec 2026)",
+      "title": "Is my data used for model training? Consumer products, Anthropic (checked 23 Dec 2026)",
       "url": "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training"
     },
     {
-      "title": "Is my data used for model training? Commercial products, Anthropic (checked 22 Dec 2026)",
+      "title": "Is my data used for model training? Commercial products, Anthropic (checked 23 Dec 2026)",
       "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training"
     },
     {
-      "title": "SPDI Rules and the DPDP Act, Taxmann (checked 22 Dec 2026)",
+      "title": "SPDI Rules and the DPDP Act, Taxmann (checked 23 Dec 2026)",
       "url": "https://www.taxmann.com/post/blog/spdi-rules-vs-dpdp-act"
     },
     {
-      "title": "DPDP Act compliance checklist, Taxmann (checked 22 Dec 2026)",
+      "title": "DPDP Act compliance checklist, Taxmann (checked 23 Dec 2026)",
       "url": "https://www.taxmann.com/post/blog/dpdp-act-compliance-checklist-for-businesses"
     },
     {
-      "title": "Section 8, DPDP Act 2023, DPDPA.com (checked 22 Dec 2026)",
-      "url": "https://www.dpdpa.com/dpdpa2023/chapter-2/section8.html"
+      "title": "Digital Personal Data Protection Act 2023, full text, MeitY (checked 23 Dec 2026)",
+      "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf"
     }
   ],
   "related": [

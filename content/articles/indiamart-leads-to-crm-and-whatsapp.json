@@ -12,7 +12,7 @@
   "hold": null,
   "updated": "2026-12-22",
   "intro": [
-    "Use IndiaMART's Push API to send each new lead to your CRM as it arrives. Run the Pull API every hour as a safety check, because IndiaMART switches Push off if your system doesn't accept leads for more than 48 hours. For WhatsApp, reply automatically when the buyer has messaged you there or agreed to it. Don't send an automatic message to every phone number.",
+    "Use IndiaMART's Push API to send each new lead to your CRM as it arrives. Run the Pull API every hour as a safety check, because IndiaMART switches Push off if your system doesn't accept leads for more than 48 hours. For WhatsApp, reply automatically only when the buyer has messaged your own WhatsApp number or agreed to get messages. Don't send an automatic message to every phone number.",
     "Both APIs are for paid sellers, and IndiaMART sells them as [an add-on service](https://help.indiamart.com/knowledge-base/im-lms-leads-api). Its help pages don't show a price, so ask your account manager before you plan anything else."
   ],
   "takeaways": [
@@ -37,12 +37,12 @@
             [
               "You only want WhatsApp chats beside your leads",
               "IM Insta, IndiaMART's own WhatsApp link inside Lead Manager",
-              "It uses your IndiaMART call number (PNS). Chats on that number then show only in Lead Manager, not in a phone app"
+              "It uses your IndiaMART call number (PNS). Chats then show only in Lead Manager, not in a phone app. If that number already has WhatsApp, you must delete that account first and its old chats are lost"
             ],
             [
               "You use Zoho CRM",
               "IndiaMART's official real-time plugin",
-              "There are two plugins. The older Pull plugin is [being phased out](https://help.indiamart.com/knowledge-base/lms-zoho-crm-integration/)"
+              "There are two plugins. The older Pull plugin is [being phased out](https://help.indiamart.com/knowledge-base/lms-zoho-crm-integration/). The new one uses the Push API, so ask if you must buy the add-on"
             ],
             [
               "Your CRM is in IndiaMART's Push API list",
@@ -242,7 +242,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Example: your server stops accepting leads at 9 am on Saturday. The 48 hours end at 9 am on Monday, before most offices have noticed. An alarm that says \"no leads today\" doesn't help, because some Sundays really are quiet."
+          "x": "Example: your server stops accepting leads at 9 am on Saturday. The 48 hours end at 9 am on Monday, just as the office opens. An alarm that says \"no leads today\" doesn't help, because some Sundays really are quiet."
         },
         {
           "t": "p",
@@ -297,8 +297,8 @@
           "rows": [
             [
               "WA, WhatsApp enquiry",
-              "Reply in the same chat",
-              "Yes, within 24 hours of the buyer's last message"
+              "Reply in the same chat, inside Lead Manager",
+              "Not from your own number. The buyer wrote to your IndiaMART number, so the 24-hour window is open only there"
             ],
             [
               "W, direct enquiry",
@@ -321,7 +321,7 @@
               "No"
             ]
           ],
-          "caption": "Our cautious plan. Many tools send a template to every lead instead."
+          "caption": "Our cautious plan. If you use IM Insta, IndiaMART itself lets you send one ready-made template a day for up to 7 days after an enquiry that got no reply."
         },
         {
           "t": "copy",
@@ -340,7 +340,7 @@
         },
         {
           "t": "p",
-          "x": "In message 1, write any space in the link as %20. Message 2 must be a template that Meta has approved, because the buyer hasn't written to you in the last 24 hours. Keep offers and discounts out of it. Meta counts any template with promotion in it as marketing, which has its own rate. A delivered template is charged, so check [WhatsApp API charges in India](/business-guides/whatsapp-business-api-charges-india/). Automatic sending from a CRM needs the API, not only [the free WhatsApp Business app](/business-guides/whatsapp-business-app-vs-api/)."
+          "x": "In message 1, write any space in the link as %20. Message 2 must be a template that Meta has approved, because the buyer hasn't written to you in the last 24 hours. Keep offers and discounts out of it. Meta counts any template with promotion in it as marketing, which has its own rate. A delivered template is charged. Since 1 October 2026 [ordinary replies are charged too](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing), after 1,000 free ones a month for each number. See [WhatsApp API charges in India](/business-guides/whatsapp-business-api-charges-india/). Automatic sending from a CRM needs the API, not only [the free WhatsApp Business app](/business-guides/whatsapp-business-app-vs-api/)."
         },
         {
           "t": "p",
@@ -379,7 +379,8 @@
             "**Save first, answer 200 second, message third.** If you answer 200 before saving and then crash, IndiaMART thinks the lead is safe. Send WhatsApp messages from a separate job, so a slow WhatsApp call can't make Push fail.",
             "**Keep the address secret.** IndiaMART's page describes no signature or password on the push, so anyone who knows the address could post fake leads. Put a long random text in it.",
             "**Put it behind https.** IndiaMART asks for an https address. Run a web server with a certificate in front of this script.",
-            "**Protect the Pull key.** IndiaMART warns that anyone who has it can read your leads."
+            "**Protect the Pull key.** IndiaMART warns that anyone who has it can read your leads.",
+            "**Wait 5 minutes between Pull requests.** If you run watch.py again too soon, or another tool uses the same key, IndiaMART returns error 429 and the script raises an alert. That is not a broken key."
           ]
         }
       ]

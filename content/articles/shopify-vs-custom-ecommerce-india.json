@@ -60,7 +60,7 @@
               "0.2%"
             ]
           ],
-          "caption": "From Shopify's India pricing page, read on 22 December 2026. Before GST."
+          "caption": "From Shopify's India pricing page, read on 22 December 2026. The page doesn't mention GST, so we treat these prices as before GST."
         },
         {
           "t": "p",
@@ -72,7 +72,11 @@
         },
         {
           "t": "p",
-          "x": "New stores can get 0.5% of sales through other payment providers back as Shopify credit, for up to six months. We left it out because it ends."
+          "x": "A separate 0.4% merchant fee is planned for UPI payments above Rs 2,000, on either platform. It has not started. NPCI, which runs UPI, [put it off until after Diwali](https://www.npci.org.in/uploads/FA_Qs_Merchant_Discount_Rate_MDR_on_Select_UPI_P2_M_Transactions_Updated_15_October_2026_a1f433513f.pdf) on 13 October 2026, and we found no new date on 22 December 2026. The Rs 1,200 orders in our example are below that limit."
+        },
+        {
+          "t": "p",
+          "x": "New stores can get 0.5% of sales through other payment providers back as Shopify credit, for up to six months. We left it out because it ends. We also left out the opening offer, which is 3 days free and then Rs 20 a month for the first three months on most plans. It is a cheap way to test Shopify before you decide."
         }
       ]
     },
@@ -189,7 +193,7 @@
               "Rs 2,40,333"
             ]
           ],
-          "caption": "Before GST. Leaves out delivery of successful orders, advertising and products, which are the same on both. Rows are rounded, so they may differ from the totals by a rupee."
+          "caption": "Before GST. Leaves out any UPI merchant fee, delivery of successful orders, advertising and products, which are the same on both. Rows are rounded, so they may differ from the totals by a rupee."
         },
         {
           "t": "p",
@@ -199,7 +203,7 @@
           "t": "ul",
           "items": [
             "**Assumed by us:** order value, setup and build cost (Rs 6, 8 and 12 lakh), upkeep, hosting and the app budget. These aren't market rates or Anzeyl prices.",
-            "**Apps:** the budget covers a few paid apps. For scale, one GST invoice app costs [about Rs 914 a month for up to 500 orders](https://apps.shopify.com/gst-invoice-india). A reviews app costs [about Rs 1,385](https://apps.shopify.com/judgeme). The app store's rupee prices move with the exchange rate.",
+            "**Apps:** the budget covers a few paid apps. For scale, one GST invoice app costs [about Rs 915 a month for up to 500 orders](https://apps.shopify.com/gst-invoice-india). A reviews app costs [about Rs 1,386](https://apps.shopify.com/judgeme). The app store's rupee prices move with the exchange rate.",
             "**COD fee:** Rs 36 for each delivered order. Shiprocket's help page uses [Rs 36 or 2.5%, whichever is higher](https://support.shiprocket.in/support/solutions/articles/152000000168-how-to-check-the-applied-cod-charges-), as its example. Your courier's rate will differ.",
             "**Undelivered orders:** 25% of COD and 2.5% of prepaid. ClickPost's report puts [COD at 22.3% on Meesho and 37.5% on its own network](https://www.clickpost.ai/blog/ecommerce-rto-statistics-india), with prepaid at 2.7% and 5.3%. There is no official figure for India.",
             "**Rs 195 for each undelivered order:** Rs 70 to send, Rs 70 to bring back, Rs 30 for handling and Rs 25 for packing. All four are within ClickPost's ranges. Wasted advertising would add more."
@@ -382,6 +386,10 @@
     {
       "title": "Payment gateways for Shopify in India, Razorpay (checked 22 Dec 2026)",
       "url": "https://razorpay.com/blog/cheapest-payment-gateway-for-shopify-india/"
+    },
+    {
+      "title": "FAQs: MDR on Select UPI (P2M) Transactions, updated 15 October 2026, NPCI (checked 22 Dec 2026)",
+      "url": "https://www.npci.org.in/uploads/FA_Qs_Merchant_Discount_Rate_MDR_on_Select_UPI_P2_M_Transactions_Updated_15_October_2026_a1f433513f.pdf"
     },
     {
       "title": "Ecommerce RTO statistics India 2026, ClickPost, which sells delivery software (checked 22 Dec 2026)",

@@ -10,10 +10,10 @@
   "service": "website-development",
   "topic": "a website that gets no enquiries",
   "hold": null,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "intro": [
     "A website with no leads has one of three problems: enquiries are sent but never reach you, too few of the right people visit, or the right people visit and the page doesn't persuade them. Check them in that order. A broken form looks exactly like \"no interest\", and it's often the cheapest of the three to fix.",
-    "You need a phone, a second email address, and your logins for Google Search Console and your analytics. If you don't have those logins, do the first and last parts today and ask your web person for access."
+    "You need a phone, a second email address, and your logins for Google Search Console and your analytics. If you don't have those logins, skip minutes 6 to 11 today and ask your web person for access. The other parts need no login."
   ],
   "takeaways": [
     "Test the form, WhatsApp button and phone number before you change anything else.",
@@ -79,7 +79,7 @@
         },
         {
           "t": "p",
-          "x": "**Don't trust the \"Thank you\" message.** It can appear even when the email never arrives. On WordPress sites, for example, the standard mail function can report success although [the user received nothing](https://developer.wordpress.org/reference/functions/wp_mail/)."
+          "x": "**Don't trust the \"Thank you\" message.** It can appear even when the email never arrives. On WordPress sites, for example, the standard mail function can report success although [the user did not receive the email](https://developer.wordpress.org/reference/functions/wp_mail/)."
         },
         {
           "t": "table",
@@ -135,7 +135,7 @@
           "items": [
             "**Analytics:** how many visits did those pages get in the last 3 months?",
             "**Search Console, Performance report:** open the Queries tab. How many clicks came from what you sell, such as \"corrugated box manufacturer Peenya\", and how many from your company name?",
-            "**Search Console, URL Inspection:** paste the address of your main selling page. \"URL is not on Google\" explains a lot."
+            "**Search Console, URL Inspection:** paste the address of your main selling page. \"URL is not on Google\" means that page can't appear in search results. \"URL is on Google\" means it can appear, not that it will."
           ]
         },
         {
@@ -190,7 +190,7 @@
         },
         {
           "t": "p",
-          "x": "What rate should you expect? Nobody can tell you for your site. Ruler Analytics, a tracking company, reports [an average of 5.13%](https://www.ruleranalytics.com/blog/insight/conversion-rate-by-industry/) across 13 industries among the businesses it tracks. That counts qualified leads and sales, including calls. Small Indian sites may be very different, so we used lower rates too. In the same data, calls were 52.6% of conversions for professional services. If you count only forms, you may be missing half the picture."
+          "x": "What rate should you expect? Nobody can tell you for your site. Ruler Analytics, a tracking company, reported in November 2026 [an average of 5.13%](https://www.ruleranalytics.com/blog/insight/conversion-rate-by-industry/) across 13 industries among the businesses it tracks. That counts qualified leads and sales, including calls. Your site may be very different, so the table uses lower rates too. In the same data, calls were 52.6% of conversions for professional services. If you count only forms, you may be missing half the picture."
         }
       ]
     },
@@ -248,7 +248,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "Put the same page into [PageSpeed Insights](https://pagespeed.web.dev/) and read the Mobile result. Find Largest Contentful Paint (LCP), the time until the main content shows. Google calls 2.5 seconds or less good, and more than 4 seconds poor. A site with few visitors may have no real-user data, so use the lab result."
+          "x": "Put the same page into [PageSpeed Insights](https://pagespeed.web.dev/) and read the Mobile result. Find Largest Contentful Paint (LCP), the time until the main content shows. Google calls [2.5 seconds or less good, and more than 4 seconds poor](https://developers.google.com/speed/docs/insights/v5/about). A site with few visitors may have no real-user data, so use the lab result."
         },
         {
           "t": "p",
@@ -401,7 +401,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "You can do most of this list on the site you have. Mail settings, a WhatsApp link, a shorter form and a price line are small jobs. Consider a rebuild if you can't edit the pages yourself, nobody has the logins, or the site stays slow after its images are fixed. In that case, read [what a small business website costs](/business-guides/website-development-cost-small-business-india/) before you ask for quotes."
+          "x": "You can do most of this list on the site you have. Mail settings, a WhatsApp link, a shorter form and a price line are small jobs, and you may not need to hire anyone for them. Consider a rebuild if you can't edit the pages yourself, nobody has the logins, or the site stays slow after its images are fixed. In that case, read [what a small business website costs](/business-guides/website-development-cost-small-business-india/) before you ask for quotes."
         },
         {
           "t": "p",
@@ -434,43 +434,43 @@
   ],
   "sources": [
     {
-      "title": "wp_mail() function reference, WordPress Developer Resources (checked 22 Dec 2026)",
+      "title": "wp_mail() function reference, WordPress Developer Resources (checked 23 Dec 2026)",
       "url": "https://developer.wordpress.org/reference/functions/wp_mail/"
     },
     {
-      "title": "Email sender guidelines, Google (checked 22 Dec 2026)",
+      "title": "Email sender guidelines, Google (checked 23 Dec 2026)",
       "url": "https://support.google.com/mail/answer/81126"
     },
     {
-      "title": "How to use click to chat, WhatsApp Help Center (checked 22 Dec 2026)",
+      "title": "How to use click to chat, WhatsApp Help Center (checked 23 Dec 2026)",
       "url": "https://faq.whatsapp.com/5913398998672934/"
     },
     {
-      "title": "Performance report, Search Console Help (checked 22 Dec 2026)",
+      "title": "Performance report, Search Console Help (checked 23 Dec 2026)",
       "url": "https://support.google.com/webmasters/answer/7576553"
     },
     {
-      "title": "URL Inspection tool, Search Console Help (checked 22 Dec 2026)",
+      "title": "URL Inspection tool, Search Console Help (checked 23 Dec 2026)",
       "url": "https://support.google.com/webmasters/answer/9012289"
     },
     {
-      "title": "site: search operator, Google Search Central (checked 22 Dec 2026)",
+      "title": "site: search operator, Google Search Central (checked 23 Dec 2026)",
       "url": "https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site"
     },
     {
-      "title": "Enhanced measurement events, Google Analytics Help (checked 22 Dec 2026)",
+      "title": "Enhanced measurement events, Google Analytics Help (checked 23 Dec 2026)",
       "url": "https://support.google.com/analytics/answer/9216061"
     },
     {
-      "title": "About PageSpeed Insights, Google (checked 22 Dec 2026)",
+      "title": "About PageSpeed Insights, Google (checked 23 Dec 2026)",
       "url": "https://developers.google.com/speed/docs/insights/v5/about"
     },
     {
-      "title": "Conversion rate benchmarks by industry, Ruler Analytics (checked 22 Dec 2026)",
+      "title": "Conversion rate benchmarks by industry, Ruler Analytics (checked 23 Dec 2026)",
       "url": "https://www.ruleranalytics.com/blog/insight/conversion-rate-by-industry/"
     },
     {
-      "title": "State the price on B2B sites, Nielsen Norman Group, 2013 (checked 22 Dec 2026)",
+      "title": "State the price on B2B sites, Nielsen Norman Group, 2013 (checked 23 Dec 2026)",
       "url": "https://www.nngroup.com/articles/show-price/"
     }
   ],
