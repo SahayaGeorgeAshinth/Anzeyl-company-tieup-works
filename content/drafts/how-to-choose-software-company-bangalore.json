@@ -1,0 +1,405 @@
+{
+  "slug": "how-to-choose-software-company-bangalore",
+  "audience": "business",
+  "cluster": "Hiring a software team safely",
+  "title": "How to choose a software development company in Bangalore",
+  "seo": "How to Choose a Software Company in Bangalore",
+  "description": "A 100-point score sheet to copy, 10 first-meeting questions with good and weak answers, and how to check a new firm through GST and Udyam.",
+  "query": "how to choose a software development company in bangalore",
+  "course": null,
+  "service": "custom-software",
+  "topic": "choosing a software company",
+  "hold": "Anzeyl must confirm or fill in its own answers in the section 'Our answers to the same 10 questions' (stand-in person, price ranges, payment stages, code ownership, support period, registration details).",
+  "updated": "2026-12-23",
+  "intro": [
+    "To choose a software development company in Bangalore, write one page about your problem, meet three firms, ask each the same 10 questions and score the answers. Give full points only for what you can see or have in writing. Then check the firm's GST and Udyam details, and start with a small paid piece of work.",
+    "Anzeyl is a small, new software company in HSR Layout, so we have an interest here. This page has no ranking of companies. Our own answers to the 10 questions are near the end, including the ones we can't give yet."
+  ],
+  "takeaways": [
+    "Directory position isn't proof of quality. On Clutch, companies that pay for sponsorship are listed above the rest.",
+    "Meet the person who will build your software, not only the person who sells it.",
+    "Udyam registration is free and self-declared. It shows a business is registered, not that it writes good software.",
+    "A new firm can be a good choice if the first job is small and the code is in your account from week one.",
+    "Refuse any firm that won't put the scope in writing or let you own the domain, hosting and code."
+  ],
+  "sections": [
+    {
+      "h": "Before you search: do you need a company?",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**A ready product may do.** Billing, stock, CRM, attendance and bookings are sold by many vendors. Try two with your real data first.",
+            "**A freelancer may do.** For a small, clear job with one main skill, see [freelancer or agency](/business-guides/freelancer-vs-agency-software-project/).",
+            "**It may not have to be in Bangalore.** A nearby firm helps when the team must watch work in your shop, clinic or factory, or when you want to visit. For most websites and office tools, calls and screen sharing are enough."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If you still need a company, write one page: the problem, who will use the software, what it must connect to, and what can wait. The [project brief tool](/tools/project-brief/) can help. Without that page, you will compare sales talks instead of answers."
+        }
+      ]
+    },
+    {
+      "h": "Find three names, not thirty",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Start with people you know. Ask two or three business owners who built their software, and whether they would hire the same firm again. Your accountant or the person who set up your Tally may know too."
+        },
+        {
+          "t": "p",
+          "x": "Use directories to find names, not to judge them. Clutch's own help page says [sponsors appear above companies with a lower level or no sponsorship](https://help.clutch.co/en/knowledge/sponsorship-levels-tiers). Its [ranking also counts](https://help.clutch.co/en/knowledge/how-rank-companies) reviews, past work, and marketing and awards. A small firm with few reviews will sit low, whatever its work is like. Read the reviews for projects of your size, and look for what went wrong and how it was fixed."
+        }
+      ]
+    },
+    {
+      "h": "10 questions for the first meeting",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Send the one page a day before. Ask every firm the same questions and write down the answers."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Ask",
+            "A good answer sounds like",
+            "A weak answer sounds like"
+          ],
+          "rows": [
+            [
+              "1. What do you think our real problem is?",
+              "\"Orders are typed twice. The hard part is matching them with stock\"",
+              "\"We can build anything you want\""
+            ],
+            [
+              "2. Can we use something you built?",
+              "A link you can open, or a client you can call. They say which part they did",
+              "A slide of logos. \"It's all under NDA\", with nothing else to show"
+            ],
+            [
+              "3. Who will write the code, and who takes over if they leave?",
+              "Two names, and one of them is in the meeting",
+              "\"We have a big team\""
+            ],
+            [
+              "4. What would you leave out of version one?",
+              "Three things, with reasons",
+              "\"Nothing. We'll do it all\""
+            ],
+            [
+              "5. Is there a ready product we should buy instead?",
+              "Names one, and says where it falls short for you",
+              "\"Ready products are never good\""
+            ],
+            [
+              "6. What does the price not include?",
+              "A written list: GST, hosting, messages, old data, new features",
+              "\"It's all included\", with no list"
+            ],
+            [
+              "7. What will we test, and when do we pay?",
+              "Each payment follows a part you can open and test",
+              "50% now and 50% \"on completion\", with completion not defined"
+            ],
+            [
+              "8. Whose name are the code, domain and hosting in?",
+              "\"Yours from the first week, and the contract transfers the rights\"",
+              "\"We'll hand over everything at the end\""
+            ],
+            [
+              "9. What happens when it breaks in month four?",
+              "A free-fix period, a response time and a yearly price",
+              "\"Don't worry, just call us\""
+            ],
+            [
+              "10. Tell us about a project that went badly.",
+              "A real story, their own mistake, and what they changed",
+              "\"All our clients are happy\""
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Question 8 needs care. Paying for software doesn't by itself make the code yours, so read [who owns the source code](/business-guides/software-agreement-source-code-ownership-india/) before you sign. For question 7, our [contract guide](/business-guides/fixed-price-vs-time-and-material/) has a sample payment schedule."
+        }
+      ]
+    },
+    {
+      "h": "The 100-point score sheet",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Fill this in on the same day as each meeting. The points show what we think matters most for a small business, so change them if your risk is different. If you hold health or payment records, move 10 points to data."
+        },
+        {
+          "t": "copy",
+          "label": "Software company score sheet",
+          "x": "SOFTWARE COMPANY SCORE SHEET (100 points)\nCompany: ____________   Met: ____________   Date: ________\n\nFull points: we saw it, or have it in writing.\nHalf points: they said it, but we have no proof.\nZero: no answer, or a vague one.\n\n1. Understood the problem   ____ / 15\n   Full if: They wrote back our problem, users and the hardest part, correctly\n2. Proof you can open   ____ / 15\n   Full if: We used working software they built, or called a past client\n3. People and a stand-in   ____ / 10\n   Full if: We met the person who will build it, and a second person who can take over\n4. Clear price   ____ / 15\n   Full if: Hours, exclusions, GST and yearly running costs are all in writing\n5. Testing and payments   ____ / 10\n   Full if: Each payment is tied to something we can test ourselves\n6. Ownership and accounts   ____ / 15\n   Full if: Code, domain and hosting in our name, with written transfer of rights\n7. Support after launch   ____ / 10\n   Full if: Free-fix period, response time and yearly price are in writing\n8. Care with your data   ____ / 5\n   Full if: They say who sees our data, where it is kept and how it is deleted\n9. Identity checks out   ____ / 5\n   Full if: GST or Udyam name, address and bank account name all match\n\nTOTAL   ____ / 100\n\nSTOP, whatever the score, if they:\n[ ] will not put the scope in writing\n[ ] will not let us own the domain, hosting or code\n[ ] want the full payment before work starts\n[ ] give a bank account in a name they can't explain\n\nWhat worried us most: ____________\nWhat we still need in writing: ____________"
+        },
+        {
+          "t": "p",
+          "x": "Here is how it works on two invented firms. Firm A is well known with a good sales team. Firm B is two years old with four people."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Check",
+            "Points",
+            "Firm A",
+            "Firm B"
+          ],
+          "rows": [
+            [
+              "Understood the problem",
+              "15",
+              "8",
+              "15"
+            ],
+            [
+              "Proof you can open",
+              "15",
+              "15",
+              "8"
+            ],
+            [
+              "People and a stand-in",
+              "10",
+              "5",
+              "5"
+            ],
+            [
+              "Clear price",
+              "15",
+              "8",
+              "15"
+            ],
+            [
+              "Testing and payments",
+              "10",
+              "5",
+              "10"
+            ],
+            [
+              "Ownership and accounts",
+              "15",
+              "0",
+              "15"
+            ],
+            [
+              "Support after launch",
+              "10",
+              "10",
+              "5"
+            ],
+            [
+              "Care with your data",
+              "5",
+              "5",
+              "3"
+            ],
+            [
+              "Identity checks out",
+              "5",
+              "5",
+              "5"
+            ],
+            [
+              "**Total**",
+              "**100**",
+              "**61**",
+              "**81**"
+            ]
+          ],
+          "caption": "Example. Half points are rounded up."
+        },
+        {
+          "t": "p",
+          "x": "Firm A had better proof and support, but it wants to keep the code and hosting in its own name. That is a stop sign even before you count. Firm B wins 81 to 61, but it lost points on proof and support, so ask for a small first job and a written support price."
+        },
+        {
+          "t": "p",
+          "x": "If two firms are within 10 points, don't let the number decide. Give the one you trust more a small paid job first."
+        }
+      ]
+    },
+    {
+      "h": "How to check a small or new firm",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Ask for the GST number (GSTIN) and the Udyam number. An honest firm will not mind. Both checks are free and take a few minutes."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Check",
+            "What you can see",
+            "What it doesn't prove"
+          ],
+          "rows": [
+            [
+              "**GST.** Open gst.gov.in, choose Search Taxpayer, enter the GSTIN",
+              "[Legal name, trade name, registration date, status, type of business, main address and returns filed](https://tutorial.gst.gov.in/userguide/taxpayersdashboard/Search_Taxpayer.htm), without logging in",
+              "That the work is good, or that the firm has money"
+            ],
+            [
+              "**Udyam.** Open [udyamregistration.gov.in](https://udyamregistration.gov.in/), choose Print/Verify, then Verify Udyam Registration",
+              "[Name, type of organisation, address, main activity and dates](https://www.xflowpay.com/blog/udyam-registration-verification). The QR code on the certificate opens the details too",
+              "Skill or experience. The portal says registration is based on self-declaration, with no documents uploaded"
+            ],
+            [
+              "**Address.** Visit, or ask for a video call from the office",
+              "Whether people work there",
+              "Much, for a team that works from home. Ask them directly"
+            ],
+            [
+              "**Bank account.** Match the account name with the GST or Udyam name",
+              "Who you are really paying",
+              "That a refund would be easy"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "How to read the results:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**The GST status is cancelled or suspended.** Don't pay a bill that charges GST until they explain it and your accountant agrees.",
+            "**There is no GSTIN.** This can be honest. In most states, including Karnataka, a service business usually needn't register until its yearly turnover crosses [₹20 lakh](https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Registration_under_GST_Law_new.pdf). But an unregistered firm [can't collect GST](https://www.knowyourgst.com/gstlaw/cgst-act/32-prohibition-of-unauthorised-collection-of-tax-32/) from you.",
+            "**The registration is only a few months old.** That means new, not fake. Ask what the founders built before, and see it working.",
+            "**The names don't match.** A proprietor's own name on the GST record and a brand name on the website is normal. Ask them to write both names in the contract.",
+            "**It is a private limited company or LLP.** Also look up its name on the Ministry of Corporate Affairs website."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "With a new firm, protect yourself through the way you work. Start with one paid piece that takes a week or two. Keep payments small and tied to tests. Have the code put in your own account every week, so you can move to someone else if the firm closes. Our [continuity plan](/business-guides/freelancer-vs-agency-software-project/) works for companies as well as freelancers."
+        }
+      ]
+    },
+    {
+      "h": "Our answers to the same 10 questions",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "We are new, so some answers are short. Score us with the same sheet, and give zero for anything we can't show you."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "Anzeyl's answer today"
+          ],
+          "rows": [
+            [
+              "1. Your real problem",
+              "We can't know before we talk. Send your one page and judge what we write back"
+            ],
+            [
+              "2. Something you can use",
+              "We have no client case studies to show yet. You can open the [learning portal we built](/work/learning-portal/), which also lists what went wrong and what it doesn't do"
+            ],
+            [
+              "3. Who builds, and who takes over",
+              "Not published yet. Ask for both names in the first meeting"
+            ],
+            [
+              "4. What to leave out",
+              "Depends on your page. Ask us for three things"
+            ],
+            [
+              "5. Ready product instead",
+              "Often yes. Our guides on [CRM](/business-guides/custom-crm-vs-zoho-crm/), [online stores](/business-guides/shopify-vs-custom-ecommerce-india/) and [custom software cost](/business-guides/custom-software-development-cost-india/) say when to buy and not build"
+            ],
+            [
+              "6. What the price leaves out",
+              "We haven't published price ranges. Ask for exclusions and yearly costs in the quote"
+            ],
+            [
+              "7. Tests and payments",
+              "Our payment stages aren't published yet. Ask for each one to follow a test"
+            ],
+            [
+              "8. Code, domain and hosting",
+              "Our standard terms aren't published yet. Don't sign with us, or anyone, until this is in the contract"
+            ],
+            [
+              "9. When it breaks",
+              "Our support period isn't published yet. Get it in writing before you start"
+            ],
+            [
+              "10. What went badly",
+              "On our own portal, the first version kept trying to resend a test when the internet dropped. We changed it to save the answers on the phone, so the student sends them later"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "You can also ask us for our registration details and check them as shown above. Our address is on the [contact page](/contact/). This page is general information, not legal or tax advice. For a large contract, have a lawyer read it before you sign."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is a big software company safer than a small one?",
+      "Not always. A big firm has more people to replace someone who leaves, but your project may be a small one for them. A small firm may give you the founder's time, but depends on few people. Score both the same way."
+    ],
+    [
+      "Should I ask for a free sample or design?",
+      "Ask for a written summary of your problem instead. It takes less work and tells you more. If you want real work on your project, pay for a small piece."
+    ],
+    [
+      "Do I need an NDA before the first meeting?",
+      "Usually not for a general talk. Leave out customer names, prices and passwords. If you must share private data to get a quote, sign an NDA first, and send a copy with invented names."
+    ],
+    [
+      "How many quotes should I get?",
+      "Three is enough for most small projects. More quotes take more of your time, and they only help if every firm has priced the same written scope."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Search Taxpayers, FAQs, GST portal help (checked 23 Dec 2026)",
+      "url": "https://tutorial.gst.gov.in/userguide/taxpayersdashboard/Search_Taxpayer.htm"
+    },
+    {
+      "title": "Search Taxpayers using GSTIN, manual, GST portal help (checked 23 Dec 2026)",
+      "url": "https://tutorial.gst.gov.in/userguide/taxpayersdashboard/Search_Taxpayer_manual.htm"
+    },
+    {
+      "title": "Udyam Registration portal, Ministry of MSME (checked 23 Dec 2026)",
+      "url": "https://udyamregistration.gov.in/"
+    },
+    {
+      "title": "Udyam registration verification, Xflow, a payments company (checked 23 Dec 2026)",
+      "url": "https://www.xflowpay.com/blog/udyam-registration-verification"
+    },
+    {
+      "title": "Registration under GST law, GST Council flyer (checked 23 Dec 2026)",
+      "url": "https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Registration_under_GST_Law_new.pdf"
+    },
+    {
+      "title": "Where will my company appear at each sponsorship level, Clutch Help Center (checked 23 Dec 2026)",
+      "url": "https://help.clutch.co/en/knowledge/sponsorship-levels-tiers"
+    },
+    {
+      "title": "How Clutch ranks companies, Clutch Help Center (checked 23 Dec 2026)",
+      "url": "https://help.clutch.co/en/knowledge/how-rank-companies"
+    },
+    {
+      "title": "Section 32 of the CGST Act, who may not collect GST, KnowYourGST (checked 23 Dec 2026)",
+      "url": "https://www.knowyourgst.com/gstlaw/cgst-act/32-prohibition-of-unauthorised-collection-of-tax-32/"
+    }
+  ],
+  "related": [
+    "freelancer-vs-agency-software-project",
+    "fixed-price-vs-time-and-material",
+    "software-agreement-source-code-ownership-india",
+    "custom-software-development-cost-india"
+  ]
+}

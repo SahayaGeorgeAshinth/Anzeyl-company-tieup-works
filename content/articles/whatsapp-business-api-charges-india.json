@@ -1,0 +1,391 @@
+{
+  "slug": "whatsapp-business-api-charges-india",
+  "audience": "business",
+  "cluster": "WhatsApp for business",
+  "title": "WhatsApp Business API charges in India after October 2026",
+  "seo": "WhatsApp Business API charges in India, explained",
+  "description": "Meta's current rupee rates, a sheet that splits Meta's fee, provider markup and GST, and what to check if your WhatsApp messages stop.",
+  "query": "whatsapp business api charges in india",
+  "course": null,
+  "service": "whatsapp-chatbot",
+  "topic": "WhatsApp Business API charges",
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "For a customer with an Indian number, Meta charges ₹0.8631 for each marketing message and ₹0.115 for each utility, authentication or service message. GST at 18% is extra. Service messages are your ordinary replies. The first 1,000 a month on each phone number are free, and since 1 October 2026 you pay for the rest.",
+    "Most businesses also pay a WhatsApp provider: a monthly plan, and often a small markup on every message. Below, each part gets its own line, so you can check a quote or a bill. We last read Meta's rate card on 23 December 2026."
+  ],
+  "takeaways": [
+    "Marketing messages cost about 7.5 times as much as the other three types.",
+    "Utility messages sent inside an open 24-hour chat are no longer free.",
+    "Each delivered message counts. A bot that replies in four short messages costs four times as much as one that replies once.",
+    "Two providers' published message rates come to 12% and 26% more than Meta's for the example below. The one with dearer messages has the cheaper plan.",
+    "If messages stop, check the payment method and the account's billing currency first."
+  ],
+  "sections": [
+    {
+      "h": "Meta's rates for India",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Type",
+            "What it is",
+            "Rate for each delivered message",
+            "Free messages"
+          ],
+          "rows": [
+            [
+              "Marketing",
+              "Offers, launches, \"we miss you\" messages",
+              "₹0.8631",
+              "None"
+            ],
+            [
+              "Utility",
+              "Order, payment and appointment updates the customer expects",
+              "₹0.115",
+              "None"
+            ],
+            [
+              "Authentication",
+              "One-time passwords",
+              "₹0.115",
+              "None"
+            ],
+            [
+              "Service",
+              "Ordinary replies, by staff or a bot, within 24 hours of the customer's last message",
+              "₹0.115",
+              "First 1,000 a month on each phone number"
+            ]
+          ],
+          "caption": "Rupee list rates effective 1 October 2026, for customers with a +91 number. Checked 23 December 2026. Meta's card for 1 January 2027 shows the same four India rates. GST is not on the card. [Meta's India billing page](https://www.facebook.com/business/help/2301408543603167) says 18% GST is added to its invoices."
+        },
+        {
+          "t": "p",
+          "x": "The rates come from the \"INR list rates\" file on [Meta's pricing page](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing). The rules behind them matter as much:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**You pay for delivered messages only.** Messages from customers to you cost nothing.",
+            "**Free service messages do not carry over.** The count starts again each month.",
+            "**The customer's number decides the rate.** For a UAE number, marketing is ₹4.2114 until 31 December 2026 and ₹5.5279 from 1 January 2027. The other three types go from ₹1.1509 to ₹1.5067.",
+            "**Replies to a click-to-WhatsApp ad can be free.** If the person comes from your ad on a phone and you reply within 24 hours, messages can stay free for up to 7 days.",
+            "**Volume discounts start very high.** For India, authentication gets cheaper above 7.5 lakh messages a month, and utility above 2.5 crore. Marketing and service have no discount.",
+            "**Calls and Meta's own AI agent are priced separately.** Meta's AI agent is charged even in the free ad window."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Many pages still say that replies are free, or that utility messages are free inside the 24-hour window. That was true until 30 September 2026."
+        }
+      ]
+    },
+    {
+      "h": "Work out your monthly bill",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Paste this into cell A1 of Excel or Google Sheets. Change the message counts, the provider rates and the plan price. If your provider adds no markup, put Meta's rate in both rate columns."
+        },
+        {
+          "t": "copy",
+          "label": "WhatsApp bill sheet for Excel or Google Sheets",
+          "x": "Line\tMessages a month\tMeta rate (Rs)\tProvider rate (Rs)\tMeta fee\tProvider markup\nMarketing\t2000\t0.8631\t0.958\t=B2*C2\t=B2*(D2-C2)\nUtility\t1500\t0.115\t0.15\t=B3*C3\t=B3*(D3-C3)\nAuthentication (OTP)\t500\t0.115\t0.128\t=B4*C4\t=B4*(D4-C4)\nService (ordinary replies)\t6000\t0.115\t0.128\t=MAX(0,B5-1000*B6)*C5\t=MAX(0,B5-1000*B6)*(D5-C5)\nPhone numbers\t1\nProvider plan a month\t2799\n\nMeta's fee\t=SUM(E2:E5)\nProvider markup\t=SUM(F2:F5)\nProvider plan\t=B7\nGST at 18%\t=SUM(B9:B11)*0.18\nTotal for the month\t=SUM(B9:B12)"
+        },
+        {
+          "t": "p",
+          "x": "With several phone numbers, change the number in B6. The sheet then assumes each number uses its full 1,000 free messages. If one number is quiet, the real bill will be a little higher. Prefer not to use a sheet? Our [WhatsApp cost calculator](/tools/whatsapp-cost-calculator/) does the same job, except for the markup."
+        }
+      ]
+    },
+    {
+      "h": "A worked example: one shop, 10,000 messages",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This invented shop has one number. In a month it sends 2,000 offers, 1,500 order updates, 500 OTPs and 6,000 ordinary replies. It uses Interakt's Growth plan at the [published monthly price](https://www.interakt.shop/pricing/)."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line",
+            "Working",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "Meta: marketing",
+              "2,000 x ₹0.8631",
+              "₹1,726.20"
+            ],
+            [
+              "Meta: utility",
+              "1,500 x ₹0.115",
+              "₹172.50"
+            ],
+            [
+              "Meta: authentication",
+              "500 x ₹0.115",
+              "₹57.50"
+            ],
+            [
+              "Meta: service",
+              "(6,000 - 1,000 free) x ₹0.115",
+              "₹575.00"
+            ],
+            [
+              "**Meta's fee**",
+              "",
+              "**₹2,531.20**"
+            ],
+            [
+              "**Provider markup**",
+              "Provider's rates minus Meta's",
+              "**₹313.80**"
+            ],
+            [
+              "**Provider plan**",
+              "Growth, paid monthly",
+              "**₹2,799.00**"
+            ],
+            [
+              "**GST at 18%**",
+              "On ₹5,644.00",
+              "**₹1,015.92**"
+            ],
+            [
+              "**Total**",
+              "",
+              "**₹6,659.92**"
+            ]
+          ],
+          "caption": "Prices read on 23 December 2026. We add 18% GST to every line. Interakt's pricing page says only \"+taxes\" beside the plan."
+        },
+        {
+          "t": "p",
+          "x": "Here the plan is the largest line, not Meta's fee. For a small sender, a cheaper plan saves more than a lower message rate. For a shop sending 50,000 offers a month, the message rate matters far more."
+        },
+        {
+          "t": "p",
+          "x": "If your business is registered for GST, ask your accountant whether you can claim this tax back. If you pay Meta directly, ask about TDS too. Meta's India billing page has a section on it."
+        }
+      ]
+    },
+    {
+      "h": "What providers add to each message",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Meta's rate is not always the rate you pay. These two providers show theirs in public:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Rate for each message",
+            "Meta",
+            "Interakt, Growth plan",
+            "AiSensy"
+          ],
+          "rows": [
+            [
+              "Marketing",
+              "₹0.8631",
+              "₹0.958",
+              "₹1.09"
+            ],
+            [
+              "Utility",
+              "₹0.115",
+              "₹0.150",
+              "₹0.145"
+            ],
+            [
+              "Authentication",
+              "₹0.115",
+              "₹0.128",
+              "₹0.145"
+            ],
+            [
+              "Service, after 1,000 free",
+              "₹0.115",
+              "₹0.128",
+              "₹0.145"
+            ],
+            [
+              "Messages in our example",
+              "₹2,531.20",
+              "₹2,845.00",
+              "₹3,195.00"
+            ],
+            [
+              "More than Meta",
+              "",
+              "₹313.80 (12%)",
+              "₹663.80 (26%)"
+            ],
+            [
+              "Monthly plan, billed monthly",
+              "",
+              "₹2,799 (Growth)",
+              "₹1,500 (Basic)"
+            ],
+            [
+              "Messages and plan, before GST",
+              "",
+              "₹5,644.00",
+              "₹4,695.00"
+            ]
+          ],
+          "caption": "From the [Interakt](https://www.interakt.shop/pricing/) and [AiSensy](https://aisensy.com/pricing) pricing pages, 23 December 2026. Neither page says whether its message rates include GST. The plans do not include the same features."
+        },
+        {
+          "t": "p",
+          "x": "The dearer message rate comes with the cheaper plan here. But look at what each plan includes. Interakt's Growth plan has a simple chatbot builder. AiSensy sells chatbot flows as a ₹2,500 a month add-on, which would take its total to ₹7,195 before GST. So compare the whole month, with the features you need. Send this to each provider and ask for the answer in writing:"
+        },
+        {
+          "t": "copy",
+          "label": "Questions for a WhatsApp provider",
+          "x": "1. What do you charge per message in India for marketing, utility, authentication and service?\n2. Do these rates include GST?\n3. Do you pass on Meta's 1,000 free service messages for each number?\n4. What is the monthly plan, and how many staff logins and phone numbers does it include?\n5. What costs extra: chatbot, AI replies, API access, a second number, setup?\n6. Do you charge for messages that were not delivered?\n7. Does unused wallet balance expire? Can we get it back if we leave?\n8. Will the WhatsApp account sit in our own Meta business portfolio, not yours? If we leave, how do we get our approved templates?\n9. Is our WhatsApp account billed in rupees now?"
+        },
+        {
+          "t": "p",
+          "x": "You can also connect to Meta directly and pay no provider. Then you need a developer to build and look after the inbox, bot and reports. A small shop will usually find a provider cheaper than paying for that work. Our [comparison of a custom bot and ready-made tools](/business-guides/custom-whatsapp-chatbot-vs-wati-aisensy-interakt/) covers that choice."
+        }
+      ]
+    },
+    {
+      "h": "Five ways to lower the bill",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**Send fewer offers.** 1,000 fewer marketing messages save ₹863 before GST. Leave out people who have not opened or bought for months.",
+            "**Join short replies.** Take 1,500 chats a month with 8 short bot messages each. That is 12,000 messages, or ₹1,265 after the free ones. Say the same in 4 messages and it is ₹575.",
+            "**Answer open chats with ordinary replies.** If a customer has just asked where the order is, a typed reply counts towards the 1,000 free messages. A utility template is charged from the first one.",
+            "**Keep offers out of order updates.** Meta treats a template with promotion in it as marketing. A line such as \"get 10% off next time\" can raise the cost of each message from ₹0.115 to ₹0.8631.",
+            "**Don't pay for messages you don't need.** \"Thanks\" and \"noted\" from a bot are charged like any other reply."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If one or two people answer a few chats a day, you may not need the API at all. The WhatsApp Business app is [free to download](https://faq.whatsapp.com/641572844337957) and these per-message rates are for the API. See [app or API: which one do you need](/business-guides/whatsapp-business-app-vs-api/)."
+        }
+      ]
+    },
+    {
+      "h": "Rupee billing, and what to check if messages stop",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Meta set 31 December 2026 as the last day to move to rupee billing. The rule covers providers, and businesses connected directly to Meta, whose \"Sold-To\" country in Meta's Billing Hub is India. From 1 January 2027, [Meta says](https://www.facebook.com/business/help/2301408543603167) it does not deliver messages from their accounts that are still in another currency."
+        },
+        {
+          "t": "p",
+          "x": "If you use a provider, it normally handles the move. You keep your phone number. Behind it there is a [new messaging account with new template IDs](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/change-billing-currency), and old reports stay with the old account. Templates in an outdated format may not move. So software that uses the old template IDs can fail even when the account is fine."
+        },
+        {
+          "t": "table",
+          "head": [
+            "What you see",
+            "Likely cause",
+            "What to check"
+          ],
+          "rows": [
+            [
+              "Everything stopped on or after 1 January 2027",
+              "The account is not billed in rupees",
+              "Ask the provider, or look up the account's currency in Meta's Billing Hub"
+            ],
+            [
+              "Replies work early in the month, then stop",
+              "The 1,000 free messages are used and there is no payment method",
+              "Add a payment method, or top up the provider's wallet"
+            ],
+            [
+              "Error 131042",
+              "A payment problem: for example no payment account, credit limit crossed, or currency not set",
+              "Billing Hub, or the provider's billing team"
+            ],
+            [
+              "Chat replies work, but order updates or OTPs fail",
+              "A template did not move, or its ID changed",
+              "Compare the template list and IDs with those in your software"
+            ],
+            [
+              "Error 131047",
+              "More than 24 hours since the customer last wrote",
+              "Send an approved template"
+            ],
+            [
+              "Error 131049",
+              "Meta held back a marketing message. It limits how many each person gets",
+              "Wait at least 24 hours. Do not send it again and again"
+            ]
+          ],
+          "caption": "Error meanings are from [Meta's error code list](https://developers.facebook.com/documentation/business-messaging/whatsapp/support/error-codes), checked 23 December 2026."
+        },
+        {
+          "t": "p",
+          "x": "Before a busy sale, send one test message of each type to your own phone and confirm it arrives."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is there a setup fee for the WhatsApp Business API?",
+      "Meta's rate card has no setup fee. A provider or developer may charge one, so ask before you sign."
+    ],
+    [
+      "Are chatbot replies charged differently from staff replies?",
+      "Not by Meta. Both are service messages at ₹0.115 after the free 1,000. The tool or AI model behind the bot has its own cost. See [what an AI chatbot costs](/business-guides/ai-chatbot-cost-india/)."
+    ],
+    [
+      "How often do the rates change?",
+      "Meta can change its rate cards during the year. The India rates stay the same in its card for 1 January 2027. Check the card before you plan a large campaign."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Pricing on the WhatsApp Business Platform, with the INR rate cards for 1 October 2026 and 1 January 2027, Meta (checked 23 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
+    },
+    {
+      "title": "About billing localisation in India for WhatsApp Business Messaging, Meta Business Help Centre (checked 23 Dec 2026)",
+      "url": "https://www.facebook.com/business/help/2301408543603167"
+    },
+    {
+      "title": "Change billing currency, WhatsApp Business Platform, Meta (checked 23 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/change-billing-currency"
+    },
+    {
+      "title": "Error codes, WhatsApp Business Platform, Meta (checked 23 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/support/error-codes"
+    },
+    {
+      "title": "Template categorization, Meta (checked 23 Dec 2026)",
+      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization"
+    },
+    {
+      "title": "Pricing, Interakt (checked 23 Dec 2026)",
+      "url": "https://www.interakt.shop/pricing/"
+    },
+    {
+      "title": "Pricing, AiSensy (checked 23 Dec 2026)",
+      "url": "https://aisensy.com/pricing"
+    },
+    {
+      "title": "About WhatsApp Business, WhatsApp Help Center (checked 23 Dec 2026)",
+      "url": "https://faq.whatsapp.com/641572844337957"
+    }
+  ],
+  "related": [
+    "custom-whatsapp-chatbot-vs-wati-aisensy-interakt",
+    "whatsapp-business-app-vs-api",
+    "ai-chatbot-cost-india",
+    "whatsapp-chatbot-for-clinics"
+  ]
+}

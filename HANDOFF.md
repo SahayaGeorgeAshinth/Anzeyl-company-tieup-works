@@ -11,12 +11,18 @@ it before you stop. The rules are in CLAUDE.md.
 - **Branch:** `claude-code`. The site build is finished and reviewed. 132 API and 63 web tests, types and the production build pass.
 - **Exact next steps:**
   1. **Cloud Claude, branch `claude-cloud`:** follow `docs/BLOG-PLAN.md`. Merge `origin/main` and `origin/claude-code` in first. It owns
-     `content/articles/`, `content/drafts/`, `content/topics.json` and `content/release.json` until the plan is finished. First job: step 2, but only the 8 business topics
-     that the plan leaves to Duet. Claude Code on the Mac is writing the other six (claimed 23 Dec 2026, 02:46 UTC, 08:16 IST).
+     `content/articles/`, `content/drafts/`, `content/topics.json` and `content/release.json` until the plan is finished. First job: step 3, from the placement tests on.
+     Claude Code on the Mac has written the first 8 student topics.
+     Whoever goes next writes the names of the topics it takes in the plan first.
   2. **Claude Code, branch `claude-code`:** does not edit those files. Watches the cloud pull request, answers "Needs code", and reviews a sample
      and the full build when the pull request says ARTICLES FINISHED. After any page change, run `npm run preview:page`.
-- **Articles:** 26 of 200 checked (plus the 8 older guides, still to be strengthened), 1 on hold (`tally-with-claude-or-chatgpt`: test it on a real Tally system, and ask Tally about its own AI connector), 69 planned and not written, 96 still to be chosen.
-  `order` in `content/release.json` lists these 34. Duet adds new ones at the end.
+- **Articles:** 43 of 200 checked (plus the 8 older guides, still to be strengthened), 6 on hold, 47 planned and not written (all student), 96 still to be chosen.
+  On hold in `content/drafts/`: `should-you-pay-for-an-internship` (Anzeyl confirms its fee, stipend and refund terms), `how-to-choose-software-company-bangalore`
+  (Anzeyl confirms its own answers), `software-agreement-source-code-ownership-india` and `dpdp-checklist-small-business-website` (a lawyer reads them),
+  `gst-tds-on-software-development-bill` (a chartered accountant reads it), `tally-with-claude-or-chatgpt` (test on a real Tally system).
+  `order` in `content/release.json` lists the other 51. New ones go at the end. Dates to recheck: `vtu-internship-rules` after 4 January 2027,
+  `summer-internship-2027-timeline` from late January, the rupee billing part of `whatsapp-business-api-charges-india` in early January,
+  the country list in `whatsapp-ai-chatbot-rules` just before publishing.
 - **Known and left alone:** sign-up says when an email already has an account; login guesses sent at the same instant can pass the limit of 5;
   old enquiries are never deleted automatically. The deploy has never run on a real AWS account: try one enquiry, login and reset after the first one.
 - **Waits for Anzeyl:** the facts sheet in `docs/GROWTH.md` section 6, the real syllabus, how long to keep enquiries, and a lawyer's look at the
@@ -38,10 +44,12 @@ Two Claude sessions were editing this folder on `claude-code` at the same time. 
 - **Public GitHub Pages copy** (branch `pages-preview`), 23 Dec 2026. George asked to update it. f934ea8 merges main in and keeps that branch's
   smoother motion. `scripts/pages-preview.py` there adapts and checks the build: no accounts or scored tests, and the enquiry form opens WhatsApp.
   **Live** since 23 Dec 2026 and checked: https://sahayageorgeashinth.github.io/Anzeyl-company-tieup-works/ (noindex). George approved adding
-  `pages-preview` to the branches the `github-pages` environment allows. To update it: merge main into `pages-preview` and push.
+  `pages-preview` to the branches the `github-pages` environment allows. To update it: merge main or `claude-code` into `pages-preview` and push.
+  Last update: 3a02ec2, 23 Dec 2026, with everything in 1d621dc (smoother motion, 20 articles showing).
 - **Smoother motion** (23 Dec 2026, George's request) is now on `claude-code` too, in PR 16. Sections fade in once instead of moving with
   the scroll, there is no blur, and animations stop when out of view. Fonts load through `next/font` in `layout.tsx`: use `var(--font-display)`
-  and `var(--font-body)` in CSS, never the font names. The rupee sign is in the two `-ext` files, which `pages-preview` doesn't have until main is merged in.
+  and `var(--font-body)` in CSS, never the font names. The rupee sign is in the two `-ext` files.
+- **PR 16 is on hold.** On 23 Dec 2026 George said to wait for the upcoming articles before merging it.
 - **Docs.** `docs/DEPLOY.md` rewritten for AWS only, with no real domain in it. New `docs/dark-pattern-check.md`, which a named person must sign.
   The Claude Doc copy of the deploy guide is out of date.
 

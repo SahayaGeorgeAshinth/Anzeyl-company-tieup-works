@@ -1,0 +1,370 @@
+{
+  "slug": "developer-left-project-incomplete",
+  "audience": "business",
+  "cluster": "Hiring a software team safely",
+  "title": "Developer left your project incomplete? What to do first",
+  "seo": "Developer Left Project Incomplete: What to Do",
+  "description": "A first-day access checklist, a polite handover message to send, a code check to give a new developer, and a sum for fix or rebuild.",
+  "query": "developer left my software project incomplete what to do",
+  "course": null,
+  "service": "custom-software",
+  "topic": "a project another developer left unfinished",
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "Do three things today, in this order. Find out which accounts you can log in to. Copy the code and the database. Then send the developer a short, polite handover request. Don't lock the developer out or start a rebuild until those are done.",
+    "The code can often be finished or rewritten by someone else. A domain name or app store account in the developer's name is harder to replace, so start there."
+  ],
+  "takeaways": [
+    "Check the domain first. Whoever is named as its registrant controls it.",
+    "Copy everything before you remove anyone's access. Your system may be running on the developer's own account.",
+    "Offer to pay for a handover. A few paid hours can save weeks of guessing.",
+    "Pay for a short code check before you accept any quote to finish the work.",
+    "Leave the money already spent out of the decision. Compare only what each choice costs from today."
+  ],
+  "sections": [
+    {
+      "h": "Day one: check what you can log in to",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Try each login yourself, now. Mark each line green (you log in as owner), amber (you can log in, but someone else is the owner) or red (no access)."
+        },
+        {
+          "t": "table",
+          "head": [
+            "What",
+            "What to check today",
+            "If it is in the developer's name"
+          ],
+          "rows": [
+            [
+              "**Domain name**",
+              "Look up who sold it and when it expires, on [ICANN Lookup](https://lookup.icann.org/en) for .com or the [.IN Registry WHOIS](https://whois.nixiregistry.in/) for .in",
+              "Ask them to change the registrant (the named holder) to your business. The company that sold the domain makes the change. For .com, this can [block a move to another seller for 60 days](https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en), so ask first if you plan both"
+            ],
+            [
+              "**Hosting or cloud**",
+              "Whose email opens the account, and whose card pays the bill",
+              "Copy the files and database first. Then move to an account you own"
+            ],
+            [
+              "**Code repository**",
+              "Can you open it on GitHub, GitLab or Bitbucket and see the latest change?",
+              "Ask for a transfer. On GitHub it needs [someone with admin access](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository)"
+            ],
+            [
+              "**Database**",
+              "Is there a backup from this week, and can you download it?",
+              "Ask for a full export today, even if the software is unfinished"
+            ],
+            [
+              "**Google Play**",
+              "Open Play Console and look at who owns the account",
+              "They must transfer the app. [Both accounts have to be active](https://support.google.com/googleplay/android-developer/answer/6230247?hl=en-GB)"
+            ],
+            [
+              "**Apple App Store**",
+              "Open App Store Connect and find the Account Holder",
+              "Only [that Account Holder can start the transfer](https://developer.apple.com/help/app-store-connect/transfer-an-app/overview-of-app-transfer)"
+            ],
+            [
+              "**Paid services and API keys**",
+              "Payment gateway, WhatsApp, SMS, email, maps, AI. Whose name and whose card?",
+              "Open your own accounts and plan the change of keys with the new developer"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Then look at the renewal dates. A domain or server that expires next week matters more than any unfinished feature."
+        },
+        {
+          "t": "note",
+          "x": "Don't guess passwords or enter accounts that belong to the developer, even if you paid for the work inside them. Ask the developer, then the company that runs the service, then a lawyer."
+        }
+      ]
+    },
+    {
+      "h": "Copy first, lock later",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "It is tempting to remove the developer at once. If the live system uses their server, their email account or their payment key, you could switch off your own business. Work in this order:"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Download the code, the database, uploaded files and design files. Keep one copy outside the hosting account.",
+            "List what runs on the developer's personal accounts.",
+            "Move those parts to accounts you own, and test them.",
+            "Remove the developer's logins and change every shared password and key."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If you suspect the developer may do harm, or customer data is exposed, get a technical person the same day and do all four steps together."
+        },
+        {
+          "t": "p",
+          "x": "Ask anyone technical to run two commands in the code folder. They show the last changes, and any work sitting in a side copy (a \"branch\") that never reached the main version. This output is from a small sample project we made:"
+        },
+        {
+          "t": "code",
+          "lang": "bash",
+          "x": "git log --all --date=short --format='%ad  %an  %s'\n\n2026-11-21  Example Dev  Invoice PDF, totals not finished\n2026-10-06  Example Dev  Add login\n2026-09-14  Example Dev  Add order list page\n\ngit branch --all --no-merged main\n\n  invoice-pdf",
+          "caption": "The newest work is in \"invoice-pdf\", not in \"main\". Someone who opens only the main version would miss it."
+        },
+        {
+          "t": "p",
+          "x": "If the last date is long before the developer stopped, you probably don't have the latest code. Ask for it in your message."
+        }
+      ]
+    },
+    {
+      "h": "The handover message to send",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Assume illness, a new job or a payment disagreement before you assume bad faith. Check your own side too. If an invoice is unpaid, settle it or say when you will. Send this by email, so that you have a dated record, and tell them on WhatsApp that you've sent it."
+        },
+        {
+          "t": "copy",
+          "label": "First message: polite handover request",
+          "x": "Subject: Handover of [project name] by [date, 5 working days away]\n\nHi [name],\n\nI understand you may not be able to continue with [project name]. That's fine. I'd like to close it properly for both of us.\n\nPlease could you help with these by [date]:\n\n1. The latest code, including any work not yet merged, moved to our account: [your GitHub or GitLab name]\n2. A full copy of the database and uploaded files\n3. Domain, hosting and app store accounts moved to [your business email]\n4. A list of paid services and keys the software uses, and whose account each is in\n5. A short note: what works, what is half done, what is broken\n6. A 45-minute call with the person taking over\n\nPlease don't send passwords by email or WhatsApp. I'll share a password manager link.\n\nOur records show ₹[amount] already due for [milestone]. I'll pay that on [date]. If the handover needs extra hours, tell me how many and your rate, and I'll confirm before you start.\n\nPlease keep the server and domain running until we both confirm the move.\n\nThank you for the work so far.\n[Name, business, phone]"
+        },
+        {
+          "t": "copy",
+          "label": "Second message: if there is no reply in 5 working days",
+          "x": "Subject: Second request: handover of [project name]\n\nHi [name],\n\nI wrote on [date] about the handover and haven't heard back. I hope all is well.\n\nThe most urgent item is [domain / code / database], because [it expires on DATE / we can't fix a fault without it].\n\nPlease reply by [date], even if only to say when you can do it. If someone else can hand it over for you, send me their name.\n\nIf I don't hear from you by then, I'll contact [registrar / hosting company] with our invoices and take advice on the agreement.\n\n[Name, business, phone]"
+        },
+        {
+          "t": "p",
+          "x": "Delete the payment line if nothing is due, or change it to match your agreement. Holding back money that is already due can turn a slow handover into a dispute."
+        }
+      ]
+    },
+    {
+      "h": "If they still don't reply",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**Domain:** contact the company that sold it. Send your business registration, invoices and proof that you paid. If you are the registrant, a .com registrar must give you the transfer code [within five calendar days](https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en). For .in, registrars must also [give the code to the registrant](https://www.registry.in/faqs), and the registry will not do it for them.",
+            "**A .in domain in the developer's name:** the registry's formal complaint costs [₹30,000 plus 18% GST](https://www.registry.in/indrprulesprocedure), which is ₹35,400. You must show rights in the name, that the holder has no legitimate interest in it, and [bad faith or unlawful use](https://registry.in/domaindisputeresolution). Speak to a lawyer first. A new domain may cost less than the fight.",
+            "**Android app:** if the owner can't be reached, plan for a new listing. Google says a package name, the app's permanent ID, [can't be reused](https://support.google.com/googleplay/android-developer/answer/9859152?hl=en). Your users would have to install a new app.",
+            "**Code:** if a working version is live, the files on the server may be enough to continue. Compiled apps are much harder to work from. With no code and no server, you are rebuilding.",
+            "**Agreement:** ask a lawyer about a notice if the money or the data is worth it. Paying for software does not by itself make you the owner of the code. See [who owns the source code](/business-guides/software-agreement-source-code-ownership-india/)."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Get the code checked before you ask for a quote to finish it",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A new developer who quotes without opening the code is guessing. Pay someone for a short, separate check, with a written result that you can show to other firms. Ask for this:"
+        },
+        {
+          "t": "copy",
+          "label": "Code check brief for a new developer",
+          "x": "CODE CHECK: [project name]\nPlease answer yes / partly / no, with one line of proof for each.\n\nCAN IT RUN?\n[ ] It runs on a clean computer from the code and notes we gave you\n[ ] The code matches the version that is live today\n[ ] A copy of the real database opens and works with it\n\nWHAT IS REALLY DONE?\n[ ] Each feature in our list marked: works / half done / missing / only a screen\n[ ] Our 5 most important tasks tried from start to finish with sample data\n\nIS IT SAFE?\n[ ] No passwords or keys written in the code or its history\n[ ] One customer or staff member can't open another's records\n[ ] Known security faults in outside packages listed\n[ ] Backup restored once as a test\n\nCAN SOMEONE ELSE CONTINUE?\n[ ] The language and framework still get security updates\n[ ] Database design fits what we need next\n[ ] Totals, tax and stock sums are correct on 10 of our own examples\n[ ] Every paid plugin and service listed, with the licence holder\n\nRESULT\nKeep: ____   Repair: ____   Replace: ____\nHours to reach a usable first version: from ____ to ____\nThree biggest risks: ____\nWhat you could not check: ____"
+        },
+        {
+          "t": "p",
+          "x": "For JavaScript projects, [npm audit](https://docs.npmjs.com/cli/v11/commands/npm-audit) lists known security faults in outside packages without changing any files. If a password or key turns up in the code, [replace it at the service first](https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning). Deleting the line leaves it in the old versions."
+        },
+        {
+          "t": "p",
+          "x": "Watch for the firm that finds everything bad. They may also want the rebuild job. Ask for proof on each \"no\"."
+        }
+      ]
+    },
+    {
+      "h": "Fix or rebuild: decision table",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "What the check found",
+            "Usually",
+            "Why"
+          ],
+          "rows": [
+            [
+              "It runs, the main tasks work and the gaps are clear",
+              "**Finish it**",
+              "Most of the value is already there"
+            ],
+            [
+              "It runs, but one part is bad, such as reports or login",
+              "**Replace that part**",
+              "You keep the rest working"
+            ],
+            [
+              "The database design can't hold what you need, such as two branches or part payments",
+              "**Rebuild the core**, reuse screens and data",
+              "Every new feature would fight the design"
+            ],
+            [
+              "The framework no longer gets security updates and moving up is a big job",
+              "**Rebuild in stages**",
+              "You would pay twice to extend it"
+            ],
+            [
+              "Only screens exist, with no working logic behind them",
+              "**Rebuild**, using the screens as a guide",
+              "There is little to save"
+            ],
+            [
+              "No source code, only a live site or app",
+              "**Rebuild**, but export the data first",
+              "No one can safely change it"
+            ],
+            [
+              "A ready-made product now covers most of your list",
+              "**Stop, and buy that**",
+              "You may not need custom software"
+            ]
+          ],
+          "caption": "Our own judgement, not an industry standard. Use it to question the person who checked the code."
+        },
+        {
+          "t": "p",
+          "x": "Developers often prefer to start again. One well-known [essay by Joel Spolsky](https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/) explains why: code is harder to read than to write, so old code looks worse than it is. His examples are large products, so a small unfinished app can be a fair exception."
+        },
+        {
+          "t": "h3",
+          "x": "A quick sum to test the choice"
+        },
+        {
+          "t": "p",
+          "x": "Divide the quote to finish by the quote to rebuild, and subtract the result from 1. That is the highest chance of failure at which finishing is still the cheaper bet."
+        },
+        {
+          "t": "p",
+          "x": "Example, with invented figures: finishing is quoted at ₹2,40,000 and a rebuild at ₹6,00,000. The limit is 1 minus 0.4, or 60%."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Chance that finishing fails",
+            "Average cost if you try to finish first",
+            "Cost to rebuild now"
+          ],
+          "rows": [
+            [
+              "20%",
+              "₹3,60,000",
+              "₹6,00,000"
+            ],
+            [
+              "40%",
+              "₹4,80,000",
+              "₹6,00,000"
+            ],
+            [
+              "60%",
+              "₹6,00,000",
+              "₹6,00,000"
+            ],
+            [
+              "80%",
+              "₹7,20,000",
+              "₹6,00,000"
+            ]
+          ],
+          "caption": "Assumes that a failed attempt costs the full ₹2,40,000 and you then pay the full rebuild price. It leaves out lost time."
+        },
+        {
+          "t": "p",
+          "x": "If finishing were quoted at ₹4,50,000 instead, the limit falls to 25%, and a rebuild looks much more reasonable. You won't know the exact chance, so ask the person who checked the code: \"Out of 10 projects like this, how many would you expect to finish within this quote?\""
+        },
+        {
+          "t": "p",
+          "x": "The money you already paid isn't in this sum, because it is spent in both cases."
+        }
+      ]
+    },
+    {
+      "h": "Restart small, with your name on everything",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Make the first job for the new developer one unfinished feature, delivered to a test link, from a repository you own. Pay for that before you agree to the rest. Our guide to [fixed price and hourly contracts](/business-guides/fixed-price-vs-time-and-material/) shows how to split payments, and [freelancer or agency](/business-guides/freelancer-vs-agency-software-project/) has a continuity plan for the next time someone leaves."
+        },
+        {
+          "t": "p",
+          "x": "You may not need a company like ours. If the check says a few days of work are left, a good freelancer is often enough. If you want a team to take it over, bring the code check to us and at least one other firm, and read about our [custom software work](/services/custom-software/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Should I pay the old developer the balance?",
+      "Pay what is due for work you received, under your agreement. For the rest, tie payment to handover items you can check, such as the repository in your account. If you disagree on the amount, get advice before you refuse."
+    ],
+    [
+      "The developer wants extra money to hand over. Is that fair?",
+      "It can be. Moving accounts and writing notes takes time, and your agreement may not cover it. Ask for the hours and a fixed list of items. If they are asking for money only to release a domain or data you already paid for, speak to a lawyer."
+    ],
+    [
+      "Can I get my money back?",
+      "It depends on your agreement, what was delivered and what you can prove. Keep the agreement, invoices, payment records, messages and a dated copy of the code as you received it. Then ask a lawyer whether the amount is worth pursuing."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "FAQs for registrants: domain transfers, ICANN (checked 23 Dec 2026)",
+      "url": "https://www.icann.org/resources/pages/name-holder-faqs-2017-10-10-en"
+    },
+    {
+      "title": "Frequently asked questions, .IN Registry (checked 23 Dec 2026)",
+      "url": "https://www.registry.in/faqs"
+    },
+    {
+      "title": ".IN dispute resolution policy, .IN Registry (checked 23 Dec 2026)",
+      "url": "https://registry.in/domaindisputeresolution"
+    },
+    {
+      "title": "INDRP rules of procedure and fees, .IN Registry (checked 23 Dec 2026)",
+      "url": "https://www.registry.in/indrprulesprocedure"
+    },
+    {
+      "title": "Transferring a repository, GitHub Docs (checked 23 Dec 2026)",
+      "url": "https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository"
+    },
+    {
+      "title": "Transfer apps to a different developer account, Google Play Console Help (checked 23 Dec 2026)",
+      "url": "https://support.google.com/googleplay/android-developer/answer/6230247?hl=en-GB"
+    },
+    {
+      "title": "Create and set up your app, Google Play Console Help (checked 23 Dec 2026)",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9859152?hl=en"
+    },
+    {
+      "title": "Overview of app transfer, Apple Developer (checked 23 Dec 2026)",
+      "url": "https://developer.apple.com/help/app-store-connect/transfer-an-app/overview-of-app-transfer"
+    },
+    {
+      "title": "About secret scanning, GitHub Docs (checked 23 Dec 2026)",
+      "url": "https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning"
+    },
+    {
+      "title": "npm audit, npm Docs (checked 23 Dec 2026)",
+      "url": "https://docs.npmjs.com/cli/v11/commands/npm-audit"
+    },
+    {
+      "title": "Things You Should Never Do, Part I, Joel on Software (checked 23 Dec 2026)",
+      "url": "https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/"
+    }
+  ],
+  "related": [
+    "freelancer-vs-agency-software-project",
+    "software-agreement-source-code-ownership-india",
+    "fixed-price-vs-time-and-material",
+    "how-to-choose-software-company-bangalore"
+  ]
+}

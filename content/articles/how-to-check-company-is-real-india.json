@@ -1,0 +1,392 @@
+{
+  "slug": "how-to-check-company-is-real-india",
+  "audience": "student",
+  "cluster": "Internship and job scam checks",
+  "title": "How to check if a company is real or fake in India",
+  "seo": "How to Check if a Company Is Real or Fake in India",
+  "description": "Check a company on the official GST, Udyam and MCA sites, including sole proprietorships that MCA does not list, and learn what each record can't prove.",
+  "query": "how to check company is real or fake in india",
+  "course": null,
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "Ask the company for its exact registered name and one registration number, then look the number up yourself on the government site. Use GST or Udyam for most small businesses, and the Ministry of Corporate Affairs (MCA) for a private limited company or LLP. Match the name, the address and the bank account.",
+    "A record shows that a business is registered. It does not show that the business sent your offer letter. So finish by contacting the company through details you found yourself."
+  ],
+  "takeaways": [
+    "\"Not found on MCA\" does not mean fake. A sole proprietorship is not on MCA's company register.",
+    "The GST search is free and needs no login. It shows the legal name, type, address and status.",
+    "MCA's company search now sends you to a login page, so older guides that say no login is needed are out of date.",
+    "Udyam registration is self-declared. It proves less than a printed certificate suggests.",
+    "Never pay a bank account or UPI name that you can't match with the registered name."
+  ],
+  "sections": [
+    {
+      "h": "First, find out what type of business it is",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The type tells you where to look. Read the full name at the bottom of the website, on the letter or on a bill."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Type",
+            "How to spot it",
+            "Where to look"
+          ],
+          "rows": [
+            [
+              "Private or public limited company",
+              "The name ends in Private Limited, Pvt Ltd or Limited. It has a CIN. A One Person Company (OPC) belongs here too",
+              "MCA, and GST if it is registered there"
+            ],
+            [
+              "LLP",
+              "The name ends in LLP. It has an LLPIN",
+              "MCA, and GST if it is registered there"
+            ],
+            [
+              "Partnership firm",
+              "Two or more owners, with no Pvt Ltd or LLP in the name",
+              "GST or Udyam"
+            ],
+            [
+              "Sole proprietorship",
+              "One owner, often with a brand name",
+              "GST or Udyam. **Not on MCA's company register**"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "If you have the GST number (GSTIN), it gives you a clue before you search. [Characters 3 to 12 are the owner's PAN](https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Registration_under_GST_Law_new.pdf), and the [fourth character of a PAN shows the type of holder](https://www.incometaxindia.gov.in/w/how-pan-is-formed-and-how-it-gets-its-unique-identity-). So look at the **sixth character** of the GSTIN:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**C** is a company.",
+            "**F** is a partnership firm or an LLP.",
+            "**P** is an individual, which is what you expect for a sole proprietorship. Other letters exist too, such as T for a trust."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Take this made-up example: `29AAAPX0000A1Z5`. The sixth character is P. If the letter says \"Private Limited\", the number and the name don't match, so ask why."
+        }
+      ]
+    },
+    {
+      "h": "Check the GST number",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Type [gst.gov.in](https://www.gst.gov.in/) into your browser. Don't use a link the company sent.",
+            "Open Search Taxpayer, then Search by GSTIN/UIN. You can also search by PAN.",
+            "Enter the number and the letters in the picture, if it asks for them. You don't need to log in.",
+            "Read the [legal name, trade name, type of business, registration date, status and main address](https://tutorial.gst.gov.in/userguide/taxpayersdashboard/Search_Taxpayer.htm). Take a screenshot."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**Legal name** is the registered owner. **Trade name** is the brand. For a one-owner business, the legal name is normally a person's name, and that is fine. If the status is cancelled or suspended, ask the company to explain before you go further."
+        },
+        {
+          "t": "p",
+          "x": "**No GST number?** That can be honest. In most states, including Karnataka, a service business normally need not register while its [yearly turnover is below Rs 20 lakh](https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Registration_under_GST_Law_new.pdf). If a bill adds GST, it should show a GSTIN you can look up."
+        }
+      ]
+    },
+    {
+      "h": "Check the Udyam number",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Udyam is the government's register of micro, small and medium businesses. It is also called MSME registration."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Open [udyamregistration.gov.in](https://udyamregistration.gov.in/) and choose Print/Verify, then Verify Udyam Registration. The page may not open from a direct link, so start from the home page.",
+            "Enter the 19-character number, in the form `UDYAM-XX-00-0000000`, and the code in the picture. Capital and small letters matter in the code.",
+            "Compare the [name, type of organisation, address and dates](https://www.xflowpay.com/blog/udyam-registration-verification) with the certificate you were given. If they differ, trust the website. A number that starts with UDYAM-I is from a separate scheme for very small businesses, and is checked at [udyamassist.gov.in](https://udyamassist.gov.in/)."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "The Udyam site says registration is free, based on self-declaration, and needs no documents to be uploaded. So \"MSME certified\" does not mean that the government has checked the company's work or its internship."
+        }
+      ]
+    },
+    {
+      "h": "Check a company or LLP on MCA",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Many guides say you can search MCA without logging in. When we opened the search on 23 December 2026, it sent us to the login page and then back to the home page. A [legal updates site](https://www.corplawupdates.in/updates/mca-master-data-company-check-guide) found the same login step on 25 November 2026. We did not log in, so steps 2 to 4 below follow that site."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Open [mca.gov.in](https://www.mca.gov.in/) and choose MCA Services, Master Data, then Master Data Services.",
+            "Log in, or register if you want to use the search. The legal updates site says viewing this data is free.",
+            "Search by the CIN on the letter, or by the full name.",
+            "Match the name, registered address, date of incorporation and status."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**Active** means the company is on the register. **Strike Off** means it has been removed. If you see any other status, ask the company to explain it in writing before you join."
+        },
+        {
+          "t": "p",
+          "x": "**Don't want an account?** Ask for the CIN and the certificate of incorporation, and search the GSTIN instead. Private websites also copy MCA data. They can help you find a CIN, but their copy may be old."
+        },
+        {
+          "t": "p",
+          "x": "A company must print its [name, registered address and CIN on its business letters](https://www.incometaxindia.gov.in/w/section-12-144). If a letter from a \"Pvt Ltd\" has no CIN, ask for it."
+        }
+      ]
+    },
+    {
+      "h": "What each record proves, and what it doesn't",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "What you checked",
+            "It shows",
+            "It does not show"
+          ],
+          "rows": [
+            [
+              "MCA record",
+              "A company or LLP with this name was formed, when, and its status",
+              "That it is honest, busy, or able to pay you"
+            ],
+            [
+              "GST record",
+              "This name and address are registered for tax, and the status today",
+              "That the person writing to you works there"
+            ],
+            [
+              "Udyam record",
+              "A business declared these details to the government",
+              "That anyone checked its work, staff or training"
+            ],
+            [
+              "Certificate sent as a PDF",
+              "Very little. A PDF can be edited",
+              "That the number is real. Look it up yourself"
+            ],
+            [
+              "Website, reviews and followers",
+              "The business wants to be found",
+              "That it is registered. All three can be bought or made quickly"
+            ],
+            [
+              "Office visit or video call",
+              "People work there today",
+              "That your offer is real. Ask for the person who signed it"
+            ],
+            [
+              "Reply from the company's own published phone or email",
+              "Whether it really sent your offer",
+              "That the internship will be good"
+            ]
+          ],
+          "caption": "The last row matters most if you hold an offer letter"
+        },
+        {
+          "t": "p",
+          "x": "Scammers can copy a real company's name, number and address. That is why a perfect record is not the end of the check. Use our [10-minute offer letter check](/guides/fake-internship-offer-letter-check/) for the letter itself."
+        }
+      ]
+    },
+    {
+      "h": "If it is a one-owner business",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Here the owner and the business are the same person, so there is no company record to find. Ask for two proofs in the business name. Banks do the same: RBI's rules tell them to normally take [any two documents from a list](https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13141) before they open an account for a proprietorship. The list includes a Udyam certificate, a GST certificate, a Shop and Establishment licence and utility bills."
+        },
+        {
+          "t": "table",
+          "head": [
+            "What you check",
+            "What you find",
+            "What it means"
+          ],
+          "rows": [
+            [
+              "MCA",
+              "No company called Sample Pixel Studio",
+              "Expected. It never said it was a Pvt Ltd"
+            ],
+            [
+              "GST: trade name",
+              "Sample Pixel Studio",
+              "Matches the website"
+            ],
+            [
+              "GST: legal name",
+              "A person's name",
+              "The owner. Ask if this is the person you met"
+            ],
+            [
+              "GST: type and status",
+              "Proprietorship, Active",
+              "Matches what they told you"
+            ],
+            [
+              "GST: registration date",
+              "Four months ago",
+              "New, not fake. Ask who you will work with and what they have built"
+            ],
+            [
+              "UPI name on a payment request",
+              "A different person's name",
+              "**Don't pay.** Ask the owner, by phone, whose account it is"
+            ]
+          ],
+          "caption": "Example: an invented design studio with one owner"
+        }
+      ]
+    },
+    {
+      "h": "Message to ask for the details",
+      "blocks": [
+        {
+          "t": "copy",
+          "label": "Message to any company before you join",
+          "x": "Hello,\n\nThank you for the offer. Before I accept, I would like to check a few details. Please send me:\n\n1. The exact registered name of the business\n2. The type: private limited, LLP, partnership or sole proprietorship\n3. One registration number I can look up: CIN, LLPIN, GSTIN or Udyam\n4. The office address, and whether I can visit or join a video call\n5. The name and role of the person who will supervise me\n6. Any fee or deposit, and the stipend, in writing\n\nThank you,\n(Your name and college)"
+        },
+        {
+          "t": "p",
+          "x": "A real business should be able to answer these. If it refuses, gets angry or says there is no time, don't pay and don't send ID documents. If you have already paid and it looks like fraud, call **1930** and report it at [cybercrime.gov.in](https://cybercrime.gov.in/)."
+        }
+      ]
+    },
+    {
+      "h": "Now do the same check on us",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Anzeyl is a small, new software and training company. Here is what you can check today:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Check",
+            "What you can see now",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Registered name, type and number",
+              "No number is given in this guide. If our site says \"Udyam-registered\", that is only our word until you check it",
+              "Send us the message above, and look up the number we give you"
+            ],
+            [
+              "Address and phone",
+              "On our [contact page](/contact/)",
+              "Call first, and ask before you travel"
+            ],
+            [
+              "Something we built",
+              "Our [learning portal](/work/learning-portal/)",
+              "Open it and use it"
+            ],
+            [
+              "Client stories and reviews",
+              "None yet, because we are new",
+              "Give us no marks for this"
+            ],
+            [
+              "Fee, stipend and work",
+              "Not given on this page",
+              "Get them in writing before you accept"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Until you have looked up our number yourself, count our registration as not checked. Use the same rule for every company."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is a company fake if it is not on the MCA website?",
+      "Not always. A sole proprietorship or an ordinary partnership is not on MCA's company register. But if the letter says Private Limited or LLP and MCA has no such name, stop and ask for the CIN or LLPIN."
+    ],
+    [
+      "Is a newly registered company safe to join?",
+      "New is not the same as fake. Ask who will supervise you, what you will work on and when you will be paid. Don't pay a deposit, and keep the offer in writing."
+    ],
+    [
+      "Can I check a company with only its name?",
+      "Partly. MCA lets you search by name after you log in. For GST you need the GSTIN or PAN, and for Udyam you need the Udyam number, so ask the company for one."
+    ],
+    [
+      "Does a GST number mean the government approves the company?",
+      "No. It means the business is registered for tax. Other people can also copy the number, so check that the name and address on the record belong to the company you are dealing with."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Search Taxpayers, FAQs, GST portal help (checked 23 Dec 2026)",
+      "url": "https://tutorial.gst.gov.in/userguide/taxpayersdashboard/Search_Taxpayer.htm"
+    },
+    {
+      "title": "Registration under GST law, CBIC flyer on the GST Council site (checked 23 Dec 2026)",
+      "url": "https://www.gstcouncil.gov.in/sites/default/files/e-version-gst-flyers/Registration_under_GST_Law_new.pdf"
+    },
+    {
+      "title": "How PAN is formed, Income Tax Department (checked 23 Dec 2026)",
+      "url": "https://www.incometaxindia.gov.in/w/how-pan-is-formed-and-how-it-gets-its-unique-identity-"
+    },
+    {
+      "title": "Udyam Registration portal, Ministry of MSME (checked 23 Dec 2026)",
+      "url": "https://udyamregistration.gov.in/"
+    },
+    {
+      "title": "Udyam Assist Platform, Ministry of MSME (checked 23 Dec 2026)",
+      "url": "https://udyamassist.gov.in/"
+    },
+    {
+      "title": "Udyam registration verification, Xflow, a payments company (checked 23 Dec 2026)",
+      "url": "https://www.xflowpay.com/blog/udyam-registration-verification"
+    },
+    {
+      "title": "Ministry of Corporate Affairs portal (checked 23 Dec 2026)",
+      "url": "https://www.mca.gov.in/"
+    },
+    {
+      "title": "MCA master data company check guide, Corp Law Updates (checked 23 Dec 2026)",
+      "url": "https://www.corplawupdates.in/updates/mca-master-data-company-check-guide"
+    },
+    {
+      "title": "Section 12, registered office of company, Income Tax Department law library (checked 23 Dec 2026)",
+      "url": "https://www.incometaxindia.gov.in/w/section-12-144"
+    },
+    {
+      "title": "Commercial Banks Know Your Customer Directions 2025, paragraphs 30 and 31, RBI (checked 23 Dec 2026)",
+      "url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13141"
+    },
+    {
+      "title": "National Cyber Crime Reporting Portal, Ministry of Home Affairs (checked 23 Dec 2026)",
+      "url": "https://cybercrime.gov.in/"
+    }
+  ],
+  "related": [
+    "fake-internship-offer-letter-check",
+    "should-you-pay-for-an-internship",
+    "aicte-internship-portal-guide",
+    "how-to-get-an-internship"
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "slug": "telegram-task-job-scam",
+  "audience": "student",
+  "cluster": "Internship and job scam checks",
+  "title": "Telegram part-time job scam: how it works and how to exit",
+  "seo": "Telegram Part-Time Job Scam: Signs and Exit Steps",
+  "description": "See a Telegram task job scam message by message, where to stop, what to do in the first hour if you paid, and how to handle penalty or police threats.",
+  "query": "telegram part time job scam",
+  "course": null,
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "If a Telegram \"job\" asks you to pay before you can earn or withdraw, stop. It is a scam, even if it has already paid you. **If you have sent money, call 1930 now**, then your bank, and then read [the first hour](#the-first-hour-if-you-sent-money).",
+    "If you have not paid, you can simply leave. You don't owe them a reply, a reason or a penalty."
+  ],
+  "takeaways": [
+    "The first small payments are real. They are there to make you trust the next step.",
+    "The stop point is the first request to send money, whatever name they give it.",
+    "Take screenshots before you block anyone. In a one-to-one Telegram chat, the other person can delete messages from your phone too.",
+    "Never pay a \"tax\", \"penalty\" or \"unfreezing fee\" to get your own money back."
+  ],
+  "sections": [
+    {
+      "h": "The scam, message by message",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This chat is an invented example. The company, people and amounts are not real. The steps follow the pattern [described by the Home Ministry](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1982936): easy tasks, a small commission, a request to invest more, and then frozen deposits."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Step",
+            "Example message",
+            "What is really happening"
+          ],
+          "rows": [
+            [
+              "1",
+              "\"Hello dear, I am Example Riya, HR at Example Media Tasks. Part-time work, 30 minutes a day, earn Rs 2,000. Interested?\"",
+              "You never applied. A real recruiter can say where they found your profile and write to you from a company email."
+            ],
+            [
+              "2",
+              "\"Like 3 videos and send screenshots. Rs 50 each.\"",
+              "The task has no real value. It gets you used to following orders."
+            ],
+            [
+              "3",
+              "\"Well done. Rs 150 sent. Check your UPI.\"",
+              "The money arrives. This is bait. **You have received Rs 150.**"
+            ],
+            [
+              "4",
+              "\"You are now in the VIP group. See what others earned today.\"",
+              "The happy members and payment screenshots can all be fake."
+            ],
+            [
+              "**5. STOP HERE**",
+              "\"Next is a prepaid task. Send Rs 1,000, get back Rs 1,300.\"",
+              "**A job is now asking you for money. Leave at this point and you lose nothing.**"
+            ],
+            [
+              "6",
+              "\"Rs 1,300 credited. Trust us now?\"",
+              "A second, bigger bait, so that you stop doubting."
+            ],
+            [
+              "7",
+              "\"This is a 3-part task. Send Rs 5,000, then Rs 12,000, then Rs 28,000. You must finish all 3 to withdraw.\"",
+              "The rule about three parts comes after you have paid the first one."
+            ],
+            [
+              "8",
+              "\"You made a mistake in part 3. Your Rs 62,000 is frozen. Pay Rs 18,000 tax to release it.\"",
+              "The Rs 62,000 is only a number on their screen. If you pay, another fee will follow."
+            ],
+            [
+              "9",
+              "\"You broke the contract. Pay a penalty today or police will come to your house.\"",
+              "Fear is the last tool. See [penalty threats](#if-they-threaten-a-penalty-a-case-or-arrest)."
+            ]
+          ],
+          "caption": "Sample conversation written for this guide."
+        },
+        {
+          "t": "p",
+          "x": "Add it up. This student sent Rs 46,000 (1,000 + 5,000 + 12,000 + 28,000) and got back Rs 1,450. The loss is Rs 44,550. Paying the \"tax\" would make it Rs 62,550."
+        }
+      ]
+    },
+    {
+      "h": "How to leave if you have not paid",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Take screenshots of the chat, the group name, the usernames and any UPI ID.",
+            "Don't explain or argue. No reply is needed.",
+            "In Telegram, tap or press and hold a message and choose [Report](https://telegram.org/faq). Then block the person and leave the group.",
+            "Uninstall any app they sent you as a file or link. Change the password of any account you opened on their website, and anywhere else you use it.",
+            "If they called or messaged your phone number, report it on the telecom department's [Chakshu page](https://sancharsaathi.gov.in/sfc/) within 30 days."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**If they paid you a small amount,** don't forward it to anyone they name. The Home Ministry says to [check where the first commission came from](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1982936), because dealing with unknown accounts can lead to your own account being blocked. Tell your bank what happened and keep the record."
+        }
+      ]
+    },
+    {
+      "h": "The first hour if you sent money",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "**Stop paying.** Don't send a last amount to release the rest.",
+            "**Call 1930.** This is the national helpline for online money fraud. Give your name, mobile number, address and the transaction details. Write down the acknowledgement number that comes by SMS.",
+            "**Call your bank** on the number printed on your card or shown in its app. Report every payment as fraud. Ask for a complaint number.",
+            "**Take screenshots,** using the list below, before you block anyone.",
+            "**Finish the complaint** at [cybercrime.gov.in](https://cybercrime.gov.in/) with your acknowledgement number. I4C, the Home Ministry's cybercrime centre, [asks you to do this within 24 hours](https://i4c.mha.gov.in/FAQ.aspx).",
+            "**Tell one person you trust.** If you can't get through by phone or website, go together to the nearest police station. [Any police station can register it](https://mpsja.mphc.gov.in/Joti/pdf/LU/SOP%20FOR%20NCRP-CFCFRMS,%20CUSTODY,%20RESTORATION%20MONEY%20%26%20GRIEVANCE%20REDRESSAL.pdf)."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Police in Telangana say that [reporting within two hours](https://telanganatoday.com/cyber-fraudsters-send-fake-i4c-notices-to-extort-money-telangana-police-warn) improves the chance of getting money back. If more time has passed, still report it today. Nobody can promise a refund, but a report is what lets police and banks try to hold the money."
+        },
+        {
+          "t": "note",
+          "x": "From 1 January 2027, [new RBI rules](https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0) allow part compensation, once in a lifetime, for some frauds of up to Rs 50,000. It is 85% of the net loss or Rs 25,000, whichever is less, and covers frauds in the first year only. You must report to your bank and to 1930 or the portal within five calendar days. The rules mention stolen login details and payments made under threat. They don't clearly cover money you chose to send because of a lie, so ask your bank."
+        }
+      ]
+    },
+    {
+      "h": "Evidence to save",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Do this before you block or leave. Telegram says that in a one-to-one chat, [either person can delete messages for both sides](https://telegram.org/faq), and no mark is left. If you have a computer, the Telegram Desktop app can also [export the chat](https://telegram.org/blog/export-and-more)."
+        },
+        {
+          "t": "copy",
+          "label": "Evidence log for 1930, your bank and the portal",
+          "x": "MY DETAILS\nName, mobile, address: ____________\n1930 acknowledgement number: ____________\nBank complaint number: ____________\n\nEACH PAYMENT I SENT (one line for each)\nDate and time | Amount | UTR or transaction number | Paid to (UPI ID or account, and name shown)\n1. ____________\n2. ____________\n3. ____________\n\nMONEY THEY SENT ME\nDate | Amount | From (UPI ID or account, and name shown)\n1. ____________\n\nSCREENSHOTS SAVED\n[ ] First message, with date\n[ ] Each username and phone number\n[ ] Group name and invite link\n[ ] Task instructions and every request for money\n[ ] Website or app address, and the balance it shows\n[ ] Any threat, \"contract\" or \"notice\"\n[ ] Bank statement or UPI history for these dates"
+        }
+      ]
+    },
+    {
+      "h": "If they threaten a penalty, a case or arrest",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This is a known method. In one Hyderabad case reported in February 2024, police arrested four people after a job seeker [paid more than Rs 6 lakh because of fake legal notices](https://www.indiablooms.com/news/four-arrested-in-data-entry-job-fraud-scam-in-hyderabad/details) about typing work. Police in Telangana have also warned about [fake notices in the name of I4C](https://telanganatoday.com/cyber-fraudsters-send-fake-i4c-notices-to-extort-money-telangana-police-warn) that threaten arrest and ask for money."
+        },
+        {
+          "t": "table",
+          "head": [
+            "What you get",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "\"Pay a penalty for leaving the task\" in chat",
+              "Don't pay or argue. Take a screenshot and add it to your complaint."
+            ],
+            [
+              "A PDF \"notice\" with a police, court or government logo, sent in chat",
+              "Don't call the number on it. Show it at your local police station or tell 1930."
+            ],
+            [
+              "A video call from \"police\" who want money",
+              "End the call. The Home Ministry says to [report such calls](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2020570) to 1930 or the portal."
+            ],
+            [
+              "A threat to send your photos or tell your family",
+              "Tell your family first. Save the threat and report it."
+            ],
+            [
+              "A paper notice by post, or anything that may truly be from a court or lawyer",
+              "Don't ignore it and don't pay from fear. Show it to a lawyer. The national legal aid helpline is [15100](https://nalsa.gov.in/)."
+            ],
+            [
+              "\"We can recover your money for a fee\"",
+              "Treat it as a second scam. Reporting to 1930 needs no agent."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "h": "If your bank account is on hold",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Sometimes the \"commission\" they sent you was stolen from another victim, so police may ask the bank to hold that amount. Don't try to fix this through the people in the chat."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Go to your bank branch with your ID and evidence log. Under the Home Ministry's [January 2026 procedure](https://mpsja.mphc.gov.in/Joti/pdf/LU/SOP%20FOR%20NCRP-CFCFRMS,%20CUSTODY,%20RESTORATION%20MONEY%20%26%20GRIEVANCE%20REDRESSAL.pdf), the branch can raise a grievance for you, within seven days if it accepts your explanation.",
+            "The police officer then checks it and should decide within 15 days. If not, it moves to the district grievance officer.",
+            "The officer may check your explanation by video call, and your branch may join. Confirm the officer and the time with your branch or local station first, and then attend. This check does not involve paying anyone.",
+            "If you are the one who lost money, check your complaint status on the portal. If some of it was held, the same procedure lets you apply to get that part back."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Never let anyone use your bank account, UPI or SIM for a commission. I4C warns that illegal money passing through an account [can lead to legal trouble for its owner, including arrest](https://newsonair.gov.in/cybercrime-coordination-centre-issued-alert-against-illegal-payment-gateways/)."
+        }
+      ]
+    },
+    {
+      "h": "A quick test for any online part-time job",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "Did they contact you first, without an application?",
+            "Is the work only likes, ratings, reviews or \"orders\"?",
+            "Does each payment go to a different person's name on UPI?",
+            "Do they refuse to give a company name, office address and written terms?",
+            "Do you have to pay, deposit or recharge at any stage?"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "A yes to the last question is enough to walk away. For any of the others, do our [company check](/guides/how-to-check-company-is-real-india/) before you share documents. If you received a letter, use the [offer letter check](/guides/fake-internship-offer-letter-check/). To look for real work, start with [how to get an internship](/guides/how-to-get-an-internship/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "They already paid me. Doesn't that prove it is real?",
+      "No. A small first payment is part of the method. The Home Ministry describes it: some commission at the start, then a request to invest more, and then the deposit is frozen."
+    ],
+    [
+      "I gave them my Aadhaar and bank details. What now?",
+      "If you shared an OTP, PIN or password, call your bank at once and change it. You can also lock your Aadhaar. See our [offer letter guide](/guides/fake-internship-offer-letter-check/)."
+    ],
+    [
+      "My child lost money this way. What should I say?",
+      "Start with help, not blame. Sit together, call 1930 and the bank, and fill in the evidence log. Ask if anyone is still threatening them or asking for more."
+    ],
+    [
+      "Can I be in trouble for doing the tasks?",
+      "Reporting what happened, with your records, is the safest step. If the police contact you, or if your account was used to pass money to others, speak to a lawyer. Legal aid is on 15100."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Blocking of task-based job fraud websites, Ministry of Home Affairs, PIB, 6 Dec 2023 (checked 23 Dec 2026)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1982936"
+    },
+    {
+      "title": "National Cyber Crime Reporting Portal, home page (checked 23 Dec 2026)",
+      "url": "https://cybercrime.gov.in/"
+    },
+    {
+      "title": "FAQ on 1930 and the 24-hour complaint, I4C (checked 23 Dec 2026)",
+      "url": "https://i4c.mha.gov.in/FAQ.aspx"
+    },
+    {
+      "title": "SOP for NCRP-CFCFRMS, restoration of money and grievance redressal, 2 Jan 2026, copy on the Madhya Pradesh judicial academy site (checked 23 Dec 2026)",
+      "url": "https://mpsja.mphc.gov.in/Joti/pdf/LU/SOP%20FOR%20NCRP-CFCFRMS,%20CUSTODY,%20RESTORATION%20MONEY%20%26%20GRIEVANCE%20REDRESSAL.pdf"
+    },
+    {
+      "title": "Responsible Business Conduct Third Amendment Directions 2026, RBI (checked 23 Dec 2026)",
+      "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0"
+    },
+    {
+      "title": "Alert on blackmail and digital arrest, Ministry of Home Affairs, PIB (checked 23 Dec 2026)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2020570"
+    },
+    {
+      "title": "Alert on illegal payment gateways and mule accounts, Akashvani News (checked 23 Dec 2026)",
+      "url": "https://newsonair.gov.in/cybercrime-coordination-centre-issued-alert-against-illegal-payment-gateways/"
+    },
+    {
+      "title": "Fake I4C notices, Telangana Today (checked 23 Dec 2026)",
+      "url": "https://telanganatoday.com/cyber-fraudsters-send-fake-i4c-notices-to-extort-money-telangana-police-warn"
+    },
+    {
+      "title": "Four arrested in data entry job fraud, Hyderabad, Indiablooms (checked 23 Dec 2026)",
+      "url": "https://www.indiablooms.com/news/four-arrested-in-data-entry-job-fraud-scam-in-hyderabad/details"
+    },
+    {
+      "title": "Chakshu, Sanchar Saathi, Department of Telecommunications (checked 23 Dec 2026)",
+      "url": "https://sancharsaathi.gov.in/sfc/"
+    },
+    {
+      "title": "Telegram FAQ, on deleting and reporting messages (checked 23 Dec 2026)",
+      "url": "https://telegram.org/faq"
+    },
+    {
+      "title": "Chat export tool, Telegram (checked 23 Dec 2026)",
+      "url": "https://telegram.org/blog/export-and-more"
+    },
+    {
+      "title": "NALSA, legal aid helpline 15100 (checked 23 Dec 2026)",
+      "url": "https://nalsa.gov.in/"
+    }
+  ],
+  "related": [
+    "fake-internship-offer-letter-check",
+    "how-to-check-company-is-real-india",
+    "should-you-pay-for-an-internship",
+    "how-to-get-an-internship"
+  ]
+}
