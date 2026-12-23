@@ -1,0 +1,201 @@
+{
+  "slug": "low-cgpa-backlog-placement",
+  "audience": "student",
+  "cluster": "Resume and job search",
+  "title": "Low CGPA or backlogs: which placements are still open?",
+  "seo": "Low CGPA or Backlogs: Which Placements Are Open?",
+  "description": "Read marks and backlog rules the way employers write them, with dated official examples, an active versus cleared table, honest answers and a 60-day plan.",
+  "query": "low cgpa and backlog placement eligibility",
+  "course": "aptitude-placement-prep",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "A low CGPA or a backlog closes some placement drives, not all of them. Many large employers print a marks line, often 60%, and a backlog rule that is different at the test stage and at joining. Some drive pages we opened allowed one uncleared backlog when you take the test, as long as it is cleared before you join. Others ask for no standing arrears at all. Read each drive's own wording, clear active backlogs first, and use skill proof such as projects and internships for the roles that do not filter on marks.",
+    "Below are real rules from employer pages we opened on 23 Dec 2026, with their dates, and what we could not confirm. Nobody can promise you a job, but you can stop wasting applications and make the ones you send stronger."
+  ],
+  "takeaways": [
+    "Active means not yet passed. Cleared means passed in a later attempt. Most rules care most about active backlogs.",
+    "Rules often have two stages: some allow one active backlog at the test, but none we saw allowed one at joining.",
+    "Convert CGPA to percentage only by your own university's rule, and use the average method the form asks for.",
+    "\"Rounding off 59.9% is not allowed\" appeared on one drive notice. A line of 60% means 60.0.",
+    "Never hide a backlog or gap on a form. Answer the question in three parts: what happened, what you did, what you can show now."
+  ],
+  "sections": [
+    {
+      "h": "Real rules from employer pages, with dates",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "These quotes are from pages we opened on 23 Dec 2026. Several are for older batches, so they show how employers write the rules, not what this year's drive will say. Always read the notice for the drive you apply to."
+        },
+        {
+          "t": "table",
+          "head": ["Employer and page", "Batch the page is for", "Exact wording", "What it means"],
+          "rows": [
+            ["TCS BPS hiring page", "2025", "\"Up to 1 pending or active backlog/arrear/ATKT is permitted at the time of appearing for the TCS interview process.\"", "One uncleared paper is allowed while you go through the process"],
+            ["Same TCS BPS page", "2025", "\"If selected, no pending backlogs/arrears/ATKT will be permitted at the time of joining TCS.\"", "It must be cleared before you join"],
+            ["Same TCS BPS page", "2025", "\"No extended education would be allowed. Candidates should have completed the course in the stipulated course duration\"", "A year back or a longer course rules you out of this drive"],
+            ["Same TCS BPS page", "2025", "\"The overall academic gap should not exceed 24 months until the highest qualification.\"", "Add every gap from school to degree. 24 months is the limit"],
+            ["Wipro Elite NTH page", "2021 and 2022", "\"60% or 6.0 CGPA or equivalent as per your university guidelines\" and \"One Backlog is allowed at the time of Assessment Stage.\" Then: \"The offer will be subject to all backlogs being clear.\"", "Same two-stage pattern: one backlog at the test, none for the offer to stand"],
+            ["Infosys Campus Recruitment Program sheet, posted on IK Gujral Punjab Technical University's site in Dec 2025", "Not stated in the sheet", "\"No active backlogs are allowed.\" and \"All percentages/CGPA should be simple average for all subjects/semesters/years\"", "A cleared backlog is not named as a problem. An active one is"],
+            ["Cognizant cybersecurity hiring notice, posted on the same university site in Mar 2025", "2025", "\"minimum 60% in X, XII, Diploma, UG & PG\", \"(rounding off 59.9% is not allowed)\" and \"with no standing arrears\"", "Each level is checked on its own. 59.9% does not count as 60%"]
+          ],
+          "caption": "Opened 23 Dec 2026. Links are in the sources at the end."
+        },
+        {
+          "t": "note",
+          "x": "What we could not confirm: we did not find a current official page that states this year's marks or backlog rule for TCS NQT, Infosys, Wipro or Cognizant. So we do not state their current cut-offs. Many websites list them without a source. The Accenture India students page we opened lists degrees, years of passing and \"0-23 months work experience\", but no marks line. That does not prove there is none, so ask the recruiter in writing if it matters to you."
+        }
+      ]
+    },
+    {
+      "h": "Active versus cleared backlogs",
+      "blocks": [
+        {
+          "t": "table",
+          "head": ["Your situation", "Common wording", "At the test or interview stage", "At joining", "What to do"],
+          "rows": [
+            ["Active backlog: a paper you have not passed yet", "\"active backlog\", \"pending arrear\", \"standing arrears\", \"ATKT\"", "Some drives allow one (TCS BPS 2025, Wipro NTH 2022). Others allow none (the Infosys and Cognizant notices above)", "Not allowed in any page we opened", "Register for the next exam now. Put the result date next to each likely joining date"],
+            ["Cleared backlog: failed once, passed later", "\"backlog history\", \"no history of arrears\"", "None of the pages above named history as a bar. Some drives may, so read the notice", "Usually checked through your marksheets", "Declare it if asked. Be ready to say when and how you cleared it"],
+            ["Year back or extended course", "\"extended education\", \"completed in the stipulated duration\"", "Barred by the TCS BPS 2025 page", "Same", "Look for drives that do not print this line, and for skill-based roles"],
+            ["Gap in education", "\"gap\", \"break in education\"", "TCS BPS 2025: total gap up to 24 months, and it must be declared. Wipro NTH 2022: up to 3 years from Class 10 to graduation", "Same", "Add up your months exactly and keep proof of what you did in the gap"]
+          ],
+          "caption": "Based only on the pages listed in the sources. Each drive can differ."
+        }
+      ]
+    },
+    {
+      "h": "Getting your percentage right",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "There is no single national formula. Your university or college decides. For example, Thiagarajar College of Engineering, Madurai, says in a certificate dated 11 Sep 2024 that CGPA is \"notionally be converted into Percentage of marks by multiplying the CGPA by a factor of 10\", for students admitted from 2001 to 2002 onwards. Other universities use other rules. Ask your exam office for the official conversion letter and keep a copy for forms."
+        },
+        {
+          "t": "p",
+          "x": "The averaging method also matters. The Infosys sheet asks for a \"simple average\" of semesters. Your marksheet CGPA may weight semesters by credits. Here is an invented student at a college that converts by multiplying by 10:"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "# Example student, invented. SGPA per semester and credits per semester.\nsgpa = [5.6, 6.0, 6.2, 6.4, 6.6, 6.9, 7.1, 7.6]\ncredits = [20, 22, 24, 24, 24, 22, 20, 12]\nsimple = sum(sgpa) / len(sgpa)\nweighted = sum(s * c for s, c in zip(sgpa, credits)) / sum(credits)\nprint(f\"Simple average of semesters: {simple:.3f}\")\nprint(f\"Credit-weighted CGPA: {weighted:.3f}\")\n# TCE-style rule: percentage = CGPA x 10\nfor name, v in ((\"simple\", simple), (\"weighted\", weighted)):\n    print(f\"{name} x 10 = {v*10:.2f}%  clears 60%? {v*10 >= 60}  clears 65%? {v*10 >= 65}\")\n# Cognizant note: 59.9 is not rounded up\nprint(\"59.9 >= 60:\", 59.9 >= 60)",
+          "caption": "Standard library only."
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "Simple average of semesters: 6.550\nCredit-weighted CGPA: 6.487\nsimple x 10 = 65.50%  clears 60%? True  clears 65%? True\nweighted x 10 = 64.87%  clears 60%? True  clears 65%? False\n59.9 >= 60: False",
+          "caption": "Real output."
+        },
+        {
+          "t": "p",
+          "x": "The same student clears a 65% line one way and misses it the other way. Do not pick the method that suits you. Use the method the form names. If it names none, use your official CGPA and your university's conversion, and write down how you worked it out in case they ask."
+        }
+      ]
+    },
+    {
+      "h": "Which doors are still open",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**Drives that allow one active backlog at the test stage.** Apply, and plan to clear it before joining. Check the exam calendar now, because a late result can cost you the offer.",
+            "**Drives with a lower marks line or none printed.** Read each notice. A missing line is not proof of no line, so ask in writing.",
+            "**Roles where people see your work first.** Internships, small paid projects, hackathons and open source give you something to show. Our guide to [off-campus placement](/guides/off-campus-placement-for-freshers/) has a weekly routine for finding these.",
+            "**Government jobs and exams.** Each notification sets its own rules on marks, age and attempts. Read the official notification, not a summary."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Never change marks, hide a backlog or leave out a gap on a form. The TCS BPS page says \"It is mandatory for students to declare gap in education, if any\". If what you write on a form does not match your marksheets, you can lose the offer."
+        }
+      ]
+    },
+    {
+      "h": "Three truthful interview answers",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Use three parts: what happened, in one line, without blaming anyone; what you did about it; what you can show now. Keep each answer under a minute. These are **Example** answers. Change every detail to your own true story."
+        },
+        {
+          "t": "copy",
+          "label": "Example: \"Why is your CGPA low?\"",
+          "x": "My CGPA is 6.4. In my first two years I did not plan my study time well and my scores were under 6. From third year I started studying on a fixed timetable and my last four semesters were all above 6.5. I also built a small inventory app in Python and SQL that my uncle's shop uses every day. I can show you the code and explain any part of it."
+        },
+        {
+          "t": "copy",
+          "label": "Example: \"Do you have any backlogs?\"",
+          "x": "I had one backlog in Engineering Mathematics in my second semester. I cleared it in the next exam. It taught me to ask for help early, and now when I find a topic hard I do practice problems every day until I can solve them on time. I have no active backlogs now."
+        },
+        {
+          "t": "copy",
+          "label": "Example: \"Why should we pick you over someone with better marks?\"",
+          "x": "My marks are not my strongest point, and I will not pretend they are. What I can show is work. In the last two months I built and put online a student attendance tracker. Twelve classmates used it for a month, and I fixed four bugs they reported. I would like to bring the same habit of finishing and fixing things to this role."
+        },
+        {
+          "t": "p",
+          "x": "If your backlog is still active, say so and give the exam date: \"I have one active backlog in Network Theory. The re-exam is in May, and I am preparing for it two hours a day.\" For more practice, see [HR interview questions for freshers](/guides/hr-interview-questions-freshers/) and [how to explain your project in an interview](/guides/explain-project-in-interview/)."
+        }
+      ]
+    },
+    {
+      "h": "A 60-day proof-of-skill plan",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "About 2 hours a day, so about 120 hours in all. If a backlog exam falls inside these 60 days, study for it first and move the plan back. Clearing an active backlog opens more drives than any project."
+        },
+        {
+          "t": "table",
+          "head": ["Days", "Goal", "Done when"],
+          "rows": [
+            ["1 to 7", "Write down every active backlog with its exam date. Pick one target role, such as software trainee, data analyst or support engineer. Set up GitHub and LinkedIn", "You have a dated list, one role and both profiles"],
+            ["8 to 28", "Build one small but complete project for that role. Do 30 minutes of timed aptitude every day", "The project runs, is online or has a short demo video, and has a README"],
+            ["29 to 45", "Make the project useful to real people, or build a second one with real data. Note what changed", "At least one real user, or one result you can measure and explain"],
+            ["46 to 55", "Rewrite your resume around the projects. Prepare your three answers and say them out loud", "A one-page resume and three recorded answers under a minute each"],
+            ["56 to 60", "Apply to drives you are eligible for and to roles that judge work first. Do two mock interviews", "Applications logged in a tracker, with follow-up dates"]
+          ],
+          "caption": "7 + 21 + 17 + 10 + 5 = 60 days, checked with a script."
+        },
+        {
+          "t": "p",
+          "x": "For project ideas, see [data analyst projects for your resume](/guides/data-analyst-projects-for-resume/) and [how to deploy a full stack project for free](/guides/deploy-full-stack-project-free/). For the resume, see [resume for freshers with no experience](/guides/resume-for-freshers-no-experience/). For the daily aptitude block, our free [aptitude practice](/practice/aptitude-placement-prep/) and [aptitude speed test](/mock-tests/aptitude-speed-test/) are enough."
+        },
+        {
+          "t": "p",
+          "x": "If you want a guided internship where your work is reviewed, you can look at [our internships](/internships/) and try the [internship readiness tool](/tools/internship-readiness/) first. You do not need a paid course or internship to follow this plan. Be wary of anyone who says they can get you placed despite your marks for a fee, and read [should you pay for an internship](/guides/should-you-pay-for-an-internship/) before you pay anyone."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can I sit for placements with an active backlog?",
+      "For some drives, yes. The TCS BPS page for the 2025 batch allowed one at the interview stage, and Wipro's Elite NTH 2022 page allowed one at the assessment. Both required it to be cleared before joining or for the offer to stand. Other notices allow none."
+    ],
+    [
+      "Does a cleared backlog stop me from getting placed?",
+      "None of the employer pages we opened named a cleared backlog as a bar. Some drives may ask for no history of arrears, so read the notice. Declare it honestly if the form asks."
+    ],
+    [
+      "Is 6.0 CGPA the same as 60%?",
+      "Only if your university's rule says so. Some colleges multiply by 10, others use a different formula. Use your university's official conversion letter."
+    ],
+    [
+      "My percentage is 59.9. Can I round it to 60?",
+      "Not where the notice says no. The Cognizant notice we opened said \"rounding off 59.9% is not allowed\". Never round up on a form unless the employer says you may."
+    ]
+  ],
+  "sources": [
+    { "title": "TCS BPS hiring for batch of 2025, eligibility, TCS (checked 23 Dec 2026)", "url": "https://tcs.com/careers/india/tcs-bps-hiring-batch-2025" },
+    { "title": "Elite National Talent Hunt 2022, Wipro (checked 23 Dec 2026)", "url": "https://wipro.jibeapply.com/elite" },
+    { "title": "Infosys Campus Recruitment Program eligibility sheet, posted by IK Gujral Punjab Technical University, Dec 2025 (checked 23 Dec 2026)", "url": "https://ptu.ac.in/wp-content/uploads/2025/12/Letter-Infosys-Off-Campus-Recruitment-Drive.pdf" },
+    { "title": "Cognizant cybersecurity campus hiring notice, posted by IK Gujral Punjab Technical University, Mar 2025 (checked 23 Dec 2026)", "url": "https://ptu.ac.in/wp-content/uploads/2025/03/Letter-regarding-Cognizant-Cybersecurity-Campus-Hiring.pdf" },
+    { "title": "Students and graduates, Accenture India careers (checked 23 Dec 2026)", "url": "https://accenture.com/in-en/careers/students-graduates" },
+    { "title": "Certificate for CGPA to percentage conversion, 11 Sep 2024, Thiagarajar College of Engineering (checked 23 Dec 2026)", "url": "https://tce.edu/sites/default/files/PDF/Certificate-for-CGPA-to-Percentage-Conversion.pdf" }
+  ],
+  "related": ["off-campus-placement-for-freshers", "resume-for-freshers-no-experience", "hr-interview-questions-freshers", "explain-project-in-interview", "should-you-pay-for-an-internship"]
+}

@@ -1,0 +1,354 @@
+{
+  "slug": "resume-for-freshers-no-experience",
+  "audience": "student",
+  "cluster": "Resume and job search",
+  "title": "Resume for freshers with no experience: format and example",
+  "seo": "Resume for Freshers With No Experience",
+  "description": "A one-page fresher resume to paste into Word, a before and after example, project bullets for CSE, ECE and BCom, and a 5-minute parsing test.",
+  "query": "resume for freshers with no experience",
+  "course": "aptitude-placement-prep",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-23",
+  "intro": [
+    "With no work experience, your projects do the job that experience would do. Keep it to one page in this order: name and contact, a two-line summary, education, projects, skills, then courses and activities. Write each project as what you built, what you built it with, and one result you can prove. Leave out anything you can't explain in an interview.",
+    "Below you get a plain-text template to paste into Word or Google Docs, a full Example resume before and after, project bullets for CSE, ECE and BCom students, a 5-minute test that shows whether software can read your file, and AI prompts that improve the wording without making things up."
+  ],
+  "takeaways": [
+    "Projects replace experience. Give each one 2 or 3 bullets with a real number.",
+    "One column, no tables, no text boxes, and contact details in the body, not the page header.",
+    "Paste your saved file into Notepad. If the text comes out jumbled, software may read it the same way.",
+    "Never list an internship, skill or certificate you don't have. Employers run background checks.",
+    "Use AI to tighten your words, with a rule that it must not add any fact."
+  ],
+  "sections": [
+    {
+      "h": "The one-page fresher format",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "One page is enough for a fresher, and the [Naukri campus guide](https://www.naukri.com/campus/career-guidance/resume-with-no-work-experience) gives the same advice. Use this order. Each section has one job."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Section",
+            "What goes in",
+            "Fresher tip"
+          ],
+          "rows": [
+            [
+              "Name and contact",
+              "Name, city, phone, email, GitHub or portfolio link",
+              "Put this in the body of the page, not in the Word header"
+            ],
+            [
+              "Summary",
+              "Two lines: degree, year, what you build, role you want",
+              "Skip \"reputed organisation\" and \"hard working\""
+            ],
+            [
+              "Education",
+              "Degree, college, years, CGPA; Class 12 and 10 marks",
+              "Write \"up to 5th semester\" if the CGPA is not final"
+            ],
+            [
+              "Projects",
+              "2 or 3 projects, each with tools, link and 2 or 3 bullets",
+              "This is your experience section. Give it the most space"
+            ],
+            [
+              "Skills",
+              "Grouped lists: languages, tools, other",
+              "Only what you can answer 3 questions on"
+            ],
+            [
+              "Courses and activities",
+              "Online courses, hackathons, clubs, teaching, volunteering",
+              "One line each, with the year"
+            ]
+          ],
+          "caption": "Order of sections for a fresher with no work experience"
+        },
+        {
+          "t": "p",
+          "x": "Leave out a photo, date of birth, father's name, religion, marital status and a declaration, unless the company's form asks for them. They take space and say nothing about your work. If you have an internship, a paid tutoring job or a family business role you really did, add an Experience section above Projects."
+        }
+      ]
+    },
+    {
+      "h": "Free template to paste into Word or Google Docs",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This is plain text, not a .docx file, so there is nothing to download and no sign-up. Copy it, paste it into a blank Word or Google Docs page, and replace everything in square brackets."
+        },
+        {
+          "t": "copy",
+          "label": "One-page fresher resume template (plain text)",
+          "x": "FULL NAME\nCity, State | Phone | Email | GitHub or portfolio link | LinkedIn link\n\nSUMMARY\nFinal-year [degree and branch] student ([batch year]) who [what you build or do, in a few words]. Looking for a [role] internship or fresher role.\n\nEDUCATION\n[Degree, branch], [College name], [City] | [Start year] to [End year] | CGPA [x.x] (up to [n]th semester)\nClass 12 ([Board]), [School name] | [Year] | [Marks]%\nClass 10 ([Board]), [School name] | [Year] | [Marks]%\n\nPROJECTS\n[Project name] | [Tools used] | [Link]\n- [Verb] [what you made] that [what it does, for whom].\n- [What you changed or added], which [result you measured, with the number].\n- [Who used or tested it, how many, for how long, or what you learned].\n\n[Project name] | [Tools used] | [Link]\n- [Verb] [what you made] that [what it does].\n- [A number you can prove: users, rows, hours saved, bugs fixed, accuracy on a test set].\n\nSKILLS\nLanguages: [only ones you can answer questions on]\nTools: [Git, Excel, Tally, VS Code, and so on]\nOther: [one or two, such as SQL queries or circuit simulation]\n\nCERTIFICATIONS AND ACTIVITIES\n- [Course name], [Platform], [Year]\n- [Role], [Event or club], [Year]: [one line on what you did]\n\nLANGUAGES\n[English, Tamil, Hindi, and so on]"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Select all and set one plain font, such as Arial or Calibri, at 10.5 to 11 point. Make the name 14 to 16 point and the headings bold.",
+            "Set the margins to about 1.5 to 2 cm so it fits one page. Don't go below 10 point to squeeze it in. Cut a line instead.",
+            "Use the bullet button for the dashes, or keep them as plain dashes. Both are fine.",
+            "Save two copies: a .docx and a PDF. Name them like `Karthik-R-Resume.pdf`, not `resume final new 2.pdf`."
+          ]
+        },
+        {
+          "t": "note",
+          "x": "Which file to upload? Do what the form asks. If it gives a choice, Roche's careers site says [PDF keeps your layout best, but .docx is read most accurately by tracking software](https://careers.roche.com/global/en/resume-parsing-faq). A one-column resume made from this template should read fine either way. Check with the test further down."
+        }
+      ]
+    },
+    {
+      "h": "Example: one resume before and after",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Karthik is an invented student, so this is an Example. The facts are the same in both versions. Only the way they are written changes."
+        },
+        {
+          "t": "copy",
+          "label": "Example: before",
+          "x": "KARTHIK R  (Example)\nObjective: To work in a reputed organisation where I can use my skills and grow along with the company.\n\nPersonal details: Father's name, date of birth, religion, marital status, full home address\n\nEducation: B.E CSE, Example College of Engineering, 7.2\n\nSkills: C, C++, Java, Python, HTML, CSS, JavaScript, React, Node, MongoDB, MySQL, Machine Learning, Deep Learning, AWS, MS Office (Expert)\n\nProjects: Library management system. Chatbot.\n\nStrengths: Hard working, quick learner, team player\n\nDeclaration: I hereby declare that the above information is true to the best of my knowledge."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "The objective could be on anyone's resume. It says nothing about Karthik.",
+            "\"7.2\" has no label, no years and no college city.",
+            "Fifteen skills, including AWS and Deep Learning, that one interview question would test. \"MS Office (Expert)\" invites a hard question.",
+            "Two project names with no tools, link or result, though they are Karthik's only proof.",
+            "\"Hard working, quick learner\" are claims. Projects should show them instead."
+          ]
+        },
+        {
+          "t": "copy",
+          "label": "Example: after",
+          "x": "KARTHIK R  (Example)\nCoimbatore, Tamil Nadu | +91 9XXXX XXXXX | karthik.r@example.com | github.com/example-karthik\n\nSUMMARY\nFinal-year BE Computer Science student (2027 batch) who builds small web apps with React, Node.js and MySQL. Looking for a software developer internship or fresher role.\n\nEDUCATION\nBE Computer Science and Engineering, Example College of Engineering, Coimbatore | 2023 to 2027 | CGPA 7.2 (up to 5th semester)\nClass 12 (State Board), Example Higher Secondary School | 2023 | 86%\nClass 10 (State Board), Example Higher Secondary School | 2021 | 91%\n\nPROJECTS\nLibrary book finder | React, Node.js, MySQL | github.com/example-karthik/book-finder\n- Built a web app that lets students search the department library by title, author or subject.\n- Added an index on the title column, which cut search time from about 2 seconds to under 0.3 seconds on 5,000 test rows.\n- Five classmates used it for a week. Fixed the 7 bugs they reported.\n\nAttendance alert script | Python, Google Sheets API | github.com/example-karthik/attendance-alert\n- Wrote a script that reads the class attendance sheet and emails students who fall below 75%.\n- Ran it for our class of 62 students for one semester.\n\nSKILLS\nLanguages: Java, Python, JavaScript, SQL\nWeb: React, Node.js, Express, HTML, CSS\nTools: Git, GitHub, VS Code, Postman\n\nCERTIFICATIONS AND ACTIVITIES\n- Online course: Programming in Java, NPTEL, 2025\n- Team member, college 24-hour hackathon, 2025: built a lost-and-found page with 3 teammates\n- Taught basic Python to 20 first-year students in a weekly club session, 2025\n\nLANGUAGES\nEnglish, Tamil"
+        },
+        {
+          "t": "p",
+          "x": "The skills list got shorter, but the page got stronger. Every skill left now appears in a project. The numbers (5,000 test rows, 7 bugs, 62 students) are the kind an interviewer can ask about, and Karthik can answer, because they are true in this example. Yours must be true too."
+        }
+      ]
+    },
+    {
+      "h": "How to write project bullets",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Use this pattern: **what you did** (a past-tense verb) + **what you made or changed** + **the result, with a number you measured**. If you have no result yet, give the size instead: how many users, rows, records, hours or tests."
+        },
+        {
+          "t": "p",
+          "x": "Every bullet below is an Example. Copy the shape, not the facts. Put in your own project and your own numbers."
+        },
+        {
+          "t": "h3",
+          "x": "CSE and IT"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Built a REST API in Flask for a canteen pre-order app with 6 endpoints and login, and wrote 15 tests with pytest.",
+            "Trained a logistic regression model on a public dataset, scored it on a held-out test set, and wrote a short note on the cases it got wrong.",
+            "Moved our group project from shared zip files to Git. Four teammates used branches and pull requests for the last 6 weeks."
+          ]
+        },
+        {
+          "t": "h3",
+          "x": "ECE and EEE"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Built a soil moisture monitor with an Arduino Uno and a capacitive sensor that switches a 5 V pump through a relay. Tested it on two plant pots for 14 days.",
+            "Designed a first-order RC low-pass filter (R = 1.6 kΩ, C = 100 nF). Calculated the cut-off at about 995 Hz and matched it in an LTspice simulation.",
+            "Team of 3, final-year project: line-following robot with two IR sensors and an L298N motor driver. Wrote the control code and tuned the motor speed."
+          ]
+        },
+        {
+          "t": "h3",
+          "x": "BCom and BBA"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Analysed 12 months of sales for a family-run medical shop in Excel. Built a pivot table that listed the 10 slowest-moving items.",
+            "Entered 3 months of sales and purchase vouchers in Tally Prime for a family-run hardware shop and matched the closing stock with the shop's register.",
+            "Built a budget sheet in Google Sheets for our college fest that tracked Rs 1.2 lakh of spending under 9 heads with SUMIF formulas."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "You must be able to explain every bullet. See [how to explain a project in an interview](/guides/explain-project-in-interview/)."
+        }
+      ]
+    },
+    {
+      "h": "Test whether software can read your resume",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "When a company uses an applicant tracking system, your file goes into it, and the system pulls the text out into fields. Greenhouse, one such system, lists what makes its [resume parsing fail](https://support.greenhouse.io/hc/en-us/articles/200989175-Unsuccessful-resume-parse): files over 2.5 MB, resumes uploaded as an image, graphics or photos, tables, headers and footers, contact details in a header, footer or text box, columns, and spaces between letters. You can't see inside each company's system, but you can run this rough test yourself."
+        },
+        {
+          "t": "copy",
+          "label": "Copy-paste parsing test",
+          "x": "THE COPY-PASTE TEST (5 minutes)\n1. Save your resume as the exact file you will upload (PDF or Word).\n2. Open it. Press Ctrl+A to select everything, then Ctrl+C to copy. On a Mac use Cmd+A and Cmd+C.\n3. Open Notepad on Windows, or TextEdit on a Mac (Format > Make Plain Text). Paste with Ctrl+V.\n4. Check each line below. Write \"yes\" or \"no\".\n   [ ] My name is the first line.\n   [ ] My email and phone number are there, whole and correct.\n   [ ] Every heading (Education, Projects, Skills) is there, in the same order as my resume.\n   [ ] Each project's bullets sit under that project's name, not under another one.\n   [ ] Dates and marks stay on the same line as the thing they belong to.\n   [ ] There are no strange symbols, empty boxes or words with spaces between the letters.\n   [ ] Nothing is missing that I can see in the original.\n5. If you could not select any text in step 2, your file is a picture, not a document. Make it again from Word or Google Docs.\n6. Any \"no\": fix the layout (see the table below), save again, and repeat the test."
+        },
+        {
+          "t": "p",
+          "x": "We ran a small version of this on 23 December 2026. We made a two-column page and a one-column page with the same words, saved both as PDF, and pulled the text out with pdftotext, a free text extractor. It is not a tracking system, but it shows the problem. In its layout mode, the two-column page came out read straight across:"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "SKILLS                  PROJECTS\nJava                    Library book finder\nPython                  Built a web app to search the library.\nSQL                     Cut search time to 0.3 seconds.\n\nCONTACT                 EDUCATION\nkarthik.r@example.com   BE CSE, 2023 to 2027",
+          "caption": "Real output of pdftotext -layout on the two-column test page"
+        },
+        {
+          "t": "p",
+          "x": "A program reading that line by line sees \"Java Library book finder\" and \"CONTACT EDUCATION\". In another mode the same tool read it in the right order. That is the point: tools differ, and you can't know which one a company uses. Roche warns that [some systems read columns straight across](https://careers.roche.com/global/en/resume-parsing-faq). One column is the safe choice."
+        },
+        {
+          "t": "table",
+          "head": [
+            "What you see after pasting",
+            "Likely cause",
+            "Fix"
+          ],
+          "rows": [
+            [
+              "Name or phone missing",
+              "They sit in the Word header or a text box",
+              "Move them into the first lines of the page"
+            ],
+            [
+              "Two sections mixed line by line",
+              "Two columns or a table",
+              "Rebuild as one column"
+            ],
+            [
+              "Nothing selects, nothing pastes",
+              "The file is a picture or a scan",
+              "Make it again from Word or Docs and save as PDF"
+            ],
+            [
+              "Letters with spaces, odd symbols",
+              "Fancy font, icons or spaced-out letters",
+              "Use Arial or Calibri, replace icons with words like \"Email:\""
+            ],
+            [
+              "Skill bars or stars vanish",
+              "They are graphics",
+              "Write the skill as text"
+            ]
+          ],
+          "caption": "Common problems in the copy-paste test and how to fix them"
+        },
+        {
+          "t": "p",
+          "x": "Passing this test does not mean a company will shortlist you. It only means your words reach the reader. Online \"ATS score out of 100\" sites are run by private companies, and their score is their own guess. No company has told you it uses that number."
+        }
+      ]
+    },
+    {
+      "h": "AI prompts that improve wording without inventing facts",
+      "blocks": [
+        {
+          "t": "note",
+          "x": "**The rule:** AI can make your sentences shorter and clearer. It must never add an internship, a skill, a tool, a number or a certificate you don't have. If it adds one, delete it. A fake line can cost you the offer after you are selected."
+        },
+        {
+          "t": "p",
+          "x": "That last point is real. Large employers in India check candidates before and after they join. In its 2025 report on background checks, [EY says 32% of the IT and ITeS candidates it flagged](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/newsroom/2025/05/ey-the-first-firewall-background-checks-as-india-inc-s-frontline-defense.pdf) had sent fake documents from companies that do not exist, or whose employer denied issuing them. Those figures are about job history, not freshers, but the lesson is the same: what you write will be checked."
+        },
+        {
+          "t": "copy",
+          "label": "Prompt 1: tighten my resume without adding anything",
+          "x": "You are helping me edit my fresher resume. Rules:\n1. Do not add any internship, job, project, skill, tool, number, award or course that is not in my text below.\n2. Do not change any number. If a bullet has no number, do not invent one. Instead, ask me a question that would help me find a real one.\n3. Keep every bullet under 25 words. Start each with a past-tense verb.\n4. Use simple English. No words like \"spearheaded\", \"synergy\" or \"passionate\".\n5. After the edited text, list every change you made and why.\n\nMy resume text:\n[paste your resume text here]"
+        },
+        {
+          "t": "copy",
+          "label": "Prompt 2: ask me questions to find real numbers",
+          "x": "Read this project description from my resume. Do not rewrite it yet.\nAsk me up to 6 short questions that would help me write better bullets: what I built, which part I did myself, which tools, who used it, and what I measured. Ask one question at a time and wait for my answer.\n\nProject: [paste the project name and your current bullets]"
+        },
+        {
+          "t": "copy",
+          "label": "Prompt 3: catch anything the AI made up",
+          "x": "Compare my original resume text and the edited version below.\nList anything in the edited version that is not supported by the original: new skills, new tools, new numbers, new job titles, or claims that sound bigger than what I wrote. Quote each one.\n\nOriginal:\n[paste original]\n\nEdited:\n[paste edited]"
+        },
+        {
+          "t": "p",
+          "x": "Run Prompt 3 in a new chat after every edit. AI tools often add words like \"improved performance by 40%\" that look harmless and are not true. Read the final version aloud and ask: can I explain this line for two minutes?"
+        }
+      ]
+    },
+    {
+      "h": "Do you need to pay for a resume?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "No. Word or Google Docs and the template above are enough. Paid resume writers and paid templates can't give you the one thing a fresher resume needs, which is a finished project. Spend that time building one."
+        },
+        {
+          "t": "p",
+          "x": "If you have no project yet, start one small project this week and finish it. Our [internship readiness check](/tools/internship-readiness/) shows which gaps to close first. When your resume is ready, use it with a short, specific [cold email for an internship](/guides/cold-email-for-internship/), and prepare your [self-introduction](/guides/self-introduction-for-freshers/) for the first interview question."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Should a fresher resume be one page?",
+      "Yes. With no work experience, one page holds your education, two or three projects and your skills. If it spills over, cut weak lines rather than shrinking the font."
+    ],
+    [
+      "Should I write my CGPA if it is low?",
+      "If the company asks for a cutoff, you have to give it truthfully. Put it in the education line and let your projects carry the page. Our guide on [low CGPA and backlogs](/guides/low-cgpa-backlog-placement/) covers which doors stay open."
+    ],
+    [
+      "Can I list online course certificates?",
+      "Yes, one line each with the platform and year, under Courses and activities. A course is not a project. If you built something during the course, list that under Projects."
+    ],
+    [
+      "Should I upload PDF or Word?",
+      "Follow what the form asks. If you can choose, a one-column PDF made from Word or Docs usually works. Run the copy-paste test on the exact file before you upload it."
+    ],
+    [
+      "Is a college mini project good enough?",
+      "Yes, if you can explain it and it has one real result. Say which part you did yourself. A small finished project beats a big unfinished one."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Unsuccessful resume parse, Greenhouse Support (checked 23 Dec 2026)",
+      "url": "https://support.greenhouse.io/hc/en-us/articles/200989175-Unsuccessful-resume-parse"
+    },
+    {
+      "title": "Resume Parsing FAQ, Roche Careers (checked 23 Dec 2026)",
+      "url": "https://careers.roche.com/global/en/resume-parsing-faq"
+    },
+    {
+      "title": "The first firewall: Background checks as India Inc's frontline defense, EY India, 2025 (checked 23 Dec 2026)",
+      "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/newsroom/2025/05/ey-the-first-firewall-background-checks-as-india-inc-s-frontline-defense.pdf"
+    },
+    {
+      "title": "Resume with no work experience, Naukri Campus (checked 23 Dec 2026)",
+      "url": "https://www.naukri.com/campus/career-guidance/resume-with-no-work-experience"
+    }
+  ],
+  "related": [
+    "explain-project-in-interview",
+    "self-introduction-for-freshers",
+    "cold-email-for-internship",
+    "low-cgpa-backlog-placement",
+    "data-analyst-projects-for-resume"
+  ]
+}
