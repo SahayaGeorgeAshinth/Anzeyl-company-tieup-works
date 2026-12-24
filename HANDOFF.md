@@ -6,6 +6,13 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
+- **Batch 4 of the student articles has started, 24 Dec 2026 (11:35 UTC, 17:05 IST), the cloud Claude (Duet), branch `claude-cloud`.** George's request.
+  Claude Code on the Mac: do not write or edit these eight.
+  - **Goal:** `free-government-ai-courses`, `will-ai-replace-software-engineers-india`, `machine-learning-projects-for-beginners`,
+    `rag-project-for-beginners`, `ai-agent-project-for-beginners`, `learn-coding-with-ai`, `maths-for-machine-learning`, `git-and-github-for-beginners`,
+    same steps as batch 3, in a new pull request to `main`. No merge, no deploy, no batch 5.
+  - **Next step:** 4 writer agents (2 articles each) save to `content/drafts/`, then 4 different checker agents.
+
 - **PR 23 (batch 3) merged into main as 25617cb, 24 Dec 2026 (10:50 UTC, 16:20 IST), Claude Code on the Mac, branch `claude-code`.** George said yes to this
   pull request here. Tested first on its exact head c7c74be in separate copies: 169 API and 94 web tests, lint, both builds, wording check, all pass.
   The first 20 in the release order are unchanged. No open pull requests. Nothing deployed. Duet writes the next batch when George asks for it.
