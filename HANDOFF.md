@@ -6,8 +6,17 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
+- **Temporary Hostinger copy, 23 Dec 2026 (16:15 UTC, 21:45 IST), Claude Code on the Mac.** George asked for it. **Live** and checked:
+  https://awake-magenta-marten-74.hostingersite.com/ (noindex), in the client's new Hostinger account (Premium, expires 23 Jan 2027).
+  - Built from `origin/pages-preview` (main ab5a3aa) with `scripts/pages-preview.py`, `BASE = ""` and `NEXT_PUBLIC_SITE_URL` set to that address.
+    Same limits as the Pages copy: the enquiry form opens WhatsApp; accounts, dashboards and scored tests are off.
+  - In `web/out/.htaccess` the `X-Origin-Verify` condition and its 403 rule were removed (they block every page without CloudFront), the HSTS header was
+    removed, and `X-Robots-Tag: noindex, nofollow` was added. `robots.txt` has no sitemap line. None of this is in the repo's source.
+  - To update: zip the contents of `web/out`, upload to `public_html`, then "Extract to > Here, replacing existing files" (plain "Here" makes a subfolder).
+  - The duplicate folder and the zip from the first upload were deleted with George's yes. `default.php` is Hostinger's own placeholder.
+
 - **Second review, 23 Dec 2026 (15:35 UTC, 21:05 IST), Claude Code on the Mac, branch `claude-code`:** four reviewers and four separate fixers went over
-  the API, forms, learning pages and interface, on top of PR 21. The fixes are in a new pull request to `main`. 169 API and 94 web tests, lint, both builds,
+  the API, forms, learning pages and interface, on top of PR 21. The fixes are PR 22, **merged** as ab5a3aa. 169 API and 94 web tests, lint, both builds,
   the wording check and `npm audit` pass. Not run: Terraform (CI does fmt and validate), a real AWS account, Safari, Firefox, a real phone.
   - **Before the DNS move:** find out who hosts Anzeyl's mailboxes and copy the CNAME records too (docs/DEPLOY.md Part 3). Read the plan for the DKIM record.
   - **Left for the content writer:** an article added after the release queue has run out goes live at once with an early date. Fix idea: an optional
@@ -130,12 +139,12 @@ Two Claude sessions were editing this folder on `claude-code` at the same time. 
   smoother motion. `scripts/pages-preview.py` there adapts and checks the build: no accounts or scored tests, and the enquiry form opens WhatsApp.
   **Live** since 23 Dec 2026 and checked: https://sahayageorgeashinth.github.io/Anzeyl-company-tieup-works/ (noindex). George approved adding
   `pages-preview` to the branches the `github-pages` environment allows. To update it: merge main or `claude-code` into `pages-preview` and push.
-  Last update: 4dd9187, 23 Dec 2026, from main 5643ea9, with that day's launch set of 20 articles. The private preview matches it.
+  Last update: 01349a9, 23 Dec 2026, from main ab5a3aa (bug fixes from PRs 21 and 22; same 20 articles). The private preview matches it.
   Both show the first 20 in `content/release.json`, so they fall behind whenever that order changes. Ask George before updating the public one.
 - **Smoother motion** (23 Dec 2026, George's request) is now on `claude-code` too, in PR 16. Sections fade in once instead of moving with
   the scroll, there is no blur, and animations stop when out of view. Fonts load through `next/font` in `layout.tsx`: use `var(--font-display)`
   and `var(--font-body)` in CSS, never the font names. The rupee sign is in the two `-ext` files.
-- **Merged on 23 Dec 2026:** PRs 16, 17, 18 and 19. George approves each batch of articles separately.
+- **Merged on 23 Dec 2026:** PRs 16 to 22. The second review's fixes are PR 22, merged as ab5a3aa on George's yes. George approves each batch of articles separately.
 - **Docs.** `docs/DEPLOY.md` rewritten for AWS only, with no real domain in it. New `docs/dark-pattern-check.md`, which a named person must sign.
   The Claude Doc copy of the deploy guide is out of date.
 
