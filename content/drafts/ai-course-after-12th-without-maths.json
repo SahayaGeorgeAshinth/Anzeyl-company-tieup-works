@@ -1,0 +1,533 @@
+{
+  "slug": "ai-course-after-12th-without-maths",
+  "audience": "student",
+  "cluster": "AI careers and learning paths",
+  "title": "AI courses after 12th without maths: which routes are open?",
+  "seo": "AI Course After 12th Without Maths: Open Routes",
+  "description": "What official pages say about maths for BCA, BSc, BCom, BTech, diploma and online routes, a route chooser by stream, and 10 questions for parents.",
+  "query": "ai course after 12th without maths",
+  "course": "ai-machine-learning",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-24",
+  "intro": [
+    "Yes, you can study AI after Class 12 without maths, but not by every route. Many BCA courses, some commerce and arts degrees, and the IIT Madras online degree in data science do not ask for Class 12 maths. BTech counselling and many BSc courses in AI or data science do. The rule belongs to each university, and it can differ even between two courses on the same campus.",
+    "There is a second half to the answer. No maths at the gate does not mean no maths in the course. Several of these degrees teach maths or statistics from the first year. This guide shows what official pages said when we opened them on 24 December 2026, which jobs need how much maths, how to choose a route, and what a parent should ask before paying."
+  ],
+  "takeaways": [
+    "BTech in AI: plan on Class 12 maths, physics and chemistry. Vocational stream students should check their own rule.",
+    "BCA: often open to any stream, but some universities ask for maths, computer science or a bridge course.",
+    "IIT Madras BS in Data Science: any stream after Class 12, with maths expected only at Class 10 level. The entry exam does test maths.",
+    "A short AI course is not a degree. It can add a skill, but it can't replace the degree a job or a master's course asks for.",
+    "Read the eligibility line on the university's own page, for your year, before you pay an application fee."
+  ],
+  "sections": [
+    {
+      "h": "What 12 official pages say about maths",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "These are samples to show how the rule changes, not a ranking or a recommendation. \"Year\" is the admission year printed on the page. Pages for 2027 may still change."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Course",
+            "Year on the page",
+            "What it says about maths",
+            "Without Class 12 maths"
+          ],
+          "rows": [
+            [
+              "[BCA, Christ University, Bangalore Central](https://christuniversity.in/courses/NTc2)",
+              "2027",
+              "\"A pass at the +2 level\". No subject named",
+              "Open"
+            ],
+            [
+              "[BCA, Presidency University](https://presidencyuniversity.in/uploads/images/6948fb1f622c01766390559.pdf)",
+              "2026-27",
+              "10+2 with at least 40%. No subject named for BCA",
+              "Open"
+            ],
+            [
+              "[BCA, BSc Computer Science, Data Science, and AI and ML, Periyar University rules](https://www.periyaruniversity.ac.in/Documents/2026/CDC/ug.pdf)",
+              "2026-27",
+              "Maths, or a subject such as computer science, business maths or statistics plus a maths bridge course of at least 15 days",
+              "Open only with one of those subjects"
+            ],
+            [
+              "[Two BCA courses, Babu Banarasi Das University, CUET list](https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512281464292676.pdf)",
+              "2026",
+              "BCA: maths compulsory. BCA (Data Science and AI): 50% in 10+2, no subject named",
+              "Closed for one, open for the other"
+            ],
+            [
+              "[BSc AI and ML, Kristu Jayanti](https://kristujayanti.edu.in/academics/College-Arts-Science-Commerce/Faculty-Sciences/department-cs-ug/BSc-Artificial-Intelligence-Machine-Learning.php)",
+              "Not stated",
+              "10+2 \"in Science and Mathematics\"",
+              "Closed"
+            ],
+            [
+              "[BCom Business Analytics, Manipal, Bengaluru](https://www.manipal.edu/academics/programs/bcom-business-analytics-micfe-bengaluru)",
+              "2026",
+              "10+2 with 60%. No subject named",
+              "Open"
+            ],
+            [
+              "[BA Economics, Christ University, Yeshwanthpur](https://christuniversity.in//courses/NTQ0)",
+              "2027",
+              "55% \"in any stream\"",
+              "Open"
+            ],
+            [
+              "[BA (Hons) Economics, University of Delhi](https://admission.uod.ac.in/userfiles/downloads/2026/17052026_Updated_FAQsUG%202026-final.pdf)",
+              "2026",
+              "You must take maths in CUET",
+              "Closed"
+            ],
+            [
+              "[Online BCA, IGNOU](https://ignou-evbab.samarth.edu.in/ignou-evbab/PI_BCAOL.pdf)",
+              "Not stated",
+              "\"10+2 or its equivalent\"",
+              "Open"
+            ],
+            [
+              "[Online BCA, Amity Online](https://amityonline.com/bachelor-of-computer-applications-online.md)",
+              "July 2026",
+              "The eligibility list says 10+2. The FAQ on the same page says 10+2 with Mathematics",
+              "Ask in writing"
+            ],
+            [
+              "[BS Data Science, IIT Madras](https://study.iitm.ac.in/ds/admissions.html)",
+              "January 2027 term",
+              "Maths and English expected in Class 10. Any stream",
+              "Open"
+            ],
+            [
+              "[Diploma, direct second year, Kerala](https://le.polyadmission.org/files/prospectus-le-2026-en.pdf)",
+              "2026-27",
+              "12th with maths and physics",
+              "Closed"
+            ]
+          ],
+          "caption": "Official pages opened on 24 Dec 2026. Some opened as copies stored a day or more earlier"
+        },
+        {
+          "t": "p",
+          "x": "For BE and BTech, we read the [2026 admission procedure posted by an engineering college in Coimbatore](https://srec.ac.in/themes/frontend/document/Admission-Procedure-2026.pdf) for Tamil Nadu counselling. It uses the average of maths, physics and chemistry, with a minimum of 45% for the general category and 40% for the reserved groups it lists. Maths carries 100 of the 200 ranking marks. Students from the vocational stream have a separate rule, where the related subject can be maths, physics or chemistry."
+        },
+        {
+          "t": "p",
+          "x": "Two lessons from the table. The same degree name can have opposite rules, as the two economics rows show. And one page can disagree with itself, so save a copy of the line that applies to you."
+        }
+      ]
+    },
+    {
+      "h": "The AICTE rule, and what it does not say",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "You may read online that \"AICTE has removed maths for BCA\". What we could open is narrower than that."
+        },
+        {
+          "t": "p",
+          "x": "An [AICTE circular dated 24 September 2025](https://cs.uok.edu.in/Files/79755f07-9550-4aeb-bd6f-5d802d56b46d/Custom/Circular_AICTE%2024-9-2025.pdf), posted by the University of Kashmir, sets the rule for the five-year integrated BCA-MCA from 2026-27. It allows a pass in 10+2 with eligibility \"as per the affiliating University admission policy\", and says the university must then offer bridge courses such as mathematics. Or a student can enter with mathematics, statistics or accountancy at 45%, or 40% for reserved categories."
+        },
+        {
+          "t": "p",
+          "x": "So for that course, the university decides. The circular does not cover the ordinary three or four-year BCA, or BTech. AICTE's own site blocked us from opening its handbook from outside India, so we can't quote its BTech rule here. Check it on the AICTE site, and then check your state's counselling brochure, because that is what decides your seat."
+        },
+        {
+          "t": "p",
+          "x": "Rules also move. In December 2026, [Careers360 reported](https://news.careers360.com/delhi-university-admissions-2027-ug-pg-eligibility-criteria-change-cuet-maths-compulsory-bcom-economics-btech-mtech-law-ec-meeting) that the University of Delhi will make maths compulsory for BCom (Hons) from 2027-28. For 2026, the university's own FAQ let students use accountancy instead."
+        }
+      ]
+    },
+    {
+      "h": "Choose your route by stream",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "You studied",
+            "Routes to look at first",
+            "Usually closed",
+            "Do this now"
+          ],
+          "rows": [
+            [
+              "Commerce with business maths, statistics or computer science",
+              "BCA, BCom or BBA with analytics, IIT Madras BS",
+              "BTech, BSc courses that ask for science and maths",
+              "Ask if your subject counts in place of maths"
+            ],
+            [
+              "Commerce without any of these",
+              "BCA that takes any stream, BCom with analytics, IIT Madras BS",
+              "The same, plus courses that ask for one of those subjects",
+              "Revise Class 10 maths for 20 minutes a day"
+            ],
+            [
+              "Arts or humanities",
+              "BCA that takes any stream, BA with data papers, IIT Madras BS",
+              "BTech, most BSc in AI",
+              "Learn spreadsheets first, then Python"
+            ],
+            [
+              "Science with biology, no maths",
+              "BCA that takes any stream, IIT Madras BS, or a life science degree with data skills added later",
+              "BTech in AI, BSc courses that ask for maths",
+              "Ask each BSc if any bridge course is allowed"
+            ],
+            [
+              "You really want BTech or a maths-based BSc",
+              "Add maths first, then apply a year later",
+              "None, if the university accepts it",
+              "Read the next paragraph before you decide"
+            ]
+          ],
+          "caption": "A guide to where to look, not a promise of admission"
+        },
+        {
+          "t": "p",
+          "x": "If you want to add maths later, NIOS lets a student who passed Class 12 from another board [take part admission in up to four subjects](https://rcjaipur.nios.ac.in/faqs.html). You get a marksheet for those subjects, not a new certificate. Before you spend a year on it, ask the university or counselling office in writing if it accepts maths passed this way."
+        }
+      ]
+    },
+    {
+      "h": "Choose by time and budget",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Time",
+            "Route",
+            "Cost we could check",
+            "What you hold at the end"
+          ],
+          "rows": [
+            [
+              "About 4 hours",
+              "[YUVA AI for All](https://pib.gov.in/PressReleasePage.aspx?PRID=2214120), a government course that needs no technical background",
+              "Free",
+              "A certificate of completion. A good test of interest"
+            ],
+            [
+              "Weeks to months",
+              "Short courses from institutes and websites",
+              "Varies, so ask for the full fee in writing",
+              "A certificate, not a degree"
+            ],
+            [
+              "1 to 3 years",
+              "[IIT Madras foundation level](https://study.iitm.ac.in/ds/academics.html)",
+              "₹48,000 for the level",
+              "A foundation certificate, and the option to continue"
+            ],
+            [
+              "3 years or more",
+              "IGNOU BCA. [Its May 2026 guide](https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA_NEW-May-2026.pdf) lists the fee",
+              "₹8,300 a semester, so ₹49,800 for six, plus registration and development fees",
+              "A bachelor's degree"
+            ],
+            [
+              "Up to 8 years",
+              "[IIT Madras BSc or BS](https://study.iitm.ac.in/ds/academics.html)",
+              "₹2,86,000 to ₹3,10,000 for the BSc, ₹3,86,000 to ₹4,50,000 for the BS",
+              "A degree. You can also stop at a diploma"
+            ],
+            [
+              "3 years",
+              "Private campus BCA, for example Christ University for 2027",
+              "₹2,01,000 a year for students from outside Karnataka, so ₹6,03,000 for three years before hostel and other charges",
+              "A bachelor's degree"
+            ]
+          ],
+          "caption": "Fees from official pages opened on 24 Dec 2026. Check again before you pay"
+        },
+        {
+          "t": "p",
+          "x": "**If money is tight:** a low-cost BCA with steady self-study is a sound choice. **If time is tight:** don't skip the degree for a short course at 18 unless your family has thought it through, because many job forms ask for one and a master's course needs one. A short course fits best beside a degree."
+        }
+      ]
+    },
+    {
+      "h": "How much maths each AI job really needs",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Not all work in AI uses the same maths. This table is our own guide, not an official standard."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Role",
+            "Maths you use",
+            "Can you start without Class 12 maths?"
+          ],
+          "rows": [
+            [
+              "Data labelling, AI content checking",
+              "Counting and percentages",
+              "Yes"
+            ],
+            [
+              "AI tools in marketing, office work or support",
+              "Percentages, averages, reading a chart",
+              "Yes"
+            ],
+            [
+              "App developer who uses AI through an API",
+              "Logic, percentages, simple scoring",
+              "Yes. Coding is the harder part"
+            ],
+            [
+              "Data analyst",
+              "Averages, spread, ratios, basic probability, reading graphs",
+              "Yes, if you learn statistics during the degree"
+            ],
+            [
+              "Machine learning engineer",
+              "Statistics, probability, matrices, the idea of slope",
+              "Hard, but possible if you study it properly in college"
+            ],
+            [
+              "Research scientist who invents models",
+              "Calculus, linear algebra and probability in depth",
+              "No. Take a maths-based degree"
+            ]
+          ],
+          "caption": "Maths used at work, by role"
+        },
+        {
+          "t": "p",
+          "x": "College maths comes before job maths. IGNOU's online BCA has a mathematics paper in the first semester, then discrete mathematics and statistics. IIT Madras has two maths and two statistics courses in its foundation level, and its qualifier exam covers the first of each. A later door can also need maths: [IGNOU's prospectus](https://www.ignou.ac.in/viewFile/services/common_prospectus/Common-Prospectus.pdf) lets BCA graduates into its MCA, but asks BA, BCom and BSc graduates for maths at 10+2 or in the degree."
+        }
+      ]
+    },
+    {
+      "h": "A 10-minute maths check",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Try these on paper before you choose. They are Class 10 level or just above, and they are the ideas that come back in a first statistics or AI paper."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "A program sorts 24 photos and gets 18 right. What percentage is correct?",
+            "Marks are 12, 15, 9, 20 and 14. What is the average?",
+            "Sales rise from 40 to 50 boxes. What is the percentage rise?",
+            "Five deliveries took 3, 4, 4, 5 and 34 days. Find the average and the middle value. Which one describes a normal delivery better?",
+            "If y = 4x + 20, what is y when x is 3?",
+            "Of 100 messages, 30 mention \"refund\", and 6 of those 30 are spam. If a message mentions refund, what is the chance it is spam?"
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**Answers:** 1) 75%. 2) 14. 3) 25%. 4) Average 10, middle value 4. The middle value is better, because one very late parcel pulls the average up. 5) 32. 6) 6 out of 30, or 20%."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**5 or 6 right:** maths is not your barrier. Any open route above is reasonable.",
+            "**3 or 4 right:** choose an open route, and revise percentages, averages and graphs before the first semester.",
+            "**0 to 2 right:** spend a month on Class 10 maths first, then try again. If you still dislike it, look at roles in the first two rows of the job table."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "This is a rough guide we wrote, not a tested exam. It can't tell you what you are able to learn."
+        }
+      ]
+    },
+    {
+      "h": "10 questions parents should ask any institute",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Ask by email, so that the answers are in writing. These work for a college, an online university or a training centre."
+        },
+        {
+          "t": "copy",
+          "label": "10 questions to send before you pay",
+          "x": "1. Is this a degree, a diploma or a certificate? Whose name is printed on it?\n2. Which university awards the degree, and is it recognised for this course, in this mode, for this year?\n3. Is Class 12 maths needed? Please send the link to the rule for this admission year.\n4. If my child has no maths, is there a bridge course? How long is it, what does it cost, and must it be passed?\n5. Which maths and statistics papers are in the course, and in which semester?\n6. What is the total cost until the end, with exam, lab, registration, hostel and tax?\n7. What is the refund rule if we leave after one week, one month or one semester?\n8. Who teaches the AI subjects, and can we sit in on one class before paying?\n9. Last year, how many students joined, how many finished, and how many got jobs? What counts as a job?\n10. Can we see two projects by past students and speak to those students?"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "A good answer",
+            "Be careful if"
+          ],
+          "rows": [
+            [
+              "1 and 2",
+              "A named university you can look up",
+              "\"Equal to a degree\" with no university name"
+            ],
+            [
+              "3 and 4",
+              "A link to an official page with the year",
+              "\"Don't worry about eligibility, pay first\""
+            ],
+            [
+              "6 and 7",
+              "One total and a written refund rule",
+              "A discount that ends today"
+            ],
+            [
+              "9 and 10",
+              "Counts, a definition and real people",
+              "A percentage with no number of students behind it"
+            ]
+          ],
+          "caption": "How to read the replies"
+        },
+        {
+          "t": "p",
+          "x": "For question 2, the [UGC's FAQ](https://www.ugc.gov.in/Home/faq) says a statutory university can award a degree specified under Section 22 of the UGC Act. For distance courses, it says the student must confirm the institution's status for the session of admission, and that last year's status does not cover the next session. If the institute talks about placements, use our [campus placement plan](/guides/campus-placement-preparation-plan/) to see what a student still has to do alone."
+        },
+        {
+          "t": "p",
+          "x": "Ask us the same ten questions about any course we offer. If you want a degree, a training company like ours is not the place to get one."
+        }
+      ]
+    },
+    {
+      "h": "What to do this month",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Do the free government course. It takes one evening and shows whether the subject interests you.",
+            "Write your Class 12 subjects and marks on one page. List five courses, with the eligibility line and link for each.",
+            "Cross out every course where the rule needs a subject you don't have, unless it names a bridge course.",
+            "Send the ten questions to the two you like most.",
+            "Start a little Python while you wait. Our [short list for beginners](/guides/python-for-machine-learning/) shows what to learn and what to skip."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "To see where these routes can lead, read [AI jobs for freshers](/guides/ai-jobs-for-freshers/), which counts what 35 real listings asked for."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can I do BTech in AI without maths in 12th?",
+      "Plan on no if you are in the academic stream. The Tamil Nadu counselling rule we read uses the average of maths, physics and chemistry. Check your own state's brochure, because rules differ, and look at BCA or an online degree as the open routes."
+    ],
+    [
+      "Is BCA in AI possible for commerce students?",
+      "Often yes. Several BCA pages we opened accept any stream. Others ask for maths or a subject such as computer science or business maths, so check the exact course."
+    ],
+    [
+      "Can arts students study AI?",
+      "Yes, through a BCA that accepts any stream, a BA with data papers, or the IIT Madras BS. Expect to learn maths and statistics in the first year."
+    ],
+    [
+      "Is a six-month AI course enough to get a job?",
+      "No course can promise that. A short course can help you build a project, but many employers also ask for a degree. Treat it as an addition."
+    ],
+    [
+      "Can I do AI without coding as well as without maths?",
+      "You can use AI tools in marketing, teaching, support or office work without either. To build or test AI systems you need to code."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Revised circular, eligibility for Integrated BCA-MCA and BBA-MBA, AICTE, 24 Sep 2025, copy posted by the University of Kashmir (checked 24 Dec 2026)",
+      "url": "https://cs.uok.edu.in/Files/79755f07-9550-4aeb-bd6f-5d802d56b46d/Custom/Circular_AICTE%2024-9-2025.pdf"
+    },
+    {
+      "title": "Bachelor of Computer Applications, Bangalore Central Campus, Christ University, 2027 admissions (checked 24 Dec 2026)",
+      "url": "https://christuniversity.in/courses/NTc2"
+    },
+    {
+      "title": "Bachelor of Arts (Economics), Yeshwanthpur Campus, Christ University, 2027 admissions (checked 24 Dec 2026)",
+      "url": "https://christuniversity.in//courses/NTQ0"
+    },
+    {
+      "title": "Presidency School of Information Science, admissions 2026-27, Presidency University (checked 24 Dec 2026)",
+      "url": "https://presidencyuniversity.in/uploads/images/6948fb1f622c01766390559.pdf"
+    },
+    {
+      "title": "Eligibility Condition for Admission to UG Programmes 2026-27, Periyar University (checked 24 Dec 2026)",
+      "url": "https://www.periyaruniversity.ac.in/Documents/2026/CDC/ug.pdf"
+    },
+    {
+      "title": "CUET (UG) 2026 programme list, Babu Banarasi Das University (checked 24 Dec 2026)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512281464292676.pdf"
+    },
+    {
+      "title": "BSc Artificial Intelligence and Machine Learning, Kristu Jayanti, no year on the page, stored copy (checked 24 Dec 2026)",
+      "url": "https://kristujayanti.edu.in/academics/College-Arts-Science-Commerce/Faculty-Sciences/department-cs-ug/BSc-Artificial-Intelligence-Machine-Learning.php"
+    },
+    {
+      "title": "BCom Business Analytics, Bengaluru, Manipal Academy of Higher Education, 2026 admissions (checked 24 Dec 2026)",
+      "url": "https://www.manipal.edu/academics/programs/bcom-business-analytics-micfe-bengaluru"
+    },
+    {
+      "title": "UG admission FAQs 2026, University of Delhi, 17 May 2026 (checked 24 Dec 2026)",
+      "url": "https://admission.uod.ac.in/userfiles/downloads/2026/17052026_Updated_FAQsUG%202026-final.pdf"
+    },
+    {
+      "title": "DU admissions 2027 eligibility changes, Careers360, stored copy from 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://news.careers360.com/delhi-university-admissions-2027-ug-pg-eligibility-criteria-change-cuet-maths-compulsory-bcom-economics-btech-mtech-law-ec-meeting"
+    },
+    {
+      "title": "BCAOL Bachelor of Computer Applications, IGNOU, no year on the page (checked 24 Dec 2026)",
+      "url": "https://ignou-evbab.samarth.edu.in/ignou-evbab/PI_BCAOL.pdf"
+    },
+    {
+      "title": "BCA programme guide, May 2026, IGNOU, stored copy from 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA_NEW-May-2026.pdf"
+    },
+    {
+      "title": "Common Prospectus, July 2025 edition, IGNOU, stored copy from 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://www.ignou.ac.in/viewFile/services/common_prospectus/Common-Prospectus.pdf"
+    },
+    {
+      "title": "Online BCA, Amity Online, July 2026 intake (checked 24 Dec 2026)",
+      "url": "https://amityonline.com/bachelor-of-computer-applications-online.md"
+    },
+    {
+      "title": "Admissions, BS in Data Science and Applications, IIT Madras, stored copy from 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://study.iitm.ac.in/ds/admissions.html"
+    },
+    {
+      "title": "Academics and fees, BS in Data Science and Applications, IIT Madras, stored copy from 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://study.iitm.ac.in/ds/academics.html"
+    },
+    {
+      "title": "Prospectus, Lateral Entry to Diploma 2026-27, Kerala, stored copy (checked 24 Dec 2026)",
+      "url": "https://le.polyadmission.org/files/prospectus-le-2026-en.pdf"
+    },
+    {
+      "title": "Admission Procedure 2026 for BE and BTech, Sri Ramakrishna Engineering College (checked 24 Dec 2026)",
+      "url": "https://srec.ac.in/themes/frontend/document/Admission-Procedure-2026.pdf"
+    },
+    {
+      "title": "FAQs, NIOS Regional Centre Jaipur (checked 24 Dec 2026)",
+      "url": "https://rcjaipur.nios.ac.in/faqs.html"
+    },
+    {
+      "title": "YUVA AI for All, Press Information Bureau, 13 Jan 2026 (checked 24 Dec 2026)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2214120"
+    },
+    {
+      "title": "FAQ, University Grants Commission (checked 24 Dec 2026)",
+      "url": "https://www.ugc.gov.in/Home/faq"
+    }
+  ],
+  "related": [
+    "ai-jobs-for-freshers",
+    "python-for-machine-learning",
+    "learn-machine-learning-from-scratch",
+    "how-to-become-a-data-analyst"
+  ]
+}

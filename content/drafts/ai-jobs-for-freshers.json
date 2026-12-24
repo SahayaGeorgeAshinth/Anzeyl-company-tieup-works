@@ -1,0 +1,433 @@
+{
+  "slug": "ai-jobs-for-freshers",
+  "audience": "student",
+  "cluster": "AI careers and learning paths",
+  "title": "AI jobs for freshers in India: roles, skills and proof",
+  "seo": "AI Jobs for Freshers in India: Roles and Skills",
+  "description": "We opened 35 fresher AI listings on 24 Dec 2026 and counted what they ask. Plus a role map, one proof project per role, and prompt engineer jobs.",
+  "query": "ai jobs for freshers",
+  "course": "ai-machine-learning",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-24",
+  "intro": [
+    "Yes, there are AI jobs open to freshers in India. On 24 December 2026 we opened 35 fresher listings on one job site and found four main kinds of work: building apps on top of language models, training and testing models, labelling data, and teaching AI in schools. Python was the skill named most often, in 19 of 31 different jobs. Twelve of the 31 mentioned your own projects.",
+    "The label \"no experience required\" was not always true, and two jobs with AI in the title had no AI work in them. So read the job description, not the title. Below are the count and how it was done, a role map with one proof project for each role, and an honest look at \"prompt engineer\"."
+  ],
+  "takeaways": [
+    "Learn Python first. It was named in 19 of the 31 different jobs we read, far ahead of anything else.",
+    "About a third of the jobs were building apps on language models. Slightly fewer were training and testing models.",
+    "One small finished project that you can explain helps with most of these roles.",
+    "\"Prompt engineer\" exists as a title, but both listings we read asked for more than writing prompts.",
+    "This is a small count from one site on one day. It shows what adverts ask, not who gets hired."
+  ],
+  "sections": [
+    {
+      "h": "What 35 real listings asked for",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Here is what the jobs were, sorted by the work in the description and not by the title."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Kind of work",
+            "Different jobs",
+            "What the description said"
+          ],
+          "rows": [
+            [
+              "Apps built on language models",
+              "10",
+              "Chatbots, document question-answering, AI agents, connecting model APIs to a website or backend"
+            ],
+            [
+              "Training and testing models",
+              "9",
+              "Cleaning data, training a model in Python, checking results with metrics"
+            ],
+            [
+              "Data for training AI",
+              "3",
+              "Typing out and labelling handwritten text, recording robot data, collecting photos with consent"
+            ],
+            [
+              "Teaching AI and robotics in schools",
+              "2",
+              "Running sessions, Arduino and sensors, helping students with projects"
+            ],
+            [
+              "AI automation and operations",
+              "2",
+              "No-code workflows, templates, trackers, scheduled messages"
+            ],
+            [
+              "Cloud and connected devices",
+              "2",
+              "AWS and Docker, sensors, putting models into use"
+            ],
+            [
+              "Design with AI tools",
+              "1",
+              "Engineering drawing and design systems"
+            ],
+            [
+              "AI in the title, no AI in the work",
+              "2",
+              "Microsoft 365 support, and assembling injection moulding machines"
+            ]
+          ],
+          "caption": "31 different jobs from 35 listings opened on 24 Dec 2026"
+        },
+        {
+          "t": "p",
+          "x": "And here are the skills named."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Named in the listing",
+            "Jobs out of 31"
+          ],
+          "rows": [
+            [
+              "Python",
+              "19"
+            ],
+            [
+              "Your own projects, as a must or a plus",
+              "12"
+            ],
+            [
+              "Language models or generative AI tools",
+              "10"
+            ],
+            [
+              "Git or GitHub",
+              "7"
+            ],
+            [
+              "Prompt engineering, as one skill among others",
+              "6"
+            ],
+            [
+              "Excel or MS Office",
+              "6"
+            ],
+            [
+              "SQL or a named database",
+              "5"
+            ],
+            [
+              "Cloud, such as AWS",
+              "4"
+            ],
+            [
+              "Docker",
+              "4"
+            ],
+            [
+              "A model library: scikit-learn, PyTorch or TensorFlow",
+              "2"
+            ]
+          ],
+          "caption": "Smallest counts possible: some pages hide part of their skill list"
+        }
+      ]
+    },
+    {
+      "h": "How we counted, and what this cannot show",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "**Where:** the [artificial intelligence page for fresher jobs on Internshala](https://internshala.com/fresher-jobs/artificial-intelligence-ai-jobs/), with no city or pay filter, on 24 December 2026. It showed 46 full-time or part-time fresher jobs, all marked \"No experience required\". The internships listed after them were not counted, so the site's own total of 77 is higher.",
+            "**Rule:** keep a job if its title names AI, machine learning, prompts, or data for AI. That removed 9 by title: sales, marketing, administration, video, graphic design and general web work.",
+            "**Opened:** of the 37 left, we read 35 full descriptions. One page did not load, and one opened only as an old copy from October, so neither is counted.",
+            "**Merged:** 4 listings were one job in four languages and 2 were the same advert posted twice. That leaves 31 different jobs.",
+            "**Counted:** a skill counts once per job if it is named in the skill list or the description. The kind of work was our own reading, so someone else might move one or two jobs."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "This is a small sample. It comes from one site that is known for internships and first jobs, so it has many small employers and few large ones. It cannot tell you how many AI jobs exist in India, how many people apply, or who gets hired. We did not check the employers, so being counted here is not a recommendation."
+        },
+        {
+          "t": "p",
+          "x": "For a second view, a [BeInCareer count of 141 AI listings on LinkedIn](https://beincareer.com/ai-jobs-for-freshers-india-2027/), read on 5 December 2026, found that 58 had senior, lead or principal in the title and only 22 were clearly for students or new graduates. That was with LinkedIn's \"Internship\" and \"Entry level\" filters on. Its author could read titles but not the descriptions."
+        }
+      ]
+    },
+    {
+      "h": "What \"no experience required\" can hide",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "All 31 jobs carried that label. Inside, some said something else. These are real lines, without the employers' names."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line inside the listing",
+            "What it means for you"
+          ],
+          "rows": [
+            [
+              "\"Internship or work experience of 6 months or more\"",
+              "Not open to a complete beginner. An internship may count, so mention it in the first line"
+            ],
+            [
+              "\"Minimum of 6 months of teaching experience\"",
+              "Tuition or workshop teaching may count. Ask before you apply"
+            ],
+            [
+              "\"Must have 2+ Live AI Projects\", with a GitHub link",
+              "Without two working links, this application is wasted. Build first"
+            ],
+            [
+              "\"from IITs, NITs, BITS or IIITs\"",
+              "A college filter. If it isn't your college, move on"
+            ],
+            [
+              "\"CGPA of 8.5 and above\"",
+              "A marks filter. See our guide to [low CGPA and backlogs](/guides/low-cgpa-backlog-placement/) for doors that stay open"
+            ]
+          ],
+          "caption": "Quotes from listings opened on 24 Dec 2026"
+        },
+        {
+          "t": "p",
+          "x": "Read the pay line the same way. One listing showed ₹3,00,000 a year. Inside, ₹1,00,000 was fixed and ₹2,00,000 was variable. That is about ₹8,300 a month you can count on after probation, before any deductions. Ask which part is fixed, what the variable part depends on, and what you are paid during probation."
+        }
+      ]
+    },
+    {
+      "h": "Role map: tasks, skills and one proof project each",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Pick one role and finish its project before you start another. Each project ends with something a stranger can open."
+        },
+        {
+          "t": "h3",
+          "x": "1. Junior AI app developer"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**You may see it as:** AI Engineer, Generative AI Developer, AI Associate, Backend Engineer (AI).",
+            "**Typical tasks:** connect a model API to an app, build search over documents, test the answers, fix what breaks.",
+            "**Skills:** Python, REST APIs, Git, one database, and a way to measure answers.",
+            "**Proof project:** a question-answering tool over your own university's rules PDF. Write 30 questions with the right answers first. Record how many the tool gets right and list the ones it gets wrong. It should say \"not found\" when the PDF has no answer.",
+            "**Done when:** the code, the 30 questions and the score are on GitHub. Our [generative AI roadmap](/guides/generative-ai-roadmap/) covers the order to learn this in."
+          ]
+        },
+        {
+          "t": "h3",
+          "x": "2. Machine learning trainee"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**You may see it as:** ML Engineer, AI Trainee, AI Executive.",
+            "**Typical tasks:** clean a dataset, train a simple model, compare scores, write down what was tried.",
+            "**Skills:** Python, pandas, scikit-learn, and statistics you can explain in words.",
+            "**Proof project:** predict one useful thing from public data and beat a very simple guess, such as \"same as last week\". Show both scores on data the model has not seen.",
+            "**Done when:** a one-page note says what failed and why. Start with [how to learn machine learning from scratch](/guides/learn-machine-learning-from-scratch/)."
+          ]
+        },
+        {
+          "t": "h3",
+          "x": "3. Data annotator or data collection associate"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**You may see it as:** Data Annotator, Document Annotator, Data Collection Operator.",
+            "**Typical tasks:** mark objects in pictures, type out handwriting, sort text into groups, follow a written rule book.",
+            "**Skills:** care, steady speed, typing, and strong reading in one Indian language. One listing we read, posted for four languages, accepted 12th pass.",
+            "**Proof project:** label 200 short messages with a friend, each working alone. Write the rules, measure how often you agree, then fix the rules. The next section shows how.",
+            "**Done when:** you can show the rule page and the agreement score before and after. Be clear with yourself about growth too: ask in the interview what people move on to."
+          ]
+        },
+        {
+          "t": "h3",
+          "x": "4. AI and robotics trainer"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Typical tasks:** run school sessions, look after kits, help students build for a science fair.",
+            "**Skills:** basic Python, Arduino and sensors, clear speaking. This is mainly a teaching job, so choose it if you like teaching.",
+            "**Proof project:** a 40-minute lesson for Class 8 on how a computer sorts pictures, with one activity that needs no computer. Teach it to five real students.",
+            "**Done when:** you have the lesson plan and a short video of you teaching. Ask parents first if children can be seen in it."
+          ]
+        },
+        {
+          "t": "h3",
+          "x": "5. AI automation or operations assistant"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Typical tasks:** connect forms, sheets and messages, keep templates, check that automatic messages went to the right people.",
+            "**Skills:** spreadsheets, clear writing, no-code tools, and basic SQL or Python to grow.",
+            "**Proof project:** take one repeated job in a real shop or college club, such as fee reminders. Time it by hand for a week, automate it, then time it again. A person should approve each message before it goes out.",
+            "**Done when:** you can show the two timings and one mistake you caught. If you like the numbers more than the messages, read [how to become a data analyst](/guides/how-to-become-a-data-analyst/)."
+          ]
+        },
+        {
+          "t": "h3",
+          "x": "6. Cloud or deployment trainee"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Typical tasks:** package an app, put it on a server, watch the logs, fix failed releases.",
+            "**Skills:** Linux, Git, Docker, one cloud, some Python.",
+            "**Proof project:** take any small app, even a friend's. Put it in a container, deploy it, and make it restart by itself after a crash. Set a spending alert first, because cloud bills can grow.",
+            "**Done when:** a stranger can follow your README from an empty laptop to a running app."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "The annotator project, worked through",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Labelling looks easy until two people disagree. Teams measure that. One common score is Cohen's kappa. It compares how often two people chose the same label with how often they would match by chance. The [scikit-learn documentation](https://scikit-learn.org/1.4/modules/generated/sklearn.metrics.cohen_kappa_score.html) gives the formula and says 1 means complete agreement, while zero or lower means no better than chance."
+        },
+        {
+          "t": "p",
+          "x": "In this **Example**, Asha and Imran each labelled the same 12 customer messages as refund, late or other. The labels are invented. The script uses only standard Python and we ran it in Python 3.13."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "from collections import Counter\n\n# Example labels for the same 12 customer messages, by two people\nasha  = \"refund late late other refund late other refund late other late refund\".split()\nimran = \"refund late other other refund late other late late other late refund\".split()\n\nn = len(asha)\nagree = sum(a == b for a, b in zip(asha, imran)) / n\nca, cb = Counter(asha), Counter(imran)\nchance = sum(ca[k] * cb[k] for k in ca) / n**2\nkappa = (agree - chance) / (1 - chance)\n\nprint(f\"Same label: {agree:.0%}, expected by chance: {chance:.0%}, kappa: {kappa:.2f}\")\nfor i, (a, b) in enumerate(zip(asha, imran), 1):\n    if a != b:\n        print(f\"Message {i}: Asha said {a}, Imran said {b}\")",
+          "caption": "kappa.py: how well do two labellers agree?"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "Same label: 83%, expected by chance: 34%, kappa: 0.75\nMessage 3: Asha said late, Imran said other\nMessage 8: Asha said refund, Imran said late",
+          "caption": "Real output"
+        },
+        {
+          "t": "p",
+          "x": "They agreed on 10 of 12, or 83%, but some of that would happen by luck, so kappa is 0.75. The useful part is the last two lines. Look at message 3 together. If it said \"my parcel is late and nobody replies\", your rule page needs a line for messages with two problems. Add the line, label a new set, and measure again. That story, with your own numbers, is a strong answer to \"tell me about your project\"."
+        }
+      ]
+    },
+    {
+      "h": "Is \"prompt engineer\" a real job for freshers?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "It is a real title and a rare one. Of the 46 fresher jobs on the page, 2 had it in the title. Neither was only about writing prompts."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "One asked for Python, the OpenAI and Gemini APIs, chatbots, document search and AI agents. That is role 1 above with a different name.",
+            "The other included designing, testing and documenting prompts, asked for a degree in computer science or a related field, and preferred earlier experience. Freshers with AI projects were invited to apply."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "A research paper points the same way. Its authors collected [20,662 LinkedIn postings across five job roles](https://arxiv.org/html/2506.00058v2) on 7 April 2025 and found 72 for prompt engineers, less than 0.5%. That is not a count of fresher jobs in India, and it is more than a year old, but it shows how rare the title was next to the other roles they compared."
+        },
+        {
+          "t": "p",
+          "x": "The skill itself is more common than the title. Six of our 31 jobs named prompt engineering next to Python, APIs or other work. So learn it, and list it as a skill with proof: a set of test questions, the first score, what you changed, and the new score. Be careful with a short course that promises a prompt engineer job at the end. We found very few such jobs for a certificate to lead to."
+        }
+      ]
+    },
+    {
+      "h": "A two-minute check before you apply",
+      "blocks": [
+        {
+          "t": "copy",
+          "label": "Fresher AI job check",
+          "x": "[ ] The description has real AI work in it, not only the title\n[ ] I read the experience, college and marks lines inside, not just the label\n[ ] I have at least half of the named skills, and I can say where I used them\n[ ] If it asks for projects, my links open on a phone without a login\n[ ] I know the fixed pay, the variable pay and the probation pay\n[ ] I found the same company outside the job site, with a real address\n[ ] Nobody has asked me for a fee, a deposit or a paid course\n[ ] If it is paid \"tasks\" on Telegram or WhatsApp, I stop here"
+        },
+        {
+          "t": "p",
+          "x": "The last line matters for labelling and \"AI training\" work, because fake task jobs look similar. Read [how the Telegram task scam works](/guides/telegram-task-job-scam/) and [how to check if a company is real](/guides/how-to-check-company-is-real-india/)."
+        },
+        {
+          "t": "copy",
+          "label": "Tally sheet header, to repeat this count for your city",
+          "x": "date_seen,link,title,kind_of_work,experience_line_inside,skills_named,projects_asked,fixed_pay,probation_pay,open_or_closed"
+        },
+        {
+          "t": "p",
+          "x": "Count 20 listings in your own city this way before you pay for any course. The skills that keep repeating are your syllabus."
+        }
+      ]
+    },
+    {
+      "h": "What to do next",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Choose one role from the map. If you can't decide, choose the one whose daily tasks you would not mind doing for a year.",
+            "Finish the proof project for that role and practise [explaining it in two minutes](/guides/explain-project-in-interview/).",
+            "Put the project above your certificates on your [fresher resume](/guides/resume-for-freshers-no-experience/).",
+            "Apply every week, using a tracker. Our [off-campus plan](/guides/off-campus-placement-for-freshers/) has one."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "You can do all of this with free material. If you want a teacher and a fixed plan, you can look at our [AI and machine learning course](/courses/ai-machine-learning/), but no course, ours included, can promise you a job."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can I get an AI job without coding?",
+      "Some data labelling, teaching and operations jobs ask for little or no coding. In our count, 12 of 31 jobs did not name Python, though two of those had no AI work and one asked for JavaScript instead. For building or training work, you need to code."
+    ],
+    [
+      "Do I need a computer science degree?",
+      "Not always. Several listings named engineering, BCA, MCA or BSc degrees, one accepted 12th pass, and many named no degree at all. Check each one, because a few had strict college or marks rules."
+    ],
+    [
+      "What salary can an AI fresher expect?",
+      "We can't give you an honest single number. The pay on these listings is what the advertiser typed, it covers a wide range, and some of it is variable. Compare the fixed part of real offers in your city."
+    ],
+    [
+      "Is data annotation a good start in AI?",
+      "It can be a first job and it teaches you how training data is made. It doesn't lead to a developer role by itself, so keep learning Python on the side."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Artificial Intelligence (AI) Fresher Jobs, Internshala: list page and 35 job pages opened from it (checked 24 Dec 2026)",
+      "url": "https://internshala.com/fresher-jobs/artificial-intelligence-ai-jobs/"
+    },
+    {
+      "title": "AI Jobs for Freshers in India 2027: What 141 Entry-Level Listings Really Show, BeInCareer, stored copy from 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://beincareer.com/ai-jobs-for-freshers-india-2027/"
+    },
+    {
+      "title": "Prompt Engineer: Analyzing Hard and Soft Skill Requirements in the AI Job Market, arXiv 2506.00058v2, stored copy from Sep 2026 (checked 24 Dec 2026)",
+      "url": "https://arxiv.org/html/2506.00058v2"
+    },
+    {
+      "title": "sklearn.metrics.cohen_kappa_score, scikit-learn 1.4 documentation (checked 24 Dec 2026)",
+      "url": "https://scikit-learn.org/1.4/modules/generated/sklearn.metrics.cohen_kappa_score.html"
+    }
+  ],
+  "related": [
+    "learn-machine-learning-from-scratch",
+    "how-to-become-a-data-analyst",
+    "explain-project-in-interview",
+    "off-campus-placement-for-freshers"
+  ]
+}
