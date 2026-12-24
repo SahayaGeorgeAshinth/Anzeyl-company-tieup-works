@@ -1,0 +1,439 @@
+{
+  "slug": "service-bond-for-freshers",
+  "audience": "student",
+  "cluster": "Course fees and job offers",
+  "title": "Service bonds for freshers: what to check before signing",
+  "seo": "Service Bond for Freshers in IT: What to Check",
+  "description": "A clause checklist, eight questions for HR with a sample email, and what the 2025 Supreme Court bond case did and did not decide.",
+  "query": "service bond for freshers in it companies",
+  "course": null,
+  "service": null,
+  "topic": null,
+  "hold": "A lawyer in India who handles employment contracts must review this before it is public. Points to check: (1) the summary of Vijaya Bank v. Prashant B Narnaware, 2025 INSC 691, including the list of what it did not decide, above all that it did not discuss section 74 and was not about training costs; (2) the summary of Bharat Aviation v. Rahul Sudhindra Soni (Bombay High Court, 5 May 2026), whether it has been appealed or the main complaint decided, and whether the advice on relieving letters drawn from it is right; (3) the reading of section 74 and of Kailash Nath Associates v. DDA (2015) as applied to a fresher's bond, and whether the exception in section 74 for bonds given for a public duty needs a line; (4) whether SICPA India v. Manas Pratim Deb (Delhi High Court, 2011) is still good law after the 2025 judgment and is described fairly; (5) the clause checklist, above all the rows on signed cheques, blank stamp paper, a parent as guarantor, original certificates, ending by the company, restrictions after leaving and place of disputes; (6) the line that a court would not order a person to keep working; (7) the paragraph on section 17(2) of the Code on Wages, whether the state where Anzeyl's readers work has set another time limit, and whether a bond amount can be deducted from final pay; (8) the steps for someone who has already signed, and the free legal aid paragraph.",
+  "updated": "2026-12-24",
+  "intro": [
+    "A service bond is a promise to stay with a company for a fixed time, or pay a named amount if you leave early. Bonds are not banned in India, and in May 2025 the Supreme Court upheld one. That does not mean every bond is fair, or that you would always owe the full amount. Before you sign, check four things: how long it runs and from which day, how much you would pay and what it covers, whether the amount falls as you serve, and what happens if the company ends the job.",
+    "Below are real bond terms from campus notices, a clause checklist, eight questions for HR in one email, and what the court did and did not decide. This is general information, not legal advice. For your own agreement, ask a lawyer."
+  ],
+  "takeaways": [
+    "Read the full agreement, not only the offer letter line that mentions it.",
+    "Ask for an amount that falls each month you serve, in writing.",
+    "The 2025 Supreme Court case was about a senior manager in a public sector bank. It set no general limit on length or amount.",
+    "Do not hand over original certificates, a signed cheque or a signed blank paper without a lawyer's advice.",
+    "Leaving without settling a bond can cost you the relieving letter, at least for a time. A 2026 Bombay High Court order shows how."
+  ],
+  "sections": [
+    {
+      "h": "What bonds look like in real campus notices",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Companies use several names: service bond, service agreement, training agreement, minimum commitment period. The name matters less than the terms. These are from notices on the placement board of Punjabi University, Patiala. They are a few examples, not an average for the industry."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Notice",
+            "Time to serve",
+            "Amount shown",
+            "Pay shown"
+          ],
+          "rows": [
+            [
+              "Feb 2026, software developer intern",
+              "2 years",
+              "₹5,00,000",
+              "₹15,000 a month as an intern"
+            ],
+            [
+              "Oct 2025, software engineer intern",
+              "3.5 years, including 6 months of training",
+              "Not shown in the notice",
+              "₹12,000 a month in training"
+            ],
+            [
+              "Sept 2025, internship then job",
+              "2 years, after the internship ends",
+              "Not shown in the notice",
+              "₹12,500 a month for BTech interns, ₹3.2 LPA after confirmation"
+            ],
+            [
+              "Aug 2025, internship and campus hiring",
+              "1 year",
+              "Not shown in the notice",
+              "₹20,000 a month as an intern"
+            ],
+            [
+              "Jan 2024, engineering company",
+              "3 years",
+              "Equal to six months' salary",
+              "₹2.5 to 3.6 LPA"
+            ]
+          ],
+          "caption": "From the Punjabi University placement notice board. Checked 24 Dec 2026. Terms may have changed since each notice."
+        },
+        {
+          "t": "p",
+          "x": "Two lessons. First, three of these five give the years and leave out the amount, so you have to ask. Second, the start date can move: \"2 years\" that begins after a six-month internship is two and a half years of your time. You can read all five on the [Punjabi University notice board](https://punjabiuniversity.ac.in/placement/e_Notice_Board.htm)."
+        },
+        {
+          "t": "p",
+          "x": "Some drives have no bond at all. Our guide to [HR interview questions](/guides/hr-interview-questions-freshers/) shows one notice of each kind, and how to answer when the interviewer asks if you are okay with a bond."
+        }
+      ]
+    },
+    {
+      "h": "Clause checklist",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Ask for the full agreement before you accept the offer, and go through it with this table. If a row has no answer in the document, that is a question for HR."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Clause",
+            "What to find",
+            "Clearer for you",
+            "Slow down if"
+          ],
+          "rows": [
+            [
+              "Length",
+              "Start date and end date",
+              "Counted from your first day, training included",
+              "It starts after training or after confirmation"
+            ],
+            [
+              "Amount",
+              "One figure, and what it pays for",
+              "Linked to named training or joining costs",
+              "A large round figure with no reason given"
+            ],
+            [
+              "Reduction",
+              "Whether it falls as you serve",
+              "Falls every month",
+              "Full amount due even in the last month"
+            ],
+            [
+              "Trigger",
+              "What counts as leaving early",
+              "Only your own resignation",
+              "It also applies if the company ends the job"
+            ],
+            [
+              "Training",
+              "Subject, weeks, who teaches, pay during it",
+              "Written down with a certificate at the end",
+              "\"Training\" is only normal project work"
+            ],
+            [
+              "Extra costs",
+              "Interest, legal fees, notice pay on top",
+              "One total with a cap",
+              "\"Any other losses the company may claim\""
+            ],
+            [
+              "Security",
+              "Cheque, stamp paper, deposit, certificates",
+              "Nothing held",
+              "Signed cheque, blank signed paper, money or originals wanted"
+            ],
+            [
+              "Guarantor",
+              "Whether a parent also signs",
+              "Only you sign",
+              "A parent becomes liable for the full amount"
+            ],
+            [
+              "After you leave",
+              "Limits on your next job",
+              "None, apart from keeping company information secret",
+              "You cannot join a competitor or client for a period"
+            ],
+            [
+              "Exit papers",
+              "Relieving letter and final pay",
+              "A written date for both",
+              "No mention at all"
+            ],
+            [
+              "Disputes",
+              "City and method",
+              "Courts or arbitration in the city where you work",
+              "A far city, or an arbitrator only the company picks"
+            ]
+          ],
+          "caption": "A reading aid, not a test of whether a clause is valid. That is a lawyer's question."
+        },
+        {
+          "t": "p",
+          "x": "On original certificates: show them for checking and give photocopies. In a case reported in June 2014, the Madras High Court told a private college to return the originals of a former teacher, and said the college could still claim damages separately. [LiveLaw's report](https://www.livelaw.in/retaining-original-certificates-illegal-improper-madras-high-court/) has the main lines. The employer there was a college, not an IT company."
+        },
+        {
+          "t": "p",
+          "x": "On final pay, there is now a time limit. Section 17(2) of the [Code on Wages](https://www.indiacode.nic.in/bitstream/123456789/15793/1/aA2019-29.pdf), in force since 21 November 2025, says an employee's wages must be paid within two working days of a resignation, though the government can set a different limit. Whether an employer may take a bond amount out of that pay is a question for a lawyer."
+        },
+        {
+          "t": "p",
+          "x": "A bond is about how long you stay. If anyone wants money from you before you join, stop and use our [offer letter check](/guides/fake-internship-offer-letter-check/)."
+        }
+      ]
+    },
+    {
+      "h": "Work out what leaving would cost you",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A bond amount means little until you compare it with your own pay. Take this invented offer from Example Softworks: a 24-month bond of ₹1,50,000, with ₹24,000 a month reaching the bank. The table compares a flat bond with one that falls by an equal part each month."
+        },
+        {
+          "t": "table",
+          "head": [
+            "You leave after",
+            "Flat bond",
+            "In months of your pay",
+            "Falling bond",
+            "In months of your pay"
+          ],
+          "rows": [
+            [
+              "6 months",
+              "₹1,50,000",
+              "6.3",
+              "₹1,12,500",
+              "4.7"
+            ],
+            [
+              "12 months",
+              "₹1,50,000",
+              "6.3",
+              "₹75,000",
+              "3.1"
+            ],
+            [
+              "18 months",
+              "₹1,50,000",
+              "6.3",
+              "₹37,500",
+              "1.6"
+            ],
+            [
+              "23 months",
+              "₹1,50,000",
+              "6.3",
+              "₹6,250",
+              "0.3"
+            ]
+          ],
+          "caption": "Example figures. Falling bond = amount x months left / total months. Pay months = amount due / ₹24,000."
+        },
+        {
+          "t": "p",
+          "x": "With the flat version, leaving one month early costs the same as leaving in the first month. This is why the reduction clause is the best single change to ask for. To find your real monthly pay first, see [CTC vs in-hand salary](/guides/ctc-vs-in-hand-salary/)."
+        }
+      ]
+    },
+    {
+      "h": "Eight questions for HR, in one email",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Asking is normal. Send it after you get the offer and before you accept. Keep it polite and keep the reply."
+        },
+        {
+          "t": "copy",
+          "label": "Sample email to HR about a service bond",
+          "x": "Subject: Questions on the service agreement before I accept\n\nDear [Name],\n\nThank you for the offer for the [role] position. I would like to accept, and I want to understand the service agreement first. Could you please send me the full text and confirm these points:\n\n1. On which date does the service period start and end? Does training or internship time count?\n2. What is the exact amount payable if I resign early, and which costs does it cover?\n3. Does the amount reduce for each month I complete? If not, could that be added?\n4. Does anything become payable if the company ends my employment, or if the project or office closes?\n5. What training will I get: subject, number of weeks, and pay during that time?\n6. Do you need any deposit, cheque, guarantor or original certificate? I can bring the originals for checking and give copies.\n7. Is there any limit on where I can work after I leave?\n8. If I leave and settle the dues, when will I get my relieving letter and final pay?\n\nI would like to read the agreement with my family before I sign. Could I have until [date] to reply?\n\nRegards,\n[Full name]\n[Phone number]"
+        },
+        {
+          "t": "p",
+          "x": "How to read the reply:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Clear answers and the full text:** good. Check that the agreement says the same thing. If the email and the agreement differ, ask for the agreement to be corrected.",
+            "**\"It's only a formality\":** ask for that in writing. If you sign, the written terms are what you have agreed to.",
+            "**\"Sign today or lose the offer\":** ask for one or two days. Do not refuse another offer or resign from a job until you have read the text.",
+            "**No to a falling amount:** you now know the real price. Compare it with your other options."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "What the 2025 Supreme Court case decided",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The case is Vijaya Bank v. Prashant B Narnaware, 2025 INSC 691, decided on 14 May 2025. You can [read the judgment on the Supreme Court's site](https://api.sci.gov.in/supremecourt/2014/40179/40179_2014_9_1503_61700_Judgement_14-May-2025.pdf)."
+        },
+        {
+          "t": "p",
+          "x": "**What happened.** An officer already working in the bank applied for a higher post, Senior Manager-Cost Accountant, with basic pay of ₹18,240. The appointment letter said he must serve three years or pay ₹2 lakh. He joined in September 2007 and resigned in July 2009 to join another bank. He paid the ₹2 lakh under protest, then went to court. The High Court cancelled the clause and ordered a refund. The Supreme Court reversed that."
+        },
+        {
+          "t": "p",
+          "x": "**What it decided:**"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "The clause was not a \"restraint of trade\" under section 27 of the Indian Contract Act, because it applied while he was employed and did not limit where he could work later.",
+            "It was not against public policy. The bank wanted to keep experienced staff, and as a public sector body it has to run an open recruitment process each time someone leaves.",
+            "₹2 lakh was not so high that he could not really resign, because he held a \"senior middle managerial grade\" with a \"lucrative pay package\"."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "**It also said something that helps employees.** Standard form contracts are a sign of unequal bargaining power. If the employee says a term is unfair, the court must look at it with that in mind, and it is the employer who has to show that the restriction is valid (paragraph 21)."
+        }
+      ]
+    },
+    {
+      "h": "What that case did not decide",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**It did not approve every bond.** The court said judgments \"cannot be read as statutes\" and depend on the facts of each case.",
+            "**It set no maximum or standard.** Three years and ₹2 lakh were accepted for that person and that bank. They are not a safe limit for everyone.",
+            "**It did not deal with freshers or private IT companies.** Much of the reasoning rests on the employer being a public sector bank. How a court would treat a trainee on ₹15,000 a month was not decided.",
+            "**It was not a decision about training costs.** The bank's point was the cost and delay of hiring again.",
+            "**It did not discuss section 74** of the Contract Act, the section on amounts named in a contract, even though it calls the ₹2 lakh \"liquidated damages\".",
+            "**It did not decide on** job limits after you leave, certificates kept by an employer, signed cheques or relieving letters."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Section 74 matters because it speaks of \"reasonable compensation\" up to the amount named. In a 2015 case about a land auction, [Kailash Nath Associates v. DDA](https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/documents/aor_notice_circular/34.pdf), the Supreme Court said the named sum is the upper limit, and that there must be some loss. In cases where loss is hard to prove, a genuine advance estimate can be awarded."
+        },
+        {
+          "t": "p",
+          "x": "An older example shows this at work. In [SICPA India v. Manas Pratim Deb](https://lawlens.in/doc/e2604511-ff20-4fa1-873b-ecd320bac834) (Delhi High Court, 2011), a sales executive had signed two bonds of five years or ₹2 lakh each, before trips abroad described as 28 days and 7 days of training. The courts treated the clauses as penalties, and the High Court thought the trips were basically business visits. The amount he owed was put at ₹34,532, including two months' notice pay. That was less than the ₹44,330 the employer admitted owing him, so the employer's claim failed. This came before the 2025 judgment and turned on its own facts, so do not assume the same result."
+        }
+      ]
+    },
+    {
+      "h": "A 2026 case about a private company",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A year later, the Bombay High Court used the 2025 judgment in a private company's favour. The case is [Bharat Aviation v. Rahul Sudhindra Soni](https://www.livelaw.in/pdf_upload/2026/05/08/bharat-aviation-pvt-ltd-anr-v-rahul-sudhindra-soni-672531.pdf), decided on 5 May 2026."
+        },
+        {
+          "t": "p",
+          "x": "An aircraft maintenance worker had signed a bond to stay three years after training on one type of aircraft, or pay ₹10 lakh. The training sessions took about eight days. He resigned by email about halfway through the bond, did not serve the 60 days' notice or pay, and stopped coming to work. An industrial court had told the company to give him a relieving letter for the time being. The High Court cancelled that order."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**What it means for you:** a company may refuse the relieving letter while the bond is unsettled, and a court may not force it to give one quickly.",
+            "**What it did not settle:** these were first-view findings. The judge's first view was that the bond could be enforced, but the court did not decide that ₹10 lakh was payable. It left the main complaint to be decided, and said the employee could offer a reasonable amount, which the company must consider."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "He was a trained aircraft engineer, not a fresher in an IT job. We found no later ruling in this case when we looked on 24 December 2026."
+        }
+      ]
+    },
+    {
+      "h": "Sign, ask for changes or say no",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**Reasonable to consider:** a short period, clear training, a falling amount, nothing held, and a job you want anyway.",
+            "**Ask for changes first:** the amount is flat, unexplained or bigger than you could pay.",
+            "**Pause and see a lawyer:** they want a signed cheque, blank signed paper or your original certificates.",
+            "**Think about a job with no bond:** you plan higher studies or a government exam within the period."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "You do not need a paid course or a paid \"offer letter review\" app for this. Your placement officer may have seen the same company's agreement before. For a large amount, one meeting with a local lawyer is better value than any website, including this one."
+        }
+      ]
+    },
+    {
+      "h": "If you already signed and want to leave",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Find your signed copy. If you have none, ask HR for one by email.",
+            "Work out the amount on today's date, including notice pay.",
+            "Resign in writing and serve your notice. Do not just stop coming: the employee in the 2026 case above did, and it counted against him.",
+            "Ask for a written list of the costs behind the amount, and ask if they will accept less or let you pay in parts.",
+            "Get any agreed figure in writing, with the date for your relieving letter, before you pay.",
+            "If a legal notice comes, do not ignore it. Take it to a lawyer before the reply date."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "A bond is a claim for money. The 2025 judgment quotes an earlier Supreme Court case saying that courts would not order \"specific performance of a contract of personal service\", which in plain words means forcing a person to keep working."
+        },
+        {
+          "t": "p",
+          "x": "If you can't pay a lawyer, ask your District Legal Services Authority. [NALSA's page](https://nalsa.gov.in/legal-aid/) lists who can get free legal help: women whatever their income, members of Scheduled Castes and Scheduled Tribes, people with disabilities, and people below an income limit set by each state. The helpline is 15100."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is a service bond legal in India?",
+      "It can be. The Supreme Court upheld one in May 2025 for a bank manager. Whether a particular bond would hold depends on its terms and the facts, so ask a lawyer about yours."
+    ],
+    [
+      "Do I have to pay the full bond amount if I leave early?",
+      "Not always. The Contract Act speaks of reasonable compensation up to the amount named. But the full amount was upheld in the 2025 case, so do not plan on paying nothing."
+    ],
+    [
+      "Is a bond a sign of a fake company?",
+      "Not by itself. Real companies use them. Being asked to pay before joining, or to sign without seeing the text, is the bigger warning."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Vijaya Bank & Anr. v. Prashant B Narnaware, 2025 INSC 691, judgment of 14 May 2025, Supreme Court of India (stored copy of the court's PDF, checked 24 Dec 2026)",
+      "url": "https://api.sci.gov.in/supremecourt/2014/40179/40179_2014_9_1503_61700_Judgement_14-May-2025.pdf"
+    },
+    {
+      "title": "Bharat Aviation Pvt. Ltd. v. Rahul Sudhindra Soni, Writ Petition 334 of 2026, Bombay High Court, 5 May 2026, PDF on LiveLaw (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.livelaw.in/pdf_upload/2026/05/08/bharat-aviation-pvt-ltd-anr-v-rahul-sudhindra-soni-672531.pdf"
+    },
+    {
+      "title": "Kailash Nath Associates v. Delhi Development Authority, [2015] 1 S.C.R. 627, judgment of 9 Jan 2015, PDF on a government site (stored copy, checked 24 Dec 2026)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/documents/aor_notice_circular/34.pdf"
+    },
+    {
+      "title": "SICPA India Limited v. Manas Pratim Deb, RFA 596/2002, Delhi High Court, 17 Nov 2011, on LawLens (stored copy, checked 24 Dec 2026)",
+      "url": "https://lawlens.in/doc/e2604511-ff20-4fa1-873b-ecd320bac834"
+    },
+    {
+      "title": "Retaining original certificates illegal, improper: Madras High Court, LiveLaw, 22 Jun 2014 (part of the report is open, checked 24 Dec 2026)",
+      "url": "https://www.livelaw.in/retaining-original-certificates-illegal-improper-madras-high-court/"
+    },
+    {
+      "title": "Placement notice board, Punjabi University, Patiala, notices of Jan 2024 to Feb 2026 (checked 24 Dec 2026)",
+      "url": "https://punjabiuniversity.ac.in/placement/e_Notice_Board.htm"
+    },
+    {
+      "title": "Legal aid: who is eligible and how to apply, National Legal Services Authority (stored copy, checked 24 Dec 2026)",
+      "url": "https://nalsa.gov.in/legal-aid/"
+    },
+    {
+      "title": "The Code on Wages, 2019, section 17 and commencement note, India Code (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/15793/1/aA2019-29.pdf"
+    }
+  ],
+  "related": [
+    "hr-interview-questions-freshers",
+    "fake-internship-offer-letter-check",
+    "off-campus-placement-for-freshers",
+    "how-to-check-company-is-real-india"
+  ]
+}

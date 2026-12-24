@@ -1,0 +1,494 @@
+{
+  "slug": "ai-for-literature-review",
+  "audience": "student",
+  "cluster": "Study better with AI",
+  "title": "Using AI for a literature review: a step-by-step workflow",
+  "seo": "AI for Literature Review: A Step-by-Step Workflow",
+  "description": "Search, screen, extract and compare, shown on six real papers about Indian road damage, with a paste-ready matrix, prompts and a citation check log.",
+  "query": "ai for literature review",
+  "course": "ai-machine-learning",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-24",
+  "intro": [
+    "Use AI for the slow parts of a literature review: finding search words, sorting abstracts, and pulling facts from a paper that you have open. Do not use it to supply references or to decide what a paper proves. The safe order is search, screen, extract, compare, then check every citation yourself. Before any of it, read your college's or guide's rule on AI, because that rule comes first.",
+    "Below, the whole workflow is run on one narrow topic: finding potholes and cracks on Indian roads from phone or dashcam photos. We opened six real papers and checked each one on 24 Dec 2026. You get the search log, the comparison matrix, four prompts and the citation log, mistakes included."
+  ],
+  "takeaways": [
+    "Take references from a search engine, arXiv or a journal site, never from a chatbot's memory.",
+    "Ask AI for an exact quote and a table or page number with every fact it extracts. No quote, no entry in the matrix.",
+    "Check four things per citation: the number opens, the title and authors match, the version is right, and the paper says what you claim.",
+    "In our run no reference was invented, but an AI tool that reads pages for us shifted the columns of a results table.",
+    "The matrix showed what single summaries hide: five of the six papers use the same collection of Indian road photos."
+  ],
+  "sections": [
+    {
+      "h": "Who does what: AI or you",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Step",
+            "AI can help with",
+            "You must do"
+          ],
+          "rows": [
+            [
+              "1. Question",
+              "Suggest narrower versions of your topic",
+              "Choose one with your guide"
+            ],
+            [
+              "2. Search",
+              "Suggest synonyms and search strings",
+              "Run the searches and note the counts"
+            ],
+            [
+              "3. Screen",
+              "Sort abstracts by your written rules",
+              "Set the rules, and read every abstract marked \"unsure\" or \"no\""
+            ],
+            [
+              "4. Extract",
+              "Find the dataset, method and score in a paper you give it",
+              "Compare each value with the paper's own table"
+            ],
+            [
+              "5. Compare",
+              "Point out patterns across the rows of your matrix",
+              "Decide what the pattern means"
+            ],
+            [
+              "6. Write",
+              "Point out unclear sentences",
+              "Write the argument and check each citation"
+            ]
+          ],
+          "caption": "Split of work for each step"
+        },
+        {
+          "t": "p",
+          "x": "Some guides allow AI for search but not for writing. Some want a written statement. Ask, get the answer in writing, and keep your prompts. Our guide to [using AI without plagiarism](/guides/use-ai-without-plagiarism/) covers what to disclose and how to reword a source properly, so this page does not repeat it."
+        },
+        {
+          "t": "p",
+          "x": "Upload only papers you are allowed to share. The six papers here are free to read. A PDF from your library's paid login may have terms that stop you uploading it."
+        }
+      ]
+    },
+    {
+      "h": "Step 1: Narrow the topic until six papers can cover it",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "\"AI in civil engineering\" cannot be reviewed in a semester. This can: \"How well do models find potholes and cracks in photos of Indian roads taken from a moving vehicle?\" It fixes the object, the country, the data and the camera."
+        },
+        {
+          "t": "copy",
+          "label": "Prompt 1: narrow the topic and get search words",
+          "x": "My broad topic: [topic]. My branch and year: [branch, year]. Time available: [weeks].\n1. Give 5 narrower review questions. Each must fix the object, the place or condition, the data type and the outcome measured.\n2. For the question I pick, list synonyms used by engineers, spelling variants and dataset names I should search for.\n3. Do not give me any paper titles, authors, years or DOIs. I will find those myself."
+        }
+      ]
+    },
+    {
+      "h": "Step 2: Search, and write down what you searched",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "These are the real searches behind this page, all run on 24 Dec 2026."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Where",
+            "Search words",
+            "Results",
+            "Which of our six it showed"
+          ],
+          "rows": [
+            [
+              "Web search",
+              "road damage detection smartphone images dataset India arXiv RDD2020 RDD2022",
+              "10 links",
+              "1, 2, 3 and 6"
+            ],
+            [
+              "Web search",
+              "pothole detection Indian roads deep learning open access arXiv paper YOLO dataset India",
+              "10 links",
+              "4 and 5"
+            ],
+            [
+              "arXiv",
+              "\"road damage\" smartphone India",
+              "1",
+              "None"
+            ],
+            [
+              "arXiv",
+              "\"road damage\" detection",
+              "48",
+              "2 and 3"
+            ],
+            [
+              "arXiv",
+              "pothole India",
+              "4",
+              "3 and 4"
+            ]
+          ],
+          "caption": "Search log, 24 Dec 2026"
+        },
+        {
+          "t": "p",
+          "x": "The third row is the lesson. That search looks sensible, yet it returned one paper and none of our six. The abstract of paper 2 never says \"India\", and the abstract of paper 3 never says \"smartphone\". arXiv's search box does not look inside the full paper unless you change the field, so use fewer words and screen more."
+        }
+      ]
+    },
+    {
+      "h": "Step 3: Screen with rules you wrote first",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "We wrote three rules before reading: the paper must use images of Indian roads, it must be about finding or labelling damage, and its full text must be free to read. Six papers passed. Three more were dropped:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Dropped paper",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "[iWatchRoadv2, arXiv 2510.16375](https://arxiv.org/abs/2510.16375)",
+              "Follow-up by the same group as paper 4, listed on arXiv as \"Under review\". We kept the version accepted at a conference"
+            ],
+            [
+              "CNN Model & Tuning for Global Road Damage Detection, arXiv 2103.09512",
+              "An entry to a global challenge, not a study of Indian roads"
+            ],
+            [
+              "BoMuDANet, arXiv 2010.03523",
+              "About understanding driving scenes. Potholes appear only as one kind of obstacle"
+            ]
+          ],
+          "caption": "Screening log. Always write the reason"
+        },
+        {
+          "t": "copy",
+          "label": "Prompt 2: screen abstracts",
+          "x": "Here are my include rules: [rules]. Here are [number] abstracts, each with an ID.\nFor each ID return: include, exclude or unsure; the rule that decided it; and the exact words from the abstract that decided it.\nIf the abstract does not say, write \"unsure\". Do not guess. Do not add papers that I did not paste."
+        },
+        {
+          "t": "p",
+          "x": "Count what you found, dropped and kept. Formal systematic reviews show these counts in a [PRISMA flow diagram](https://www.prisma-statement.org/prisma-2020-flow-diagram), which maps records identified, included and excluded, with reasons. A mini project does not usually need the diagram, but the counts help in a viva."
+        }
+      ]
+    },
+    {
+      "h": "Step 4: Extract facts with a quote for each",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Give the AI one paper at a time, and ask for the evidence along with the answer."
+        },
+        {
+          "t": "copy",
+          "label": "Prompt 3: extract from one paper",
+          "x": "Use only the paper I have attached. Fill these fields: country and place of data; number of images used for training and testing; task; model; main score and its metric; stated limits.\nFor each field give (a) the value, (b) an exact quote of under 25 words, (c) the section, table or figure number.\nIf the paper does not state it, write \"not stated\". If two places in the paper disagree, show both."
+        },
+        {
+          "t": "p",
+          "x": "Now open the paper and compare. This step is not a formality. While we prepared this page, an AI tool that reads papers pulled Table 3 of paper 2 with its columns shifted. The scores for alligator cracks landed under transverse cracks, where the real table prints \"nan\", meaning no score. The numbers were real, the labels were wrong, and nothing looked odd until we opened the PDF. The same tool also quoted a recall of 0.61 for paper 6 without saying that it belongs to a different model in that paper's comparison."
+        },
+        {
+          "t": "note",
+          "x": "Prompts 1 to 4 are ready to paste into any chat assistant. We did not run them in a named app for this page, so we show no app's output."
+        }
+      ]
+    },
+    {
+      "h": "Step 5: Put the six papers in one matrix",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Paper",
+            "Indian images",
+            "Task and model",
+            "Main result on Indian roads",
+            "Gap or doubt"
+          ],
+          "rows": [
+            [
+              "1. [Arya et al., 2021, RDD2020](https://doi.org/10.1016/j.dib.2021.107133)",
+              "9,665 (7,706 to train, 969 and 990 to test)",
+              "Dataset, no model",
+              "No score",
+              "Labels for the test images are not released"
+            ],
+            [
+              "2. [Arya et al., 2020](https://arxiv.org/abs/2008.13101)",
+              "9,892",
+              "Detect and classify damage, SSD MobileNet",
+              "Best pothole F1: 0.052 trained on Japan only, 0.333 on India only, 0.311 on both",
+              "Only 89 transverse cracks in the Indian images"
+            ],
+            [
+              "3. [Arya et al., 2022, RDD2022](https://arxiv.org/abs/2209.08538)",
+              "9,665 of 47,420",
+              "Dataset, no model",
+              "No score",
+              "Indian images come only from plain areas"
+            ],
+            [
+              "4. [Sahoo et al., 2025, iWatchRoad](https://arxiv.org/abs/2508.10945)",
+              "More than 7,000 dashcam frames",
+              "Detect potholes and map them, YOLOv8",
+              "Shown only as charts",
+              "No exact score in the text"
+            ],
+            [
+              "5. [Verma et al., 2025](https://doi.org/10.5194/isprs-annals-X-5-W2-2025-701-2025)",
+              "2,047 to train and 512 to validate, for cracks",
+              "Detect cracks, YOLOv11 with GhostConv",
+              "Crack mAP50 of 0.49 in Table 1",
+              "The text says about 0.56 for the same measure"
+            ],
+            [
+              "6. [Jayhind Pardeshi et al., 2025](https://doi.org/10.5194/isprs-annals-X-5-W2-2025-459-2025)",
+              "10,668 cropped patches (our sum of 6,793, 1,934 and 1,941)",
+              "Name the damage in a patch, MobileNetV2",
+              "78% accuracy on 1,934 patches",
+              "Patches are cut around known damage, so this is not finding damage in a full photo"
+            ]
+          ],
+          "caption": "Comparison matrix. Every value was read in the paper on 24 Dec 2026"
+        },
+        {
+          "t": "p",
+          "x": "F1 combines how many alarms were right with how much damage was found; 1 is perfect. mAP50 scores detection boxes that overlap the true box by at least half. They are different measures on different test images, so do not rank these six papers by score."
+        },
+        {
+          "t": "copy",
+          "label": "Comparison matrix as CSV",
+          "x": "No,Paper,Year,Link,Indian images,Task,Model,Main result on Indian roads,Where in paper,Gap or doubt,Checked on\n1,Arya et al. RDD2020,2021,10.1016/j.dib.2021.107133,9665 (7706 train + 969 + 990 test),Dataset,None,No model score,Section 1,Test labels not released,24 Dec 2026\n2,Arya et al. Transfer learning,2020,arXiv:2008.13101,9892,Detect and classify,SSD MobileNet,Pothole F1: Japan-only 0.052; India-only 0.333; mixed 0.311 (best of each),Table 3,Only 89 transverse cracks,24 Dec 2026\n3,Arya et al. RDD2022,2022,arXiv:2209.08538,9665,Dataset,None,No model score,Figures 4 and 5,Indian images are from plain areas only,24 Dec 2026\n4,Sahoo et al. iWatchRoad,2025,arXiv:2508.10945,More than 7000 frames,Detect potholes and map them,YOLOv8,Charts only; no score in the text,Figures 5 and 6,Exact scores not printed,24 Dec 2026\n5,Verma et al. HPC multi-model,2025,10.5194/isprs-annals-X-5-W2-2025-701-2025,2559 for cracks (2047 + 512),Detect cracks; outline potholes and water,YOLOv11 with GhostConv,Crack mAP50 0.49,Table 1,Text says about 0.56,24 Dec 2026\n6,Jayhind Pardeshi et al. Patch-based,2025,10.5194/isprs-annals-X-5-W2-2025-459-2025,10668 patches,Classify cropped patches,MobileNetV2 with self-supervised training,Accuracy 78 percent on 1934 patches,Table 1,Patches are cut around known damage,24 Dec 2026"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Copy the block and paste it into cell A1 of a new Google Sheet.",
+            "Keep the pasted cells selected and choose [Data, then Split text to columns](https://support.google.com/docs/answer/6325535), with comma as the separator.",
+            "Replace our rows with yours. Do not type a comma inside a cell value in the CSV; use a semicolon."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "We checked with a script that every row splits into the same 11 columns. We did not test the paste inside Google Sheets."
+        }
+      ]
+    },
+    {
+      "h": "Step 6: Read down the columns, not across the rows",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A weak review says \"Paper 1 did this. Paper 2 did that.\" A strong one says what the set shows. Reading down our matrix gave three points."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**The papers are not independent.** Paper 1 (RDD2020) says its Indian images were added in the work of paper 2. Paper 3 (RDD2022) calls itself an extended version of RDD2020 and has the same 9,665 Indian images. Papers 5 (for cracks) and 6 train on the Indian part of RDD2022. So five of the six rest on photos from one collection, taken in Delhi, Gurugram and mainly Haryana. Only paper 4, and the pothole and waterlogging parts of paper 5, bring other data.",
+            "**Transverse cracks are too rare to judge.** They are 89 cases in paper 2, 68 of 6,831 Indian training labels in paper 3, 29 of 797 in paper 5 and 18 of 1,934 in paper 6.",
+            "**A conclusion can be wider than a table.** Paper 2 recommends mixing data from several countries. Yet on the Indian test images its best India-only scores are slightly higher than its best mixed scores, and the authors say so. Their case for mixing is that those models generalise better across countries."
+          ]
+        },
+        {
+          "t": "copy",
+          "label": "Example paragraph, written from the matrix",
+          "x": "Work on Indian roads leans heavily on one image collection. Five of the six papers reviewed use photographs from Delhi, Gurugram and mainly Haryana that belong to the RDD datasets (Arya et al., 2020, 2021, 2022; Verma et al., 2025; Jayhind Pardeshi et al., 2025), all from plain areas. Models trained only on Japanese images reached a pothole F1 of at most 0.052 on Indian test images, against 0.333 for models trained on Indian images (Arya et al., 2020). Transverse cracks remain a weak point because examples are scarce in every version of the data. None of these six papers reports separate results for hill roads, so a small labelled set from one hill district would be a useful next step."
+        },
+        {
+          "t": "p",
+          "x": "Notice the words \"none of these six papers\". Six papers cannot show that nobody has done something. That claim needs a much wider search."
+        },
+        {
+          "t": "copy",
+          "label": "Prompt 4: question my own matrix",
+          "x": "Here is my comparison matrix as CSV. Use only these rows.\n1. Which papers may share the same data? Quote the cells that suggest it.\n2. Which results cannot be compared directly, and why?\n3. Where does a result rest on few examples?\n4. List claims that this matrix cannot support.\nDo not add outside papers or facts."
+        }
+      ]
+    },
+    {
+      "h": "The citation check log",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "For each reference we opened the DOI or arXiv number in a browser and compared the page with our entry."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Paper",
+            "Number opens",
+            "Title, authors, year",
+            "What we found"
+          ],
+          "rows": [
+            [
+              "1",
+              "Yes, DOI",
+              "Match",
+              "Clean"
+            ],
+            [
+              "2",
+              "Yes, arXiv",
+              "Match for 2020",
+              "Two versions. The [journal version](https://doi.org/10.1016/j.autcon.2021.103935) of December 2021 has a different title, \"Deep learning-based road damage detection and classification for multiple countries\". Cite the one you read, and count it as one study"
+            ],
+            [
+              "3",
+              "Yes, arXiv",
+              "Match",
+              "arXiv also lists a journal DOI. That site asked for a human check and we stopped there, so we cite the arXiv version"
+            ],
+            [
+              "4",
+              "Yes, arXiv",
+              "Match",
+              "First posted in August 2025, revised in April 2026. We read version 2"
+            ],
+            [
+              "5",
+              "Yes, DOI",
+              "Match",
+              "The paper disagrees with itself: crack mAP50 is 0.49 in Table 1 and about 0.56 in the text. The best F1 is 0.51 in the text and 0.49 in Figure 1. We quote the table"
+            ],
+            [
+              "6",
+              "Yes, DOI",
+              "Match",
+              "The stated split of \"54-15-15\" does not add to 100. The printed counts work out to about 64, 18 and 18%. The publisher's citation puts the first author under J, as \"Jayhind Pardeshi, P.\""
+            ]
+          ],
+          "caption": "Citation log, checked 24 Dec 2026"
+        },
+        {
+          "t": "p",
+          "x": "**Invented references found: none out of six.** That is what you should expect when references start from a search page and not from a chatbot's memory. To see what a fake looks like, we changed the last part of a real DOI to a number we made up and opened it. The site answered \"DOI Not Found\". That page also warns that a DOI may be mistyped or not active yet, so search the exact title before you call a reference fake."
+        },
+        {
+          "t": "p",
+          "x": "Invented references are common enough to check for every time. A [2023 study in Scientific Reports](https://pmc.ncbi.nlm.nih.gov/articles/PMC10484980/) had ChatGPT write 84 short literature reviews. Of the works cited, 55% from GPT-3.5 and 18% from GPT-4 did not exist. Those are old models, so do not apply the rates to today's apps. But the problem has not gone: a [2026 preprint](https://arxiv.org/abs/2605.07723) that audited 111 million references estimated, conservatively, 146,932 invented citations in 2025 alone. The 2023 study also notes that ChatGPT often answers wrongly when asked if its own citation is real. So asking the bot is not a check."
+        },
+        {
+          "t": "copy",
+          "label": "Citation log template",
+          "x": "No,Reference as I wrote it,DOI or arXiv number,Opens (yes or no),Title matches,Authors match,Year and version,Claim I make,Exact quote or table number,Claim supported (yes; partly; no),Checked on"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Open https://doi.org/ followed by the DOI, or the arXiv number on arXiv.",
+            "Compare the title word by word, then the authors and the year.",
+            "Look for a journal version, a correction or a retraction notice.",
+            "Find the exact sentence or table that supports your claim. If you can't, change the claim or drop it."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "When you don't need AI for this",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "For five or six papers, a sheet and a pen are often faster than writing prompts and checking the answers. AI helps more when you have 50 abstracts to sort. If your guide bars AI, every step above still works by hand, since the search log, the matrix and the citation log need no AI at all. No paid tool or course is needed either."
+        },
+        {
+          "t": "p",
+          "x": "If your review leads to a model you want to build, start with [Python for machine learning](/guides/python-for-machine-learning/). Keep the matrix for your viva: [explaining your project](/guides/explain-project-in-interview/) is easier when you can say why you chose your data."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can AI write my literature review?",
+      "It can produce text that looks like one, but it may cite papers that do not exist or say what they do not say, and your college may treat it as misconduct. Use it to search, sort and extract, then write the argument yourself."
+    ],
+    [
+      "How many papers do I need?",
+      "Your guide or department decides. Six was enough to show a workflow here. A thesis or journal review normally needs a wider search across several databases."
+    ],
+    [
+      "Is an arXiv paper acceptable as a reference?",
+      "Often yes, but it may not have been peer reviewed. Look for a journal or conference version on the arXiv page, and ask your guide which one to cite."
+    ],
+    [
+      "What if two papers give different numbers for the same dataset?",
+      "Report both with their sources and look for the reason, such as a different version or a cleaned subset. In our set, paper 2 used 9,892 Indian images, while RDD2020 and RDD2022 have 9,665. The journal page of paper 2 says that the 2020 challenge used a part of its data."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "RDD2020: An annotated image dataset for automatic road damage detection using deep learning, Data in Brief 36, 2021 (checked 24 Dec 2026)",
+      "url": "https://doi.org/10.1016/j.dib.2021.107133"
+    },
+    {
+      "title": "RDD2020, full text on PubMed Central (checked 24 Dec 2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8166755/"
+    },
+    {
+      "title": "Transfer Learning-based Road Damage Detection for Multiple Countries, arXiv 2008.13101 (checked 24 Dec 2026)",
+      "url": "https://arxiv.org/abs/2008.13101"
+    },
+    {
+      "title": "Deep learning-based road damage detection and classification for multiple countries, Automation in Construction 132, 2021, abstract page only (checked 24 Dec 2026)",
+      "url": "https://doi.org/10.1016/j.autcon.2021.103935"
+    },
+    {
+      "title": "RDD2022: A multi-national image dataset for automatic Road Damage Detection, arXiv 2209.08538 (checked 24 Dec 2026)",
+      "url": "https://arxiv.org/abs/2209.08538"
+    },
+    {
+      "title": "iWatchRoad: Scalable Detection and Geospatial Visualization of Potholes for Smart Cities, arXiv 2508.10945, version 2 (checked 24 Dec 2026)",
+      "url": "https://arxiv.org/abs/2508.10945"
+    },
+    {
+      "title": "HPC-enabled Deep Learning Multi-model for Road Damage Detection, ISPRS Annals X-5/W2-2025 (checked 24 Dec 2026)",
+      "url": "https://doi.org/10.5194/isprs-annals-X-5-W2-2025-701-2025"
+    },
+    {
+      "title": "Patch-Based Self-Supervised Learning for Road Damage Classification, ISPRS Annals X-5/W2-2025 (checked 24 Dec 2026)",
+      "url": "https://doi.org/10.5194/isprs-annals-X-5-W2-2025-459-2025"
+    },
+    {
+      "title": "arXiv search, used for the search log and the dropped papers (checked 24 Dec 2026)",
+      "url": "https://arxiv.org/search/"
+    },
+    {
+      "title": "Fabrication and errors in the bibliographic citations generated by ChatGPT, Scientific Reports 13, 2023 (checked 24 Dec 2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10484980/"
+    },
+    {
+      "title": "LLM hallucinations in the wild: Large-scale evidence from non-existent citations, arXiv 2605.07723, preprint, abstract page (checked 24 Dec 2026)",
+      "url": "https://arxiv.org/abs/2605.07723"
+    },
+    {
+      "title": "PRISMA 2020 flow diagram, PRISMA, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://www.prisma-statement.org/prisma-2020-flow-diagram"
+    },
+    {
+      "title": "Split text, remove duplicates, or trim whitespace, Google Docs Editors Help, stored copy of 10 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://support.google.com/docs/answer/6325535"
+    }
+  ],
+  "related": [
+    "use-ai-without-plagiarism",
+    "python-for-machine-learning",
+    "learn-machine-learning-from-scratch",
+    "explain-project-in-interview"
+  ]
+}

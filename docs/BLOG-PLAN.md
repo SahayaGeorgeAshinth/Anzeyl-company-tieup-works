@@ -49,7 +49,12 @@ Read first: `CLAUDE.md`, `HANDOFF.md`, `docs/ARTICLES.md` (format and quality ba
    `self-introduction-for-freshers`, `explain-project-in-interview`, `hr-interview-questions-freshers`, `python-interview-questions-freshers`,
    `sql-interview-questions-freshers`, `machine-learning-course-fees-bangalore`, `placement-guarantee-courses`, `ctc-vs-in-hand-salary`.
    PR 19 (batch 1) is still open from `claude-cloud`, so this batch joins it instead of a second pull request from the same branch.
-   Left for later in plan order: `internship-for-first-and-second-year-students`, `virtual-internship-with-certificate`, `service-bond-for-freshers`.
+   **Duet's third batch** (George's request, 24 Dec 2026). Same steps as batch 2, in a new pull request. Claude Code on the Mac does not write these eight:
+   `internship-for-first-and-second-year-students`, `virtual-internship-with-certificate`, `service-bond-for-freshers` (a lawyer must review it, so it
+   will be held), `use-ai-without-plagiarism`, `ai-for-literature-review`, `generative-ai-roadmap`, `ai-jobs-for-freshers`, `ai-course-after-12th-without-maths`.
+   Three topics that come earlier in the plan order were passed over, because their briefs need real runs in signed-in AI apps that the cloud can't do:
+   `chatgpt-prompts-for-exam-preparation`, `ai-notes-from-pdf-and-lectures`, `ai-hallucination-examples`. They need someone with free ChatGPT, Gemini
+   and similar accounts to run the prompts and save the outputs. Do not write them with made-up outputs.
 4. **Strengthen the 8 older guides** to the same bar.
 5. **Choose the 96 new topics** (next section), add them to `content/topics.json`, commit that, then write them.
 6. **Editor's pass over everything**, then fill `order` in `content/release.json`.

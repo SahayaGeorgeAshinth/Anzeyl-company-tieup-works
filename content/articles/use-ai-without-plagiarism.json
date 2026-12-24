@@ -1,0 +1,483 @@
+{
+  "slug": "use-ai-without-plagiarism",
+  "audience": "student",
+  "cluster": "Study better with AI",
+  "title": "How to use AI for assignments without plagiarism",
+  "seo": "Use AI for Assignments Without Plagiarism",
+  "description": "What is usually allowed, one paragraph written three ways, a disclosure statement to copy, and what similarity and AI scores mean.",
+  "query": "how to use ai for assignments without plagiarism",
+  "course": null,
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-24",
+  "intro": [
+    "Use AI to understand the topic, test yourself and get comments on your draft. Write the sentences yourself, cite the real sources you read, and say where AI helped. Before any of that, check your college's rule for that assignment, because the same use can be fine in one course and misconduct in the next.",
+    "Below: a table of what is usually allowed, one paragraph shown copied, badly reworded and properly written, a disclosure statement you can copy, and what the two scores from checking tools really mean. This guide has no tips for getting past AI detectors. If you have to hide how the work was made, it is not a safe way to make it."
+  ],
+  "takeaways": [
+    "Your college's rule comes first. If there is no written rule, ask the teacher and keep the reply.",
+    "Changing the words does not remove plagiarism if the idea and order are still someone else's and there is no citation.",
+    "A similarity score counts matching text. An AI score is a guess about who wrote it. They are separate numbers.",
+    "The UGC penalty levels are for theses, dissertations and publications, not ordinary assignments. Your college can still have its own rule for those.",
+    "Save your notes, drafts and prompts. They help you show that the work is yours."
+  ],
+  "sections": [
+    {
+      "h": "Find your college's rule first",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Look in this order: the assignment sheet, the course page or handbook, then your college website. The UGC's 2018 regulations tell higher educational institutions to have a plagiarism policy and [put it on their homepage](https://www.ugc.gov.in/e-book/UGC_Regulation/files/basic-html/page514.html). It may not mention AI."
+        },
+        {
+          "t": "p",
+          "x": "Rules differ a lot. [Shiv Nadar Institution of Eminence's policy](https://snulinks.snu.edu.in/snuPolicies/Academic_Policies/20241018-Policy_on_the_Use_of_Generative_AI_in_Teaching_and_Learning.pdf) has five levels, from no AI at all to AI allowed throughout, and the teacher picks one for each course. Where AI is allowed, students attach the prompts and outputs, and every submission needs a statement on AI use. [A 2024 committee report at IIT Delhi](https://academics.iitd.ac.in/wp-content/uploads/2025/09/IITD-AI-Guidelines.pdf) recommended that any work made with the help of generative AI be fully disclosed, and in May 2025 [Business Standard reported](https://www.business-standard.com/education/news/iit-delhi-ai-assisted-work-disclosure-guidelines-2025-125052801555_1.html) that the institute had issued guidelines asking for this. In April 2026, [Careers360 reported](https://news.careers360.com/no-ugc-rules-ai-chatbot-chatgpt-nlsiu-bangalore-delhi-university-du-hnlu-amu-shiv-nadar-add-viva-voce-oral-test-policy-assignment) that universities were still waiting for a UGC framework on AI."
+        },
+        {
+          "t": "p",
+          "x": "If you find nothing, send this before you start:"
+        },
+        {
+          "t": "copy",
+          "label": "Message to your teacher",
+          "x": "Dear [Teacher's name],\n\nFor the [assignment name] due on [date], may I use an AI tool such as [tool] to:\n1. explain concepts I don't understand,\n2. comment on my own draft,\n3. correct my grammar?\n\nI will write the assignment myself and add a note saying how I used it. If you would prefer no AI at all, I will follow that.\n\nThank you,\n[Name, roll number, class]"
+        }
+      ]
+    },
+    {
+      "h": "Allowed, ask first, not allowed",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This is a common-sense starting point, not a rule. Where your college says something else, follow the college."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Use",
+            "Usually",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Asking for a simpler explanation of a concept",
+              "Allowed",
+              "It is studying. Check facts against your textbook"
+            ],
+            [
+              "Making practice questions, then answering them yourself",
+              "Allowed",
+              "You do the thinking"
+            ],
+            [
+              "Asking what is unclear in a draft you wrote",
+              "Allowed in many courses, disclose it",
+              "The ideas and sentences stay yours"
+            ],
+            [
+              "Spelling and grammar correction",
+              "Ask first",
+              "Language courses may mark exactly this"
+            ],
+            [
+              "Brainstorming topics or an outline",
+              "Ask first",
+              "Some teachers count the structure as part of the marks"
+            ],
+            [
+              "Translating your own writing into English",
+              "Ask first",
+              "The final sentences are then the tool's"
+            ],
+            [
+              "Summarising a paper you will cite",
+              "Ask first, and read the paper",
+              "Summaries can be wrong, and you are citing the paper, not the summary"
+            ],
+            [
+              "Help with code",
+              "Ask first",
+              "Debugging may be fine where writing the program is not"
+            ],
+            [
+              "Submitting AI text as your own",
+              "Not allowed",
+              "It is not your work, even if you paid for the tool"
+            ],
+            [
+              "Asking AI to reword a website or a friend's file",
+              "Not allowed",
+              "It is still their work with the source hidden"
+            ],
+            [
+              "Using references the AI gave you without opening them",
+              "Not allowed",
+              "Some may not exist or may say something else"
+            ],
+            [
+              "Any AI use in a closed test or where the sheet says no AI",
+              "Not allowed",
+              "The rule is already clear"
+            ]
+          ],
+          "caption": "General guide. Your course rule comes first."
+        },
+        {
+          "t": "p",
+          "x": "A quick test: could you explain every line to your teacher, without the screen, and are you happy to tell them how you made it? If either answer is no, stop and change it."
+        }
+      ]
+    },
+    {
+      "h": "One paragraph, three ways",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The source text and its author, \"Rao, 2024\", are an **Example** written for this guide, so you can see the whole source. The task: write a short paragraph on drip irrigation."
+        },
+        {
+          "t": "copy",
+          "label": "Example source text (Rao, 2024)",
+          "x": "Drip irrigation sends water slowly to the roots of each plant through narrow pipes. Because the water goes into the soil near the root, less of it is lost to the air or to the spaces between rows. The system costs more to set up than flooding a field, and the small openings can block if the water is not filtered. For this reason, farmers who use it must plan for cleaning as well as for saving water."
+        },
+        {
+          "t": "h3",
+          "x": "Version 1: copied"
+        },
+        {
+          "t": "copy",
+          "label": "Copied, do not submit",
+          "x": "Drip irrigation sends water slowly to the roots of each plant through narrow pipes. Because the water goes into the soil near the root, less of it is lost to the air or to the spaces between rows. The small openings can block if the water is not filtered."
+        },
+        {
+          "t": "p",
+          "x": "Word for word, with no quotation marks and no source. Adding \"(Rao, 2024)\" at the end is not enough either. If you use someone's exact words, put them inside quotation marks **and** cite them."
+        },
+        {
+          "t": "h3",
+          "x": "Version 2: badly reworded"
+        },
+        {
+          "t": "copy",
+          "label": "Badly reworded, do not submit",
+          "x": "Drip irrigation delivers water gradually to the roots of every plant via thin pipes. Since the water enters the soil close to the root, a smaller amount is wasted to the air or to the gaps between rows. The tiny openings may clog if the water is unfiltered."
+        },
+        {
+          "t": "p",
+          "x": "\"Sends\" became \"delivers\" and \"narrow\" became \"thin\". The ideas, their order and the sentence shapes are all still Rao's, and Rao is not mentioned. This is plagiarism with a thesaurus. Adding \"(Rao, 2024)\" would credit the idea, but the writing would still follow Rao too closely. It is the same whether you swap the words or ask an AI tool to do it."
+        },
+        {
+          "t": "h3",
+          "x": "Version 3: properly written"
+        },
+        {
+          "t": "copy",
+          "label": "Properly written example",
+          "x": "Drip irrigation saves water by wetting the soil around each root instead of the whole field, but it brings a new job: unfiltered water can clog the outlets, so the farmer has to plan for cleaning too (Rao, 2024). I think this matters most on a small farm where the owner works alone. One blocked line may go unseen for days, so a weekly check should be part of the plan, not an extra."
+        },
+        {
+          "t": "p",
+          "x": "The fact from the source is cited. The sentences have their own shape. The last two add the writer's own point, and \"I think\" shows where that starts."
+        },
+        {
+          "t": "p",
+          "x": "**How to get to version 3:** read the source, close it, write the main point from memory as if telling a friend, open it again to check the facts, add the citation, then add one thought of your own."
+        },
+        {
+          "t": "h3",
+          "x": "What a word match sees, and what it misses"
+        },
+        {
+          "t": "p",
+          "x": "For this page we ran a small Python script that counts how many words sit inside a run of five or more words also found in the source. It is a simple check, not how Turnitin works."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Version",
+            "Words matched",
+            "Share",
+            "Is it plagiarism?"
+          ],
+          "rows": [
+            [
+              "Copied",
+              "49 of 49",
+              "100%",
+              "Yes"
+            ],
+            [
+              "Badly reworded",
+              "6 of 48",
+              "12.5%",
+              "Yes"
+            ],
+            [
+              "Properly written",
+              "0 of 74",
+              "0%",
+              "No, the source is credited"
+            ]
+          ],
+          "caption": "Script run on 24 Dec 2026 on the three example paragraphs above."
+        },
+        {
+          "t": "p",
+          "x": "Look at the middle row. A low number did not make it honest. A teacher who knows the source will see it, and you will struggle to explain a paragraph you never thought through."
+        }
+      ]
+    },
+    {
+      "h": "A way of working that keeps you safe",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "**Read first.** Open the textbook chapter or two sources before you open an AI tool. Note the page numbers.",
+            "**Ask AI to teach, not to write.** \"Explain this to me with an example, then ask me three questions about it\" is better than \"write 500 words on this\".",
+            "**Write the first draft with the AI tab closed.** Rough English is fine.",
+            "**Ask for comments, not a rewrite.** Try: \"Don't rewrite this. List the places where my argument is unclear or a claim needs a source.\"",
+            "**Fix it yourself, and open every source you cite.** AI tools can invent references. Our guide to [using AI for a literature review](/guides/ai-for-literature-review/) covers this for papers.",
+            "**Save the proof.** Keep handwritten notes, the version history in Google Docs or Word, and a copy of your prompts."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Don't paste a friend's assignment, other people's personal details or a company's private files into a public AI tool."
+        }
+      ]
+    },
+    {
+      "h": "Disclosure statement to copy",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "If your college has its own form or wording, use that. If not, put this at the end of the assignment, before the references. Keep only the lines that are true."
+        },
+        {
+          "t": "copy",
+          "label": "AI use statement (template)",
+          "x": "Statement on the use of AI tools\n\nI used [tool name and version, if shown] on [dates] for this assignment.\nI used it to: [explain a concept / comment on my draft / correct grammar / other].\nIt was used in: [section or page numbers].\nI did not use it to: [write the text / find references / produce data or results].\nI checked its output by: [comparing with the textbook, opening each source, running the code].\nThe prompts and answers are: [attached as an appendix / saved and available if you ask].\n\nThe final work is my own and I am responsible for any mistakes in it.\n\n[Name, roll number, date]"
+        },
+        {
+          "t": "copy",
+          "label": "Example, invented: filled in by Kavya, second-year BCom",
+          "x": "Statement on the use of AI tools\n\nI used ChatGPT (free version) on 4 and 6 January 2027 for this assignment.\nI used it to: explain the difference between fixed and variable cost, and to point out unclear sentences in my draft.\nIt was used in: sections 2 and 3.\nI did not use it to: write the text, find references or do the calculations.\nI checked its output by: comparing the definitions with chapter 4 of our textbook.\nThe prompts and answers are: saved and available if you ask.\n\nThe final work is my own and I am responsible for any mistakes in it.\n\nKavya R, roll number 00, 8 January 2027"
+        },
+        {
+          "t": "p",
+          "x": "A statement does not make a banned use acceptable. If the sheet says no AI, writing \"I used AI\" is honest, but it still breaks the rule."
+        }
+      ]
+    },
+    {
+      "h": "Similarity score and AI score are different things",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Many colleges use Turnitin or a similar tool. These points come from Turnitin's own help pages. Other tools may work differently."
+        },
+        {
+          "t": "table",
+          "head": [
+            "",
+            "Similarity score",
+            "AI writing score"
+          ],
+          "rows": [
+            [
+              "What it shows",
+              "Share of your text that matches text in its collection of web pages, publications and earlier student papers",
+              "Share of the prose that its model thinks may be AI-generated. In English it also looks for AI text changed later by a tool"
+            ],
+            [
+              "What it is not",
+              "\"A Similarity score, not a plagiarism score\", in Turnitin's words",
+              "Not proof. It can wrongly mark human writing"
+            ],
+            [
+              "Why it can mislead",
+              "Correct quotes and references can match, so a careful essay may score high",
+              "Scores above 0 and below 20 show as *% with no figure, to avoid wrongly marking human writing"
+            ],
+            [
+              "Good number",
+              "Turnitin says there is no single acceptable score",
+              "Turnitin says not to use it as the only basis for action against a student"
+            ],
+            [
+              "Limits listed",
+              "Depends on settings, such as leaving out quotes and the bibliography",
+              "Needs at least 300 words of prose. The list we saw had English and six other languages, but not Hindi or any other Indian language"
+            ]
+          ],
+          "caption": "Turnitin help pages, checked 24 Dec 2026."
+        },
+        {
+          "t": "p",
+          "x": "The two are [counted separately](https://guides.turnitin.com/hc/en-us/articles/22774058814093-Using-the-AI-Writing-Report). A paper can have a low similarity score and a high AI score, or the other way round. So \"my plagiarism is only 8%\" says nothing about AI, and a low AI score says nothing about whether you credited your sources."
+        },
+        {
+          "t": "h3",
+          "x": "If your own work is flagged"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Ask which score it was, and which passages.",
+            "Bring your notes, drafts, version history and prompts.",
+            "Offer to explain the work in person or write a short piece in front of the teacher.",
+            "If you did use AI in a way that was not allowed, say so. It is better than being caught in a second untruth.",
+            "Ask for the college's written procedure if a penalty is mentioned."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "What the UGC 2018 regulations cover",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The rules are the UGC (Promotion of Academic Integrity and Prevention of Plagiarism in Higher Educational Institutions) Regulations, [notified on 23 July 2018](https://www.ugc.gov.in/e-book/UGC_Regulation/files/basic-html/page512.html). They apply to students, faculty, researchers and staff of higher educational institutions in India. They define plagiarism as \"the practice of taking someone else's work or idea and passing them as one's own\"."
+        },
+        {
+          "t": "p",
+          "x": "The well-known percentage levels are narrower than many students think. They are applied to a \"script\", which means a thesis, dissertation, research paper, book or similar work for a master's or research degree or for publication. The [definition leaves out](https://www.ugc.gov.in/e-book/UGC_Regulation/files/basic-html/page513.html) \"assignments / term papers / project reports / course work / essays and answer scripts\"."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Similarity in a thesis or dissertation",
+            "Penalty for the student"
+          ],
+          "rows": [
+            [
+              "Up to 10%",
+              "Minor, no penalty"
+            ],
+            [
+              "Above 10% to 40%",
+              "Submit a revised script within a set time, 6 months at most"
+            ],
+            [
+              "Above 40% to 60%",
+              "Cannot submit a revised script for one year"
+            ],
+            [
+              "Above 60%",
+              "Registration for that programme is cancelled"
+            ]
+          ],
+          "caption": "UGC Regulations 2018, read in the UGC's own compendium of regulations. Checked 24 Dec 2026."
+        },
+        {
+          "t": "p",
+          "x": "Three things follow. A BTech or BCom assignment does not fall under these levels, but your college can set its own limit and penalty for it. \"Below 10% is allowed\" is not permission to copy: it only says that a small match in a thesis brings no penalty. The regulations date from 2018, before tools like ChatGPT. Some 2026 news reports say the UGC has tightened its rules for PhD theses. The two we list below give much the same percentages and name no new notification, and the UGC's regulations page listed no 2026 regulation when we looked. If you are writing a thesis, ask your research office which rule applies now."
+        }
+      ]
+    },
+    {
+      "h": "When you don't need AI at all",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "For a two-page answer from one textbook chapter, reading and writing it yourself is often quicker than prompting, checking and disclosing. It also prepares you for a viva, which some teachers now add to written assignments. The skill is the same as [explaining a project in an interview](/guides/explain-project-in-interview/)."
+        },
+        {
+          "t": "p",
+          "x": "You also don't need a paid \"AI remover\". It hides the problem, and you still can't explain the work."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is using ChatGPT for an assignment plagiarism?",
+      "Using it to learn is not. Handing in its text as your own can be treated as plagiarism or as other misconduct, depending on your college's rule."
+    ],
+    [
+      "What similarity percentage is safe?",
+      "There is no safe number for every college. Turnitin says there is no single acceptable score. Ask what your college uses, and make sure every quote and idea is credited."
+    ],
+    [
+      "How do I cite ChatGPT?",
+      "Follow the citation style your college uses, and ask if it accepts AI tools at all. Cite the original book or paper for facts, and use a disclosure statement for the help."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Compendium of UGC Regulations, page 512: Academic Integrity Regulations 2018, title, date and application, University Grants Commission (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.ugc.gov.in/e-book/UGC_Regulation/files/basic-html/page512.html"
+    },
+    {
+      "title": "Compendium of UGC Regulations, page 513: definitions of plagiarism, script and student, University Grants Commission (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.ugc.gov.in/e-book/UGC_Regulation/files/basic-html/page513.html"
+    },
+    {
+      "title": "Compendium of UGC Regulations, page 514: duties of institutions, University Grants Commission (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.ugc.gov.in/e-book/UGC_Regulation/files/basic-html/page514.html"
+    },
+    {
+      "title": "Compendium of UGC Regulations, page 515: exclusions and levels of plagiarism, University Grants Commission (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.ugc.gov.in/e-book/UGC_Regulation/files/basic-html/page515.html"
+    },
+    {
+      "title": "Compendium of UGC Regulations, page 516: panels and penalties, University Grants Commission (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.ugc.gov.in/e-book/UGC_Regulation/files/basic-html/page516.html"
+    },
+    {
+      "title": "Compendium of UGC Regulations, page 517: penalties for levels 2 and 3, University Grants Commission (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.ugc.gov.in/e-book/UGC_Regulation/files/basic-html/page517.html"
+    },
+    {
+      "title": "UGC New Regulations, list of regulations, University Grants Commission (checked 24 Dec 2026)",
+      "url": "https://www.ugc.gov.in/regulations"
+    },
+    {
+      "title": "Does Turnitin check for plagiarism and what is a good Similarity score, Turnitin Help Center (stored copy, checked 24 Dec 2026)",
+      "url": "https://helpcenter.turnitin.com/hc/en-us/articles/27811925295501-Does-Turnitin-check-for-plagiarism-and-what-is-a-good-Similarity-score"
+    },
+    {
+      "title": "Understanding the similarity score for students, Turnitin Guides (stored copy, checked 24 Dec 2026)",
+      "url": "https://guides.turnitin.com/hc/en-us/articles/23713493434253-Understanding-the-similarity-score-for-students"
+    },
+    {
+      "title": "Understanding the similarity score, Turnitin Guides (stored copy, checked 24 Dec 2026)",
+      "url": "https://guides.turnitin.com/hc/en-us/articles/23435833938701-Understanding-the-similarity-score"
+    },
+    {
+      "title": "Using the AI Writing Report, Turnitin Guides (stored copy, checked 24 Dec 2026)",
+      "url": "https://guides.turnitin.com/hc/en-us/articles/22774058814093-Using-the-AI-Writing-Report"
+    },
+    {
+      "title": "On the use of Generative AI at IIT Delhi, committee report with recommendations, 30 Oct 2024 (checked 24 Dec 2026)",
+      "url": "https://academics.iitd.ac.in/wp-content/uploads/2025/09/IITD-AI-Guidelines.pdf"
+    },
+    {
+      "title": "Disclose any AI-assisted academic work: IIT-Delhi issues new guidelines, Business Standard, 28 May 2025 (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.business-standard.com/education/news/iit-delhi-ai-assisted-work-disclosure-guidelines-2025-125052801555_1.html"
+    },
+    {
+      "title": "Policy on the Use of Generative AI in Teaching and Learning, Shiv Nadar Institution of Eminence, version 1.1, 7 Apr 2025 (stored copy, checked 24 Dec 2026)",
+      "url": "https://snulinks.snu.edu.in/snuPolicies/Academic_Policies/20241018-Policy_on_the_Use_of_Generative_AI_in_Teaching_and_Learning.pdf"
+    },
+    {
+      "title": "No UGC framework on AI in assignments, Careers360, 13 Apr 2026 (stored copy, checked 24 Dec 2026)",
+      "url": "https://news.careers360.com/no-ugc-rules-ai-chatbot-chatgpt-nlsiu-bangalore-delhi-university-du-hnlu-amu-shiv-nadar-add-viva-voce-oral-test-policy-assignment"
+    },
+    {
+      "title": "AI copy-paste lands PhD students in trouble, Patrika, 4 Feb 2026 (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.patrika.com/amp/en/education-news/ai-copy-paste-lands-phd-students-in-trouble-ugc-rejects-dozens-of-research-papers-20321391"
+    },
+    {
+      "title": "UGC introduces stricter PhD rules, links plagiarism levels to penalties, Education Post, 8 Jun 2026 (checked 24 Dec 2026)",
+      "url": "https://educationpost.in/news/education/ugc-introduces-stricter-phd-rules-links-plagiarism-levels-to-penalties"
+    }
+  ],
+  "related": [
+    "explain-project-in-interview",
+    "learn-machine-learning-from-scratch",
+    "campus-placement-preparation-plan"
+  ]
+}
