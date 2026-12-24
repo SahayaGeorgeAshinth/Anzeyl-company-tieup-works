@@ -6,6 +6,12 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
+- **Batch 3 of the student articles is being written in the cloud. Claude Code on the Mac: do not start it.** George's request, 24 Dec 2026.
+  - **Who and when:** the cloud Claude (Duet), started 24 Dec 2026, 09:35 UTC (15:05 IST), on branch `claude-cloud` (main and `claude-code` merged in first).
+  - **The eight:** `internship-for-first-and-second-year-students`, `virtual-internship-with-certificate`, `service-bond-for-freshers`,
+    `use-ai-without-plagiarism`, `ai-for-literature-review`, `generative-ai-roadmap`, `ai-jobs-for-freshers`, `ai-course-after-12th-without-maths`.
+  - **Next step if this stops halfway:** look in `content/drafts/` on `claude-cloud` for the files above and carry on from docs/BLOG-PLAN.md, "Duet's third batch".
+
 - **Temporary Hostinger copy, 23 Dec 2026 (16:15 UTC, 21:45 IST), Claude Code on the Mac.** George asked for it. **Live** and checked:
   https://awake-magenta-marten-74.hostingersite.com/ (noindex), in the client's new Hostinger account (Premium, expires 23 Jan 2027).
   - Built from `origin/pages-preview` (main ab5a3aa) with `scripts/pages-preview.py`, `BASE = ""` and `NEXT_PUBLIC_SITE_URL` set to that address.
