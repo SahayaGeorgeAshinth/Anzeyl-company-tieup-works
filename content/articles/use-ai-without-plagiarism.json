@@ -20,7 +20,7 @@
     "Changing the words does not remove plagiarism if the idea and order are still someone else's and there is no citation.",
     "A similarity score counts matching text. An AI score is a guess about who wrote it. They are separate numbers.",
     "The UGC penalty levels are for theses, dissertations and publications, not ordinary assignments. Your college can still have its own rule for those.",
-    "Save your notes, drafts and prompts. They are the best proof that the work is yours."
+    "Save your notes, drafts and prompts. They help you show that the work is yours."
   ],
   "sections": [
     {
@@ -32,7 +32,7 @@
         },
         {
           "t": "p",
-          "x": "Rules differ a lot. [Shiv Nadar Institution of Eminence's policy](https://snulinks.snu.edu.in/snuPolicies/Academic_Policies/20241018-Policy_on_the_Use_of_Generative_AI_in_Teaching_and_Learning.pdf) has five levels, from no AI at all to AI allowed throughout, and the teacher picks one for each course. Where AI is allowed, students attach the prompts and outputs. [A 2024 committee report at IIT Delhi](https://academics.iitd.ac.in/wp-content/uploads/2025/09/IITD-AI-Guidelines.pdf) recommended that any work made with the help of generative AI be fully disclosed. In April 2026, [Careers360 reported](https://news.careers360.com/no-ugc-rules-ai-chatbot-chatgpt-nlsiu-bangalore-delhi-university-du-hnlu-amu-shiv-nadar-add-viva-voce-oral-test-policy-assignment) that many colleges were still waiting for a rule on AI from the UGC or their own university."
+          "x": "Rules differ a lot. [Shiv Nadar Institution of Eminence's policy](https://snulinks.snu.edu.in/snuPolicies/Academic_Policies/20241018-Policy_on_the_Use_of_Generative_AI_in_Teaching_and_Learning.pdf) has five levels, from no AI at all to AI allowed throughout, and the teacher picks one for each course. Where AI is allowed, students attach the prompts and outputs, and every submission needs a statement on AI use. [A 2024 committee report at IIT Delhi](https://academics.iitd.ac.in/wp-content/uploads/2025/09/IITD-AI-Guidelines.pdf) recommended that any work made with the help of generative AI be fully disclosed, and in May 2025 [Business Standard reported](https://www.business-standard.com/education/news/iit-delhi-ai-assisted-work-disclosure-guidelines-2025-125052801555_1.html) that the institute had issued guidelines asking for this. In April 2026, [Careers360 reported](https://news.careers360.com/no-ugc-rules-ai-chatbot-chatgpt-nlsiu-bangalore-delhi-university-du-hnlu-amu-shiv-nadar-add-viva-voce-oral-test-policy-assignment) that universities were still waiting for a UGC framework on AI."
         },
         {
           "t": "p",
@@ -165,7 +165,7 @@
         },
         {
           "t": "p",
-          "x": "\"Sends\" became \"delivers\" and \"narrow\" became \"thin\". The ideas, their order and the sentence shapes are all still Rao's, and Rao is not mentioned. This is plagiarism with a thesaurus. It is the same whether you swap the words or ask an AI tool to do it."
+          "x": "\"Sends\" became \"delivers\" and \"narrow\" became \"thin\". The ideas, their order and the sentence shapes are all still Rao's, and Rao is not mentioned. This is plagiarism with a thesaurus. Adding \"(Rao, 2024)\" would credit the idea, but the writing would still follow Rao too closely. It is the same whether you swap the words or ask an AI tool to do it."
         },
         {
           "t": "h3",
@@ -174,7 +174,7 @@
         {
           "t": "copy",
           "label": "Properly written example",
-          "x": "Drip irrigation saves water by wetting the soil around each root instead of the whole field, but it brings a new job: the outlets clog unless the water is filtered and the lines are cleaned (Rao, 2024). I think this matters most on a small farm where the owner works alone. One blocked line may go unseen for days, so a weekly check should be part of the plan, not an extra."
+          "x": "Drip irrigation saves water by wetting the soil around each root instead of the whole field, but it brings a new job: unfiltered water can clog the outlets, so the farmer has to plan for cleaning too (Rao, 2024). I think this matters most on a small farm where the owner works alone. One blocked line may go unseen for days, so a weekly check should be part of the plan, not an extra."
         },
         {
           "t": "p",
@@ -210,12 +210,12 @@
             [
               "Badly reworded",
               "6 of 48",
-              "about 12%",
+              "12.5%",
               "Yes"
             ],
             [
               "Properly written",
-              "0 of 72",
+              "0 of 74",
               "0%",
               "No, the source is credited"
             ]
@@ -262,8 +262,8 @@
         },
         {
           "t": "copy",
-          "label": "Example: filled in by Kavya, second-year BCom",
-          "x": "Statement on the use of AI tools\n\nI used the free version of an AI chat tool on 4 and 6 January 2027 for this assignment.\nI used it to: explain the difference between fixed and variable cost, and to point out unclear sentences in my draft.\nIt was used in: sections 2 and 3.\nI did not use it to: write the text, find references or do the calculations.\nI checked its output by: comparing the definitions with chapter 4 of our textbook.\nThe prompts and answers are: saved and available if you ask.\n\nThe final work is my own and I am responsible for any mistakes in it.\n\nKavya R, roll number 00, 8 January 2027"
+          "label": "Example, invented: filled in by Kavya, second-year BCom",
+          "x": "Statement on the use of AI tools\n\nI used ChatGPT (free version) on 4 and 6 January 2027 for this assignment.\nI used it to: explain the difference between fixed and variable cost, and to point out unclear sentences in my draft.\nIt was used in: sections 2 and 3.\nI did not use it to: write the text, find references or do the calculations.\nI checked its output by: comparing the definitions with chapter 4 of our textbook.\nThe prompts and answers are: saved and available if you ask.\n\nThe final work is my own and I am responsible for any mistakes in it.\n\nKavya R, roll number 00, 8 January 2027"
         },
         {
           "t": "p",
@@ -289,17 +289,17 @@
             [
               "What it shows",
               "Share of your text that matches text in its collection of web pages, publications and earlier student papers",
-              "Share of the prose that its model thinks may be AI-generated, or AI-generated and then changed by a tool"
+              "Share of the prose that its model thinks may be AI-generated. In English it also looks for AI text changed later by a tool"
             ],
             [
               "What it is not",
-              "\"Not a plagiarism score\", in Turnitin's words",
+              "\"A Similarity score, not a plagiarism score\", in Turnitin's words",
               "Not proof. It can wrongly mark human writing"
             ],
             [
               "Why it can mislead",
               "Correct quotes and references can match, so a careful essay may score high",
-              "Scores above 0 and below 20 show as *% with no figure, because low scores are less reliable"
+              "Scores above 0 and below 20 show as *% with no figure, to avoid wrongly marking human writing"
             ],
             [
               "Good number",
@@ -309,7 +309,7 @@
             [
               "Limits listed",
               "Depends on settings, such as leaving out quotes and the bibliography",
-              "Needs at least 300 words of prose. English is supported, but no other Indian language was on the list we saw"
+              "Needs at least 300 words of prose. The list we saw had English and six other languages, but not Hindi or any other Indian language"
             ]
           ],
           "caption": "Turnitin help pages, checked 24 Dec 2026."
@@ -373,7 +373,7 @@
         },
         {
           "t": "p",
-          "x": "Three things follow. A BTech or BCom assignment does not fall under these levels, but your college can set its own limit and penalty for it. \"Below 10% is allowed\" is not permission to copy: it only says that a small match in a thesis brings no penalty. The regulations date from 2018, before tools like ChatGPT. Some 2026 news reports say the UGC is tightening its rules on AI in PhD work. The UGC's regulations page listed no 2026 regulation on it when we looked, so check again if you are writing a thesis."
+          "x": "Three things follow. A BTech or BCom assignment does not fall under these levels, but your college can set its own limit and penalty for it. \"Below 10% is allowed\" is not permission to copy: it only says that a small match in a thesis brings no penalty. The regulations date from 2018, before tools like ChatGPT. Some 2026 news reports say the UGC has tightened its rules for PhD theses. The two we list below give much the same percentages and name no new notification, and the UGC's regulations page listed no 2026 regulation when we looked. If you are writing a thesis, ask your research office which rule applies now."
         }
       ]
     },
@@ -382,7 +382,7 @@
       "blocks": [
         {
           "t": "p",
-          "x": "For a two-page answer from one textbook chapter, reading and writing it yourself is often quicker than prompting, checking and disclosing. It also prepares you for a viva, which some colleges now add to written assignments. The skill is the same as [explaining a project in an interview](/guides/explain-project-in-interview/)."
+          "x": "For a two-page answer from one textbook chapter, reading and writing it yourself is often quicker than prompting, checking and disclosing. It also prepares you for a viva, which some teachers now add to written assignments. The skill is the same as [explaining a project in an interview](/guides/explain-project-in-interview/)."
         },
         {
           "t": "p",
@@ -455,6 +455,10 @@
       "url": "https://academics.iitd.ac.in/wp-content/uploads/2025/09/IITD-AI-Guidelines.pdf"
     },
     {
+      "title": "Disclose any AI-assisted academic work: IIT-Delhi issues new guidelines, Business Standard, 28 May 2025 (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.business-standard.com/education/news/iit-delhi-ai-assisted-work-disclosure-guidelines-2025-125052801555_1.html"
+    },
+    {
       "title": "Policy on the Use of Generative AI in Teaching and Learning, Shiv Nadar Institution of Eminence, version 1.1, 7 Apr 2025 (stored copy, checked 24 Dec 2026)",
       "url": "https://snulinks.snu.edu.in/snuPolicies/Academic_Policies/20241018-Policy_on_the_Use_of_Generative_AI_in_Teaching_and_Learning.pdf"
     },
@@ -465,6 +469,10 @@
     {
       "title": "AI copy-paste lands PhD students in trouble, Patrika, 4 Feb 2026 (stored copy, checked 24 Dec 2026)",
       "url": "https://www.patrika.com/amp/en/education-news/ai-copy-paste-lands-phd-students-in-trouble-ugc-rejects-dozens-of-research-papers-20321391"
+    },
+    {
+      "title": "UGC introduces stricter PhD rules, links plagiarism levels to penalties, Education Post, 8 Jun 2026 (checked 24 Dec 2026)",
+      "url": "https://educationpost.in/news/education/ugc-introduces-stricter-phd-rules-links-plagiarism-levels-to-penalties"
     }
   ],
   "related": [

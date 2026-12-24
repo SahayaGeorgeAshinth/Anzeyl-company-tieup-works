@@ -19,7 +19,7 @@
     "Take references from a search engine, arXiv or a journal site, never from a chatbot's memory.",
     "Ask AI for an exact quote and a table or page number with every fact it extracts. No quote, no entry in the matrix.",
     "Check four things per citation: the number opens, the title and authors match, the version is right, and the paper says what you claim.",
-    "In our run no reference was invented, but an AI page reader shifted the columns of a results table.",
+    "In our run no reference was invented, but an AI tool that reads pages for us shifted the columns of a results table.",
     "The matrix showed what single summaries hide: five of the six papers use the same collection of Indian road photos."
   ],
   "sections": [
@@ -143,10 +143,6 @@
         {
           "t": "p",
           "x": "The third row is the lesson. That search looks sensible, yet it returned one paper and none of our six. The abstract of paper 2 never says \"India\", and the abstract of paper 3 never says \"smartphone\". arXiv's search box does not look inside the full paper unless you change the field, so use fewer words and screen more."
-        },
-        {
-          "t": "p",
-          "x": "This was a small worked example. A review for a thesis or a journal needs more databases, such as those your library pays for, and more papers."
         }
       ]
     },
@@ -204,7 +200,7 @@
         },
         {
           "t": "p",
-          "x": "Now open the paper and compare. This step is not a formality. While we prepared this page, an AI page reader pulled Table 3 of paper 2 with its columns shifted. The scores for alligator cracks landed under transverse cracks, where the real table prints \"nan\", meaning no score. The numbers were real, the labels were wrong, and nothing looked odd until we opened the PDF. The same reader also quoted a recall of 0.61 for paper 6 without saying that it belongs to a different model in that paper's comparison."
+          "x": "Now open the paper and compare. This step is not a formality. While we prepared this page, an AI tool that reads papers pulled Table 3 of paper 2 with its columns shifted. The scores for alligator cracks landed under transverse cracks, where the real table prints \"nan\", meaning no score. The numbers were real, the labels were wrong, and nothing looked odd until we opened the PDF. The same tool also quoted a recall of 0.61 for paper 6 without saying that it belongs to a different model in that paper's comparison."
         },
         {
           "t": "note",
@@ -262,7 +258,7 @@
             ],
             [
               "6. [Jayhind Pardeshi et al., 2025](https://doi.org/10.5194/isprs-annals-X-5-W2-2025-459-2025)",
-              "10,668 cropped patches",
+              "10,668 cropped patches (our sum of 6,793, 1,934 and 1,941)",
               "Name the damage in a patch, MobileNetV2",
               "78% accuracy on 1,934 patches",
               "Patches are cut around known damage, so this is not finding damage in a full photo"
@@ -303,7 +299,7 @@
         {
           "t": "ul",
           "items": [
-            "**The papers are not independent.** Papers 1 and 3 have the same count of Indian images, 9,665. Paper 3 points to paper 2 for the details of those images, and papers 5 (for cracks) and 6 train on RDD2022. So five of the six rest on photos from one collection, from Delhi, Gurugram and mainly Haryana. Only paper 4, and the pothole and waterlogging parts of paper 5, bring other data.",
+            "**The papers are not independent.** Paper 1 (RDD2020) says its Indian images were added in the work of paper 2. Paper 3 (RDD2022) calls itself an extended version of RDD2020 and has the same 9,665 Indian images. Papers 5 (for cracks) and 6 train on the Indian part of RDD2022. So five of the six rest on photos from one collection, taken in Delhi, Gurugram and mainly Haryana. Only paper 4, and the pothole and waterlogging parts of paper 5, bring other data.",
             "**Transverse cracks are too rare to judge.** They are 89 cases in paper 2, 68 of 6,831 Indian training labels in paper 3, 29 of 797 in paper 5 and 18 of 1,934 in paper 6.",
             "**A conclusion can be wider than a table.** Paper 2 recommends mixing data from several countries. Yet on the Indian test images its best India-only scores are slightly higher than its best mixed scores, and the authors say so. Their case for mixing is that those models generalise better across countries."
           ]
@@ -311,11 +307,11 @@
         {
           "t": "copy",
           "label": "Example paragraph, written from the matrix",
-          "x": "Work on Indian roads leans heavily on one image collection. Five of the six papers reviewed use photographs from Delhi, Gurugram and Haryana first released with the RDD datasets (Arya et al., 2020, 2021, 2022; Verma et al., 2025; Jayhind Pardeshi et al., 2025), all from plain areas. Models trained only on Japanese images reached a pothole F1 of at most 0.052 on Indian test images, against 0.333 for models trained on Indian images (Arya et al., 2020). Transverse cracks remain a weak point because examples are scarce in every version of the data. Among these six papers, none reports separate results for hill roads, so a small labelled set from one hill district would be a useful next step."
+          "x": "Work on Indian roads leans heavily on one image collection. Five of the six papers reviewed use photographs from Delhi, Gurugram and mainly Haryana that belong to the RDD datasets (Arya et al., 2020, 2021, 2022; Verma et al., 2025; Jayhind Pardeshi et al., 2025), all from plain areas. Models trained only on Japanese images reached a pothole F1 of at most 0.052 on Indian test images, against 0.333 for models trained on Indian images (Arya et al., 2020). Transverse cracks remain a weak point because examples are scarce in every version of the data. None of these six papers reports separate results for hill roads, so a small labelled set from one hill district would be a useful next step."
         },
         {
           "t": "p",
-          "x": "Notice the words \"among these six papers\". Six papers cannot show that nobody has done something. That claim needs a much wider search."
+          "x": "Notice the words \"none of these six papers\". Six papers cannot show that nobody has done something. That claim needs a much wider search."
         },
         {
           "t": "copy",
@@ -432,11 +428,7 @@
     ],
     [
       "What if two papers give different numbers for the same dataset?",
-      "Report both with their sources and look for the reason, such as a different version or a cleaned subset. In our set, paper 2 used 9,892 Indian images, while the released datasets have 9,665."
-    ],
-    [
-      "Do I have to say that I used AI?",
-      "Follow your college's or journal's rule. If there is no rule, ask your guide, and keep a short note of the tool, the date and what you used it for."
+      "Report both with their sources and look for the reason, such as a different version or a cleaned subset. In our set, paper 2 used 9,892 Indian images, while RDD2020 and RDD2022 have 9,665. The journal page of paper 2 says that the 2020 challenge used a part of its data."
     ]
   ],
   "sources": [

@@ -39,7 +39,7 @@
             [
               "1. First API call",
               "A script that answers one question and logs tokens and cost",
-              "It runs from a fresh terminal, the key is not in the code, and a rate-limit error prints a clear message",
+              "It runs in a new terminal once the three settings are typed in, the key is not in the code, and a rate-limit error prints a clear message",
               "8",
               "Chat screens, frameworks"
             ],
@@ -97,7 +97,7 @@
         },
         {
           "t": "p",
-          "x": "Week 4 needs no AI model at all. If a week's done test fails, repeat that week. Finishing six builds in ten weeks is better than eight unfinished ones."
+          "x": "If a week's done test fails, repeat that week. Finishing six builds in ten weeks is better than eight unfinished ones."
         },
         {
           "t": "p",
@@ -123,7 +123,7 @@
             [
               "[Groq free plan](https://console.groq.com/docs/rate-limits)",
               "For `openai/gpt-oss-20b`: 10 requests a minute, 100 a day, 8,000 tokens a minute, 200,000 a day",
-              "Our default. Fast, and it can use tools"
+              "Our default. It can use tools"
             ],
             [
               "[OpenRouter free models](https://openrouter.ai/docs/api_reference/limits)",
@@ -145,7 +145,7 @@
         },
         {
           "t": "p",
-          "x": "**Why Rs 500 is enough.** Take a fairly large request of 3,000 input tokens and 1,500 output tokens. At Groq's paid price it costs $0.00105, which is about 10 paise at the RBI reference rate of Rs 92.65 on 22 Dec 2026. The plan has 40 study days. If you used all 100 free requests on each day, that is 4,000 requests, or about Rs 389 at paid prices, before tax and card charges. On the free plan the same work costs Rs 0."
+          "x": "**Why Rs 500 is enough.** Take a fairly large request of 3,000 input tokens and 1,500 output tokens. At Groq's paid price it costs $0.00105, which is about 10 paise at the RBI reference rate of Rs 92.65 on 22 Dec 2026. The free plan stops you at 200,000 tokens a day, which is 44 requests of this size. Over 40 study days (5 a week) that is 1,760 requests. They cost Rs 0 on the free plan, and about Rs 171 at the paid price, before tax and card charges. So Rs 500 leaves room for mistakes."
         },
         {
           "t": "ul",
@@ -156,7 +156,7 @@
         },
         {
           "t": "note",
-          "x": "We give no limits for Google's Gemini API, because its pricing page could not be opened during this check. It is a common choice for beginners. If you use it, read the current limits and data terms on Google's own page first."
+          "x": "Google's Gemini API also has a free tier for some models. Its [pricing page](https://aistudio.google.com/docs/pricing) says that content sent on the free tier is used to improve Google's products, so send nothing private. We did not check its request limits. Look them up on Google's site before you choose it."
         }
       ]
     },
@@ -169,33 +169,42 @@
         },
         {
           "t": "p",
-          "x": "Here is a reason to care. On our check, Groq's quickstart example still used `llama-3.3-70b-versatile`, while its models page listed that model as \"Enterprise\" with \"Contact Sales\" in place of a price. A tutorial can be right in one month and broken in the next. Copy the model name from the models page, not from a tutorial."
+          "x": "Here is a reason to care. On 24 Dec 2026, Groq's own quickstart example still used `llama-3.3-70b-versatile`. Yet Groq's [deprecations page](https://console.groq.com/docs/deprecations) says that model shut down for free and developer accounts on 16 August 2026. A tutorial can be right in one month and broken in the next. Copy the model name from the models page, not from a tutorial."
         },
         {
           "t": "code",
           "lang": "python",
-          "x": "import os, requests\n\nURL = os.environ[\"LLM_BASE_URL\"]            # changes when you change provider\nMODEL = os.environ[\"LLM_MODEL\"]             # copy it from the provider's models page today\nKEY = os.environ.get(\"LLM_API_KEY\", \"none\")\nPRICE_IN, PRICE_OUT = 0.17, 0.36            # US dollars per 1 million tokens\nRUPEES = 92.65                              # rupees per dollar\n\ndef ask(messages, **extra):\n    r = requests.post(f\"{URL}/chat/completions\", timeout=60,\n                      headers={\"Authorization\": f\"Bearer {KEY}\"},\n                      json={\"model\": MODEL, \"messages\": messages, **extra})\n    if r.status_code == 429:\n        raise SystemExit(f\"Rate limit hit. Wait {r.headers.get('retry-after', '?')} seconds.\")\n    r.raise_for_status()\n    data = r.json()\n    used = data[\"usage\"]\n    cost = (used[\"prompt_tokens\"] * PRICE_IN + used[\"completion_tokens\"] * PRICE_OUT) / 1e6 * RUPEES\n    print(f\"[{used['prompt_tokens']} in, {used['completion_tokens']} out, Rs {cost:.4f} at paid rates]\")\n    return data[\"choices\"][0][\"message\"]\n\nif __name__ == \"__main__\":\n    print(ask([{\"role\": \"user\", \"content\": \"Explain an API in one sentence.\"}])[\"content\"])",
-          "caption": "llm.py. Needs the requests package. Prices are for openai/gpt-oss-20b on 24 Dec 2026"
+          "x": "import os, requests\n\ndef setting(name):\n    value = os.environ.get(name)\n    if not value:\n        raise SystemExit(f\"Setting {name} is missing. Set it in this terminal first.\")\n    return value\n\nURL = setting(\"LLM_BASE_URL\")               # changes when you change provider\nMODEL = setting(\"LLM_MODEL\")                # copy it from the provider's models page today\nKEY = setting(\"LLM_API_KEY\")                # never type the key in this file\nPRICE_IN, PRICE_OUT = 0.17, 0.36            # US dollars per 1 million tokens\nRUPEES = 92.65                              # rupees per dollar\n\ndef ask(messages, **extra):\n    try:\n        r = requests.post(f\"{URL}/chat/completions\", timeout=60,\n                          headers={\"Authorization\": f\"Bearer {KEY}\"},\n                          json={\"model\": MODEL, \"messages\": messages, **extra})\n    except requests.RequestException as problem:\n        raise SystemExit(f\"Could not reach the provider: {type(problem).__name__}\")\n    if r.status_code == 429:\n        raise SystemExit(f\"Rate limit hit. Wait {r.headers.get('retry-after', '?')} seconds.\")\n    if r.status_code != 200:\n        raise SystemExit(f\"Error {r.status_code}: {r.text[:200]}\")\n    data = r.json()\n    used = data[\"usage\"]\n    cost = (used[\"prompt_tokens\"] * PRICE_IN + used[\"completion_tokens\"] * PRICE_OUT) / 1e6 * RUPEES\n    print(f\"[{used['prompt_tokens']} in, {used['completion_tokens']} out, Rs {cost:.4f} at paid rates]\")\n    return data[\"choices\"][0][\"message\"]\n\nif __name__ == \"__main__\":\n    print(ask([{\"role\": \"user\", \"content\": \"Explain an API in one sentence.\"}])[\"content\"])",
+          "caption": "llm.py. Run pip install requests first. Prices are for openai/gpt-oss-20b on 24 Dec 2026"
         },
         {
           "t": "copy",
-          "label": "Settings for Mac or Linux terminals",
-          "x": "# Groq\nexport LLM_BASE_URL=https://api.groq.com/openai/v1\nexport LLM_MODEL=openai/gpt-oss-20b\nexport LLM_API_KEY=your-key-here\n\n# Or a model on your own laptop, after installing Ollama and running: ollama pull qwen3:1.7b\nexport LLM_BASE_URL=http://localhost:11434/v1\nexport LLM_MODEL=qwen3:1.7b\nexport LLM_API_KEY=ollama"
+          "label": "Groq settings, Mac or Linux terminal",
+          "x": "export LLM_BASE_URL=https://api.groq.com/openai/v1\nexport LLM_MODEL=openai/gpt-oss-20b\nexport LLM_API_KEY=your-key-here"
         },
         {
           "t": "copy",
-          "label": "Settings for Windows PowerShell",
+          "label": "Groq settings, Windows PowerShell",
           "x": "$env:LLM_BASE_URL=\"https://api.groq.com/openai/v1\"\n$env:LLM_MODEL=\"openai/gpt-oss-20b\"\n$env:LLM_API_KEY=\"your-key-here\""
         },
         {
+          "t": "copy",
+          "label": "Ollama settings, Mac or Linux (first install Ollama and run: ollama pull qwen3:1.7b)",
+          "x": "export LLM_BASE_URL=http://localhost:11434/v1\nexport LLM_MODEL=qwen3:1.7b\nexport LLM_API_KEY=ollama"
+        },
+        {
           "t": "p",
-          "x": "**What we ran and what we did not.** We have no API key here, so we ran this script twice against a small stand-in server on our own machine. That server always reports 3,000 tokens in and 1,500 out, and refuses the second request with a rate-limit error. We did not run it against Groq, OpenRouter or Ollama. We ran it on Linux, so the PowerShell lines are untested."
+          "x": "Use one block, not all of them. These settings last only until you close the terminal, so type them again in each new one. For Ollama, the key can be any word."
+        },
+        {
+          "t": "p",
+          "x": "**What we ran and what we did not.** We have no API key here, so we ran this script three times against a small stand-in server on our own machine. That server always reports 3,000 tokens in and 1,500 out. It refuses the second request with a rate-limit error and the third with a wrong-key error. We did not run the script against Groq, OpenRouter or Ollama. We ran it on Linux, so the PowerShell lines are untested."
         },
         {
           "t": "code",
           "lang": "text",
-          "x": "[3000 in, 1500 out, Rs 0.0973 at paid rates]\n(fixed reply from the stand-in server)\nRate limit hit. Wait 7 seconds.",
-          "caption": "Real output of two runs against the stand-in server"
+          "x": "[3000 in, 1500 out, Rs 0.0973 at paid rates]\n(fixed reply from the stand-in server)\nRate limit hit. Wait 7 seconds.\nError 401: {\"error\": \"invalid key\"}",
+          "caption": "Real output of three runs against the stand-in server"
         },
         {
           "t": "p",
@@ -223,10 +232,6 @@
           "caption": "Real output, run on Python 3.13 on 24 Dec 2026"
         },
         {
-          "t": "p",
-          "x": "Read the output slowly, because it holds the week's lesson."
-        },
-        {
           "t": "ul",
           "items": [
             "**6 of 8 at first.** \"Pay the exam fee late\" failed, partly because the rule says \"fees\" and \"paid\". The computer sees different words.",
@@ -236,7 +241,7 @@
         },
         {
           "t": "p",
-          "x": "Your task: replace the rules with 30 passages of your own, write 20 questions before you look at the results, and keep 5 of them unseen until the end. Then try embeddings, which compare meaning and not only words. [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) is a small free model that turns a sentence into 384 numbers and runs on a laptop. Keep whichever method scores better on your unseen questions."
+          "x": "Your task: replace the rules with 30 passages of your own, change `top=2` to `top=3`, write 20 questions before you look at the results, and keep 5 of them unseen until the end. Then try embeddings, which compare meaning and not only words. [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) is a small free model that turns a sentence into 384 numbers and runs on a laptop. Keep whichever method scores better on your unseen questions."
         }
       ]
     },
@@ -320,8 +325,7 @@
           "items": [
             "Week 4 needs no provider, so do it while you decide.",
             "Change the three settings to another provider in the table and run your week 3 test file again. A new model can score differently.",
-            "If no free plan is left, use a small model through Ollama. Expect lower scores, and lower the pass mark openly in your README rather than hiding it.",
-            "Pay only if you must, with the Rs 500 ceiling as the end of the plan and not a starting budget."
+            "If no free plan is left, use a small model through Ollama. Expect lower scores, and lower the pass mark openly in your README rather than hiding it."
           ]
         }
       ]
@@ -340,7 +344,7 @@
         },
         {
           "t": "p",
-          "x": "This plan does not promise a job. It gives you two or three small builds that you can explain and defend. You don't need a paid course for it: everything above is free to follow. A course helps some people who want fixed hours and someone to review their code. If that is you, look at the syllabus of [our AI and machine learning course](/courses/ai-machine-learning/) and compare it with others before you pay anyone."
+          "x": "This plan does not promise a job. It gives you small builds that you can explain and defend. You don't need a paid course for it: everything above is free to follow. A course helps some people who want fixed hours and someone to review their code. If that is you, look at the syllabus of [our AI and machine learning course](/courses/ai-machine-learning/) and compare it with others before you pay anyone."
         }
       ]
     }
@@ -353,10 +357,6 @@
     [
       "Can I follow this plan on a phone or an old laptop?",
       "You need a computer with Python. An old laptop is fine with an online API, because the model runs on the provider's machines. A local model needs more memory, so start with the smallest one."
-    ],
-    [
-      "Which model should I learn?",
-      "Learn the request, not the model. Use any current model that your provider offers for free, and keep its name in a setting so that you can change it."
     ],
     [
       "Is my data private on a free API?",
@@ -375,6 +375,10 @@
     {
       "title": "Quickstart, GroqDocs (checked 24 Dec 2026)",
       "url": "https://console.groq.com/docs/quickstart"
+    },
+    {
+      "title": "Model deprecation, GroqDocs (checked 24 Dec 2026)",
+      "url": "https://console.groq.com/docs/deprecations"
     },
     {
       "title": "OpenAI compatibility, GroqDocs, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
@@ -399,6 +403,10 @@
     {
       "title": "API overview, OpenRouter documentation, stored copy (checked 24 Dec 2026)",
       "url": "https://openrouter.ai/docs/api_reference/overview"
+    },
+    {
+      "title": "Gemini API pricing, Google AI Studio (checked 24 Dec 2026)",
+      "url": "https://aistudio.google.com/docs/pricing"
     },
     {
       "title": "qwen3, Ollama library, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",

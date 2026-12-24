@@ -12,12 +12,12 @@
   "hold": null,
   "updated": "2026-12-24",
   "intro": [
-    "Yes, there are AI jobs open to freshers in India. On 24 December 2026 we opened 35 fresher listings on one job site and found four main kinds of work: building apps on top of language models, training and testing models, labelling data, and teaching AI in schools. Python was the skill named most often, in 19 of 31 different jobs. Twelve of the 31 mentioned your own projects.",
+    "Yes, there are AI jobs open to freshers in India. On 24 December 2026 we opened 35 fresher listings on one job site and found 31 different jobs. Most were about building software with AI, or training and testing models. A few were about preparing data, teaching AI in schools, automation or cloud work. Python was the skill named most often, in 20 of the 31. Twelve mentioned your own projects. This is a small sample from one site on one day.",
     "The label \"no experience required\" was not always true, and two jobs with AI in the title had no AI work in them. So read the job description, not the title. Below are the count and how it was done, a role map with one proof project for each role, and an honest look at \"prompt engineer\"."
   ],
   "takeaways": [
-    "Learn Python first. It was named in 19 of the 31 different jobs we read, far ahead of anything else.",
-    "About a third of the jobs were building apps on language models. Slightly fewer were training and testing models.",
+    "Learn Python first. It was named in 20 of the 31 different jobs we read, far ahead of anything else.",
+    "About a third of the jobs were building software with AI, mostly on language models. Slightly fewer were training and testing models.",
     "One small finished project that you can explain helps with most of these roles.",
     "\"Prompt engineer\" exists as a title, but both listings we read asked for more than writing prompts.",
     "This is a small count from one site on one day. It shows what adverts ask, not who gets hired."
@@ -39,9 +39,9 @@
           ],
           "rows": [
             [
-              "Apps built on language models",
+              "Software built with AI, mostly language models",
               "10",
-              "Chatbots, document question-answering, AI agents, connecting model APIs to a website or backend"
+              "Chatbots, document question-answering, AI agents, connecting model APIs to a website or backend. Two of the ten did not name language models"
             ],
             [
               "Training and testing models",
@@ -94,7 +94,7 @@
           "rows": [
             [
               "Python",
-              "19"
+              "20"
             ],
             [
               "Your own projects, as a must or a plus",
@@ -106,7 +106,7 @@
             ],
             [
               "Git or GitHub",
-              "7"
+              "8"
             ],
             [
               "Prompt engineering, as one skill among others",
@@ -118,11 +118,11 @@
             ],
             [
               "SQL or a named database",
-              "5"
+              "6"
             ],
             [
-              "Cloud, such as AWS",
-              "4"
+              "A cloud service, such as AWS",
+              "5"
             ],
             [
               "Docker",
@@ -130,10 +130,10 @@
             ],
             [
               "A model library: scikit-learn, PyTorch or TensorFlow",
-              "2"
+              "3"
             ]
           ],
-          "caption": "Smallest counts possible: some pages hide part of their skill list"
+          "caption": "These are minimum counts, because some pages hide part of their skill list"
         }
       ]
     },
@@ -144,10 +144,10 @@
           "t": "ol",
           "items": [
             "**Where:** the [artificial intelligence page for fresher jobs on Internshala](https://internshala.com/fresher-jobs/artificial-intelligence-ai-jobs/), with no city or pay filter, on 24 December 2026. It showed 46 full-time or part-time fresher jobs, all marked \"No experience required\". The internships listed after them were not counted, so the site's own total of 77 is higher.",
-            "**Rule:** keep a job if its title names AI, machine learning, prompts, or data for AI. That removed 9 by title: sales, marketing, administration, video, graphic design and general web work.",
+            "**Rule:** keep a job if the title points to building, testing or teaching AI, or to making data for it. That removed 9 by title: sales, marketing, administration, client service, video, graphic design and general web work, even when \"AI\" was also in the title. We kept one campus ambassador job because the work is collecting photos to train AI.",
             "**Opened:** of the 37 left, we read 35 full descriptions. One page did not load, and one opened only as an old copy from October, so neither is counted.",
             "**Merged:** 4 listings were one job in four languages and 2 were the same advert posted twice. That leaves 31 different jobs.",
-            "**Counted:** a skill counts once per job if it is named in the skill list or the description. The kind of work was our own reading, so someone else might move one or two jobs."
+            "**Counted:** a skill counts once per job if it is named in the skill list or the description. The kind of work was our own reading, so someone else might move one or two jobs. We opened all 35 pages a second time the same day, which corrected five of the skill counts by one."
           ]
         },
         {
@@ -184,7 +184,7 @@
             ],
             [
               "\"Must have 2+ Live AI Projects\", with a GitHub link",
-              "Without two working links, this application is wasted. Build first"
+              "Finish two projects and check both links before you apply"
             ],
             [
               "\"from IITs, NITs, BITS or IIITs\"",
@@ -249,7 +249,7 @@
             "**Typical tasks:** mark objects in pictures, type out handwriting, sort text into groups, follow a written rule book.",
             "**Skills:** care, steady speed, typing, and strong reading in one Indian language. One listing we read, posted for four languages, accepted 12th pass.",
             "**Proof project:** label 200 short messages with a friend, each working alone. Write the rules, measure how often you agree, then fix the rules. The next section shows how.",
-            "**Done when:** you can show the rule page and the agreement score before and after. Be clear with yourself about growth too: ask in the interview what people move on to."
+            "**Done when:** you can show the rule page and the agreement score before and after. Be clear with yourself about growth too: ask in the interview what people move on to. If the job collects faces or voices, ask in writing how they will be used, and never collect them without consent."
           ]
         },
         {
@@ -332,7 +332,7 @@
         {
           "t": "ul",
           "items": [
-            "One asked for Python, the OpenAI and Gemini APIs, chatbots, document search and AI agents. That is role 1 above with a different name.",
+            "One asked for Python, the OpenAI and Gemini APIs, and work on chatbots and automation. Document search and AI agents were also in it. That is role 1 above with a different name.",
             "The other included designing, testing and documenting prompts, asked for a degree in computer science or a related field, and preferred earlier experience. Freshers with AI projects were invited to apply."
           ]
         },
@@ -391,7 +391,7 @@
   "faq": [
     [
       "Can I get an AI job without coding?",
-      "Some data labelling, teaching and operations jobs ask for little or no coding. In our count, 12 of 31 jobs did not name Python, though two of those had no AI work and one asked for JavaScript instead. For building or training work, you need to code."
+      "Some data labelling, teaching and operations jobs ask for little or no coding. In our count, 11 of 31 jobs did not name Python, though two of those had no AI work and one asked for JavaScript instead. For building or training work, you need to code."
     ],
     [
       "Do I need a computer science degree?",

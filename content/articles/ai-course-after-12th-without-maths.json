@@ -16,7 +16,7 @@
     "There is a second half to the answer. No maths at the gate does not mean no maths in the course. Several of these degrees teach maths or statistics from the first year. This guide shows what official pages said when we opened them on 24 December 2026, which jobs need how much maths, how to choose a route, and what a parent should ask before paying."
   ],
   "takeaways": [
-    "BTech in AI: plan on Class 12 maths, physics and chemistry. Vocational stream students should check their own rule.",
+    "BTech in AI: plan on Class 12 maths, physics and chemistry. Vocational stream students should check their own state's rule.",
     "BCA: often open to any stream, but some universities ask for maths, computer science or a bridge course.",
     "IIT Madras BS in Data Science: any stream after Class 12, with maths expected only at Class 10 level. The entry exam does test maths.",
     "A short AI course is not a degree. It can add a skill, but it can't replace the degree a job or a master's course asks for.",
@@ -24,7 +24,7 @@
   ],
   "sections": [
     {
-      "h": "What 12 official pages say about maths",
+      "h": "What 13 official pages say about maths",
       "blocks": [
         {
           "t": "p",
@@ -48,7 +48,13 @@
             [
               "[BCA, Presidency University](https://presidencyuniversity.in/uploads/images/6948fb1f622c01766390559.pdf)",
               "2026-27",
-              "10+2 with at least 40%. No subject named for BCA",
+              "10+2 with at least 40%. No subject named. The page also lists BCA in AI and ML, and in Data Science",
+              "Open"
+            ],
+            [
+              "[BCA in Punjab, state admission notice](https://admissions.ptu.ac.in/uploads/notices/134224699655322051.pdf)",
+              "2026-27",
+              "Pass in 10+2 from a recognised board. No subject named. Admission is by merit in the qualifying exam",
               "Open"
             ],
             [
@@ -60,13 +66,13 @@
             [
               "[Two BCA courses, Babu Banarasi Das University, CUET list](https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2025/12/202512281464292676.pdf)",
               "2026",
-              "BCA: maths compulsory. BCA (Data Science and AI): 50% in 10+2, no subject named",
-              "Closed for one, open for the other"
+              "BCA: 50% with maths compulsory. BCA (Data Science and AI): 50% in 10+2, no subject named, but the CUET papers listed are computer science and maths",
+              "Closed for the first. For the second, ask which CUET papers count"
             ],
             [
               "[BSc AI and ML, Kristu Jayanti](https://kristujayanti.edu.in/academics/College-Arts-Science-Commerce/Faculty-Sciences/department-cs-ug/BSc-Artificial-Intelligence-Machine-Learning.php)",
               "Not stated",
-              "10+2 \"in Science and Mathematics\"",
+              "10+2 \"in Science and Mathematics\". A [second page](https://www.kristujayanti.edu.in/academics/school-computational-physical-sciences/computer-science-ug/bsc-artificial-intelligence-and-machine-learning.php) on the same site says computer science and maths",
               "Closed"
             ],
             [
@@ -84,13 +90,13 @@
             [
               "[BA (Hons) Economics, University of Delhi](https://admission.uod.ac.in/userfiles/downloads/2026/17052026_Updated_FAQsUG%202026-final.pdf)",
               "2026",
-              "You must take maths in CUET",
+              "You must take maths in CUET (UG) 2026",
               "Closed"
             ],
             [
-              "[Online BCA, IGNOU](https://ignou-evbab.samarth.edu.in/ignou-evbab/PI_BCAOL.pdf)",
+              "[BCA by distance, IGNOU](https://www.ignou.ac.in/schools/programme/BCA_NEW)",
               "Not stated",
-              "\"10+2 or its equivalent\"",
+              "\"10+2 or its equivalent\". No subject named",
               "Open"
             ],
             [
@@ -102,17 +108,17 @@
             [
               "[BS Data Science, IIT Madras](https://study.iitm.ac.in/ds/admissions.html)",
               "January 2027 term",
-              "Maths and English expected in Class 10. Any stream",
+              "Maths and English expected in Class 10. Any stream. Applications for this term close on 29 January 2027",
               "Open"
             ],
             [
               "[Diploma, direct second year, Kerala](https://le.polyadmission.org/files/prospectus-le-2026-en.pdf)",
               "2026-27",
-              "12th with maths and physics",
+              "From 12th: maths and physics for every branch, plus chemistry or another listed subject. ITI holders have a separate rule",
               "Closed"
             ]
           ],
-          "caption": "Official pages opened on 24 Dec 2026. Some opened as copies stored a day or more earlier"
+          "caption": "\"Open\" means only that no Class 12 maths is asked for. Official pages opened on 24 Dec 2026. Some opened as copies stored a day or more earlier"
         },
         {
           "t": "p",
@@ -137,11 +143,15 @@
         },
         {
           "t": "p",
-          "x": "So for that course, the university decides. The circular does not cover the ordinary three or four-year BCA, or BTech. AICTE's own site blocked us from opening its handbook from outside India, so we can't quote its BTech rule here. Check it on the AICTE site, and then check your state's counselling brochure, because that is what decides your seat."
+          "x": "So for that course, the university decides. The circular does not cover the ordinary three or four-year BCA, or BTech."
         },
         {
           "t": "p",
-          "x": "Rules also move. In December 2026, [Careers360 reported](https://news.careers360.com/delhi-university-admissions-2027-ug-pg-eligibility-criteria-change-cuet-maths-compulsory-bcom-economics-btech-mtech-law-ec-meeting) that the University of Delhi will make maths compulsory for BCom (Hons) from 2027-28. For 2026, the university's own FAQ let students use accountancy instead."
+          "x": "For BTech, [AICTE's own FAQ for the 2024-25 approval process](https://aicte.gov.in/sites/default/files/FAQ%20Updated.pdf) was asked if physics and maths had stopped being mandatory. It pointed to its handbook and said that state authorities and universities decide the eligibility. We could not open that handbook, so we don't quote it. In practice, your state's counselling brochure is what decides your seat. One that asks for maths, like the Tamil Nadu rule above, is not cancelled by a headline about AICTE."
+        },
+        {
+          "t": "p",
+          "x": "Rules also move. In 2026 the University of Delhi let BCom (Hons) applicants use accountancy in place of maths. The [minutes of its Academic Council meeting of 27 November 2026](https://www.du.ac.in/uploads/08122026_0_AC-MINUTES.pdf) make maths mandatory for BCom (Hons) admissions in 2028-29, and send this to the Executive Council. News reports after the Executive Council met on 11 December do not agree on the year: [one says 2027-28](https://news.careers360.com/delhi-university-admissions-2027-ug-pg-eligibility-criteria-change-cuet-maths-compulsory-bcom-economics-btech-mtech-law-ec-meeting) and [another says 2029-30](https://university.careers360.com/articles/du-admission-2027-new-rules-eligibility-subject-combination). If you want this course, check the university's admission site before you drop maths or rule yourself out."
         }
       ]
     },
@@ -209,10 +219,10 @@
           ],
           "rows": [
             [
-              "About 4 hours",
+              "A little over 4 hours",
               "[YUVA AI for All](https://pib.gov.in/PressReleasePage.aspx?PRID=2214120), a government course that needs no technical background",
               "Free",
-              "A certificate of completion. A good test of interest"
+              "A completion certificate from the Government of India. A good test of interest"
             ],
             [
               "Weeks to months",
@@ -228,8 +238,8 @@
             ],
             [
               "3 years or more",
-              "IGNOU BCA. [Its May 2026 guide](https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA_NEW-May-2026.pdf) lists the fee",
-              "₹8,300 a semester, so ₹49,800 for six, plus registration and development fees",
+              "[IGNOU BCA by distance](https://www.ignou.ac.in/schools/programme/BCA_NEW), 3 to 6 years",
+              "₹8,300 a semester, so ₹49,800 for six. Exam, registration and development fees are extra",
               "A bachelor's degree"
             ],
             [
@@ -241,7 +251,7 @@
             [
               "3 years",
               "Private campus BCA, for example Christ University for 2027",
-              "₹2,01,000 a year for students from outside Karnataka, so ₹6,03,000 for three years before hostel and other charges",
+              "₹2,01,000 a year for students from other Indian states, so ₹6,03,000 for the three years listed, before hostel and other charges. The page shows a four-year course, so ask about the fourth-year fee and what you get if you leave after three",
               "A bachelor's degree"
             ]
           ],
@@ -303,7 +313,7 @@
         },
         {
           "t": "p",
-          "x": "College maths comes before job maths. IGNOU's online BCA has a mathematics paper in the first semester, then discrete mathematics and statistics. IIT Madras has two maths and two statistics courses in its foundation level, and its qualifier exam covers the first of each. A later door can also need maths: [IGNOU's prospectus](https://www.ignou.ac.in/viewFile/services/common_prospectus/Common-Prospectus.pdf) lets BCA graduates into its MCA, but asks BA, BCom and BSc graduates for maths at 10+2 or in the degree."
+          "x": "College maths comes before job maths. IGNOU's BCA has a basic mathematics paper in the first semester and a statistics paper in the fourth. IIT Madras has two maths and two statistics courses in its foundation level, and its qualifier exam covers the first of each. A later door can also need maths: [IGNOU's prospectus](https://www.ignou.ac.in/viewFile/services/common_prospectus/Common-Prospectus.pdf) lets BCA graduates into its MCA, but asks BA, BCom and BSc graduates for maths at 10+2 or in the degree."
         }
       ]
     },
@@ -402,7 +412,7 @@
         {
           "t": "ol",
           "items": [
-            "Do the free government course. It takes one evening and shows whether the subject interests you.",
+            "Do the free government course. It takes a little over four hours and shows whether the subject interests you.",
             "Write your Class 12 subjects and marks on one page. List five courses, with the eligibility line and link for each.",
             "Cross out every course where the rule needs a subject you don't have, unless it names a bridge course.",
             "Send the ten questions to the two you like most.",
@@ -419,11 +429,11 @@
   "faq": [
     [
       "Can I do BTech in AI without maths in 12th?",
-      "Plan on no if you are in the academic stream. The Tamil Nadu counselling rule we read uses the average of maths, physics and chemistry. Check your own state's brochure, because rules differ, and look at BCA or an online degree as the open routes."
+      "Plan on no if you are in the academic stream. AICTE leaves the rule to states and universities, and the Tamil Nadu rule we read uses the average of maths, physics and chemistry. Check your own state's brochure, because rules differ, and look at BCA or an online degree as the open routes."
     ],
     [
       "Is BCA in AI possible for commerce students?",
-      "Often yes. Several BCA pages we opened accept any stream. Others ask for maths or a subject such as computer science or business maths, so check the exact course."
+      "Often yes. Several BCA pages we opened name no Class 12 subject. Others ask for maths or a subject such as computer science or business maths, so check the exact course."
     ],
     [
       "Can arts students study AI?",
@@ -444,6 +454,10 @@
       "url": "https://cs.uok.edu.in/Files/79755f07-9550-4aeb-bd6f-5d802d56b46d/Custom/Circular_AICTE%2024-9-2025.pdf"
     },
     {
+      "title": "Approval Process 2024-25 FAQ, question 146, AICTE, stored copy (checked 24 Dec 2026)",
+      "url": "https://aicte.gov.in/sites/default/files/FAQ%20Updated.pdf"
+    },
+    {
       "title": "Bachelor of Computer Applications, Bangalore Central Campus, Christ University, 2027 admissions (checked 24 Dec 2026)",
       "url": "https://christuniversity.in/courses/NTc2"
     },
@@ -454,6 +468,10 @@
     {
       "title": "Presidency School of Information Science, admissions 2026-27, Presidency University (checked 24 Dec 2026)",
       "url": "https://presidencyuniversity.in/uploads/images/6948fb1f622c01766390559.pdf"
+    },
+    {
+      "title": "BCA admission notification 2026-27, Government of Punjab, posted by IKG Punjab Technical University, stored copy (checked 24 Dec 2026)",
+      "url": "https://admissions.ptu.ac.in/uploads/notices/134224699655322051.pdf"
     },
     {
       "title": "Eligibility Condition for Admission to UG Programmes 2026-27, Periyar University (checked 24 Dec 2026)",
@@ -468,6 +486,10 @@
       "url": "https://kristujayanti.edu.in/academics/College-Arts-Science-Commerce/Faculty-Sciences/department-cs-ug/BSc-Artificial-Intelligence-Machine-Learning.php"
     },
     {
+      "title": "BSc Artificial Intelligence and Machine Learning, second page on the Kristu Jayanti site, no year, stored copy (checked 24 Dec 2026)",
+      "url": "https://www.kristujayanti.edu.in/academics/school-computational-physical-sciences/computer-science-ug/bsc-artificial-intelligence-and-machine-learning.php"
+    },
+    {
       "title": "BCom Business Analytics, Bengaluru, Manipal Academy of Higher Education, 2026 admissions (checked 24 Dec 2026)",
       "url": "https://www.manipal.edu/academics/programs/bcom-business-analytics-micfe-bengaluru"
     },
@@ -476,12 +498,20 @@
       "url": "https://admission.uod.ac.in/userfiles/downloads/2026/17052026_Updated_FAQsUG%202026-final.pdf"
     },
     {
+      "title": "Minutes of the Academic Council, 27 Nov 2026, item 42, University of Delhi (checked 24 Dec 2026)",
+      "url": "https://www.du.ac.in/uploads/08122026_0_AC-MINUTES.pdf"
+    },
+    {
       "title": "DU admissions 2027 eligibility changes, Careers360, stored copy from 23 Dec 2026 (checked 24 Dec 2026)",
       "url": "https://news.careers360.com/delhi-university-admissions-2027-ug-pg-eligibility-criteria-change-cuet-maths-compulsory-bcom-economics-btech-mtech-law-ec-meeting"
     },
     {
-      "title": "BCAOL Bachelor of Computer Applications, IGNOU, no year on the page (checked 24 Dec 2026)",
-      "url": "https://ignou-evbab.samarth.edu.in/ignou-evbab/PI_BCAOL.pdf"
+      "title": "DU Admission 2027: New Rules and Changes in Eligibility, Careers360, updated 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://university.careers360.com/articles/du-admission-2027-new-rules-eligibility-subject-combination"
+    },
+    {
+      "title": "BCA_NEW: Bachelor of Computer Applications (ODL), programme page with eligibility and fee, IGNOU (checked 24 Dec 2026)",
+      "url": "https://www.ignou.ac.in/schools/programme/BCA_NEW"
     },
     {
       "title": "BCA programme guide, May 2026, IGNOU, stored copy from 23 Dec 2026 (checked 24 Dec 2026)",
