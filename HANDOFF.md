@@ -6,11 +6,34 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
-- **Batch 3 of the student articles is being written in the cloud. Claude Code on the Mac: do not start it.** George's request, 24 Dec 2026.
-  - **Who and when:** the cloud Claude (Duet), started 24 Dec 2026, 09:35 UTC (15:05 IST), on branch `claude-cloud` (main and `claude-code` merged in first).
-  - **The eight:** `internship-for-first-and-second-year-students`, `virtual-internship-with-certificate`, `service-bond-for-freshers`,
-    `use-ai-without-plagiarism`, `ai-for-literature-review`, `generative-ai-roadmap`, `ai-jobs-for-freshers`, `ai-course-after-12th-without-maths`.
-  - **Next step if this stops halfway:** look in `content/drafts/` on `claude-cloud` for the files above and carry on from docs/BLOG-PLAN.md, "Duet's third batch".
+- **Batch 3 of the student articles is finished, 24 Dec 2026 (09:51 UTC, 15:21 IST), the cloud Claude (Duet), branch `claude-cloud`.** George's request.
+  - **Goal:** the next 8 student articles, same steps as batch 2, in a new pull request to `main`. No merge, no deploy, no batch 4.
+  - **Done:** 4 writer agents (2 articles each), then 4 different checker agents. 7 passed and joined the end of `order` in `content/release.json`
+    (the first 20 are unchanged): `internship-for-first-and-second-year-students`, `virtual-internship-with-certificate`, `ai-jobs-for-freshers`,
+    `generative-ai-roadmap`, `use-ai-without-plagiarism`, `ai-course-after-12th-without-maths`, `ai-for-literature-review`.
+  - **On hold in `content/drafts/`:** `service-bond-for-freshers`. An employment lawyer must review it; the 8 points are in its `hold` field.
+  - **Full build in the cloud:** `npm ci`, `npm test` (api 169, web 94), `npm run lint`, `RELEASE_ALL=1 npm run build` (133 pages), answer-key leak check
+    (none), `node scripts/check-launch.mjs --words` (ok), `npm audit` (0), then `npm run build` (20 live, 51 scheduled). No code was changed.
+  - **Passed over:** `chatgpt-prompts-for-exam-preparation`, `ai-notes-from-pdf-and-lectures`, `ai-hallucination-examples`. Their briefs need real runs in
+    signed-in AI apps. Someone with free ChatGPT, Gemini and similar accounts must run the prompts and save the outputs first.
+  - **Exact next step:** George reviews the batch 3 pull request. Batch 4 only when he asks, in plan order: `free-government-ai-courses`,
+    `will-ai-replace-software-engineers-india`, `machine-learning-projects-for-beginners`, `rag-project-for-beginners`, `ai-agent-project-for-beginners`,
+    `learn-coding-with-ai`, `maths-for-machine-learning`, `git-and-github-for-beginners`.
+  - **Dates to recheck:** `generative-ai-roadmap` before it goes live and monthly after (Groq and OpenRouter free limits, price, model name, rupee rate).
+    `internship-for-first-and-second-year-students`: 30 Dec (JNCASR 2027 forms), then January to April as each form opens or closes.
+    `ai-course-after-12th-without-maths`: IIT Madras closing date (29 Jan 2027), the Delhi University BCom (Hons) maths year (sources give 2027-28,
+    2028-29 and 2029-30), and every 2027-28 eligibility notice. `ai-jobs-for-freshers`: the job count is one site on 24 Dec 2026.
+    `use-ai-without-plagiarism`: any UGC notice on AI and PhD work. `service-bond-for-freshers`: any appeal in the May 2026 Bombay High Court case.
+  - **For an editor later:** `summer-internship-2027-timeline` does not mention JNCASR's POBE and POCE, which take first year BSc students.
+
+```
+Articles: 63 of 200 checked (plus the 8 older guides, still to be strengthened), 10 on hold, 0 drafted and unchecked
+Next: batch 4 waits for George (slugs above)
+Held: service-bond-for-freshers (lawyer), and the 9 from before
+Sources that could not be opened: AICTE Approval Process Handbook on aicte.gov.in (course article says so), Indian Kanoon (bond article, held; the Supreme
+  Court's own PDF used), a current Google STEP page for India (left out). Pages that opened only as stored copies are mostly marked in their source titles.
+Needs code: none.
+```
 
 - **Temporary Hostinger copy, 23 Dec 2026 (16:15 UTC, 21:45 IST), Claude Code on the Mac.** George asked for it. **Live** and checked:
   https://awake-magenta-marten-74.hostingersite.com/ (noindex), in the client's new Hostinger account (Premium, expires 23 Jan 2027).
@@ -105,7 +128,7 @@ it before you stop. The rules are in CLAUDE.md.
 - **Batch 1, done:** `tcs-nqt-preparation`, `wipro-nlth-exam-pattern`, `seating-arrangement-questions`, `data-interpretation-questions`,
   `resume-for-freshers-no-experience`, `cold-email-for-internship`, `off-campus-placement-for-freshers`, `low-cgpa-backlog-placement`.
 - **Content checks:** `node scripts/articles.mjs` (64 ok) and the pressure and promise patterns over the 8 batch 2 files (no hits, no dashes).
-- **Next for Duet, only when George asks for batch 3:** in plan order, `internship-for-first-and-second-year-students`,
+- **Batch 3 (done on 24 Dec 2026, see the top of this file) was planned as:** in plan order, `internship-for-first-and-second-year-students`,
   `virtual-internship-with-certificate` (left from "finding an internship"), `service-bond-for-freshers` (needs a lawyer), then the AI,
   coding, data and project topics in `content/topics.json`.
 
