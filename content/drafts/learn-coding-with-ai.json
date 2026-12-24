@@ -1,0 +1,560 @@
+{
+  "slug": "learn-coding-with-ai",
+  "audience": "student",
+  "cluster": "Build with AI and machine learning",
+  "title": "How to learn coding with AI without depending on it",
+  "seo": "Learn Coding With AI Without Depending on It",
+  "description": "A tutor prompt that hints before it answers, one bug worked in four steps, a weekly no-AI test with marks, and a check for apps built by prompting.",
+  "query": "how to learn coding with ai",
+  "course": "full-stack-web-development",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-24",
+  "intro": [
+    "Write your own attempt first, ask AI for one hint at a time, explain the fix in your own words, then close the chat and write the code again. Once a week, test yourself with no AI at all. If you can't pass that test on a topic, AI is doing the work and you are watching.",
+    "Below are a tutor prompt to copy, one real bug taken through all four steps, a 45-minute weekly test with a marking scheme, and a small flawed web app with a script that shows what is wrong with it. We ran all the code on Python 3.13.18 and Flask 3.1.3. No AI chat is quoted here: where a tutor speaks in the example, we wrote the words."
+  ],
+  "takeaways": [
+    "Order matters: try, hint, explain, rewrite. Never start with \"write the code for\".",
+    "In studies, AI help raised scores while it was switched on. It did not show the same gain in tests taken without it.",
+    "Let AI write only what you could already write yourself on that topic.",
+    "A weekly 20-mark test with no AI tells you more than the number of projects you finished.",
+    "An app that looks finished can still show one user's data to another. Test for that before you share it."
+  ],
+  "sections": [
+    {
+      "h": "What the studies found",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The worry about depending on AI is not only an opinion. These four pieces of research measured it."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Study",
+            "Who",
+            "With AI switched on",
+            "Without AI, afterwards"
+          ],
+          "rows": [
+            [
+              "[Bastani and others, PNAS, 2025](https://papers.ssrn.com/abstract=4895486)",
+              "Nearly 1,000 high school maths students in Turkey",
+              "Practice grades 48% higher with a plain GPT-4 chat, 127% higher with a tutor version that gave hints",
+              "Plain chat group scored 17% lower than students who never had AI. The hint tutor group did [about the same](https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education) as them"
+            ],
+            [
+              "[Anthropic, January 2026](https://www.anthropic.com/research/AI-assistance-coding-skills)",
+              "52 people who already used Python every week, learning a new library",
+              "About 2 minutes faster, too small a gap to count as a real difference",
+              "50% on the quiz, against 67% for those who coded by hand. The largest gap was in debugging questions"
+            ],
+            [
+              "[TU Munich, 2026](https://ls1intum.github.io/edutelligence/iris/docs/research/study-results)",
+              "275 students in a first programming course, one 90-minute task",
+              "Exercise score 72% with ChatGPT, 58% with a hint-based tutor, 30% with no AI",
+              "No significant difference between the groups in knowledge gained"
+            ],
+            [
+              "[LMU Munich review, May 2026](https://arxiv.org/pdf/2605.04779), a preprint",
+              "23 studies on programming, 10 of them on learning",
+              "Clear gain on learning measures when AI was allowed in the exam",
+              "Close to zero when AI was not allowed in the exam"
+            ]
+          ],
+          "caption": "Figures from the pages linked in each row, checked 24 Dec 2026"
+        },
+        {
+          "t": "p",
+          "x": "Read this fairly. The maths study is not about code, the Anthropic study was short, and Anthropic sells an AI tool. No row proves that hints make you learn more than working without AI. What they show together is narrower and still useful: **a good score with AI open tells you little about what you can do with it closed**, and hints did less harm than full answers."
+        },
+        {
+          "t": "p",
+          "x": "How people used AI also mattered in the Anthropic study. Those who handed over the task, or kept asking AI to fix the errors, averaged below 40% on the quiz. Those who asked about concepts, asked for explanations with the code, or questioned the code after getting it averaged 65% or more. These were groups of only 2 to 7 people, and the study says it can't prove that the habit caused the score."
+        }
+      ]
+    },
+    {
+      "h": "The tutor prompt: hints before answers",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Paste this at the start of a new chat. Fill in the three brackets. It should work in any chat tool, but AI does not always follow instructions, so hold it to the rules: if it gives you the code too early, stop reading and reply \"hint level 1 only\"."
+        },
+        {
+          "t": "copy",
+          "label": "Tutor prompt",
+          "x": "You are my coding tutor. I am learning [topic, for example Python loops]. My level: [what I can already do].\nMy aim is to be able to do this alone, so do not solve it for me.\n\nRules:\n1. First ask for my attempt and what I think is wrong. If I have not tried, ask me to try. Do not go on until I do.\n2. Give one hint at a time, then stop and wait for my reply.\n   Level 1: a question that points me to the right place.\n   Level 2: the idea or rule involved, with no code from my problem.\n   Level 3: a small example on a different problem.\n3. Show corrected code only if I type SHOW ANSWER, and only after level 3.\n4. When my code works, ask me to explain why it was wrong, in two sentences. Tell me if my explanation is wrong or incomplete.\n5. Then give me one new problem that uses the same idea, and do not help unless I ask.\n6. If you are not sure about something, say so and tell me which official documentation page to check.\n\nMy problem: [code, the output I got, the output I expected]"
+        },
+        {
+          "t": "p",
+          "x": "Don't paste company code, passwords, API keys or other people's details into it."
+        },
+        {
+          "t": "h3",
+          "x": "Built-in study modes"
+        },
+        {
+          "t": "p",
+          "x": "Three common tools have a mode for this. Menus move often, so use the prompt above if you can't find the button."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Tool",
+            "What its own page says",
+            "How to start"
+          ],
+          "rows": [
+            [
+              "ChatGPT study mode",
+              "It works through problems [step by step instead of just giving an answer](https://openai.com/index/chatgpt-study-mode/). OpenAI also says to expect some inconsistent behaviour and mistakes",
+              "Tools, then Study and learn, or the address chatgpt.com/studymode"
+            ],
+            [
+              "Gemini Guided Learning",
+              "It [asks questions and does not give away immediate answers](https://edu.google.com/ai/guided-learning/)",
+              "On gemini.google.com: [Add Files, then More tools, then Guided Learning](https://support.google.com/gemini/answer/16448384?hl=en)"
+            ],
+            [
+              "Claude Learning skill",
+              "Learning used to be a chat style. Claude's styles are [moving to skills](https://support.claude.com/en/articles/10181068-configure-and-use-styles), and Learning is now one of them",
+              "Customize, Skills, the + button, Browse skills, then search for Learning"
+            ],
+            [
+              "Claude Code, Learning style",
+              "It explains its choices and [leaves small pieces of code for you to write](https://code.claude.com/docs/en/output-styles)",
+              "Type `/output-style learning`"
+            ]
+          ],
+          "caption": "Official pages, checked 24 Dec 2026. We read the pages and did not test the modes"
+        },
+        {
+          "t": "p",
+          "x": "OpenAI's page is from July 2025. In April 2026 [a user on OpenAI's own forum](https://community.openai.com/t/feature-request-restore-study-and-learn-mode-for-pro-plus-users-currently-only-edu/1378821) said the option had left the menu, and in August [a third-party guide](https://findskill.ai/blog/chatgpt-study-mode-back-to-school-2026/) listed it as available on every plan. OpenAI's current help page would not open for us, so check your own menu. Any of these modes can be switched off in a second. The habit has to come from you."
+        }
+      ]
+    },
+    {
+      "h": "One bug, four steps: try, hint, explain, rewrite",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The task: keep only the marks of 40 and above. This code runs with no error and gives a wrong answer, which is the kind of bug worth learning from."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "def passed_only(marks):\n    for m in marks:\n        if m < 40:\n            marks.remove(m)\n    return marks\n\nprint(passed_only([82, 35, 28, 91, 33, 76]))",
+          "caption": "The buggy code"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "[82, 28, 91, 76]",
+          "caption": "Real output. The 28 should not be there"
+        },
+        {
+          "t": "h3",
+          "x": "Step 1: try, for 15 minutes, with AI closed"
+        },
+        {
+          "t": "p",
+          "x": "Write three lines before you ask anyone. This is an example of a useful note, in our words:"
+        },
+        {
+          "t": "copy",
+          "label": "Example try note",
+          "x": "Expected [82, 91, 76]. Got [82, 28, 91, 76].\n35 and 33 were removed, so the test m < 40 works. 28 was missed.\nMy guess: something goes wrong just after a removal, because 28 comes right after 35."
+        },
+        {
+          "t": "h3",
+          "x": "Step 2: ask for one hint"
+        },
+        {
+          "t": "p",
+          "x": "**The hint below was written by us for this guide. It is not a reply from ChatGPT, Gemini, Claude or any other tool.** It shows what a level 1 hint should look like: a question, with no fixed code."
+        },
+        {
+          "t": "copy",
+          "label": "Hint written by us, not by an AI tool",
+          "x": "Your guess is close. Print the position, the mark and the whole list at the start of each turn of the loop. Which mark does the loop never look at, and where was it sitting when the loop moved on?"
+        },
+        {
+          "t": "p",
+          "x": "So you do what it says. This is the real run:"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "def passed_only(marks):\n    for i, m in enumerate(marks):\n        print(\"position\", i, \"mark\", m, \"list\", marks)\n        if m < 40:\n            marks.remove(m)\n    return marks\n\nprint(passed_only([82, 35, 28, 91, 33, 76]))",
+          "caption": "The same code with one print line added"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "position 0 mark 82 list [82, 35, 28, 91, 33, 76]\nposition 1 mark 35 list [82, 35, 28, 91, 33, 76]\nposition 2 mark 91 list [82, 28, 91, 33, 76]\nposition 3 mark 33 list [82, 28, 91, 33, 76]\n[82, 28, 91, 76]",
+          "caption": "Real output"
+        },
+        {
+          "t": "p",
+          "x": "Position 1 held 35. After it was removed, everything moved one place left, so 28 slid into position 1. The loop had already moved on to position 2. It never looked at 28."
+        },
+        {
+          "t": "h3",
+          "x": "Step 3: explain it in your own words"
+        },
+        {
+          "t": "p",
+          "x": "Close the chat and say it in two sentences, for example: \"The loop goes by position. When I remove an item, the next one moves into its place and gets skipped.\" Then check your explanation against the official page, not only against the AI. The [Python tutorial](https://docs.python.org/3/tutorial/controlflow.html) says code that changes a collection while looping over it \"can be tricky to get right\", and suggests looping over a copy or creating a new collection."
+        },
+        {
+          "t": "p",
+          "x": "Test the explanation too. If you are right, the bug should show only when two low marks sit side by side. We ran the buggy code on `[82, 35, 91]` and it printed `[82, 91]`, which is correct. So one passing test would have hidden this bug."
+        },
+        {
+          "t": "h3",
+          "x": "Step 4: rewrite it from a blank file"
+        },
+        {
+          "t": "p",
+          "x": "Delete the old code. Write it again with the AI tab closed, and add the edge cases: an empty list, all fail, and exactly 40."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "def passed_only(marks):\n    kept = []\n    for m in marks:\n        if m >= 40:\n            kept.append(m)\n    return kept\n\noriginal = [82, 35, 28, 91, 33, 76]\nprint(passed_only(original))\nprint(original)\nprint(passed_only([]), passed_only([10, 20]), passed_only([40, 39]))",
+          "caption": "The rewrite, with edge cases"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "[82, 91, 76]\n[82, 35, 28, 91, 33, 76]\n[] [] [40]",
+          "caption": "Real output"
+        },
+        {
+          "t": "p",
+          "x": "The second line shows a bonus: the original list is no longer changed. The next day, use the same idea on a different problem, such as removing blank names from a list. If you can do that with no help, you own it. Add one line to a bug log: what I saw, the cause, the rule."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "def without_empty_names(names):\n    kept = []\n    for name in names:\n        if name.strip():\n            kept.append(name.strip())\n    return kept\n\nprint(without_empty_names([\"Asha\", \"\", \"  \", \" Ravi \"]))",
+          "caption": "The same idea, one day later"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "['Asha', 'Ravi']",
+          "caption": "Real output"
+        }
+      ]
+    },
+    {
+      "h": "A weekly test with no AI",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Pick one fixed time, such as Saturday morning. Take 45 minutes. Close the chat tools and turn off AI suggestions in your editor. Official documentation is allowed. Use only topics from this week."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Part",
+            "Time",
+            "What to do",
+            "Marks"
+          ],
+          "rows": [
+            [
+              "A. Predict",
+              "10 min",
+              "Take 5 short pieces of code from this week, change one value in each, and write the output on paper before you run them",
+              "1 each, 5 in all"
+            ],
+            [
+              "B. Fix",
+              "10 min",
+              "Take one bug from your log that is at least a week old, or ask a friend to break a working program",
+              "2 for finding the line, 1 for the reason, 2 for a fix that works"
+            ],
+            [
+              "C. Write",
+              "20 min",
+              "Write one function from a blank file. It must be a new problem on the same idea",
+              "3 if it runs, 3 if normal input is right, 2 if empty and edge cases are right"
+            ],
+            [
+              "D. Explain",
+              "5 min",
+              "Record yourself explaining part C for one minute, then listen",
+              "1 for what it does, 1 for why you did it this way"
+            ]
+          ],
+          "caption": "Weekly no-AI test, 20 marks"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Score",
+            "What it means for next week"
+          ],
+          "rows": [
+            [
+              "16 to 20",
+              "You know this topic. AI may now write routine code on it, and you review it"
+            ],
+            [
+              "10 to 15",
+              "Same topic again. Hints only, no finished code"
+            ],
+            [
+              "Below 10",
+              "Two days with no AI. Go back to the lesson and type the examples by hand"
+            ]
+          ],
+          "caption": "The pass marks are our own judgement, not from a study. Change them if they don't suit you"
+        },
+        {
+          "t": "copy",
+          "label": "Weekly record, with one example row (Example, invented)",
+          "x": "Week | Topic | A /5 | B /5 | C /8 | D /2 | Total /20 | Weakest part | Next week's rule\nExample 1 | Lists and loops | 4 | 3 | 5 | 1 | 13 | Edge cases | Hints only, test empty input first"
+        },
+        {
+          "t": "p",
+          "x": "Watch the weakest part as well as the total. A high A and a low C means you can read code but not write it. That is a common result of learning by reading AI answers, so spend the next week writing. For more predict-the-output practice, use our [Python interview questions](/guides/python-interview-questions-freshers/)."
+        }
+      ]
+    },
+    {
+      "h": "How to review an app built only by prompting",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Building an app by prompting is fine for a trial. Before you put it on your resume or let a friend type real data into it, review it. Security firm [Veracode's July 2026 report](https://www.veracode.com/blog/2026-genai-code-security-report-ai-risk) says the AI models it tested wrote secure code in 56% of its test tasks, and in only 15% of the ones about cross-site scripting. Veracode sells security tools, so treat the figures as one company's test."
+        },
+        {
+          "t": "p",
+          "x": "Here is a small notes app. **We wrote it ourselves, with common mistakes put in on purpose.** It is not the output of any AI tool. Login is left out to keep it short. Read it first and list what worries you."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import sqlite3\nfrom flask import Flask, request, session\n\napp = Flask(__name__)\napp.secret_key = \"secret123\"\n\ndef db():\n    return sqlite3.connect(\"notes.db\")\n\n@app.get(\"/search\")\ndef search():\n    q = request.args.get(\"q\", \"\")\n    sql = f\"SELECT title FROM notes WHERE owner = '{session['user']}' AND title LIKE '%{q}%'\"\n    rows = db().execute(sql).fetchall()\n    return f\"<h1>Results for {q}</h1>\" + \"<br>\".join(r[0] for r in rows)\n\n@app.get(\"/note/<int:note_id>\")\ndef note(note_id):\n    row = db().execute(\"SELECT title, body FROM notes WHERE id = ?\", (note_id,)).fetchone()\n    return f\"<h1>{row[0]}</h1><p>{row[1]}</p>\"\n\nif __name__ == \"__main__\":\n    app.run(debug=True)",
+          "caption": "app_flawed.py: do not use this in a real project"
+        },
+        {
+          "t": "p",
+          "x": "If you open it and search for \"Physics\", it works. So a quick look tells you nothing. This script asks the questions a visitor would not. It creates three notes, two owned by Asha and one by Ravi, then acts as Asha."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import importlib, sqlite3, sys\n\ncon = sqlite3.connect(\"notes.db\")\ncon.executescript(\"\"\"\nDROP TABLE IF EXISTS notes;\nCREATE TABLE notes (id INTEGER PRIMARY KEY, owner TEXT, title TEXT, body TEXT);\nINSERT INTO notes VALUES (1, 'asha', 'Physics unit 1', 'Revise motion'),\n                         (2, 'asha', 'Lab dates', 'Monday'),\n                         (3, 'ravi', 'Private diary', 'Only for Ravi');\n\"\"\")\ncon.close()\n\napp = importlib.import_module(sys.argv[1]).app\n\ndef get(path, user=\"asha\", **params):\n    client = app.test_client()\n    if user:\n        with client.session_transaction() as s:\n            s[\"user\"] = user\n    r = client.get(path, query_string=params)\n    return r.status_code, r.get_data(as_text=True)\n\ndef check(name, ok, seen):\n    print(\"PASS\" if ok else \"FAIL\", \"|\", name, \"|\", seen)\n\napp.logger.disabled = True\ncode, page = get(\"/search\", q=\"Physics\")\ncheck(\"normal search works\", \"Physics unit 1\" in page, code)\ncode, page = get(\"/search\", q=\"Newton's laws\")\ncheck(\"a search with an apostrophe\", code == 200, code)\ncode, page = get(\"/search\", q=\"%' OR 1=1 --\")\ncheck(\"search cannot show Ravi's notes\", \"Private diary\" not in page, code)\ncode, page = get(\"/search\", q=\"<script>alert(1)</script>\")\ncheck(\"typed HTML is shown as text\", \"<script>\" not in page, code)\ncode, page = get(\"/note/3\")\ncheck(\"Asha cannot open Ravi's note\", \"Only for Ravi\" not in page, code)\ncode, page = get(\"/note/999\")\ncheck(\"missing note gives 404\", code == 404, code)\ncode, page = get(\"/search\", user=None, q=\"a\")\ncheck(\"signed-out visitor is refused\", code in (302, 401), code)",
+          "caption": "review.py: run it in an empty folder, because it replaces notes.db there"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "PASS | normal search works | 200\nFAIL | a search with an apostrophe | 500\nFAIL | search cannot show Ravi's notes | 200\nFAIL | typed HTML is shown as text | 200\nFAIL | Asha cannot open Ravi's note | 200\nFAIL | missing note gives 404 | 500\nFAIL | signed-out visitor is refused | 500",
+          "caption": "Real output of: python review.py app_flawed"
+        },
+        {
+          "t": "p",
+          "x": "One pass and six failures, from an app that looked fine:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "What failed",
+            "Why",
+            "Fix"
+          ],
+          "rows": [
+            [
+              "A search for Newton's laws crashes",
+              "The apostrophe ends the text inside the SQL",
+              "Use `?` placeholders, as the [sqlite3 page](https://docs.python.org/3/library/sqlite3.html) says"
+            ],
+            [
+              "A search can list Ravi's notes",
+              "Same cause. The typed text became part of the command (SQL injection)",
+              "Same fix"
+            ],
+            [
+              "Typed HTML goes into the page as HTML",
+              "A visitor's script could run in someone's browser (cross-site scripting)",
+              "Escape it, or use templates, which [Flask escapes for you](https://flask.palletsprojects.com/web-security/)"
+            ],
+            [
+              "Asha can open note 3, which is Ravi's",
+              "The code checks that the note exists, not who owns it",
+              "[Check ownership on every record](https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html)"
+            ],
+            [
+              "A missing note and a signed-out visitor both give error 500",
+              "Nobody planned for them",
+              "Return 404 and 401"
+            ]
+          ],
+          "caption": "What the review found"
+        },
+        {
+          "t": "p",
+          "x": "Two more problems don't show in the output. The secret key is typed in the code, so anyone who sees the code has it. And `debug=True` turns on a debugger that, in [Flask's words](https://flask.palletsprojects.com/quickstart/), \"allows executing arbitrary Python code from the browser\"."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import os, sqlite3\nfrom flask import Flask, abort, request, session\nfrom markupsafe import escape\n\napp = Flask(__name__)\napp.secret_key = os.environ[\"NOTES_SECRET\"]\n\ndef db():\n    return sqlite3.connect(\"notes.db\")\n\ndef current_user():\n    if \"user\" not in session:\n        abort(401)\n    return session[\"user\"]\n\n@app.get(\"/search\")\ndef search():\n    user = current_user()\n    q = request.args.get(\"q\", \"\")\n    rows = db().execute(\"SELECT title FROM notes WHERE owner = ? AND title LIKE ?\",\n                        (user, f\"%{q}%\")).fetchall()\n    return f\"<h1>Results for {escape(q)}</h1>\" + \"<br>\".join(str(escape(r[0])) for r in rows)\n\n@app.get(\"/note/<int:note_id>\")\ndef note(note_id):\n    row = db().execute(\"SELECT title, body FROM notes WHERE id = ? AND owner = ?\",\n                       (note_id, current_user())).fetchone()\n    if row is None:\n        abort(404)\n    return f\"<h1>{escape(row[0])}</h1><p>{escape(row[1])}</p>\"\n\nif __name__ == \"__main__\":\n    app.run()",
+          "caption": "app_fixed.py: the same app, repaired. Set NOTES_SECRET to a long random text before you run it"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "PASS | normal search works | 200\nPASS | a search with an apostrophe | 200\nPASS | search cannot show Ravi's notes | 200\nPASS | typed HTML is shown as text | 200\nPASS | Asha cannot open Ravi's note | 404\nPASS | missing note gives 404 | 404\nPASS | signed-out visitor is refused | 401",
+          "caption": "Real output of: python review.py app_fixed"
+        },
+        {
+          "t": "p",
+          "x": "Seven passes mean that these seven checks pass. They do not mean the app is safe. There is still no login, and no limit on how much someone can send. Our short lesson [Never trust user input](/study-materials/full-stack-web-development/never-trust-input/) explains the idea behind most of these fixes. Run checks like these only on your own app."
+        },
+        {
+          "t": "copy",
+          "label": "Review checklist for an app built by prompting",
+          "x": "[ ] I can draw the app: pages, routes, tables, and what calls what\n[ ] I can explain every file. Anything I can't explain is removed or learned\n[ ] It handles empty input, very long input, an apostrophe and a wrong number\n[ ] Signed out, I can't open any private page by typing its address\n[ ] As user A, I can't open user B's record by changing the number in the address\n[ ] SQL uses placeholders, never joined text\n[ ] Text typed by users is escaped before it is shown\n[ ] No password or key in the code or in the Git history\n[ ] Debug mode is off outside my laptop\n[ ] Every package it installs is one I looked up, and it does exist\n[ ] I changed one feature by hand, with no AI, and it still works"
+        },
+        {
+          "t": "p",
+          "x": "The last line is the real test. If you can't change one feature alone, call the app a demo, not your project. Interviewers ask about the parts you changed, and our guide to [explaining a project](/guides/explain-project-in-interview/) shows how to answer honestly. Save each working step with [Git](/guides/git-and-github-for-beginners/) so you can always go back."
+        }
+      ]
+    },
+    {
+      "h": "When to let AI write the code",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**Topic is new:** no finished code. Ask for explanations, hints and practice problems.",
+            "**You scored 10 to 15 on it:** you write, AI comments on your code after it works.",
+            "**You scored 16 or more:** AI may write it. You read every line, test it and fix it.",
+            "**College assignment or interview test:** the rule there comes first. Many ban AI. See [using AI without plagiarism](/guides/use-ai-without-plagiarism/)."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "You don't need a paid AI plan or a paid course for this method. A free chat tool, the official Python tutorial and a notebook are enough. A course helps if you want fixed hours and a person to read your code. If that is you, look at [our full stack course](/courses/full-stack-web-development/), compare it with free options, and try the free [practice questions](/practice/full-stack-web-development/) first."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can I learn coding only with AI?",
+      "You can use it as your main helper, but not your only source. It can be wrong and still sound sure. Check rules in the official documentation, run every example and take a weekly test with no AI."
+    ],
+    [
+      "Should a beginner turn off AI suggestions in the editor?",
+      "Yes, while a topic is new. Suggestions finish the line before you have thought about it. Turn them on again for topics where you already pass your own no-AI test."
+    ],
+    [
+      "How long should I try before I ask AI?",
+      "We suggest 15 minutes, with a written guess. That number is our judgement. Ask sooner if the problem is only the set-up, such as an install error, because that teaches you little."
+    ],
+    [
+      "Is it bad to show an app built by prompting on my resume?",
+      "Not if you say so and can explain and change it. It is a problem if you claim you wrote code that you can't read."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Generative AI Without Guardrails Can Harm Learning: Evidence from High School Mathematics, Bastani and others, SSRN abstract page (checked 24 Dec 2026)",
+      "url": "https://papers.ssrn.com/abstract=4895486"
+    },
+    {
+      "title": "The same study in PNAS, volume 122, issue 26, 2025, IDEAS record (checked 24 Dec 2026)",
+      "url": "https://ideas.repec.org/a/nas/journl/v122y2025pe2422633122.html"
+    },
+    {
+      "title": "Without Guardrails, Generative AI Can Harm Education, Knowledge at Wharton (checked 24 Dec 2026)",
+      "url": "https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education"
+    },
+    {
+      "title": "How AI assistance impacts the formation of coding skills, Anthropic, 29 Jan 2026 (checked 24 Dec 2026)",
+      "url": "https://www.anthropic.com/research/AI-assistance-coding-skills"
+    },
+    {
+      "title": "The paper behind the Anthropic study, arXiv 2601.20245 (checked 24 Dec 2026)",
+      "url": "https://arxiv.org/html/2601.20245v1"
+    },
+    {
+      "title": "Iris study results, Technical University of Munich research group (checked 24 Dec 2026)",
+      "url": "https://ls1intum.github.io/edutelligence/iris/docs/research/study-results"
+    },
+    {
+      "title": "A meta-analysis of the effect of generative AI on productivity and learning in programming, arXiv 2605.04779, 6 May 2026 (checked 24 Dec 2026)",
+      "url": "https://arxiv.org/pdf/2605.04779"
+    },
+    {
+      "title": "Introducing study mode, OpenAI, 29 Jul 2025 (checked 24 Dec 2026)",
+      "url": "https://openai.com/index/chatgpt-study-mode/"
+    },
+    {
+      "title": "Restore Study and Learn mode, user post, OpenAI Developer Community, 12 Apr 2026 (checked 24 Dec 2026)",
+      "url": "https://community.openai.com/t/feature-request-restore-study-and-learn-mode-for-pro-plus-users-currently-only-edu/1378821"
+    },
+    {
+      "title": "Where Did ChatGPT's Study Mode Go, findskill.ai, 6 Aug 2026 (checked 24 Dec 2026)",
+      "url": "https://findskill.ai/blog/chatgpt-study-mode-back-to-school-2026/"
+    },
+    {
+      "title": "Guided Learning, Google for Education (checked 24 Dec 2026)",
+      "url": "https://edu.google.com/ai/guided-learning/"
+    },
+    {
+      "title": "Use learning tools in Gemini Apps, Google Help (checked 24 Dec 2026)",
+      "url": "https://support.google.com/gemini/answer/16448384?hl=en"
+    },
+    {
+      "title": "Configure and use styles, Claude Help Center (checked 24 Dec 2026)",
+      "url": "https://support.claude.com/en/articles/10181068-configure-and-use-styles"
+    },
+    {
+      "title": "Output styles, Claude Code documentation (checked 24 Dec 2026)",
+      "url": "https://code.claude.com/docs/en/output-styles"
+    },
+    {
+      "title": "More Control Flow Tools, Python tutorial (checked 24 Dec 2026)",
+      "url": "https://docs.python.org/3/tutorial/controlflow.html"
+    },
+    {
+      "title": "2026 GenAI Code Security Report, Veracode, 28 Jul 2026 (checked 24 Dec 2026)",
+      "url": "https://www.veracode.com/blog/2026-genai-code-security-report-ai-risk"
+    },
+    {
+      "title": "sqlite3, Python documentation (checked 24 Dec 2026)",
+      "url": "https://docs.python.org/3/library/sqlite3.html"
+    },
+    {
+      "title": "Security Considerations, Flask documentation (checked 24 Dec 2026)",
+      "url": "https://flask.palletsprojects.com/web-security/"
+    },
+    {
+      "title": "Quickstart, Flask documentation (checked 24 Dec 2026)",
+      "url": "https://flask.palletsprojects.com/quickstart/"
+    },
+    {
+      "title": "Insecure Direct Object Reference Prevention Cheat Sheet, OWASP (checked 24 Dec 2026)",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html"
+    }
+  ],
+  "related": [
+    "use-ai-without-plagiarism",
+    "full-stack-developer-roadmap",
+    "git-and-github-for-beginners",
+    "explain-project-in-interview"
+  ]
+}
