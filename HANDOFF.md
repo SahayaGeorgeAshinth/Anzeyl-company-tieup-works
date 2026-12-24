@@ -8,9 +8,11 @@ it before you stop. The rules are in CLAUDE.md.
 
 - **Batch 4 of the student articles has started, 24 Dec 2026 (11:35 UTC, 17:05 IST), the cloud Claude (Duet), branch `claude-cloud`.** George's request.
   Claude Code on the Mac: do not write or edit these eight.
-  - **Goal:** `free-government-ai-courses`, `will-ai-replace-software-engineers-india`, `machine-learning-projects-for-beginners`,
-    `rag-project-for-beginners`, `ai-agent-project-for-beginners`, `learn-coding-with-ai`, `maths-for-machine-learning`, `git-and-github-for-beginners`,
-    same steps as batch 3, in a new pull request to `main`. No merge, no deploy, no batch 5.
+  - **Goal:** the next 8 student articles, same steps as batch 3, in a new pull request to `main`. No merge, no deploy, no batch 5.
+  - **The eight:** `free-government-ai-courses`, `will-ai-replace-software-engineers-india`, `learn-coding-with-ai`, `maths-for-machine-learning`,
+    `git-and-github-for-beginners`, and, next in plan order, `python-vs-java-for-placements`, `dsa-questions-for-placement`, `rest-api-projects-for-beginners`.
+  - **Passed over:** `machine-learning-projects-for-beginners`, `rag-project-for-beginners`, `ai-agent-project-for-beginners`. Their briefs need real runs
+    that the cloud machine can't do: its network settings block the dataset sites (UCI, data.gov.in) and the model host (huggingface.co).
   - **Next step:** 4 writer agents (2 articles each) save to `content/drafts/`, then 4 different checker agents.
 
 - **PR 23 (batch 3) merged into main as 25617cb, 24 Dec 2026 (10:50 UTC, 16:20 IST), Claude Code on the Mac, branch `claude-code`.** George said yes to this

@@ -56,8 +56,11 @@ Read first: `CLAUDE.md`, `HANDOFF.md`, `docs/ARTICLES.md` (format and quality ba
    `chatgpt-prompts-for-exam-preparation`, `ai-notes-from-pdf-and-lectures`, `ai-hallucination-examples`. They need someone with free ChatGPT, Gemini
    and similar accounts to run the prompts and save the outputs. Do not write them with made-up outputs.
    **Duet's fourth batch** (George's request, 24 Dec 2026). Same steps as batch 3, in a new pull request. Claude Code on the Mac does not write these eight:
-   `free-government-ai-courses`, `will-ai-replace-software-engineers-india`, `machine-learning-projects-for-beginners`, `rag-project-for-beginners`,
-   `ai-agent-project-for-beginners`, `learn-coding-with-ai`, `maths-for-machine-learning`, `git-and-github-for-beginners`.
+   `free-government-ai-courses`, `will-ai-replace-software-engineers-india`, `learn-coding-with-ai`, `maths-for-machine-learning`,
+   `git-and-github-for-beginners`, `python-vs-java-for-placements`, `dsa-questions-for-placement`, `rest-api-projects-for-beginners`.
+   Three topics that come earlier in the plan order were passed over, because their briefs need real runs that the cloud machine can't do:
+   `machine-learning-projects-for-beginners` needs public Indian datasets, and `rag-project-for-beginners` and `ai-agent-project-for-beginners` need a
+   language model to run. The cloud's network settings block the dataset sites and the model host. Do not write them with made-up results.
 4. **Strengthen the 8 older guides** to the same bar.
 5. **Choose the 96 new topics** (next section), add them to `content/topics.json`, commit that, then write them.
 6. **Editor's pass over everything**, then fill `order` in `content/release.json`.
