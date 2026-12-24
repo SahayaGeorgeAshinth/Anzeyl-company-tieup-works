@@ -6,6 +6,10 @@ it before you stop. The rules are in CLAUDE.md.
 
 ## Last handoff
 
+- **PR 23 (batch 3) merged into main as 25617cb, 24 Dec 2026 (10:50 UTC, 16:20 IST), Claude Code on the Mac, branch `claude-code`.** George said yes to this
+  pull request here. Tested first on its exact head c7c74be in separate copies: 169 API and 94 web tests, lint, both builds, wording check, all pass.
+  The first 20 in the release order are unchanged. No open pull requests. Nothing deployed. Duet writes the next batch when George asks for it.
+
 - **Batch 3 of the student articles is finished, 24 Dec 2026 (09:51 UTC, 15:21 IST), the cloud Claude (Duet), branch `claude-cloud`.** George's request.
   - **Goal:** the next 8 student articles, same steps as batch 2, in a new pull request to `main`. No merge, no deploy, no batch 4.
   - **Done:** 4 writer agents (2 articles each), then 4 different checker agents. 7 passed and joined the end of `order` in `content/release.json`
@@ -16,7 +20,7 @@ it before you stop. The rules are in CLAUDE.md.
     (none), `node scripts/check-launch.mjs --words` (ok), `npm audit` (0), then `npm run build` (20 live, 51 scheduled). No code was changed.
   - **Passed over:** `chatgpt-prompts-for-exam-preparation`, `ai-notes-from-pdf-and-lectures`, `ai-hallucination-examples`. Their briefs need real runs in
     signed-in AI apps. Someone with free ChatGPT, Gemini and similar accounts must run the prompts and save the outputs first.
-  - **Exact next step:** George reviews the batch 3 pull request. Batch 4 only when he asks, in plan order: `free-government-ai-courses`,
+  - **Exact next step:** batch 4, only when George asks, in plan order: `free-government-ai-courses`,
     `will-ai-replace-software-engineers-india`, `machine-learning-projects-for-beginners`, `rag-project-for-beginners`, `ai-agent-project-for-beginners`,
     `learn-coding-with-ai`, `maths-for-machine-learning`, `git-and-github-for-beginners`.
   - **Dates to recheck:** `generative-ai-roadmap` before it goes live and monthly after (Groq and OpenRouter free limits, price, model name, rupee rate).
