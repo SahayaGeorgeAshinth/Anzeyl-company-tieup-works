@@ -1,0 +1,633 @@
+{
+  "slug": "git-and-github-for-beginners",
+  "audience": "student",
+  "cluster": "Coding skills for students",
+  "title": "Git and GitHub for beginners: 10 commands for team projects",
+  "seo": "Git and GitHub for Beginners: 10 Team Commands",
+  "description": "Ten Git commands, a two-person exercise with real output, a merge conflict solved line by line, a rescue table and a README template to copy.",
+  "query": "git and github for beginners",
+  "course": "full-stack-web-development",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-24",
+  "intro": [
+    "Git is a program on your laptop that saves versions of your code. GitHub is a website that keeps a shared copy, so your team can work on the same project. For a college team project you need ten commands: clone, switch, status, diff, add, commit, push, pull, merge and log. You can practise all of them with the exercise below.",
+    "We ran every command here on Git 2.43.0 on Linux and pasted the real output. One thing to know first: **the shared copy in our run was a folder on the same computer, not GitHub.** The Git commands are the same. Signing in and the review page are different, and a section below covers both from GitHub's own documentation."
+  ],
+  "takeaways": [
+    "One task, one branch, one small commit at a time. Never work directly on main in a team.",
+    "Before you start, pull main. Before you share, merge main into your branch and run the program.",
+    "A conflict is a question, not a failure. The right answer is often a mix of both sides, not one of the two.",
+    "GitHub does not accept your account password in the terminal. Use the browser sign-in, an SSH key or a token.",
+    "Most mistakes can be undone. The dangerous ones are changes you never committed and passwords you pushed."
+  ],
+  "sections": [
+    {
+      "h": "The 10 commands",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Command",
+            "What it does",
+            "When you use it"
+          ],
+          "rows": [
+            [
+              "`git clone <address>`",
+              "Copies the shared project to your laptop",
+              "Once per project"
+            ],
+            [
+              "`git switch -c <name>`",
+              "Makes a new branch, your own line of work, and moves to it. Without `-c` it moves to an existing one",
+              "At the start of every task"
+            ],
+            [
+              "`git status`",
+              "Says which branch you are on and what has changed",
+              "Whenever you are unsure"
+            ],
+            [
+              "`git diff`",
+              "Shows the changed lines you have not added yet",
+              "Before you add"
+            ],
+            [
+              "`git add <file>`",
+              "Chooses what goes into the next commit",
+              "After you read the diff"
+            ],
+            [
+              "`git commit -m \"message\"`",
+              "Saves the chosen changes on your laptop, with a message",
+              "After each small working step"
+            ],
+            [
+              "`git push`",
+              "Sends your commits to the shared copy",
+              "When you want others to see them"
+            ],
+            [
+              "`git pull`",
+              "Brings the team's new commits to your laptop",
+              "Before you start, and before you merge"
+            ],
+            [
+              "`git merge <branch>`",
+              "Joins another branch into the one you are on",
+              "When a task is finished or main has moved"
+            ],
+            [
+              "`git log --oneline --graph`",
+              "Draws the history",
+              "To see who changed what, and to find a commit ID"
+            ]
+          ],
+          "caption": "All ten are used in the exercise below"
+        },
+        {
+          "t": "p",
+          "x": "Older tutorials use `git checkout -b` where we use `git switch -c`. Both work. Git's own [plan for version 3.0](https://git-scm.com/docs/BreakingChanges.html) says `checkout` will stay, next to the newer `switch` and `restore`."
+        },
+        {
+          "t": "p",
+          "x": "Before your first commit, Git needs your name and email. On your own laptop, set them once with [`--global`](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup): `git config --global user.name \"Your Name\"`, then the same for `user.email`. On a shared lab computer leave out `--global`, as we do below, so the next student does not commit in your name."
+        }
+      ]
+    },
+    {
+      "h": "The two-person exercise: set up",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Do this with a friend, or play both people in two terminal windows. Asha and Ravi are **Example** names. They are building a small library fine calculator. In the blocks, a line that starts with `$` is a command: type it without the `$`. The other lines are Git's reply. Windows users can type the commands in Git Bash, where Python is often called `python` and not `python3`. We ran them only on Linux. Your folder paths and commit IDs, such as `2c96024`, will be different."
+        },
+        {
+          "t": "p",
+          "x": "The first block makes the stand-in for GitHub: a \"bare\" repository, which only stores history and has no files to edit."
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "$ mkdir -p team/asha team/ravi\n$ git init --bare -b main team/github/library-fine.git\nInitialized empty Git repository in /home/user/lab/b/git/team/github/library-fine.git/\n$ cd team/asha\n$ git clone ../github/library-fine.git\nCloning into 'library-fine'...\nwarning: You appear to have cloned an empty repository.\ndone.\n$ cd library-fine\n$ git config user.name \"Asha Example\"\n$ git config user.email \"asha@example.com\"",
+          "caption": "Asha's terminal: make the shared folder, then clone it"
+        },
+        {
+          "t": "p",
+          "x": "Asha creates one file, `fine.py`:"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "FREE_DAYS = 14\nRATE = 2\n\ndef fine(days_kept):\n    late = max(0, days_kept - FREE_DAYS)\n    return late * RATE\n\nprint(\"Fine for 30 days: Rs\", fine(30))",
+          "caption": "fine.py, first version"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "$ python3 fine.py\nFine for 30 days: Rs 32\n$ git status\nOn branch main\n\nNo commits yet\n\nUntracked files:\n  (use \"git add <file>...\" to include in what will be committed)\n\tfine.py\n\nnothing added to commit but untracked files present (use \"git add\" to track)\n$ git add fine.py\n$ git commit -m \"Add library fine calculator\"\n[main (root-commit) 2c96024] Add library fine calculator\n 1 file changed, 8 insertions(+)\n create mode 100644 fine.py\n$ git push -u origin main\nTo /home/user/lab/b/git/team/asha/../github/library-fine.git\n * [new branch]      main -> main\nbranch 'main' set up to track 'origin/main'.",
+          "caption": "Asha runs it, commits it and pushes it"
+        },
+        {
+          "t": "p",
+          "x": "Read `git status` slowly once. \"Untracked\" means that Git sees the file but is not saving it yet. `add` and `commit` save it on her laptop. Nobody else can see it until `push`. The `-u origin main` part is needed only on the first push of a branch: `origin` is the shared copy's nickname."
+        }
+      ]
+    },
+    {
+      "h": "Ravi adds a feature on a branch",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Ravi clones the same project and makes a branch before he changes anything."
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "$ cd ../../ravi\n$ git clone ../github/library-fine.git\nCloning into 'library-fine'...\ndone.\n$ cd library-fine\n$ git config user.name \"Ravi Example\"\n$ git config user.email \"ravi@example.com\"\n$ git switch -c cap-fine\nSwitched to a new branch 'cap-fine'",
+          "caption": "Ravi's terminal. In a new window, go to the team/ravi folder in place of the first line"
+        },
+        {
+          "t": "p",
+          "x": "He edits the file so that no fine goes above Rs 100, then checks his own change before he commits it."
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "$ git diff\ndiff --git a/fine.py b/fine.py\nindex 52abfaf..042bf87 100644\n--- a/fine.py\n+++ b/fine.py\n@@ -1,8 +1,9 @@\n FREE_DAYS = 14\n RATE = 2\n+MAX_FINE = 100\n \n def fine(days_kept):\n     late = max(0, days_kept - FREE_DAYS)\n-    return late * RATE\n+    return min(late * RATE, MAX_FINE)\n \n print(\"Fine for 30 days: Rs\", fine(30))\n$ git add fine.py\n$ git commit -m \"Cap the fine at Rs 100\"\n[cap-fine 5581223] Cap the fine at Rs 100\n 1 file changed, 2 insertions(+), 1 deletion(-)\n$ git push -u origin cap-fine\nTo /home/user/lab/b/git/team/ravi/../github/library-fine.git\n * [new branch]      cap-fine -> cap-fine\nbranch 'cap-fine' set up to track 'origin/cap-fine'.",
+          "caption": "Lines with + were added, lines with - were removed"
+        },
+        {
+          "t": "p",
+          "x": "Now Asha reviews it. `git pull` tells her that a new branch exists, `git diff` shows the change, and `git merge` brings it into main. On GitHub this review would happen on a pull request page."
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "$ git pull\nFrom /home/user/lab/b/git/team/asha/../github/library-fine\n * [new branch]      cap-fine   -> origin/cap-fine\nAlready up to date.\n$ git diff main origin/cap-fine\n(same diff as above)\n$ git merge origin/cap-fine\nUpdating 2c96024..5581223\nFast-forward\n fine.py | 3 ++-\n 1 file changed, 2 insertions(+), 1 deletion(-)\n$ git push\nTo /home/user/lab/b/git/team/asha/../github/library-fine.git\n   2c96024..5581223  main -> main",
+          "caption": "Asha's terminal. We cut the diff here because it repeats the one above"
+        },
+        {
+          "t": "p",
+          "x": "\"Fast-forward\" is good news: main had not moved, so Git only had to slide it forward."
+        }
+      ]
+    },
+    {
+      "h": "A merge conflict, solved line by line",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Now both of them change neighbouring lines at the same time. Ravi pulls main, makes a branch called `more-days` and changes `FREE_DAYS` from 14 to 21. Meanwhile Asha changes `RATE` from 2 to 5 on main and pushes. (She should have used a branch. She is in a hurry, like most of us.)"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "$ git switch main\nSwitched to branch 'main'\nYour branch is up to date with 'origin/main'.\n$ git pull\nFrom /home/user/lab/b/git/team/ravi/../github/library-fine\n   2c96024..5581223  main       -> origin/main\nUpdating 2c96024..5581223\nFast-forward\n fine.py | 3 ++-\n 1 file changed, 2 insertions(+), 1 deletion(-)\n$ git switch -c more-days\nSwitched to a new branch 'more-days'\n$ git add fine.py\n$ git commit -m \"Give 21 free days, as the class asked\"\n[more-days 56f62e4] Give 21 free days, as the class asked\n 1 file changed, 1 insertion(+), 1 deletion(-)",
+          "caption": "Ravi's terminal. He edits FREE_DAYS between the switch and the add"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "$ git add fine.py\n$ git commit -m \"Raise the fine to Rs 5 a day, new notice\"\n[main dfa3137] Raise the fine to Rs 5 a day, new notice\n 1 file changed, 1 insertion(+), 1 deletion(-)\n$ git push\nTo /home/user/lab/b/git/team/asha/../github/library-fine.git\n   5581223..dfa3137  main -> main",
+          "caption": "Asha's terminal, after she edits RATE"
+        },
+        {
+          "t": "p",
+          "x": "Before Ravi shares his branch, he brings main up to date and merges it into his branch."
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "$ git switch main\nSwitched to branch 'main'\nYour branch is up to date with 'origin/main'.\n$ git pull\nFrom /home/user/lab/b/git/team/ravi/../github/library-fine\n   5581223..dfa3137  main       -> origin/main\nUpdating 5581223..dfa3137\nFast-forward\n fine.py | 2 +-\n 1 file changed, 1 insertion(+), 1 deletion(-)\n$ git switch more-days\nSwitched to branch 'more-days'\n$ git merge main\nAuto-merging fine.py\nCONFLICT (content): Merge conflict in fine.py\nAutomatic merge failed; fix conflicts and then commit the result.",
+          "caption": "Ravi's terminal"
+        },
+        {
+          "t": "p",
+          "x": "Git stopped because it can't decide. [GitHub's documentation](https://docs.github.com/en/pull-requests/reference/merge-conflicts) says conflicts often happen when two people change the same line. Our run shows that lines side by side are enough. Nothing is lost. Git has written both versions into the file:"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "<<<<<<< HEAD\nFREE_DAYS = 21\nRATE = 2\n=======\nFREE_DAYS = 14\nRATE = 5\n>>>>>>> main\nMAX_FINE = 100\n\ndef fine(days_kept):\n    late = max(0, days_kept - FREE_DAYS)\n    return min(late * RATE, MAX_FINE)\n\nprint(\"Fine for 30 days: Rs\", fine(30))",
+          "caption": "fine.py, with the conflict inside it"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Line",
+            "What it means",
+            "What Ravi decides"
+          ],
+          "rows": [
+            [
+              "`<<<<<<< HEAD`",
+              "Start of the clash. Below it is the branch you are on: Ravi's",
+              "Delete this line"
+            ],
+            [
+              "`FREE_DAYS = 21`",
+              "Ravi's change",
+              "Keep. The class asked for it"
+            ],
+            [
+              "`RATE = 2`",
+              "Ravi's copy of the old rate. He never touched it",
+              "Delete. It is out of date"
+            ],
+            [
+              "`=======`",
+              "The middle. Below it is the branch being merged in: main",
+              "Delete this line"
+            ],
+            [
+              "`FREE_DAYS = 14`",
+              "Asha's copy of the old value. She never touched it",
+              "Delete. It is out of date"
+            ],
+            [
+              "`RATE = 5`",
+              "Asha's change",
+              "Keep. The new notice says so"
+            ],
+            [
+              "`>>>>>>> main`",
+              "End of the clash, with the other branch's name",
+              "Delete this line"
+            ],
+            [
+              "`MAX_FINE = 100` and below",
+              "Outside the markers. Git had no problem here",
+              "Leave alone"
+            ]
+          ],
+          "caption": "Ask of every line: who changed it, and why?"
+        },
+        {
+          "t": "p",
+          "x": "Editors offer buttons that keep one side whole. Here both of those are wrong. We ran the program with each choice, for a book kept 30 days:"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Choice",
+            "Output",
+            "Right?"
+          ],
+          "rows": [
+            [
+              "Keep only Ravi's side",
+              "Fine for 30 days: Rs 18",
+              "No, the old rate"
+            ],
+            [
+              "Keep only main's side",
+              "Fine for 30 days: Rs 80",
+              "No, the old free days"
+            ],
+            [
+              "Take one line from each",
+              "Fine for 30 days: Rs 45",
+              "Yes: 30 minus 21 is 9 late days, times Rs 5"
+            ]
+          ],
+          "caption": "Real output of the three versions"
+        },
+        {
+          "t": "p",
+          "x": "So the top of the finished file is `FREE_DAYS = 21`, then `RATE = 5`, then `MAX_FINE = 100`, with no marker lines left. The command `git diff --check` finds markers you forgot. Before the fix it printed this:"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "$ git diff --check\nfine.py:1: leftover conflict marker\nfine.py:4: leftover conflict marker\nfine.py:7: leftover conflict marker",
+          "caption": "Run before the conflict is fixed"
+        },
+        {
+          "t": "p",
+          "x": "After the fix it prints nothing. Then run the program, add, commit and push:"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "$ git diff --check\n$ python3 fine.py\nFine for 30 days: Rs 45\n$ git add fine.py\n$ git status\nOn branch more-days\nAll conflicts fixed but you are still merging.\n  (use \"git commit\" to conclude merge)\n\nChanges to be committed:\n\tmodified:   fine.py\n\n$ git commit -m \"Merge main into more-days: 21 free days and Rs 5\"\n[more-days 16f70a8] Merge main into more-days: 21 free days and Rs 5\n$ git log --oneline --graph\n*   16f70a8 Merge main into more-days: 21 free days and Rs 5\n|\\  \n| * dfa3137 Raise the fine to Rs 5 a day, new notice\n* | 56f62e4 Give 21 free days, as the class asked\n|/  \n* 5581223 Cap the fine at Rs 100\n* 2c96024 Add library fine calculator\n$ git push -u origin more-days\nTo /home/user/lab/b/git/team/ravi/../github/library-fine.git\n * [new branch]      more-days -> more-days\nbranch 'more-days' set up to track 'origin/more-days'.",
+          "caption": "Ravi's terminal, after editing the file"
+        },
+        {
+          "t": "p",
+          "x": "The graph shows two lines of work that split after `Cap the fine` and joined again. Asha can now pull and merge `origin/more-days` into main. In our run that was a fast-forward, and her copy also printed Rs 45. Last, Ravi deletes the finished branch:"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "$ git branch -d more-days\nDeleted branch more-days (was 16f70a8).\n$ git push origin --delete more-days\nTo /home/user/lab/b/git/team/ravi/../github/library-fine.git\n - [deleted]         more-days",
+          "caption": "Ravi's terminal, after switching to main and pulling"
+        }
+      ]
+    },
+    {
+      "h": "What is different on GitHub",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Step",
+            "In our run",
+            "On GitHub"
+          ],
+          "rows": [
+            [
+              "Make the shared copy",
+              "`git init --bare` in a folder",
+              "Create a new repository on the website. Its default branch is [called `main`](https://docs.github.com/en/pull-requests/reference/branches)"
+            ],
+            [
+              "Let a friend in",
+              "Any user of the computer",
+              "Settings, then Collaborators, then [Add people](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository). The friend accepts by email. GitHub Free allows unlimited collaborators"
+            ],
+            [
+              "Address to clone",
+              "A folder path",
+              "The web address of the repository, copied from its page"
+            ],
+            [
+              "Sign in",
+              "Not needed",
+              "Needed to push, and to clone a private repository. See below"
+            ],
+            [
+              "Review",
+              "`git diff` in the terminal",
+              "Push the branch, press [Compare & pull request](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request), choose main as the base, write a title and description, and ask a teammate to read it"
+            ],
+            [
+              "Merge",
+              "`git merge` and `git push`",
+              "The Merge pull request button. After that, everyone switches to main and pulls"
+            ],
+            [
+              "Solve a conflict",
+              "In the file",
+              "In the file as above, or with the [Resolve conflicts](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/resolving-a-merge-conflict-on-github) button for simple line clashes. The merge button stays off until it is solved"
+            ]
+          ],
+          "caption": "From GitHub's documentation. We did not run these steps on GitHub"
+        },
+        {
+          "t": "h3",
+          "x": "Signing in from the terminal"
+        },
+        {
+          "t": "p",
+          "x": "If Git asks for a password, your GitHub account password will not work. GitHub [removed password sign-in for Git](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github). You have these choices:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Browser sign-in, easiest for most beginners.** [Git Credential Manager](https://docs.github.com/en/get-started/git-basics/caching-your-github-credentials-in-git) opens a browser window the first time and remembers you. GitHub CLI, a separate program, can also store the sign-in for you.",
+            "**SSH key.** You make a key pair on your laptop, add the public half to your GitHub account, and clone with the address that starts with `git@github.com`.",
+            "**Personal access token.** You make it in GitHub's settings and paste it where Git asks for a password. Treat it like a password and give it an end date."
+          ]
+        },
+        {
+          "t": "note",
+          "x": "A trap for student teams: GitHub recommends the newer \"fine-grained\" tokens, but [its documentation](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) says they can't be used to contribute to a repository where you are only a collaborator. If the project sits in your friend's personal account, use browser sign-in or SSH, or make a \"classic\" token. A classic token can reach every repository you can, so keep it short-lived."
+        }
+      ]
+    },
+    {
+      "h": "Rescue table for common mistakes",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "We ran each of these in a fresh copy of a project. Check `git status` before and after."
+        },
+        {
+          "t": "table",
+          "head": [
+            "What happened",
+            "What to type",
+            "What we saw, and the catch"
+          ],
+          "rows": [
+            [
+              "I broke a file and want the last committed version",
+              "`git restore fine.py`",
+              "The file went back. **The edits you had not committed are gone for good**"
+            ],
+            [
+              "I added the wrong file",
+              "`git restore --staged notes.txt`",
+              "The file stayed on disk and left the next commit"
+            ],
+            [
+              "Typing mistake in my last message, not pushed",
+              "`git commit --amend -m \"Add cap\"`",
+              "Message fixed, and the commit got a new ID. Don't do this after pushing"
+            ],
+            [
+              "I forgot a file in my last commit, not pushed",
+              "`git add README.md` then `git commit --amend --no-edit`",
+              "The commit went from 1 file to 2. Same warning"
+            ],
+            [
+              "I committed on main instead of a branch, not pushed",
+              "`git switch -c add-cap`, then `git switch main`, then `git reset --hard origin/main`",
+              "The commit now lives on `add-cap` and main is clean. Make the branch **first**. The reset also deletes uncommitted edits"
+            ],
+            [
+              "Push rejected: \"fetch first\"",
+              "`git pull --no-rebase`, then `git push`",
+              "A teammate pushed before you. Plain `git pull` stopped with \"Need to specify how to reconcile divergent branches\". `--no-rebase` means: merge them"
+            ],
+            [
+              "A merge is going badly",
+              "`git merge --abort`",
+              "Back to the state before the merge"
+            ],
+            [
+              "A bad commit is already pushed",
+              "`git revert <commit ID>`, then `git push`",
+              "Git added a new commit that undoes the old one. Safe for the team, because history is not rewritten"
+            ],
+            [
+              "\"Your local changes would be overwritten\" when I switch",
+              "`git stash`, switch, come back, `git stash pop`",
+              "The unfinished edit came back. It is easy to forget a stash, so commit on your own branch if you can"
+            ],
+            [
+              "I deleted a branch that had work in it",
+              "`git reflog`, find the commit, then `git switch -c report <commit ID>`",
+              "The file came back. Reflog lives only on the laptop where the work was done"
+            ],
+            [
+              "I committed a `.env` file with a key",
+              "`git rm --cached .env`, add `.env` to `.gitignore`, commit",
+              "The file is no longer tracked, but `git show HEAD~1:.env` still printed the key. If you pushed it, treat the key as leaked"
+            ]
+          ],
+          "caption": "Run on Git 2.43.0. Newer versions may word the messages differently"
+        },
+        {
+          "t": "p",
+          "x": "On that last row, GitHub's advice is to [cancel or change the secret first](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository). Deleting the file does not remove it from old commits or from your friends' copies. Make a new key, then clean up."
+        },
+        {
+          "t": "p",
+          "x": "Two commands to avoid until you know exactly why you need them: `git push --force`, which can wipe out a teammate's commits, and `git reset --hard` on anything you have not committed."
+        }
+      ]
+    },
+    {
+      "h": "A .gitignore and a README to copy",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Save this as `.gitignore` in the project's main folder before the first commit. We checked that Git skips each of these and still sees `src/app.py`."
+        },
+        {
+          "t": "copy",
+          "label": ".gitignore for a student project",
+          "x": "# secrets\n.env\n# Python\n__pycache__/\nvenv/\n# Node\nnode_modules/\n# editors and systems\n.vscode/\n.DS_Store\n# large data: share a link in the README instead\ndata/raw/"
+        },
+        {
+          "t": "p",
+          "x": "GitHub also [blocks files larger than 100 MiB](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github), so keep big datasets and videos out of the repository."
+        },
+        {
+          "t": "p",
+          "x": "The README is the first thing a teacher or interviewer opens. Fill in every bracket, and delete any line you can't fill honestly."
+        },
+        {
+          "t": "copy",
+          "label": "README template for a student project",
+          "x": "# [Project name]\n\n[One sentence: what it does and who it is for.]\n\n<img src=\"docs/screenshot.png\" alt=\"The main screen\" width=\"600\">\n\n## What works today\n- [Feature 1]\n- [Feature 2]\n\n## What does not work yet\n- [Known bug or missing part]\n\n## Run it on your computer\nNeeds: [Python 3.12, MySQL 8, ...]\n\n1. git clone [repository address]\n2. cd [folder]\n3. [install command]\n4. Copy .env.example to .env and fill in your own values\n5. [start command]\n6. Open [address]. You should see [what appears]\n\n## Test it\n[command]. Expected: [for example, 12 tests pass]\n\n## How it is built\n[3 to 5 lines: the main parts and how data moves between them]\n\n## Team\n| Name | Main work | Example pull request |\n| --- | --- | --- |\n| [Name] | [Login and marks page] | [link] |\n| [Name] | [Database and reports] | [link] |\n\n## Data and credits\nData: [source, licence, date]. No real names, marks or phone numbers.\nHelp used: [tutorials, libraries, AI tools and what each was used for]\n\n## Course\n[College, subject, semester, guide's name if they agree]"
+        },
+        {
+          "t": "p",
+          "x": "Test it the hard way: ask someone outside the team to follow it on their own laptop while you stay silent. Every question they ask is a missing line. If you used AI for parts of the work, our guide on [using AI without plagiarism](/guides/use-ai-without-plagiarism/) helps you word that line."
+        }
+      ]
+    },
+    {
+      "h": "Five rules for a college team",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "These are our suggestions, not Git's rules. Agree on them on day one."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Nobody pushes to main. Every change comes through a branch and a pull request that one other person reads.",
+            "One branch does one thing and lives for two or three days, not two weeks. Long branches make big conflicts.",
+            "Write messages that finish the sentence \"This commit will...\". \"Add login page\" is useful. \"changes\" and \"final2\" are not.",
+            "Pull main every time you sit down to work.",
+            "Commit from your own account. If one person uploads everyone's work, the history shows one person."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "That history is also proof for interviews. Being able to say \"here is the conflict we had and why I kept both changes\" is a good answer when you [explain your project](/guides/explain-project-in-interview/). If you need something to build together, start with [REST API projects for beginners](/guides/rest-api-projects-for-beginners/) or the [full stack roadmap](/guides/full-stack-developer-roadmap/). Our free lesson on [shipping to production](/study-materials/full-stack-web-development/shipping/) covers what comes after the merge."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is Git the same as GitHub?",
+      "No. Git is the program that saves versions and it works without internet. GitHub is one website that hosts Git projects and adds review pages. GitLab and Bitbucket are others."
+    ],
+    [
+      "Why does my new project have a branch called master and not main?",
+      "In Git 2.43, `git init` with no settings named it `master` in our run. GitHub names it `main`. Git 3.0 is planned to use `main` too, but on 24 December 2026 it was not out: the newest release was 2.98. To match GitHub now, run `git config --global init.defaultBranch main`, or rename the branch with `git branch -m main`."
+    ],
+    [
+      "Can I use GitHub Desktop or VS Code buttons instead?",
+      "Yes. They do the same steps with buttons. Learn the ten commands anyway, because error messages and help pages are written in them."
+    ],
+    [
+      "Should our college project be public or private?",
+      "Keep it private while it holds anyone's personal data, a key, or work your college has not marked yet. Make it public when it is clean and your team agrees, since interviewers can open a public link."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "git-switch manual, Git, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://git-scm.com/docs/git-switch"
+    },
+    {
+      "title": "git-restore manual, Git, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://git-scm.com/docs/git-restore"
+    },
+    {
+      "title": "git-pull manual, version 2.98.0, Git, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://git-scm.com/docs/git-pull"
+    },
+    {
+      "title": "git-revert manual, Git, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://git-scm.com/docs/git-revert"
+    },
+    {
+      "title": "Upcoming breaking changes, Git 3.0, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://git-scm.com/docs/BreakingChanges.html"
+    },
+    {
+      "title": "Pro Git: First-Time Git Setup, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup"
+    },
+    {
+      "title": "Git 2.98 released, Phoronix, 21 Dec 2026, a news report, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://www.phoronix.com/news/Git-2.98-Released"
+    },
+    {
+      "title": "About authentication to GitHub, GitHub Docs, stored copy of 28 Oct 2026 (checked 24 Dec 2026)",
+      "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github"
+    },
+    {
+      "title": "Caching your GitHub credentials in Git, GitHub Docs, stored copy of 22 Oct 2026 (checked 24 Dec 2026)",
+      "url": "https://docs.github.com/en/get-started/git-basics/caching-your-github-credentials-in-git"
+    },
+    {
+      "title": "Managing your personal access tokens, GitHub Docs, stored copy of 31 Oct 2026 (checked 24 Dec 2026)",
+      "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens"
+    },
+    {
+      "title": "Inviting collaborators to a personal repository, GitHub Docs, stored copy of 14 Nov 2026 (checked 24 Dec 2026)",
+      "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository"
+    },
+    {
+      "title": "Branches, GitHub Docs, stored copy of 22 Nov 2026 (checked 24 Dec 2026)",
+      "url": "https://docs.github.com/en/pull-requests/reference/branches"
+    },
+    {
+      "title": "Creating a pull request, GitHub Docs, stored copy of 30 Oct 2026 (checked 24 Dec 2026)",
+      "url": "https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request"
+    },
+    {
+      "title": "Merge conflicts, GitHub Docs, stored copy of 23 Nov 2026 (checked 24 Dec 2026)",
+      "url": "https://docs.github.com/en/pull-requests/reference/merge-conflicts"
+    },
+    {
+      "title": "Resolving a merge conflict on GitHub, GitHub Docs, stored copy of 11 Nov 2026 (checked 24 Dec 2026)",
+      "url": "https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/resolving-a-merge-conflict-on-github"
+    },
+    {
+      "title": "Removing sensitive data from a repository, GitHub Docs, stored copy of 15 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository"
+    },
+    {
+      "title": "About large files on GitHub, GitHub Docs, stored copy of 21 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github"
+    }
+  ],
+  "related": [
+    "learn-coding-with-ai",
+    "rest-api-projects-for-beginners",
+    "full-stack-developer-roadmap",
+    "explain-project-in-interview"
+  ]
+}

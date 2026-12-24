@@ -1,0 +1,566 @@
+{
+  "slug": "free-government-ai-courses",
+  "audience": "student",
+  "cluster": "AI careers and learning paths",
+  "title": "Free AI courses from the government: YUVA AI, SWAYAM, NPTEL",
+  "seo": "Free Government AI Courses With Certificate, 2027",
+  "description": "Which government AI courses are really free, which charge for the certificate, January 2027 dates, official links and a six-week plan to follow.",
+  "query": "free ai course by government of india with certificate",
+  "course": "ai-machine-learning",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-24",
+  "intro": [
+    "If you want a free AI course and a free certificate from the Government of India, take [YUVA AI for All](https://www.futureskillsprime.in/course/yuva-ai-for-all/). It takes about four and a half hours and needs no coding. If you want a deeper course, NPTEL is free to learn, but its certificate exam costs ₹1,000. Enrolment for NPTEL's January 2027 courses is open now and closes on 25 January for the courses that start on 18 January.",
+    "One thing has changed, and many lists have missed it. The SWAYAM Plus \"AI for All\" courses from IIT Madras, often called free, now show a fee of ₹2,000 plus 18% GST on the three course pages we opened. This guide compares the main offers as they stood on 24 December 2026, says who each one suits, and gives a six-week plan for one of them."
+  ],
+  "takeaways": [
+    "Free course and free certificate: YUVA AI for All.",
+    "Free course, ₹1,000 only if you want the exam and certificate: NPTEL.",
+    "No longer free on the pages we opened: AI/ML using Python, AI for Accounting and AI for Educators on SWAYAM Plus.",
+    "NPTEL dates to save: enrol by 25 January 2027, and register for the exam by 12 February 2027, for courses that start on 18 January.",
+    "Pay for an NPTEL exam only after you have done the first assignments and know what the certificate is for."
+  ],
+  "sections": [
+    {
+      "h": "The courses compared",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Course and official page",
+            "Time",
+            "Language",
+            "Fee to learn",
+            "Fee for certificate",
+            "Certificate from"
+          ],
+          "rows": [
+            [
+              "[YUVA AI for All, FutureSkills Prime](https://www.futureskillsprime.in/course/yuva-ai-for-all/)",
+              "About 4.5 hours",
+              "11 Indian languages, including Hindi, Tamil, Kannada and Telugu",
+              "Free",
+              "Free",
+              "Government of India"
+            ],
+            [
+              "[YUVA AI for All, Coursera](https://www.coursera.org/learn/yuva-ai-for-all)",
+              "9 hours with quizzes",
+              "English, with 8 languages listed",
+              "Free",
+              "Free",
+              "Offered there by IndiaAI"
+            ],
+            [
+              "[Python for Data Science, NPTEL](https://nptel.ac.in/courses/106106212?semester=jan2027)",
+              "4 weeks",
+              "English",
+              "Free",
+              "₹1,000 exam",
+              "IIT Madras, through NPTEL"
+            ],
+            [
+              "[Introduction to Machine Learning (Tamil), NPTEL](https://nptel.ac.in/courses/106106236?semester=jan2027)",
+              "8 weeks",
+              "Spoken Tamil. Assignments and exam in English",
+              "Free",
+              "₹1,000 exam",
+              "IIT Madras, through NPTEL"
+            ],
+            [
+              "[Data Science for Engineers, NPTEL](https://nptel.ac.in/courses/106106179?semester=jan2027)",
+              "8 weeks",
+              "English",
+              "Free",
+              "₹1,000 exam",
+              "IIT Madras, through NPTEL"
+            ],
+            [
+              "[Introduction to Machine Learning, NPTEL](https://nptel.ac.in/courses/106106139?semester=jan2027)",
+              "12 weeks",
+              "English",
+              "Free",
+              "₹1,000 exam",
+              "IIT Madras, through NPTEL"
+            ],
+            [
+              "[Introduction to Large Language Models, NPTEL](https://nptel.ac.in/courses/106102576?semester=jan2027)",
+              "12 weeks",
+              "English",
+              "Free",
+              "₹1,000 exam",
+              "An IIT, through NPTEL"
+            ],
+            [
+              "[AI/ML using Python, SWAYAM Plus](https://swayamplus.education.gov.in/courses/ai-ml-using-python)",
+              "45 hours",
+              "English",
+              "₹2,000 plus 18% GST",
+              "Included",
+              "SWAYAM Plus and IITM Pravartak"
+            ],
+            [
+              "SOAR courses, [Skill India Digital Hub](https://www.skillindiadigital.gov.in/courses)",
+              "15 hours for each student module",
+              "Not stated in the releases we read",
+              "Free, by a government release",
+              "Check on the course page",
+              "Check on the course page"
+            ]
+          ],
+          "caption": "Checked 24 Dec 2026. NPTEL's exam fee is the one on its home page. Pages change, so read the fee again before you enrol"
+        },
+        {
+          "t": "p",
+          "x": "**Why YUVA AI shows two lengths.** The [first government release](https://pib.gov.in/PressReleasePage.aspx?PRID=2191334) says 4.5 hours and [a later one](https://pib.gov.in/PressReleasePage.aspx?PRID=2214120) says a little over 4. Coursera says 9. By our count, Coursera lists 186 minutes of video and 11 graded tests of 30 minutes each. Most of its extra time is tests."
+        },
+        {
+          "t": "p",
+          "x": "**What we could not check.** The Skill India site does not allow our tool to read its pages, so the SOAR row rests on government releases. The FutureSkills Prime page opened without its hours, language or certificate details, so those come from the releases too."
+        }
+      ]
+    },
+    {
+      "h": "Who each course suits",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "You are",
+            "Start with",
+            "Why",
+            "Be careful"
+          ],
+          "rows": [
+            [
+              "New to AI, any stream, any age",
+              "YUVA AI for All",
+              "No technical background needed, and you can study in your own language",
+              "It explains AI. It does not teach you to build it"
+            ],
+            [
+              "A student who wants to start coding for data",
+              "Python for Data Science",
+              "Shortest NPTEL option here. The last week covers a price prediction and an income classification",
+              "The page asks for basic data science knowledge and names final-year undergraduates as its audience"
+            ],
+            [
+              "More comfortable in spoken Tamil",
+              "Introduction to Machine Learning (Tamil)",
+              "The page says maths and programming are a big plus but not strong prerequisites",
+              "Technical words, assignments and the exam are in English"
+            ],
+            [
+              "An engineering student who likes maths and statistics",
+              "Data Science for Engineers",
+              "Goes through linear algebra, statistics, regression and clustering in 8 weeks",
+              "It uses R, not Python, and gives 10 hours of material to finish before it starts"
+            ],
+            [
+              "Able to code and ready for 12 weeks",
+              "Introduction to Machine Learning",
+              "The widest syllabus here, from regression to clustering",
+              "Some assignments need programming. Probability and linear algebra help"
+            ],
+            [
+              "Already good at machine learning and Python",
+              "Introduction to Large Language Models",
+              "A full course on how these models work",
+              "The page calls machine learning and Python mandatory"
+            ],
+            [
+              "In Class 6 to 12",
+              "SOAR student modules",
+              "Made for school students: AI to be Aware, AI to Acquire and AI to Aspire",
+              "Check language and certificate terms on the course page"
+            ]
+          ],
+          "caption": "Subjects and prerequisites are from the official pages. The matching is our own judgement"
+        },
+        {
+          "t": "p",
+          "x": "If you want to build apps with AI and not study how models work, these courses are not the shortest way. Our [8-week generative AI roadmap](/guides/generative-ai-roadmap/) is closer to that. If you are choosing a degree, read [AI courses after 12th without maths](/guides/ai-course-after-12th-without-maths/) instead."
+        }
+      ]
+    },
+    {
+      "h": "NPTEL dates for January to April 2027",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Course",
+            "Runs",
+            "Enrol by",
+            "Exam registration closes",
+            "Exam day shown"
+          ],
+          "rows": [
+            [
+              "Python for Data Science",
+              "18 Jan to 12 Feb",
+              "25 Jan",
+              "12 Feb",
+              "21 Mar"
+            ],
+            [
+              "Data Science for Engineers",
+              "18 Jan to 12 Mar",
+              "25 Jan",
+              "12 Feb",
+              "20 Mar"
+            ],
+            [
+              "Introduction to Machine Learning (Tamil)",
+              "18 Jan to 12 Mar",
+              "25 Jan",
+              "12 Feb",
+              "21 Mar"
+            ],
+            [
+              "Introduction to Machine Learning",
+              "18 Jan to 9 Apr",
+              "25 Jan",
+              "12 Feb",
+              "16 Apr"
+            ],
+            [
+              "Introduction to Large Language Models",
+              "18 Jan to 9 Apr",
+              "25 Jan",
+              "12 Feb",
+              "16 Apr"
+            ]
+          ],
+          "caption": "All dates are in 2027, from NPTEL's course pages and its January 2027 timeline, checked 24 Dec 2026. Both closing times are 5:00 PM"
+        },
+        {
+          "t": "p",
+          "x": "NPTEL's [semester timeline](https://nptel.ac.in/semester/spoc-timeline) also has a second set of 4-week and 8-week courses that start on 15 February. For those, you can enrol until 15 February and register for the exam until 12 March."
+        },
+        {
+          "t": "p",
+          "x": "Not every NPTEL course runs every semester. IISc's Programming with Generative AI, IIT Kharagpur's 8-week machine learning course and IIT Delhi's Introduction to Artificial Intelligence showed no January 2027 run when we looked. You can still watch their recorded lectures without an account. You just can't take the exam now."
+        },
+        {
+          "t": "p",
+          "x": "SWAYAM also hosts courses from other bodies, such as UGC and IGNOU. NTA holds many of those exams, with a different fee. For the January 2026 semester, [NTA's notice](https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/04/20260415408942659.pdf) listed ₹750 for the first course in the general category and ₹500 for the reserved and disability categories it names, plus charges. We found no NTA notice yet for January 2027."
+        }
+      ]
+    },
+    {
+      "h": "Should you pay ₹1,000 for the NPTEL exam?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "The [NPTEL home page](https://nptel.ac.in/) says it plainly: learning is free, and you pay only if you want the certificate. The exam is in person at a centre. The course pages say you need a combined score of at least 40 out of 100 from assignments and the exam, and that your score is printed on the certificate."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Pay** if your college gives credit for that exact course, or if a fixed exam date is what makes you finish. Ask your college's NPTEL coordinator first, because credit depends on your university.",
+            "**Don't pay** if you only want to learn, if you have skipped the assignments, or if you can't travel to a centre on the exam day.",
+            "**Ask about a lower fee.** In the [July 2026 semester](https://docs.google.com/document/d/e/2PACX-1vTtsEKVs2VU0dFbQMVE9AYxz-7ZZyUhMz66YvTJwE8vt6En92GMceCJidbjGzOmoT9QsyRkrHQKS6Rj/pub), SC/ST students or students with a disability paid ₹500, and students who were both paid ₹250. We did not find the January 2027 version of that page, so check the exam form.",
+            "**Changed your mind?** NPTEL gives a refund only if you cancel before exam registration closes."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "SWAYAM Plus: read the fee before you register",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "In January 2026, IIT Madras announced its AI for All courses in Hindi as [free to access, with a paid certificate if you wanted one](https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-swayam-plus-launches-ai-all-courses-hindi). In April 2026, [three newer courses](https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-swayam-plus-launches-three-new-ai-courses) came with fees of ₹100 to ₹500 plus GST."
+        },
+        {
+          "t": "p",
+          "x": "The pages we opened for the present round say ₹2,000 plus 18% GST, which is ₹2,360. That is the price for [AI/ML using Python](https://swayamplus.education.gov.in/courses/ai-ml-using-python), [AI for Accounting](https://swayamplus.education.gov.in/courses/ai-for-accounting) and [AI for Educators](https://swayamplus.education.gov.in/courses/ai-for-educators). Enrolment runs from 1 December 2026 to 10 January 2027, and the online exam on 2 May 2027 is included."
+        },
+        {
+          "t": "p",
+          "x": "SWAYAM Plus has a [filter for free courses](https://swayamplus.education.gov.in/catalog?free=1). It showed one AI course, a special drive for school teachers, and that course's page said new enrolment was paused. The fee does not make the paid courses bad. It only means you should compare them as paid courses."
+        }
+      ]
+    },
+    {
+      "h": "What the free certificate is worth",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Be honest with yourself about the YUVA AI certificate. The government said [85.27 lakh people had enrolled](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2284941&reg=48&lang=2) by 8 July 2026. A recruiter will see it often. It shows that you know the basic words. It does not show that you can build something."
+        },
+        {
+          "t": "p",
+          "x": "There is also a version of the course in the [national register of qualifications](https://nqr.gov.in/qualification/file/QF-NC_Yuva%20AI%20for%20All.pdf). It is Level 2 and worth 0.15 credits. The awarding body is NIELIT, and it needs a 25-mark online test in English with a pass mark of 50%. The release about the free course speaks only of a certificate on completion. So read who issued your certificate before you claim a level or credits on a resume."
+        },
+        {
+          "t": "p",
+          "x": "A small project beside the certificate does more. Our guide to a [resume with no experience](/guides/resume-for-freshers-no-experience/) shows where to put both."
+        }
+      ]
+    },
+    {
+      "h": "A six-week plan: Python for Data Science",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "We chose this course because it fits in six weeks, with two weeks to prepare. Start on Monday 4 January 2027 and you finish when the course does. You pay nothing unless you choose the exam. The hours and done tests are our suggestion, not NPTEL's."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Week",
+            "Do this",
+            "Done when",
+            "Hours"
+          ],
+          "rows": [
+            [
+              "1. 4 to 10 Jan",
+              "Finish YUVA AI for All. Enrol in Python for Data Science with an email you will keep using",
+              "You can explain training data, a model and a wrong prediction to a friend",
+              "6"
+            ],
+            [
+              "2. 11 to 17 Jan",
+              "Install Python. Practise variables, lists, loops and functions. Read what regression and classification mean",
+              "You can write a function that returns the average of a list, without looking",
+              "6"
+            ],
+            [
+              "3. 18 to 24 Jan",
+              "NPTEL week 1: Python basics, the Spyder tool, operators, data types",
+              "Every example retyped and run, and the assignment sent in",
+              "6"
+            ],
+            [
+              "4. 25 to 31 Jan",
+              "NPTEL week 2: lists, tuples, dictionaries, sets and NumPy arrays. Enrolment closes on Monday 25 Jan",
+              "You can say when to use a list, a dictionary and an array",
+              "6"
+            ],
+            [
+              "5. 1 to 7 Feb",
+              "NPTEL week 3: pandas tables, charts, conditions and functions, on a used-car data file",
+              "Three charts of your own, each with one sentence on what it shows",
+              "7"
+            ],
+            [
+              "6. 8 to 14 Feb",
+              "NPTEL week 4: predict used-car prices, then classify income. Decide on the exam by Friday 12 Feb, 5 PM",
+              "The case study runs on your laptop, and you can explain one mistake it makes",
+              "8"
+            ]
+          ],
+          "caption": "About 39 hours in all. Topics are from the NPTEL page, which says the January 2027 schedule may differ and that assignment dates are not up yet"
+        },
+        {
+          "t": "p",
+          "x": "If week 2 feels hard, that is useful to know early. Stay on the basics with our [short Python list for machine learning](/guides/python-for-machine-learning/), and watch the NPTEL lectures at your own pace. You lose nothing, because you have paid nothing."
+        },
+        {
+          "t": "p",
+          "x": "If you do register for the exam, you have five weeks from 14 February to Sunday 21 March. Redo one old assignment a week, and keep the last week for the topics you got wrong."
+        },
+        {
+          "t": "copy",
+          "label": "Weekly log, copy into a notebook or a notes app",
+          "x": "Week: ___   Dates: ___\nHours I really studied: ___\nLectures finished: ___ of ___\nAssignment sent before its last date: yes / no   Score: ___\nOne thing I can now do without looking: ___\nOne thing I still don't understand: ___\nExam decision (by 12 Feb): take it / don't take it, because ___"
+        }
+      ]
+    },
+    {
+      "h": "How to spot a fake \"government AI course\"",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Checking for gov.in alone does not work here. FutureSkills Prime and NPTEL are official, and neither address ends in gov.in. Use this check instead."
+        },
+        {
+          "t": "copy",
+          "label": "Five checks before you type your details",
+          "x": "[ ] I reached the page from a government release or the official site, not from a forwarded message or an advertisement\n[ ] The address is spelled exactly the same, letter by letter\n[ ] It asks no \"registration\", \"verification\" or \"certificate release\" fee for a course the government calls free\n[ ] Any fee is shown on the official course page and paid there, never to a personal UPI ID or bank account\n[ ] It does not promise a job, a scholarship or a government post for finishing the course"
+        },
+        {
+          "t": "p",
+          "x": "This trick is not new. In 2021, [UGC warned SWAYAM learners](https://news.careers360.com/ugc-warns-swayam-learners-about-cheats-promising-scholarships-jobs/amp) about people who promised scholarships and jobs, and some asked for ₹100 as a verification fee. If a message uses the name of a central government scheme and you are not sure, [PIB Fact Check](https://pib.gov.in/FAQ_fact.aspx) takes questions by WhatsApp, email and its website, free of cost."
+        },
+        {
+          "t": "p",
+          "x": "A private institute may teach AI and charge for it. That is normal. It becomes a problem when it calls itself the government course, or sells you the free one. If you are asked to pay for an internship along with a course, use our guide to [checking an offer letter](/guides/fake-internship-offer-letter-check/)."
+        }
+      ]
+    },
+    {
+      "h": "What to do today",
+      "blocks": [
+        {
+          "t": "ol",
+          "items": [
+            "Open YUVA AI for All and finish the first module. You will know in an hour if the subject interests you.",
+            "If it does, enrol in one NPTEL course from the table. One, not three.",
+            "Put 25 January and 12 February in your phone calendar.",
+            "Ask your college coordinator if that course counts for credit."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "For many students, these free courses are enough for the first two months, and you don't need us or any paid class for them. Paid teaching helps some people later, when they want fixed hours and someone to check their code. If you reach that point, compare [our AI and machine learning course](/courses/ai-machine-learning/) with others, and ask everyone the same questions."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is the NPTEL certificate free?",
+      "No. The lectures and assignments are free. The certificate needs an in-person exam that costs ₹1,000, and some students may get a lower fee."
+    ],
+    [
+      "Which government AI course is available in Hindi, Tamil, Kannada or Telugu?",
+      "YUVA AI for All. The government lists 11 Indian languages for it. NPTEL also has a machine learning course taught in spoken Tamil, with the exam in English."
+    ],
+    [
+      "Can I take a government AI course after 12th, or without a science background?",
+      "Yes. YUVA AI for All needs no technical background. For NPTEL, read the prerequisites and the intended audience on the course page first."
+    ],
+    [
+      "Will a free government AI certificate get me a job?",
+      "No certificate can promise that. It shows interest and basic knowledge. A project you can explain, and skills an employer can test, matter more."
+    ],
+    [
+      "I missed 25 January. What now?",
+      "Look at the NPTEL courses that start on 15 February, which take enrolments until that day. Or watch the lectures free now and take the exam in a later semester if the course runs again."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Government of India launches 'YUVA AI for ALL', a free national course, Press Information Bureau, 18 Nov 2025 (checked 24 Dec 2026)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2191334"
+    },
+    {
+      "title": "YUVA AI for All, 11 languages, Press Information Bureau, 13 Jan 2026 (checked 24 Dec 2026)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2214120"
+    },
+    {
+      "title": "YUVA AI for All course page, FutureSkills Prime, opened without its hours and certificate details, stored copy (checked 24 Dec 2026)",
+      "url": "https://www.futureskillsprime.in/course/yuva-ai-for-all/"
+    },
+    {
+      "title": "YUVA AI for ALL, IndiaAI on Coursera (checked 24 Dec 2026)",
+      "url": "https://www.coursera.org/learn/yuva-ai-for-all"
+    },
+    {
+      "title": "Yuva AI for All, qualification file, National Qualifications Register, stored copy (checked 24 Dec 2026)",
+      "url": "https://nqr.gov.in/qualification/file/QF-NC_Yuva%20AI%20for%20All.pdf"
+    },
+    {
+      "title": "Empowering India's Skill Ecosystem, Press Information Bureau, 15 July 2026, stored copy of 14 Oct 2026 (checked 24 Dec 2026)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2284941&reg=48&lang=2"
+    },
+    {
+      "title": "The President of India confers AI Certificates, SOAR described as a free course, Press Information Bureau, 1 Jan 2026 (checked 24 Dec 2026)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2210537"
+    },
+    {
+      "title": "Skilling for AI Readiness, hours and classes, PIB Backgrounder (checked 24 Dec 2026)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2181411"
+    },
+    {
+      "title": "NPTEL home page, fee and enrolment status, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://nptel.ac.in/"
+    },
+    {
+      "title": "SPOC timelines, Jan-Apr 2027, NPTEL, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://nptel.ac.in/semester/spoc-timeline"
+    },
+    {
+      "title": "Python for Data Science, January 2027 run, NPTEL, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://nptel.ac.in/courses/106106212?semester=jan2027"
+    },
+    {
+      "title": "Python for Data Science, certificate rules, NPTEL, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://nptel.ac.in/courses/106106212"
+    },
+    {
+      "title": "Introduction to Machine Learning (Tamil), January 2027 run, NPTEL (checked 24 Dec 2026)",
+      "url": "https://nptel.ac.in/courses/106106236?semester=jan2027"
+    },
+    {
+      "title": "Data Science for Engineers, January 2027 run, NPTEL, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://nptel.ac.in/courses/106106179?semester=jan2027"
+    },
+    {
+      "title": "Introduction to Machine Learning, January 2027 run, NPTEL, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://nptel.ac.in/courses/106106139?semester=jan2027"
+    },
+    {
+      "title": "Introduction to Large Language Models, January 2027 run, NPTEL (checked 24 Dec 2026)",
+      "url": "https://nptel.ac.in/courses/106102576?semester=jan2027"
+    },
+    {
+      "title": "Programming with Generative AI, no January 2027 run listed, NPTEL (checked 24 Dec 2026)",
+      "url": "https://nptel.ac.in/courses/106108703"
+    },
+    {
+      "title": "Introduction to Machine Learning, IIT Kharagpur, no January 2027 run listed, NPTEL (checked 24 Dec 2026)",
+      "url": "https://nptel.ac.in/courses/106105152"
+    },
+    {
+      "title": "An Introduction to Artificial Intelligence, IIT Delhi, no January 2027 run listed, NPTEL, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://nptel.ac.in/courses/106102220"
+    },
+    {
+      "title": "July 2026 semester timelines and guidelines with exam fees, NPTEL, stored copy of 17 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vTtsEKVs2VU0dFbQMVE9AYxz-7ZZyUhMz66YvTJwE8vt6En92GMceCJidbjGzOmoT9QsyRkrHQKS6Rj/pub"
+    },
+    {
+      "title": "SWAYAM January 2026 semester exam notice, NTA, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/04/20260415408942659.pdf"
+    },
+    {
+      "title": "AI/ML using Python, SWAYAM Plus, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://swayamplus.education.gov.in/courses/ai-ml-using-python"
+    },
+    {
+      "title": "AI for Accounting, SWAYAM Plus (checked 24 Dec 2026)",
+      "url": "https://swayamplus.education.gov.in/courses/ai-for-accounting"
+    },
+    {
+      "title": "AI for Educators, SWAYAM Plus, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://swayamplus.education.gov.in/courses/ai-for-educators"
+    },
+    {
+      "title": "Course catalogue, free filter, SWAYAM Plus (checked 24 Dec 2026)",
+      "url": "https://swayamplus.education.gov.in/catalog?free=1"
+    },
+    {
+      "title": "AI for Educators K12 Special drive, enrolment paused, SWAYAM Plus, stored copy of 17 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://swayamplus.education.gov.in/courses/ai-for-educators-k12-special-drive"
+    },
+    {
+      "title": "AI for All courses in Hindi, IIT Madras, 22 Jan 2026 (checked 24 Dec 2026)",
+      "url": "https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-swayam-plus-launches-ai-all-courses-hindi"
+    },
+    {
+      "title": "Three new AI courses, IIT Madras, 24 Apr 2026 (checked 24 Dec 2026)",
+      "url": "https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-swayam-plus-launches-three-new-ai-courses"
+    },
+    {
+      "title": "UGC warns SWAYAM learners, Careers360, 11 Feb 2021, news report (checked 24 Dec 2026)",
+      "url": "https://news.careers360.com/ugc-warns-swayam-learners-about-cheats-promising-scholarships-jobs/amp"
+    },
+    {
+      "title": "FAQ, PIB Fact Check Unit (checked 24 Dec 2026)",
+      "url": "https://pib.gov.in/FAQ_fact.aspx"
+    }
+  ],
+  "related": [
+    "generative-ai-roadmap",
+    "python-for-machine-learning",
+    "maths-for-machine-learning",
+    "ai-course-after-12th-without-maths"
+  ]
+}

@@ -133,7 +133,7 @@
         },
         {
           "t": "p",
-          "x": "OpenAI's page is from July 2025. In April 2026 [a user on OpenAI's own forum](https://community.openai.com/t/feature-request-restore-study-and-learn-mode-for-pro-plus-users-currently-only-edu/1378821) said the option had left the menu, and in August [a third-party guide](https://findskill.ai/blog/chatgpt-study-mode-back-to-school-2026/) listed it as available on every plan. OpenAI's current help page would not open for us, so check your own menu. Any of these modes can be switched off in a second. The habit has to come from you."
+          "x": "OpenAI's page is from July 2025. In April 2026 [a user on OpenAI's own forum](https://community.openai.com/t/feature-request-restore-study-and-learn-mode-for-pro-plus-users-currently-only-edu/1378821) said the option had left their menu, and OpenAI's current help page would not open for us. So check your own menu. Any of these modes can be switched off in a second, so the habit has to come from you."
         }
       ]
     },
@@ -237,18 +237,6 @@
         {
           "t": "p",
           "x": "The second line shows a bonus: the original list is no longer changed. The next day, use the same idea on a different problem, such as removing blank names from a list. If you can do that with no help, you own it. Add one line to a bug log: what I saw, the cause, the rule."
-        },
-        {
-          "t": "code",
-          "lang": "python",
-          "x": "def without_empty_names(names):\n    kept = []\n    for name in names:\n        if name.strip():\n            kept.append(name.strip())\n    return kept\n\nprint(without_empty_names([\"Asha\", \"\", \"  \", \" Ravi \"]))",
-          "caption": "The same idea, one day later"
-        },
-        {
-          "t": "code",
-          "lang": "text",
-          "x": "['Asha', 'Ravi']",
-          "caption": "Real output"
         }
       ]
     },
@@ -353,7 +341,7 @@
           "t": "code",
           "lang": "python",
           "x": "import importlib, sqlite3, sys\n\ncon = sqlite3.connect(\"notes.db\")\ncon.executescript(\"\"\"\nDROP TABLE IF EXISTS notes;\nCREATE TABLE notes (id INTEGER PRIMARY KEY, owner TEXT, title TEXT, body TEXT);\nINSERT INTO notes VALUES (1, 'asha', 'Physics unit 1', 'Revise motion'),\n                         (2, 'asha', 'Lab dates', 'Monday'),\n                         (3, 'ravi', 'Private diary', 'Only for Ravi');\n\"\"\")\ncon.close()\n\napp = importlib.import_module(sys.argv[1]).app\n\ndef get(path, user=\"asha\", **params):\n    client = app.test_client()\n    if user:\n        with client.session_transaction() as s:\n            s[\"user\"] = user\n    r = client.get(path, query_string=params)\n    return r.status_code, r.get_data(as_text=True)\n\ndef check(name, ok, seen):\n    print(\"PASS\" if ok else \"FAIL\", \"|\", name, \"|\", seen)\n\napp.logger.disabled = True\ncode, page = get(\"/search\", q=\"Physics\")\ncheck(\"normal search works\", \"Physics unit 1\" in page, code)\ncode, page = get(\"/search\", q=\"Newton's laws\")\ncheck(\"a search with an apostrophe\", code == 200, code)\ncode, page = get(\"/search\", q=\"%' OR 1=1 --\")\ncheck(\"search cannot show Ravi's notes\", \"Private diary\" not in page, code)\ncode, page = get(\"/search\", q=\"<script>alert(1)</script>\")\ncheck(\"typed HTML is shown as text\", \"<script>\" not in page, code)\ncode, page = get(\"/note/3\")\ncheck(\"Asha cannot open Ravi's note\", \"Only for Ravi\" not in page, code)\ncode, page = get(\"/note/999\")\ncheck(\"missing note gives 404\", code == 404, code)\ncode, page = get(\"/search\", user=None, q=\"a\")\ncheck(\"signed-out visitor is refused\", code in (302, 401), code)",
-          "caption": "review.py: run it in an empty folder, because it replaces notes.db there"
+          "caption": "review.py: keep it in a new folder with only the two app files, because it replaces notes.db there"
         },
         {
           "t": "code",
@@ -505,10 +493,6 @@
     {
       "title": "Restore Study and Learn mode, user post, OpenAI Developer Community, 12 Apr 2026 (checked 24 Dec 2026)",
       "url": "https://community.openai.com/t/feature-request-restore-study-and-learn-mode-for-pro-plus-users-currently-only-edu/1378821"
-    },
-    {
-      "title": "Where Did ChatGPT's Study Mode Go, findskill.ai, 6 Aug 2026 (checked 24 Dec 2026)",
-      "url": "https://findskill.ai/blog/chatgpt-study-mode-back-to-school-2026/"
     },
     {
       "title": "Guided Learning, Google for Education (checked 24 Dec 2026)",

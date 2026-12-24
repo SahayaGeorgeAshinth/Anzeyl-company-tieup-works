@@ -1,0 +1,520 @@
+{
+  "slug": "will-ai-replace-software-engineers-india",
+  "audience": "student",
+  "cluster": "AI careers and learning paths",
+  "title": "Will AI replace software engineers in India? The evidence",
+  "seo": "Will AI Replace Software Engineers in India?",
+  "description": "What company filings and studies up to December 2026 show, what each one cannot show, which tasks are shrinking, and a plan for each semester.",
+  "query": "will ai replace software engineers in india",
+  "course": "full-stack-web-development",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-24",
+  "intro": [
+    "Nobody knows, and anyone who gives you a sure yes or no is guessing. What the evidence shows up to December 2026 is narrower. Software engineers in India have not been replaced as a group: four of the largest IT companies together had slightly more staff in September 2026 than a year before. But first jobs have become harder to get. In a survey of Indian IT firms, more than half said entry-level employment had fallen over two years.",
+    "So the better question for a student is not \"will the job exist?\" but \"which parts of a fresher's work are going away, and what do I do about it?\" Below is the evidence on both sides with its limits, a view of tasks, and a plan for each semester."
+  ],
+  "takeaways": [
+    "No source we opened shows software engineers in India being replaced as a whole. No source can promise that it won't happen.",
+    "The strongest warning is about entry level: 55% of surveyed Indian IT firms reported a fall there, against 35% reporting a rise.",
+    "TCS, Infosys and HCLTech took in thousands of freshers in July to September 2026, but the numbers jump between quarters.",
+    "Manual testing, first-line support and simple coding are the tasks named most often as shrinking.",
+    "Being able to check, test, connect and explain code is a safer aim than being able to type it fast."
+  ],
+  "sections": [
+    {
+      "h": "Evidence that first jobs are getting harder",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Read the last column as carefully as the middle one. Each of these is real evidence, and each has a hole in it."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Source and date",
+            "What it found",
+            "What it cannot show"
+          ],
+          "rows": [
+            [
+              "[ICRIER survey of Indian IT firms](https://www.icrier.org/pdf/AI-and-Jobs.pdf), February 2026. 651 replies from about 620 firms in 10 cities, collected November 2025 to January 2026",
+              "Entry-level employment over the last 24 months: 55% of firms said it fell, 35% said it rose",
+              "It is what managers said, not payroll records. The authors say it is not fully representative. OpenAI, which sells AI, supported the study"
+            ],
+            [
+              "[Stanford and ADP payroll study](https://digitaleconomy.stanford.edu/news/canariesaug26/), August 2026. Millions of US workers",
+              "People aged 22 to 25 in the jobs most exposed to AI: employment about 19% below where it would be if it had kept pace with less exposed jobs, as of June 2026. Mostly from less hiring, not firing",
+              "United States only. The authors call it descriptive, not proof that AI caused it. When they allow for the share of graduates in each job, the gap falls to about a half or a third of that size"
+            ],
+            [
+              "[Study of US software job adverts](https://www.iza.org/publications/dp/18723), IZA paper, June 2026",
+              "After ChatGPT came out, adverts for junior developers fell 14 to 15% compared with adverts for senior ones. Employers also asked for more experience under the same job titles",
+              "United States only. Adverts are not hires. \"Junior\" here means up to three years of experience"
+            ],
+            [
+              "[foundit job index, July 2026](https://www.businesstoday.in/amp/jobs/story/ai-gccs-and-a-changing-job-market-indias-fresher-hiring-is-no-longer-just-an-it-story-whos-driving-the-shift-547654-2026-08-06), as reported by Business Today",
+              "The IT sector's share of fresher hiring in India fell from 32% in 2025 to 24% in 2026. Global capability centres, the Indian offices of foreign companies, rose from 8% to 11%",
+              "One job site's adverts, not offers made, and seen by us only through a news report"
+            ],
+            [
+              "[NITI Aayog roadmap](https://niti.gov.in/sites/default/files/2025-10/Roadmap_for_Job_Creation_in_the_AI_Economy.pdf), October 2025, written with BCG and Nasscom",
+              "If India does not adapt, tech services jobs could go from 7.5 to 8 million in 2023 down to 6 million by 2031. If it does, up to 10 million",
+              "These are scenarios built on assumptions and about 35 pilot projects. The gap between the two answers is 4 million jobs, which shows how open the question is"
+            ]
+          ],
+          "caption": "The case for worry, with the limits of each source"
+        }
+      ]
+    },
+    {
+      "h": "Evidence that the job is not disappearing",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Source and date",
+            "What it found",
+            "What it cannot show"
+          ],
+          "rows": [
+            [
+              "Company filings for July to September 2026: [TCS](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/Presentations/Q2%202026-27%20Fact%20Sheet.pdf), [Infosys](https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/fact-sheet.pdf), [HCLTech](https://www.hcltech.com/sites/default/files/document/open/quarter-results/2026-10/hcltech-Q2-fy27-Investor-release.pdf), [Wipro](https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2026-2027/q2fy27/datasheet-q2fy27.pdf)",
+              "Together 13,97,265 staff, up 9,828 or 0.7% in a year. Our addition from their figures",
+              "All staff worldwide, not only engineers and not only India. It says nothing about the mix of juniors and seniors"
+            ],
+            [
+              "[Nasscom yearly review](https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf), February 2026",
+              "The Indian tech industry was still a net hirer in 2025-26, with headcount up about 2.3%",
+              "An estimate by the industry's own association. Includes support, call centre and non-coding staff"
+            ],
+            [
+              "The same [ICRIER survey](https://www.icrier.org/pdf/AI-and-Jobs.pdf)",
+              "Mid-level hiring: 42% of firms up, 25% down. Senior level: 82% no change. Demand for software developers was rising. The authors describe a slowdown in total employment, not a reduction",
+              "Same limits as above. It also covers only firms that exist today"
+            ],
+            [
+              "[Xpheno count of tech openings](https://www.deccanherald.com/business/indias-tech-hiring-hits-record-high-of-13-lakh-in-november-report-4200197), reported by Deccan Herald, 29 October 2026",
+              "About 1.3 lakh active tech openings in India, 27% more than a year earlier",
+              "A staffing firm's count, seen by us through a news report. Only 16,000 of them, about 12%, were for people with up to two years of experience"
+            ],
+            [
+              "[Yale Budget Lab](https://budgetlab.yale.edu/research/what-we-do-and-dont-know-about-how-ai-affecting-labor-market), May 2026",
+              "No clear evidence so far of AI effects on the US labour market",
+              "United States only. The authors say this could change quickly, and that their data is too thin for groups such as recent graduates"
+            ],
+            [
+              "[World Economic Forum employer survey](https://www.weforum.org/publications/the-future-of-jobs-report-2025/2-jobs-outlook), January 2025",
+              "Software and application developers are among the jobs employers expect to grow fastest by 2030",
+              "Employers' expectations, not results, and almost two years old in a fast-moving field"
+            ]
+          ],
+          "caption": "The case against replacement, with the limits of each source"
+        },
+        {
+          "t": "p",
+          "x": "Put the two tables together and they do not contradict each other. A company can keep the same number of people and still take fewer beginners. That is close to what the Indian survey describes, and it is why the total job count does not settle the question for a student."
+        },
+        {
+          "t": "p",
+          "x": "The government has not settled it either. In December 2025 the Labour Ministry was asked in the Rajya Sabha whether it had studied, or planned to study, job losses from AI. [The reply](https://dge.gov.in/sites/default/files/2026-01/2172_e.pdf) listed training schemes and said AI may create jobs. It named no such study."
+        }
+      ]
+    },
+    {
+      "h": "What the four big recruiters actually reported",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "These are the figures many students ask about, taken from each company's own documents for the quarter that ended on 30 September 2026. Companies call it Q2 of FY27."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Company",
+            "Staff, Sep 2025",
+            "Staff, Jun 2026",
+            "Staff, Sep 2026",
+            "Freshers in the quarter"
+          ],
+          "rows": [
+            [
+              "TCS",
+              "5,93,314",
+              "5,93,798",
+              "5,98,056",
+              "[10,000 graduates](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/Management%20Commentary/Transcript%20of%20the%20Q2%202026-27%20Earnings%20Conference%20Call%20held%20on%20Oct%208,%202026.pdf)"
+            ],
+            [
+              "Infosys",
+              "3,31,991",
+              "3,28,062",
+              "3,32,542",
+              "[8,000 graduates](https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/transcripts/press-conference.pdf). Target for the year is about 20,000"
+            ],
+            [
+              "HCLTech",
+              "2,26,640",
+              "2,23,889",
+              "2,30,339",
+              "6,136, after only 1,056 in the quarter before"
+            ],
+            [
+              "Wipro",
+              "2,35,492",
+              "2,43,044",
+              "2,36,328",
+              "No number given. Its HR head said that in the [first half \"we didn't go on campus\"](https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2026-2027/q2fy27/q2fy27-earnings-transcript.pdf) and will in the second"
+            ]
+          ],
+          "caption": "Worldwide staff at the end of each quarter, from company filings"
+        },
+        {
+          "t": "p",
+          "x": "Three things to notice before you repeat any of these numbers:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**The start date changes the story.** TCS is up 4,742 from September 2025. It is down 15,013 from June 2025, when it had 6,13,069. A headline can use either one honestly.",
+            "**One quarter is not a trend.** HCLTech took in about six times as many freshers in July to September as in April to June. Wipro lost 6,716 people in the same three months in which the other three grew.",
+            "**Fresher hiring is not safe either.** TCS's chief executive said it made [25,000 fresher offers for 2026-27](https://www.outlookbusiness.com/corporate/tcs-makes-only-25k-fresher-offers-this-fiscal-more-hires-dependent-on-demand-scenario-official), after hiring 44,000 the year before, and that more would depend on demand. That is from a news agency interview, not a filing."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "On that same results call, the TCS chief executive said AI brings [\"a deflation because of the productivity benefit\"](https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/Management%20Commentary/Transcript%20of%20the%20Q2%202026-27%20Earnings%20Conference%20Call%20held%20on%20Oct%208,%202026.pdf). In plain words, clients expect to pay less for the same work. The company also says AI brings new work. How those two balance over ten years is the part nobody can measure yet."
+        }
+      ]
+    },
+    {
+      "h": "Does AI really make developers faster?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Less clearly than people say. Two groups of controlled tests are worth knowing."
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Faster:** at [Microsoft, Accenture and one other large company](https://www.microsoft.com/en-us/research/?p=1148213), 4,867 developers took part in trials where some were given an AI assistant by chance. Those using it finished about 26% more tasks. Less experienced developers gained more. The trials ran in [2022 and 2023](https://economics.mit.edu/sites/default/files/inline-files/draft_copilot_experiments.pdf) with older tools, and two of the authors work at Microsoft, which sells one.",
+            "**Slower, then unclear:** METR, a non-profit, gave [16 experienced open-source developers](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/?hl=en-US) 246 real tasks in early 2025. With AI they took 19% longer, but they believed they had been 20% faster. Its [February 2026 update](https://metr.org/blog/2026-02-24-uplift-update/) points towards a speed-up, but the possible range still includes zero. METR says that data is very weak evidence, partly because more developers now refuse to work without AI."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Even a firm speed figure would not tell you the number of jobs. Here is an **Example** with simple numbers, not a forecast. A team of 10 becomes 26% faster. If the client orders the same work, about 8 people are enough (10 divided by 1.26 is 7.9). If the client orders 26% more because it now costs less, all 10 are needed. If orders grow by more than that, the team hires. Speed is one side. Demand is the other, and no study we found can predict it."
+        }
+      ]
+    },
+    {
+      "h": "Which tasks are shrinking and which are growing",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "A job is a bundle of tasks. AI can change the bundle without removing the job, so this is the more useful view for planning."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Task",
+            "Direction",
+            "Where that comes from"
+          ],
+          "rows": [
+            [
+              "Running test cases by hand",
+              "Shrinking",
+              "Manual testing and quality checks were the second most common answer when ICRIER asked firms what is being reduced. NITI Aayog says AI can easily run most of a junior tester's core tasks"
+            ],
+            [
+              "First-line (L1) support: sorting tickets, creating accounts, VPN problems",
+              "Shrinking",
+              "NITI Aayog says AI can already replace an L1 agent, and points to L2 and L3 support instead"
+            ],
+            [
+              "Simple, well-described coding",
+              "Shrinking",
+              "\"Entry-level programming\" was the third most common answer in the ICRIER survey"
+            ],
+            [
+              "Typing new code",
+              "Taking less time",
+              "In a [University of Auckland study](https://arxiv.org/html/2605.23135) of 95 professionals in 28 countries, 82% said they spend less time on it. Self-reported, 2024 to 2025"
+            ],
+            [
+              "Checking, correcting and directing AI output",
+              "Growing",
+              "The same study found work moving from creating towards verifying"
+            ],
+            [
+              "Connecting AI models to an app, with limits and checks",
+              "Growing",
+              "NITI Aayog lists it as a new part of the full-stack role. In ICRIER, 68% of firms named generative AI skills as in demand"
+            ],
+            [
+              "Data work, DevOps, databases and cloud",
+              "Growing",
+              "Each named by 33% to 36% of firms in ICRIER as skills in greater demand"
+            ],
+            [
+              "Knowing a field, such as banking or health, along with AI or data",
+              "Growing",
+              "63% of ICRIER firms said hiring is moving towards people with both"
+            ],
+            [
+              "Problem solving, clear communication, attention to detail",
+              "Asked for more",
+              "Junior adverts that remained in the US study stressed these, not AI skills"
+            ],
+            [
+              "Designing and building a large system from a vague need",
+              "Not known",
+              "We found no good measurement in either direction"
+            ]
+          ],
+          "caption": "Direction as described by the sources, not our prediction. The ICRIER and NITI Aayog reports are linked in the first table"
+        },
+        {
+          "t": "p",
+          "x": "Do not read \"shrinking\" as \"useless to learn\". You can't check code that you can't read. Simple coding is still how you learn to check it, even if fewer people will be paid to do only that. Our guide on [learning coding with AI without depending on it](/guides/learn-coding-with-ai/) covers how to practise."
+        }
+      ]
+    },
+    {
+      "h": "A response plan, semester by semester",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This plan is our own judgement, built from the task table above. It is not a proven route and it can't promise a job. It is written so that the work stays useful whichever way the forecasts go. For a six-semester degree such as BCA or BSc, join semesters 1 and 2, and semesters 4 and 5."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Semester",
+            "Work on",
+            "Finish with this proof",
+            "Which shift it answers"
+          ],
+          "rows": [
+            [
+              "1",
+              "One language, by hand, with AI closed",
+              "20 small programs you can rewrite from a blank file",
+              "You can't check code you can't read"
+            ],
+            [
+              "2",
+              "Data structures, reading errors, [Git](/guides/git-and-github-for-beginners/)",
+              "A log of 15 bugs: what you saw, the cause, the fix",
+              "Work moving towards checking"
+            ],
+            [
+              "3",
+              "[SQL](/guides/sql-for-beginners/) and one small web app with a database",
+              "An app three real people use, and a list of what they complained about",
+              "Databases in demand, and turning a vague need into software"
+            ],
+            [
+              "4",
+              "Automated tests for the semester 3 app",
+              "30 tests that run with one command, and one real bug they caught",
+              "Manual testing is shrinking, so learn to automate it"
+            ],
+            [
+              "5",
+              "Pick a field (banking, health, shops, farming) and add one AI feature to an app for it",
+              "20 questions with right answers written first, the score, and the cases it gets wrong",
+              "Field knowledge plus AI, with limits and checks"
+            ],
+            [
+              "6",
+              "Put it online: hosting, logs, backups, access rules. Look for an internship",
+              "A live link, and a note on one failure and how you found it",
+              "DevOps, cloud and security"
+            ],
+            [
+              "7",
+              "A team project with code review, and placement season",
+              "Two people's reviews of your code, and yours of theirs",
+              "Communication and attention to detail"
+            ],
+            [
+              "8",
+              "Keep applying beyond these four companies: product firms, global capability centres, non-IT companies",
+              "A tracker with every application and its result",
+              "The IT sector's share of fresher adverts fell, others rose"
+            ]
+          ],
+          "caption": "Our suggested plan. Change the order to fit your syllabus"
+        },
+        {
+          "t": "h3",
+          "x": "If you are already in semester 7 or 8"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Take your best existing project. Add tests and put it online. Don't start a new one.",
+            "Practise [explaining it for two minutes](/guides/explain-project-in-interview/), including one mistake you made and one place where AI gave you a wrong answer.",
+            "Run a [weekly off-campus system](/guides/off-campus-placement-for-freshers/) beside campus drives. Fresher numbers change between quarters, so one bad season is not a verdict on you.",
+            "Look for an internship. In the foundit data, nearly six in ten fresher adverts [preferred or required one](https://www.businesstoday.in/amp/jobs/story/ai-gccs-and-a-changing-job-market-indias-fresher-hiring-is-no-longer-just-an-it-story-whos-driving-the-shift-547654-2026-08-06)."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "For which AI-related roles exist now and what they ask, see [AI jobs for freshers](/guides/ai-jobs-for-freshers/). If you want a teacher for the web part of this plan, our [full stack course](/courses/full-stack-web-development/) is one option. You can also follow all of it with free material."
+        }
+      ]
+    },
+    {
+      "h": "How to read the next headline",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "There will be a new scary headline and a new cheerful one every month. Use these questions on both."
+        },
+        {
+          "t": "copy",
+          "label": "Headline check",
+          "x": "[ ] Which country is the data from?\n[ ] Is it a result, a survey of opinions, or a forecast?\n[ ] How many people or firms, and who was left out?\n[ ] Who paid for it, and do they sell AI tools or courses?\n[ ] Is it about all jobs, all software jobs, or first jobs?\n[ ] What is the starting date? Would another date turn a rise into a fall?\n[ ] Does it show that AI was the cause, or only that both happened?\n[ ] Is there a link to the original document?"
+        },
+        {
+          "t": "p",
+          "x": "Try it on an **Example** headline: \"India uses AI for coding more than any other country.\" [Anthropic's February 2026 brief](https://www.anthropic.com/research/india-brief-economic-index) does say that software tasks were 45.2% of India's use of its Claude app, the highest share of any country. But it covers one company's product in one week of November 2025, that company sells the product, and use of a tool says nothing about jobs lost or gained."
+        },
+        {
+          "t": "p",
+          "x": "To follow this yourself, note four numbers each quarter when the IT companies report results: total staff, freshers taken in, the fresher target for the year, and staff a year earlier. TCS published in April, July and October this year. If fresher intake falls for three or four quarters in a row across all four companies while total staff stays level, the entry-level worry is getting stronger. If it rises, it is getting weaker."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Should I still choose computer science in 2027?",
+      "The evidence doesn't say avoid it. It says a degree plus simple coding may no longer be enough for a first job. Choose it if you like solving problems and don't mind learning new tools for years. Don't choose it only because it used to be a safe route."
+    ],
+    [
+      "Will AI replace freshers but keep senior engineers?",
+      "The Indian survey points that way for now: more firms cut entry-level jobs than added them, while senior jobs mostly stayed the same. But companies need new people to become seniors later, and large IT firms still took in thousands of graduates in July to September 2026. How far it goes is not known."
+    ],
+    [
+      "Which programming language is safest from AI?",
+      "We found no evidence that any language is safe. The task matters more than the language. Learn one well enough to find mistakes in code you didn't write."
+    ],
+    [
+      "Is it true that AI will cut 20 lakh IT jobs in India?",
+      "That comes from the NITI Aayog report, which gives a range of outcomes. Its bad case is about 60 lakh jobs in 2031, against 75 to 80 lakh in 2023. Its good case is up to 1 crore. Quoting only one side leaves out half the report."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "TCS fact sheet, Q2 FY 2026-27, 8 Oct 2026, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/Presentations/Q2%202026-27%20Fact%20Sheet.pdf"
+    },
+    {
+      "title": "TCS earnings call transcript, Q2 2026-27, 8 Oct 2026, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2026-27/q2/Management%20Commentary/Transcript%20of%20the%20Q2%202026-27%20Earnings%20Conference%20Call%20held%20on%20Oct%208,%202026.pdf"
+    },
+    {
+      "title": "Infosys fact sheet, Q2 FY27, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/fact-sheet.pdf"
+    },
+    {
+      "title": "Infosys media conference call transcript, 23 Oct 2026, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/transcripts/press-conference.pdf"
+    },
+    {
+      "title": "HCLTech investor release, Q2 FY27, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://www.hcltech.com/sites/default/files/document/open/quarter-results/2026-10/hcltech-Q2-fy27-Investor-release.pdf"
+    },
+    {
+      "title": "Wipro data sheet, Q2 FY27 (checked 24 Dec 2026)",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2026-2027/q2fy27/datasheet-q2fy27.pdf"
+    },
+    {
+      "title": "Wipro earnings call transcript, 15 Oct 2026, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2026-2027/q2fy27/q2fy27-earnings-transcript.pdf"
+    },
+    {
+      "title": "TCS makes only 25k fresher offers this fiscal, PTI in Outlook Business, 12 Apr 2026, a news report (checked 24 Dec 2026)",
+      "url": "https://www.outlookbusiness.com/corporate/tcs-makes-only-25k-fresher-offers-this-fiscal-more-hires-dependent-on-demand-scenario-official"
+    },
+    {
+      "title": "AI and Jobs: a case study of India's IT sector, ICRIER, Feb 2026, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://www.icrier.org/pdf/AI-and-Jobs.pdf"
+    },
+    {
+      "title": "Roadmap for Job Creation in the AI Economy, NITI Aayog, Oct 2025, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://niti.gov.in/sites/default/files/2025-10/Roadmap_for_Job_Creation_in_the_AI_Economy.pdf"
+    },
+    {
+      "title": "Nasscom Annual Strategic Review 2026, press release, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf"
+    },
+    {
+      "title": "Rajya Sabha question 2172, reply of 18 Dec 2025, Ministry of Labour and Employment, stored copy (checked 24 Dec 2026)",
+      "url": "https://dge.gov.in/sites/default/files/2026-01/2172_e.pdf"
+    },
+    {
+      "title": "Canaries in the Coal Mine, August 2026 update, Stanford Digital Economy Lab, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/"
+    },
+    {
+      "title": "Canaries in the Coal Mine, full paper, August 2026, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf"
+    },
+    {
+      "title": "Generative AI and the Redefinition of Entry-Level Software Work, IZA paper 18723, June 2026, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://www.iza.org/publications/dp/18723"
+    },
+    {
+      "title": "What we do and don't know about how AI is affecting the labor market, Yale Budget Lab, 7 May 2026, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://budgetlab.yale.edu/research/what-we-do-and-dont-know-about-how-ai-affecting-labor-market"
+    },
+    {
+      "title": "Fresher hiring is no longer just an IT story, Business Today, 6 Aug 2026, a news report on foundit data (checked 24 Dec 2026)",
+      "url": "https://www.businesstoday.in/amp/jobs/story/ai-gccs-and-a-changing-job-market-indias-fresher-hiring-is-no-longer-just-an-it-story-whos-driving-the-shift-547654-2026-08-06"
+    },
+    {
+      "title": "India's tech hiring hits record high, Deccan Herald, 29 Oct 2026, a news report on Xpheno data, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://www.deccanherald.com/business/indias-tech-hiring-hits-record-high-of-13-lakh-in-november-report-4200197"
+    },
+    {
+      "title": "Future of Jobs Report 2025, jobs outlook, World Economic Forum, stored copy of 24 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/2-jobs-outlook"
+    },
+    {
+      "title": "Effects of Generative AI on High-Skilled Work, three field experiments, Microsoft Research page, stored copy (checked 24 Dec 2026)",
+      "url": "https://www.microsoft.com/en-us/research/?p=1148213"
+    },
+    {
+      "title": "The same field experiments, full draft, MIT Economics, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://economics.mit.edu/sites/default/files/inline-files/draft_copilot_experiments.pdf"
+    },
+    {
+      "title": "Early-2025 AI and experienced open-source developers, METR, 10 Jul 2025, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/?hl=en-US"
+    },
+    {
+      "title": "Changing our developer productivity experiment design, METR, 24 Feb 2026, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://metr.org/blog/2026-02-24-uplift-update/"
+    },
+    {
+      "title": "The Impact of AI Coding Assistants on Software Engineering, University of Auckland, arXiv 2605.23135, May 2026, stored copy (checked 24 Dec 2026)",
+      "url": "https://arxiv.org/html/2605.23135"
+    },
+    {
+      "title": "India country brief, Anthropic Economic Index, 16 Feb 2026, stored copy of 23 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://www.anthropic.com/research/india-brief-economic-index"
+    }
+  ],
+  "related": [
+    "ai-jobs-for-freshers",
+    "learn-coding-with-ai",
+    "off-campus-placement-for-freshers",
+    "full-stack-developer-roadmap"
+  ]
+}

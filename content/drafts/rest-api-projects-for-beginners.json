@@ -1,0 +1,727 @@
+{
+  "slug": "rest-api-projects-for-beginners",
+  "audience": "student",
+  "cluster": "Coding skills for students",
+  "title": "3 REST API projects for beginners, from easy to hard",
+  "seo": "3 REST API Projects for Beginners, Easy to Hard",
+  "description": "Three REST API project briefs with endpoints, data models, error cases and tests, plus full Flask code and a request file for the easiest.",
+  "query": "rest api projects for beginners",
+  "course": "full-stack-web-development",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-24",
+  "intro": [
+    "Build these three REST APIs in this order. First, a lab equipment register with one table and five endpoints. Second, an event registration API, where the hard part is not selling the last seat twice. Third, a flatmate expense splitter with login, where each person may see only their own flat. Each brief below has an endpoint table, a data model, the error cases and acceptance tests, so you know exactly when you are finished.",
+    "The first project comes with its full code in Python and Flask, and a request file with 17 tests. We ran the code and all 17 tests on 24 December 2026. For the other two you get the brief and a run solution to the hardest part. The rest is yours to write, which is what makes it your project."
+  ],
+  "takeaways": [
+    "Finish one project with every error case handled before you start the next. A finished small API beats three half-built ones.",
+    "Check every value on the server: missing, wrong type, too long, unknown field, broken JSON.",
+    "Let the database stop duplicates with UNIQUE, and answer 409 when it does.",
+    "Use `?` placeholders for every value in SQL. Never join user text into a query.",
+    "Never run Flask's debug mode or its development server for real users."
+  ],
+  "sections": [
+    {
+      "h": "The three projects at a glance",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Project",
+            "Tables",
+            "New skill",
+            "Time (our estimate)"
+          ],
+          "rows": [
+            [
+              "1. Lab equipment register (easy)",
+              "1",
+              "Create, read, change and delete, with proper errors",
+              "1 weekend, typing the code and changing it"
+            ],
+            [
+              "2. Event registration (medium)",
+              "2",
+              "Limits, pages of results, two people acting at once, an organiser key",
+              "2 weekends"
+            ],
+            [
+              "3. Flatmate expense splitter (hard)",
+              "6",
+              "Login, permission checks, exact money, safe retries",
+              "3 to 4 weekends"
+            ]
+          ],
+          "caption": "Three projects, each adding one level of difficulty"
+        },
+        {
+          "t": "p",
+          "x": "You need basic Python and a little SQL. We used Python 3.13.18, Flask 3.1.3 and SQLite, which comes with Python. The ideas are the same in Java or Node.js. Many project lists, such as the ones from [roadmap.sh](https://roadmap.sh/backend/project-ideas), [Strapi](https://strapi.io/blog/api-project-ideas) and [Placement Preparation](https://www.placementpreparation.io/blog/api-project-ideas-for-beginners), give you good ideas but leave out the error cases and the tests on those pages. Those are the parts an interviewer can ask about."
+        },
+        {
+          "t": "h3",
+          "x": "Status codes you will use"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Code",
+            "Use it when",
+            "Example in project 1"
+          ],
+          "rows": [
+            [
+              "200",
+              "The request worked",
+              "Reading an item"
+            ],
+            [
+              "201",
+              "You created something. [Say where it is](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/201) in the `Location` header",
+              "Adding an item"
+            ],
+            [
+              "204",
+              "It worked and there is nothing to send back",
+              "Deleting an item"
+            ],
+            [
+              "400",
+              "The request itself is broken",
+              "JSON with a missing bracket"
+            ],
+            [
+              "401",
+              "You do not know who is asking",
+              "Projects 2 and 3"
+            ],
+            [
+              "403",
+              "You know who it is, and they may not do this",
+              "Project 3"
+            ],
+            [
+              "404",
+              "Nothing exists at this address",
+              "Item 99"
+            ],
+            [
+              "405",
+              "The address exists, but not for this method",
+              "PUT on an item"
+            ],
+            [
+              "409",
+              "The request [conflicts with what is stored](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/409)",
+              "A code that is already used"
+            ],
+            [
+              "413",
+              "The body is too large",
+              "More than 10,000 bytes. Flask checks it with [`MAX_CONTENT_LENGTH`](https://flask.palletsprojects.com/en/stable/config/)"
+            ],
+            [
+              "415",
+              "The body is not in a format you accept",
+              "Plain text, not JSON"
+            ],
+            [
+              "422",
+              "The JSON is fine, but [the values are not](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422)",
+              "Quantity of \"4\" as text"
+            ]
+          ],
+          "caption": "Checked against MDN and the IANA list, which points to RFC 9110 for each of these codes (24 Dec 2026)"
+        },
+        {
+          "t": "note",
+          "x": "Some APIs answer 400 for wrong values too, and [our lesson on input](/study-materials/full-stack-web-development/never-trust-input/) keeps to that simpler rule. Both are used. Pick one, write it in your README, and use it everywhere."
+        }
+      ]
+    },
+    {
+      "h": "Project 1, easy: lab equipment register",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "**Brief.** A college department wants one list of its lab equipment. Staff can add an item, see all items or one lab's items, change an item and delete it. Each item has a printed code, such as OSC-01, and no two items may share a code."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Method and path",
+            "What it does",
+            "Success",
+            "Errors"
+          ],
+          "rows": [
+            [
+              "GET /items",
+              "All items, or one lab with `?lab=Biology`",
+              "200",
+              "None. An unknown lab gives an empty list"
+            ],
+            [
+              "GET /items/{id}",
+              "One item",
+              "200",
+              "404"
+            ],
+            [
+              "POST /items",
+              "Add an item",
+              "201 and `Location`",
+              "400, 409, 413, 415, 422"
+            ],
+            [
+              "PATCH /items/{id}",
+              "Change one or more fields",
+              "200",
+              "400, 404, 409, 413, 415, 422"
+            ],
+            [
+              "DELETE /items/{id}",
+              "Delete an item",
+              "204",
+              "404"
+            ]
+          ],
+          "caption": "Project 1 endpoints"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Field",
+            "Type",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "id",
+              "whole number",
+              "Made by the database, never reused"
+            ],
+            [
+              "code",
+              "text",
+              "2 to 5 capital letters, a hyphen, 2 to 4 digits. Unique"
+            ],
+            [
+              "name",
+              "text",
+              "1 to 80 characters after removing spaces at the ends"
+            ],
+            [
+              "lab",
+              "text",
+              "1 to 80 characters after removing spaces at the ends"
+            ],
+            [
+              "quantity",
+              "whole number",
+              "0 to 1000"
+            ]
+          ],
+          "caption": "Project 1 data model"
+        },
+        {
+          "t": "h3",
+          "x": "Set up"
+        },
+        {
+          "t": "copy",
+          "label": "Commands for Mac or Linux",
+          "x": "mkdir lab-register\ncd lab-register\npython3 -m venv .venv\n. .venv/bin/activate\npip install Flask"
+        },
+        {
+          "t": "p",
+          "x": "These lines follow Flask's [installation page](https://flask.palletsprojects.com/en/stable/installation/). It has a Windows tab for the two lines that differ. We already had Flask installed, so we did not run these lines ourselves."
+        },
+        {
+          "t": "h3",
+          "x": "The full code"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import os\nimport re\nimport sqlite3\n\nfrom flask import Flask, abort, g, jsonify, request, url_for\nfrom werkzeug.exceptions import HTTPException\n\napp = Flask(__name__)\napp.config[\"DATABASE\"] = os.environ.get(\"LAB_DB\", \"lab.db\")\napp.config[\"MAX_CONTENT_LENGTH\"] = 10_000  # bytes, a bigger body gets 413\n\nSCHEMA = \"\"\"\nCREATE TABLE IF NOT EXISTS items (\n  id       INTEGER PRIMARY KEY AUTOINCREMENT,\n  code     TEXT NOT NULL UNIQUE,\n  name     TEXT NOT NULL,\n  lab      TEXT NOT NULL,\n  quantity INTEGER NOT NULL\n)\n\"\"\"\nFIELDS = (\"code\", \"name\", \"lab\", \"quantity\")\n\n\ndef db():\n    if \"db\" not in g:\n        g.db = sqlite3.connect(app.config[\"DATABASE\"])\n        g.db.row_factory = sqlite3.Row\n    return g.db\n\n\n@app.teardown_appcontext\ndef close_db(error=None):\n    connection = g.pop(\"db\", None)\n    if connection is not None:\n        connection.close()\n\n\n@app.errorhandler(HTTPException)\ndef error_as_json(error):\n    return jsonify(error=error.description), error.code\n\n\ndef read_item(partial=False):\n    \"\"\"Check the JSON body and return only the clean values.\"\"\"\n    data = request.get_json()  # 415 if not JSON, 400 if the JSON is broken\n    if not isinstance(data, dict):\n        abort(422, \"Send one JSON object.\")\n    problems = {k: \"is not a field we know\" for k in data if k not in FIELDS}\n    clean = {}\n    for field in FIELDS:\n        if field not in data:\n            if not partial:\n                problems[field] = \"is missing\"\n            continue\n        value = data[field]\n        if field == \"quantity\":\n            if type(value) is not int or not 0 <= value <= 1000:\n                problems[field] = \"must be a whole number from 0 to 1000\"\n        elif not isinstance(value, str):\n            problems[field] = \"must be text\"\n        elif field == \"code\":\n            if not re.fullmatch(r\"[A-Z]{2,5}-[0-9]{2,4}\", value):\n                problems[field] = \"must look like OSC-01\"\n        else:\n            value = value.strip()\n            if not 1 <= len(value) <= 80 or not value.isprintable():\n                problems[field] = \"must be 1 to 80 normal characters\"\n        clean[field] = value\n    if problems:\n        abort(422, problems)\n    if not clean:\n        abort(422, \"Send at least one field to change.\")\n    return clean\n\n\ndef find_item(item_id):\n    row = None\n    if item_id < 2**63:  # SQLite cannot store a bigger whole number\n        row = db().execute(\"SELECT * FROM items WHERE id = ?\", (item_id,)).fetchone()\n    if row is None:\n        abort(404, \"No item has this id.\")\n    return dict(row)\n\n\n@app.get(\"/items\")\ndef list_items():\n    lab = request.args.get(\"lab\")\n    if lab is None:\n        rows = db().execute(\"SELECT * FROM items ORDER BY code\")\n    else:\n        rows = db().execute(\"SELECT * FROM items WHERE lab = ? ORDER BY code\", (lab,))\n    return jsonify([dict(row) for row in rows])\n\n\n@app.get(\"/items/<int:item_id>\")\ndef get_item(item_id):\n    return jsonify(find_item(item_id))\n\n\n@app.post(\"/items\")\ndef create_item():\n    item = read_item()\n    try:\n        with db():  # commits, or rolls back if there is an error\n            cursor = db().execute(\n                \"INSERT INTO items (code, name, lab, quantity) VALUES (?, ?, ?, ?)\",\n                (item[\"code\"], item[\"name\"], item[\"lab\"], item[\"quantity\"]),\n            )\n    except sqlite3.IntegrityError:\n        abort(409, \"An item with this code already exists.\")\n    new_id = cursor.lastrowid\n    return jsonify(find_item(new_id)), 201, {\"Location\": url_for(\"get_item\", item_id=new_id)}\n\n\n@app.patch(\"/items/<int:item_id>\")\ndef change_item(item_id):\n    item = find_item(item_id)\n    item.update(read_item(partial=True))\n    try:\n        with db():\n            db().execute(\n                \"UPDATE items SET code = ?, name = ?, lab = ?, quantity = ? WHERE id = ?\",\n                (item[\"code\"], item[\"name\"], item[\"lab\"], item[\"quantity\"], item_id),\n            )\n    except sqlite3.IntegrityError:\n        abort(409, \"An item with this code already exists.\")\n    return jsonify(item)\n\n\n@app.delete(\"/items/<int:item_id>\")\ndef delete_item(item_id):\n    find_item(item_id)\n    with db():\n        db().execute(\"DELETE FROM items WHERE id = ?\", (item_id,))\n    return \"\", 204\n\n\nwith app.app_context():  # make the table when the app starts\n    db().execute(SCHEMA)",
+          "caption": "app.py: the complete API, 139 lines. Save it in the lab-register folder"
+        },
+        {
+          "t": "copy",
+          "label": "Start the API",
+          "x": "flask --app app run"
+        },
+        {
+          "t": "p",
+          "x": "It listens on `http://127.0.0.1:5000`, which only your own computer can reach. While you are coding, you may add `--debug` to see errors in detail. Never do that on a server. Flask's documentation warns that the debugger [lets someone run any Python code from the browser](https://flask.palletsprojects.com/en/stable/quickstart/)."
+        },
+        {
+          "t": "h3",
+          "x": "Five things to notice in the code"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**The rules say what is allowed.** `read_item` lists the good values and refuses everything else, including fields we do not know. It reports all the problems at once, so the user can fix them in one go.",
+            "**Every SQL value goes through `?`.** Python's documentation says to [always use placeholders](https://docs.python.org/3/library/sqlite3.html) to avoid SQL injection. Test T12 tries an attack and gets an empty list.",
+            "**The database stops duplicates, not a check before the insert.** Two requests can both check, both find nothing, and both insert. We sent the same new code 20 times at once: one got 201 and 19 got 409.",
+            "**Every error is JSON.** One handler turns all of them into `{\"error\": ...}`, so an app that calls your API never has to read an HTML page.",
+            "**Deleted ids do not come back.** `AUTOINCREMENT` makes SQLite [never reuse an id](https://www.sqlite.org/autoinc.html). It costs a little speed, so use it only when an old link must not open a new item."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Test project 1 with the request collection",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "This file is the request collection and the acceptance test list in one. We can't offer a download here, so copy it into a file named `requests.http` in the same folder. Each title says what must come back after the `=>` sign."
+        },
+        {
+          "t": "copy",
+          "label": "requests.http: 17 requests with expected results",
+          "x": "@base = http://127.0.0.1:5000\n\n### T01 The list starts empty => 200 []\nGET {{base}}/items\n\n### T02 Add an item => 201 \"id\":1\nPOST {{base}}/items\nContent-Type: application/json\n\n{\"code\": \"OSC-01\", \"name\": \"Oscilloscope\", \"lab\": \"Electronics\", \"quantity\": 4}\n\n### T03 Add a second item => 201 \"id\":2\nPOST {{base}}/items\nContent-Type: application/json\n\n{\"code\": \"MIC-10\", \"name\": \"Microscope\", \"lab\": \"Biology\", \"quantity\": 12}\n\n### T04 Same code again => 409 already exists\nPOST {{base}}/items\nContent-Type: application/json\n\n{\"code\": \"OSC-01\", \"name\": \"Another scope\", \"lab\": \"Physics\", \"quantity\": 1}\n\n### T05 Three wrong values in one request => 422 must be a whole number\nPOST {{base}}/items\nContent-Type: application/json\n\n{\"code\": \"osc 1\", \"name\": \"   \", \"lab\": \"Physics\", \"quantity\": \"4\"}\n\n### T06 A missing field and an unknown field => 422 is missing\nPOST {{base}}/items\nContent-Type: application/json\n\n{\"code\": \"OSC-02\", \"name\": \"Oscilloscope\", \"lab\": \"Physics\", \"price\": 100}\n\n### T07 Broken JSON => 400\nPOST {{base}}/items\nContent-Type: application/json\n\n{\"code\": \"OSC-02\",\n\n### T08 Not sent as JSON => 415\nPOST {{base}}/items\nContent-Type: text/plain\n\ncode=OSC-02\n\n### T09 Read one item => 200 Oscilloscope\nGET {{base}}/items/1\n\n### T10 Read an item that is not there => 404 No item\nGET {{base}}/items/99\n\n### T11 Filter by lab => 200 MIC-10\nGET {{base}}/items?lab=Biology\n\n### T12 SQL typed into the filter finds nothing => 200 []\nGET {{base}}/items?lab=x'%20OR%20'1'='1\n\n### T13 Change only the quantity => 200 \"quantity\":3\nPATCH {{base}}/items/1\nContent-Type: application/json\n\n{\"quantity\": 3}\n\n### T14 Change a code to one already used => 409 already exists\nPATCH {{base}}/items/2\nContent-Type: application/json\n\n{\"code\": \"OSC-01\"}\n\n### T15 Delete an item => 204\nDELETE {{base}}/items/2\n\n### T16 Delete it again => 404 No item\nDELETE {{base}}/items/2\n\n### T17 A method we do not support => 405\nPUT {{base}}/items/1"
+        },
+        {
+          "t": "p",
+          "x": "**To send them one at a time**, install the REST Client extension in VS Code and open the file. A [Send Request link](https://cdn.jsdelivr.net/gh/huachao/vscode-restclient@master/README.md) shows above each request. **To run all 17 at once**, save the script below as `check.py`. It needs no extra packages. On Windows, type `python` where we write `python3`. We ran the file with this script, not inside VS Code."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "\"\"\"Send every request in requests.http and compare it with the result in its title.\"\"\"\nimport re\nimport urllib.error\nimport urllib.request\n\ntext = open(\"requests.http\", encoding=\"utf-8\").read()\nbase = re.search(r\"^@base = (\\S+)\", text, re.M).group(1)\npassed = total = 0\n\nfor block in re.split(r\"^### \", text, flags=re.M)[1:]:\n    title, _, rest = block.replace(\"{{base}}\", base).partition(\"\\n\")\n    name, _, expected = title.partition(\" => \")\n    status, _, words = expected.partition(\" \")\n    top, _, body = rest.strip().partition(\"\\n\\n\")\n    first, *header_lines = top.split(\"\\n\")\n    method, url = first.split(\" \", 1)\n    headers = dict(line.split(\": \", 1) for line in header_lines)\n    data = body.encode() if body else None\n    request = urllib.request.Request(url, data, headers, method=method)\n    try:\n        response = urllib.request.urlopen(request)\n    except urllib.error.HTTPError as error:\n        response = error\n    answer = response.read().decode()\n    ok = response.status == int(status) and words in answer\n    passed += ok\n    total += 1\n    print(\"pass\" if ok else \"FAIL\", response.status, name)\n    if not ok:\n        print(\"     expected\", expected, \"but got\", answer.strip())\n\nprint(f\"{passed} of {total} passed\")",
+          "caption": "check.py: sends every request in requests.http and compares the result"
+        },
+        {
+          "t": "copy",
+          "label": "Run the tests in a second terminal, in the same folder",
+          "x": "python3 check.py"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "pass 200 T01 The list starts empty\npass 201 T02 Add an item\npass 201 T03 Add a second item\npass 409 T04 Same code again\npass 422 T05 Three wrong values in one request\npass 422 T06 A missing field and an unknown field\npass 400 T07 Broken JSON\npass 415 T08 Not sent as JSON\npass 200 T09 Read one item\npass 404 T10 Read an item that is not there\npass 200 T11 Filter by lab\npass 200 T12 SQL typed into the filter finds nothing\npass 200 T13 Change only the quantity\npass 409 T14 Change a code to one already used\npass 204 T15 Delete an item\npass 404 T16 Delete it again\npass 405 T17 A method we do not support\n17 of 17 passed",
+          "caption": "Real output on a new, empty database"
+        },
+        {
+          "t": "p",
+          "x": "The tests expect an empty register. To run them again, stop the API with Ctrl+C, delete `lab.db`, and start it again. If you forget, many will fail. When we ran them twice without deleting it, only 12 of 17 passed the second time."
+        },
+        {
+          "t": "h3",
+          "x": "What the answers look like"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "HTTP/1.1 201 CREATED\nContent-Type: application/json\nLocation: /items/1\n\n{\"code\":\"OSC-01\",\"id\":1,\"lab\":\"Electronics\",\"name\":\"Oscilloscope\",\"quantity\":4}",
+          "caption": "T02, adding an item: real response. We left out the Server, Date, Content-Length and Connection lines"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "HTTP/1.1 409 CONFLICT\nContent-Type: application/json\n\n{\"error\":\"An item with this code already exists.\"}",
+          "caption": "T04, the same code again: real response, same lines left out"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "HTTP/1.1 422 UNPROCESSABLE ENTITY\nContent-Type: application/json\n\n{\"error\":{\"code\":\"must look like OSC-01\",\"name\":\"must be 1 to 80 normal characters\",\"quantity\":\"must be a whole number from 0 to 1000\"}}",
+          "caption": "T05, three wrong values: real response, same lines left out. \"Unprocessable Entity\" is the older name of 422"
+        },
+        {
+          "t": "note",
+          "x": "**Keep this version on your own laptop.** It has no login, so anyone who can reach it can delete everything. Before any API goes online, it needs a login and a real server program. Flask says [not to use its development server in production](https://flask.palletsprojects.com/en/stable/deploying/) and lists others. [Waitress](https://flask.palletsprojects.com/en/stable/deploying/waitress/) also works on Windows."
+        },
+        {
+          "t": "p",
+          "x": "**Make it yours.** Add a field of your own, such as `last_checked`, with a rule and two new tests. Add `GET /items?below=3` for items running low. Then change the topic to something from your own college."
+        }
+      ]
+    },
+    {
+      "h": "Project 2, medium: event registration with a seat limit",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "**Brief.** A college club runs workshops, and each room has a fixed number of seats. The organiser creates events. Students register with a name and email, and get a cancel code. Nobody can register twice for one event, and an event can never have more people than seats."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Method and path",
+            "Who",
+            "What it does",
+            "Success",
+            "Errors"
+          ],
+          "rows": [
+            [
+              "GET /events?page=1",
+              "Anyone",
+              "20 events a page, with `seats_left`",
+              "200",
+              "422 for a bad page number"
+            ],
+            [
+              "GET /events/{id}",
+              "Anyone",
+              "One event, with `seats_left`",
+              "200",
+              "404"
+            ],
+            [
+              "POST /events",
+              "Organiser key",
+              "Create an event",
+              "201",
+              "400, 401, 415, 422"
+            ],
+            [
+              "POST /events/{id}/registrations",
+              "Anyone",
+              "Register, and get the cancel code once",
+              "201",
+              "400, 404, 409, 415, 422"
+            ],
+            [
+              "GET /events/{id}/registrations",
+              "Organiser key",
+              "List names and emails",
+              "200",
+              "401, 404"
+            ],
+            [
+              "POST /registrations/cancel",
+              "Anyone with the code",
+              "Cancel and free the seat",
+              "204",
+              "400, 404, 415, 422"
+            ]
+          ],
+          "caption": "Project 2 endpoints"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "CREATE TABLE events (\n  id        INTEGER PRIMARY KEY,\n  title     TEXT NOT NULL,\n  starts_at TEXT NOT NULL,             -- UTC, like 2027-02-14T04:30:00Z\n  capacity  INTEGER NOT NULL CHECK (capacity > 0)\n);\nCREATE TABLE registrations (\n  id          INTEGER PRIMARY KEY,\n  event_id    INTEGER NOT NULL REFERENCES events(id),\n  name        TEXT NOT NULL,\n  email       TEXT NOT NULL,           -- saved in lower case\n  cancel_hash TEXT NOT NULL,           -- hash of the cancel code, not the code\n  UNIQUE (event_id, email)\n);",
+          "caption": "Project 2 data model. We ran it on SQLite 3.45.1"
+        },
+        {
+          "t": "note",
+          "x": "SQLite does not check `REFERENCES` unless you ask. On our machine it accepted a registration for event 999, which did not exist. After `PRAGMA foreign_keys = ON` on the same connection, it refused. Run that line every time you open a connection."
+        },
+        {
+          "t": "h3",
+          "x": "Error cases to handle"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Capacity of 0, or a start time in the past, when creating an event: 422.",
+            "The same email again, also in capital letters: 409 with \"already registered\".",
+            "Event full: 409 with \"full\". Event already started: 409 with \"closed\". Use different words, because the student needs to know which.",
+            "No organiser key, or a wrong one: 401. Read the key from an environment variable. Never write it in the code or push it to GitHub."
+          ]
+        },
+        {
+          "t": "h3",
+          "x": "The hard part: the last seat"
+        },
+        {
+          "t": "p",
+          "x": "The natural way is to count the registrations, compare with the capacity, then insert. It works when you test alone. It fails when many students press Register at the same moment. This script lets 60 people rush for 10 seats, both ways."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import os, sqlite3, threading\n\ndef register_unsafe(db, email):\n    seats = db.execute(\"SELECT capacity FROM events WHERE id = 1\").fetchone()[0]\n    taken = db.execute(\"SELECT COUNT(*) FROM registrations WHERE event_id = 1\").fetchone()[0]\n    if taken < seats:  # by now, others may have read the same number\n        with db:\n            db.execute(\"INSERT INTO registrations VALUES (1, ?)\", (email,))\n\ndef register_safe(db, email):\n    with db:  # the check and the insert are one statement\n        done = db.execute(\"\"\"\n            INSERT INTO registrations (event_id, email)\n            SELECT id, ? FROM events WHERE id = 1 AND capacity >\n              (SELECT COUNT(*) FROM registrations WHERE event_id = events.id)\n        \"\"\", (email,))\n    return done.rowcount == 1  # False means the event is full\n\ndef rush(register):\n    \"\"\"60 people try for 10 seats at the same moment.\"\"\"\n    if os.path.exists(\"rush.db\"):\n        os.remove(\"rush.db\")\n    setup = sqlite3.connect(\"rush.db\")\n    setup.executescript(\"\"\"\n        CREATE TABLE events (id INTEGER PRIMARY KEY, capacity INTEGER);\n        CREATE TABLE registrations (event_id INTEGER, email TEXT, UNIQUE (event_id, email));\n        INSERT INTO events VALUES (1, 10);\n    \"\"\")\n    start = threading.Barrier(60)\n\n    def person(number):\n        db = sqlite3.connect(\"rush.db\", timeout=30)\n        start.wait()\n        register(db, f\"student{number}@example.com\")\n        db.close()\n\n    people = [threading.Thread(target=person, args=(n,)) for n in range(60)]\n    for p in people: p.start()\n    for p in people: p.join()\n    taken = setup.execute(\"SELECT COUNT(*) FROM registrations\").fetchone()[0]\n    setup.close()\n    return taken\n\nprint(\"count first, then insert:\", rush(register_unsafe), \"people in 10 seats\")\nprint(\"one statement:\", rush(register_safe), \"people in 10 seats\")",
+          "caption": "seats.py: a count and an insert, against one statement that does both"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "count first, then insert: 59 people in 10 seats\none statement: 10 people in 10 seats",
+          "caption": "Real output of one run"
+        },
+        {
+          "t": "p",
+          "x": "We ran it five times. The first way let in 56 to 60 people. The second let in exactly 10 every time. This is the story to tell in an interview: what went wrong, how you showed it, and what fixed it."
+        },
+        {
+          "t": "h3",
+          "x": "Acceptance tests for project 2"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Create an event without the key: 401. With the key: 201.",
+            "Create one with capacity 0: 422.",
+            "Register once: 201, and `seats_left` goes down by 1.",
+            "Register again as ASHA@example.com after asha@example.com: 409.",
+            "Fill an event with capacity 2, then try a third person: 409 with \"full\".",
+            "Cancel one person, then try the third again: 201.",
+            "Use the same cancel code twice: 204, then 404.",
+            "Register for event 999: 404.",
+            "Ask for the list of names without the key: 401. It holds personal data.",
+            "Send 60 registrations at once for 10 seats: exactly 10 get 201 and 50 get 409."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Project 3, hard: flatmate expense splitter with login",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "**Brief.** Flatmates record who paid for what. The API splits each expense equally among the people chosen and shows who owes and who is owed. People log in, and nobody can see or guess anything about another flat."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Method and path",
+            "What it does",
+            "Success",
+            "Errors"
+          ],
+          "rows": [
+            [
+              "POST /users",
+              "Make an account",
+              "201",
+              "400, 409, 415, 422"
+            ],
+            [
+              "POST /sessions",
+              "Log in and get a token",
+              "201",
+              "400, 401, 415, 422, 429"
+            ],
+            [
+              "DELETE /sessions/current",
+              "Log out",
+              "204",
+              "401"
+            ],
+            [
+              "POST /flats",
+              "Make a flat. You become its first member",
+              "201",
+              "400, 401, 415, 422"
+            ],
+            [
+              "POST /flats/{id}/members",
+              "Add a user by email",
+              "201",
+              "400, 401, 404, 409, 415, 422"
+            ],
+            [
+              "GET /flats/{id}/expenses",
+              "List expenses, newest first, in pages",
+              "200",
+              "401, 404, 422"
+            ],
+            [
+              "POST /flats/{id}/expenses",
+              "Add an expense and its shares",
+              "201, or 200 for a repeat",
+              "400, 401, 404, 409, 415, 422"
+            ],
+            [
+              "DELETE /flats/{id}/expenses/{id}",
+              "Delete. Only the person who paid may do it",
+              "204",
+              "401, 403, 404"
+            ],
+            [
+              "GET /flats/{id}/balances",
+              "What each person is owed or owes",
+              "200",
+              "401, 404"
+            ]
+          ],
+          "caption": "Project 3 endpoints. Everything except the first two needs a token"
+        },
+        {
+          "t": "code",
+          "lang": "sql",
+          "x": "CREATE TABLE users (\n  id            INTEGER PRIMARY KEY,\n  email         TEXT NOT NULL UNIQUE,\n  password_hash TEXT NOT NULL\n);\nCREATE TABLE tokens (\n  token_hash TEXT PRIMARY KEY,         -- hash of the login token\n  user_id    INTEGER NOT NULL REFERENCES users(id),\n  expires_at TEXT NOT NULL\n);\nCREATE TABLE flats (\n  id   INTEGER PRIMARY KEY,\n  name TEXT NOT NULL\n);\nCREATE TABLE members (\n  flat_id  INTEGER NOT NULL REFERENCES flats(id),\n  user_id  INTEGER NOT NULL REFERENCES users(id),\n  PRIMARY KEY (flat_id, user_id)\n);\nCREATE TABLE expenses (\n  id         INTEGER PRIMARY KEY,\n  flat_id    INTEGER NOT NULL REFERENCES flats(id),\n  paid_by    INTEGER NOT NULL REFERENCES users(id),\n  note       TEXT NOT NULL,\n  paise      INTEGER NOT NULL CHECK (paise > 0),\n  client_ref TEXT NOT NULL,            -- made by the app, stops double saving\n  UNIQUE (flat_id, client_ref)\n);\nCREATE TABLE shares (\n  expense_id INTEGER NOT NULL REFERENCES expenses(id),\n  user_id    INTEGER NOT NULL REFERENCES users(id),\n  paise      INTEGER NOT NULL CHECK (paise >= 0),\n  PRIMARY KEY (expense_id, user_id)\n);",
+          "caption": "Project 3 data model. We ran it on SQLite 3.45.1"
+        },
+        {
+          "t": "h3",
+          "x": "The four hard parts"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Permission on every request.** Being logged in is not enough. Check that this user is a member of this flat, every time. OWASP puts this mistake first in its [API security list](https://api-security.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization/). Answer 404, not 403, to an outsider, so they can't find out which flats exist.",
+            "**Passwords and tokens.** Store only hashes. Flask's tutorial shows [`generate_password_hash` and `check_password_hash`](https://flask.palletsprojects.com/en/stable/tutorial/views/). Make the token with `secrets.token_urlsafe()`, and store its SHA-256 hash with an expiry time. A 401 answer should carry a [`WWW-Authenticate` header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/401).",
+            "**Double taps.** On a slow network, the app may send the same expense twice. The app makes a random `client_ref` for each expense. If the same one arrives again with the same details, return the saved expense with 200. If the details differ, answer 409.",
+            "**Money.** Store paise as whole numbers, never rupees as decimals. Then share out the paise that are left over."
+          ]
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "def split_paise(total, people):\n    share, left = divmod(total, people)\n    return [share + 1] * left + [share] * (people - left)\n\nprint(\"Rs 100 as decimals:\", round(100 / 3, 2) * 3)\nfor total, people in [(10000, 3), (9999, 4), (5, 7)]:\n    parts = split_paise(total, people)\n    print(total, \"paise for\", people, \"->\", parts, \"sum\", sum(parts))",
+          "caption": "split.py: an equal split that never loses a paisa"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "Rs 100 as decimals: 99.99\n10000 paise for 3 -> [3334, 3333, 3333] sum 10000\n9999 paise for 4 -> [2500, 2500, 2500, 2499] sum 9999\n5 paise for 7 -> [1, 1, 1, 1, 1, 0, 0] sum 5",
+          "caption": "Real output"
+        },
+        {
+          "t": "h3",
+          "x": "Acceptance tests for project 3"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Log in with a wrong password, then with an unknown email: both give 401 with the same message.",
+            "Call any flat address with no token: 401.",
+            "Log in as a member of flat A and ask for flat B's expenses: 404, the same answer as for a flat that does not exist.",
+            "Add Rs 100 for three people: shares of 3334, 3333 and 3333 paise.",
+            "Send an amount of 0, -5, 10.5 or \"100\": 422 each time.",
+            "Include someone who is not in the flat in a split: 422, and nothing is saved.",
+            "Send the same expense twice with one `client_ref`: 201, then 200, and only one expense in the list.",
+            "Add up all balances in a flat after any test: always 0.",
+            "Delete a flatmate's expense: 403. Delete your own: 204.",
+            "Log out, then use the old token: 401.",
+            "Open the database file and search for your password and your token: neither is there."
+          ]
+        }
+      ]
+    },
+    {
+      "h": "Turn a project into something you can show",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**Put it on GitHub** with small commits. Keep `lab.db`, `.venv` and any keys out of it. Our [Git and GitHub guide](/guides/git-and-github-for-beginners/) shows how.",
+            "**Write a README** with one line on what it is, how to run it, the endpoint table, and your real test output.",
+            "**Say what is yours.** If you began with our code, say so, and point to what you added. Use our [two-minute script](/guides/explain-project-in-interview/) to explain it.",
+            "**Add a page in front of it** when the API is solid. The [full stack roadmap](/guides/full-stack-developer-roadmap/) shows what to learn next."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "You can finish all three alone with free tools and official documentation. Teaching helps most if you get stuck for days or want someone to review your code. Our [full stack course](/courses/full-stack-web-development/) and its [free practice questions](/practice/full-stack-web-development/) are there if you want them. A project does not guarantee an interview, but it gives you something true to talk about."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "What is a good first REST API project?",
+      "One with a single table and five endpoints: list, read, add, change and delete. The equipment register above is an example. Books, plants or bus passes work just as well. Handling every error matters more than the topic."
+    ],
+    [
+      "Should I use Flask, Django, Node.js or Spring Boot?",
+      "Use the one in the language you already write. Flask is small, so you can see every step. The briefs and the request file work with any of them, because they only describe HTTP requests and answers."
+    ],
+    [
+      "What is the difference between PUT and PATCH?",
+      "PUT replaces the whole item, so you send every field. PATCH changes only the fields you send. Project 1 uses PATCH, because staff mostly change one number."
+    ],
+    [
+      "Is SQLite good enough for these projects?",
+      "Yes, for learning and for small use. It is one file and needs no setup. If many people will write at the same time, look at PostgreSQL or MySQL. Your SQL will need only small changes."
+    ],
+    [
+      "Can I let an AI tool write project 2 or 3?",
+      "Try the hard part yourself first, then use AI to review it. You must be able to explain every line in an interview. Our guide on [learning coding with AI](/guides/learn-coding-with-ai/) shows how to use it without skipping the learning."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "HTTP response status codes, MDN Web Docs (stored copy, checked 24 Dec 2026)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status"
+    },
+    {
+      "title": "201 Created, MDN Web Docs (stored copy, checked 24 Dec 2026)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/201"
+    },
+    {
+      "title": "401 Unauthorized, MDN Web Docs (stored copy, checked 24 Dec 2026)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/401"
+    },
+    {
+      "title": "409 Conflict, MDN Web Docs (stored copy, checked 24 Dec 2026)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/409"
+    },
+    {
+      "title": "422 Unprocessable Content, MDN Web Docs (stored copy, checked 24 Dec 2026)",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/422"
+    },
+    {
+      "title": "HTTP Status Code Registry, IANA, with RFC 9110 section numbers (checked 24 Dec 2026)",
+      "url": "https://www.iana.org/assignments/http-status-codes?obref=obinsite"
+    },
+    {
+      "title": "Quickstart, Flask documentation 3.1 (stored copy, checked 24 Dec 2026)",
+      "url": "https://flask.palletsprojects.com/en/stable/quickstart/"
+    },
+    {
+      "title": "Installation, Flask documentation 3.1 (stored copy, checked 24 Dec 2026)",
+      "url": "https://flask.palletsprojects.com/en/stable/installation/"
+    },
+    {
+      "title": "Configuration Handling, Flask documentation 3.1 (stored copy, checked 24 Dec 2026)",
+      "url": "https://flask.palletsprojects.com/en/stable/config/"
+    },
+    {
+      "title": "Blueprints and Views tutorial, Flask documentation 3.1 (stored copy, checked 24 Dec 2026)",
+      "url": "https://flask.palletsprojects.com/en/stable/tutorial/views/"
+    },
+    {
+      "title": "Deploying to Production, Flask documentation 3.1 (stored copy, checked 24 Dec 2026)",
+      "url": "https://flask.palletsprojects.com/en/stable/deploying/"
+    },
+    {
+      "title": "Waitress, Flask documentation 3.1 (stored copy, checked 24 Dec 2026)",
+      "url": "https://flask.palletsprojects.com/en/stable/deploying/waitress/"
+    },
+    {
+      "title": "sqlite3, Python documentation (stored copy, checked 24 Dec 2026)",
+      "url": "https://docs.python.org/3/library/sqlite3.html"
+    },
+    {
+      "title": "SQLite Autoincrement, SQLite documentation (checked 24 Dec 2026)",
+      "url": "https://www.sqlite.org/autoinc.html"
+    },
+    {
+      "title": "REST Client README, Huachao Mao (checked 24 Dec 2026)",
+      "url": "https://cdn.jsdelivr.net/gh/huachao/vscode-restclient@master/README.md"
+    },
+    {
+      "title": "API1:2023 Broken Object Level Authorization, OWASP (stored copy, checked 24 Dec 2026)",
+      "url": "https://api-security.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization/"
+    },
+    {
+      "title": "20 Backend Project Ideas, roadmap.sh (checked 24 Dec 2026)",
+      "url": "https://roadmap.sh/backend/project-ideas"
+    },
+    {
+      "title": "API project ideas, Strapi (stored copy, checked 24 Dec 2026)",
+      "url": "https://strapi.io/blog/api-project-ideas"
+    },
+    {
+      "title": "Best API Project Ideas for Beginners, Placement Preparation (checked 24 Dec 2026)",
+      "url": "https://www.placementpreparation.io/blog/api-project-ideas-for-beginners"
+    }
+  ],
+  "related": [
+    "full-stack-developer-roadmap",
+    "git-and-github-for-beginners",
+    "explain-project-in-interview",
+    "python-vs-java-for-placements"
+  ]
+}

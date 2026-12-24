@@ -1,0 +1,511 @@
+{
+  "slug": "maths-for-machine-learning",
+  "audience": "student",
+  "cluster": "Build with AI and machine learning",
+  "title": "Maths for machine learning: only what a first model needs",
+  "seo": "Maths for Machine Learning: What Beginners Need",
+  "description": "A 10-question self-test with answers, one gradient descent step by hand and in NumPy, and a table showing where each topic appears in a first model.",
+  "query": "maths for machine learning",
+  "course": "ai-machine-learning",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-24",
+  "intro": [
+    "For a first machine learning model you need six pieces of maths: average and spread, the straight line, squared error, the dot product, the idea of slope, and percentages for checking results. Most of it is school maths from Class 10 to 12. You don't need eigenvalues, integration or proofs yet.",
+    "You may know half of this already. So start with the ten questions below, and study only the parts you get wrong. After that, we do one full training step by hand with four small numbers, and then run the same step in NumPy so you can see that the answers match."
+  ],
+  "takeaways": [
+    "Take the self-test first. Skip every topic where you got the answer and can say why.",
+    "Training a simple model is one small sum repeated many times: guess, measure the error, move a little, guess again.",
+    "Slope tells you which way to move. The learning rate tells you how far. Too far, and the model gets worse at every step.",
+    "Scale your columns. The same code that works on small numbers can blow up on areas in square feet.",
+    "Leave eigenvalues, integration and long proofs until a project asks for them."
+  ],
+  "sections": [
+    {
+      "h": "The skip-ahead self-test",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Use paper. A calculator is fine. Give yourself 20 minutes and don't look at the answers below until you finish."
+        },
+        {
+          "t": "copy",
+          "label": "10 questions",
+          "x": "1. Find the average and the standard deviation (divide by n) of 2, 4, 4, 4, 5, 5, 7, 9.\n2. A column has average 5 and standard deviation 2. How many standard deviations above the average is the value 9?\n3. For y = 3x + 2, find y when x = 4. If x goes up by 1, how much does y go up?\n4. A model predicts 7. The true value is 10. Find the error (predicted minus true) and the squared error.\n5. Three predictions have errors -1, 2 and -3. Find the mean squared error.\n6. Find the dot product of [2, 1, 3] and [10, 20, 5].\n7. A table has 100 rows and 3 columns. You multiply it by a list of 3 weights. How many numbers come out? What happens if you use 4 weights?\n8. The curve is y = w × w. What is its slope at w = 3? To make y smaller, should w go up or down?\n9. w is 3, the slope is 6 and the learning rate is 0.1. What is w after one step downhill?\n10. Of 200 machine parts, 40 are faulty. A model marks 30 parts as faulty, and 24 of those really are. Find the precision, the recall and the accuracy."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Question",
+            "Answer",
+            "If you missed it, read"
+          ],
+          "rows": [
+            [
+              "1",
+              "Average 5, standard deviation 2",
+              "Average and spread"
+            ],
+            [
+              "2",
+              "2, because (9 - 5) / 2 = 2",
+              "Average and spread"
+            ],
+            [
+              "3",
+              "14, and y goes up by 3",
+              "Straight line"
+            ],
+            [
+              "4",
+              "Error -3, squared error 9",
+              "Error and squared error"
+            ],
+            [
+              "5",
+              "(1 + 4 + 9) / 3 = 4.67",
+              "Error and squared error"
+            ],
+            [
+              "6",
+              "20 + 20 + 15 = 55",
+              "Dot product"
+            ],
+            [
+              "7",
+              "100 numbers, one for each row. With 4 weights the sizes don't match and NumPy gives an error",
+              "Dot product"
+            ],
+            [
+              "8",
+              "Slope 6. w should go down",
+              "Slope"
+            ],
+            [
+              "9",
+              "3 - 0.1 × 6 = 2.4",
+              "Slope"
+            ],
+            [
+              "10",
+              "Precision 24/30 = 80%. Recall 24/40 = 60%. Accuracy 178/200 = 89%",
+              "Percentages for checking"
+            ]
+          ],
+          "caption": "Answers. The last column names a row in the next table"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**9 or 10 right:** go straight to the gradient descent step. If that is easy too, stop studying maths and build something.",
+            "**5 to 8 right:** read only the rows you missed, then do the step by hand.",
+            "**0 to 4 right:** take two weeks with the school chapters in the table. This is normal if you studied maths long ago or in another stream."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "The test and its score bands are our own guide. They do not measure what you are able to learn."
+        }
+      ]
+    },
+    {
+      "h": "Where each topic appears in a first model",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Topic",
+            "What you must be able to do",
+            "Where it appears in a first model",
+            "School chapter"
+          ],
+          "rows": [
+            [
+              "Average and spread",
+              "Find the mean and the standard deviation, and say what a spread of 2 means",
+              "Filling missing values, spotting odd rows, and scaling columns with `StandardScaler`",
+              "Statistics, Class 10 and 11"
+            ],
+            [
+              "Straight line",
+              "Read y = wx + b. Say what w and b do",
+              "The model itself. After `fit`, w is in `coef_` and b is in `intercept_`",
+              "Straight Lines, Class 11"
+            ],
+            [
+              "Error and squared error",
+              "Subtract, square, take the average",
+              "The loss, which is the number that training tries to make small",
+              "Statistics, Class 11. Variance is worked out in the same way"
+            ],
+            [
+              "Dot product",
+              "Multiply in pairs and add. Match columns to weights",
+              "`predict`, when there is more than one column. In NumPy it is `X @ w`",
+              "Matrices, Class 12"
+            ],
+            [
+              "Slope",
+              "Say if a curve goes up or down at a point, and how steeply",
+              "Gradient descent, the step that improves w and b",
+              "Limits and Derivatives, Class 11. Application of Derivatives, Class 12"
+            ],
+            [
+              "Percentages for checking",
+              "Find precision, recall and accuracy from counts",
+              "The scores of a model that answers yes or no",
+              "Probability, Class 10"
+            ]
+          ],
+          "caption": "Chapters are from the CBSE syllabus for 2026-27. State boards arrange them differently. The matching to model steps is ours"
+        },
+        {
+          "t": "p",
+          "x": "**Standard deviation in four moves.** Take the average away from each number, square the results, average the squares, then take the square root. In question 1 the squares add up to 32. Then 32 / 8 = 4, and the square root of 4 is 2."
+        },
+        {
+          "t": "p",
+          "x": "**Precision and recall in words.** Precision asks: of the parts the model marked, how many were really faulty? Recall asks: of the parts that were really faulty, how many did the model mark?"
+        },
+        {
+          "t": "p",
+          "x": "Question 10 hides a trap that catches many beginners. A lazy model that never marks any part as faulty is right for 160 of the 200 parts. So it scores 80% accuracy and finds nothing. That is why you check [precision and recall](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_recall_fscore_support.html), and not accuracy alone."
+        }
+      ]
+    },
+    {
+      "h": "One gradient descent step by hand",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Four students studied for 1, 2, 3 and 4 hours and scored 3, 5, 6 and 8 out of 10 (Example). We want a line, marks = w × hours + b, that fits them. We know nothing yet, so we start with w = 0 and b = 0. Our first guess is 0 marks for everyone."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Hours x",
+            "Marks y",
+            "Guess",
+            "Error (guess - y)",
+            "Error squared",
+            "Error × hours"
+          ],
+          "rows": [
+            [
+              "1",
+              "3",
+              "0",
+              "-3",
+              "9",
+              "-3"
+            ],
+            [
+              "2",
+              "5",
+              "0",
+              "-5",
+              "25",
+              "-10"
+            ],
+            [
+              "3",
+              "6",
+              "0",
+              "-6",
+              "36",
+              "-18"
+            ],
+            [
+              "4",
+              "8",
+              "0",
+              "-8",
+              "64",
+              "-32"
+            ],
+            [
+              "**Total**",
+              "",
+              "",
+              "**-22**",
+              "**134**",
+              "**-63**"
+            ]
+          ],
+          "caption": "Step 1: guess and measure"
+        },
+        {
+          "t": "ol",
+          "items": [
+            "**Loss.** The mean squared error is 134 / 4 = **33.5**. This is what we want to shrink.",
+            "**Slope for w.** The rule is 2 × the average of (error × hours). So 2 × (-63 / 4) = **-31.5**.",
+            "**Slope for b.** The rule is 2 × the average error. So 2 × (-22 / 4) = **-11**.",
+            "**Move.** Both slopes are negative, so the loss falls when w and b go up. Take a learning rate of 0.05. New w = 0 - 0.05 × (-31.5) = **1.575**. New b = 0 - 0.05 × (-11) = **0.55**.",
+            "**Guess again.** The new guesses are 2.125, 3.7, 5.275 and 6.85. The errors are -0.875, -1.3, -0.725 and -1.15.",
+            "**New loss.** Square them and add to get 4.30375. Divide by 4 to get **1.0759**."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "One step took the loss from 33.5 to about 1.08. That is gradient descent. Everything else is this step, repeated."
+        },
+        {
+          "t": "h3",
+          "x": "Where does the slope rule come from?"
+        },
+        {
+          "t": "p",
+          "x": "You can check it without calculus. Keep b at 0 and move w from 0 to 0.01. The loss goes from 33.5 to 33.18575, a fall of 0.31425. Divide by the 0.01 you moved, and you get -31.425. That is very close to -31.5, and a smaller move brings it closer. A slope is only this: how much the loss changes for a tiny change in w. The 2 comes from the square, and the \"x hours\" is there because w is multiplied by hours in the guess."
+        }
+      ]
+    },
+    {
+      "h": "The same step in NumPy",
+      "blocks": [
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import numpy as np\n\nx = np.array([1.0, 2.0, 3.0, 4.0])   # hours studied (Example)\ny = np.array([3.0, 5.0, 6.0, 8.0])   # marks out of 10 (Example)\nw, b, rate = 0.0, 0.0, 0.05\n\nerror = (w * x + b) - y               # predicted minus actual\nprint(\"errors      \", error)\nprint(\"loss before \", np.mean(error ** 2))\n\nslope_w = 2 * np.mean(error * x)      # how the loss changes with w\nslope_b = 2 * np.mean(error)          # how the loss changes with b\nprint(\"slopes      \", slope_w, slope_b)\n\nw = w - rate * slope_w\nb = b - rate * slope_b\nprint(\"new w and b \", round(w, 4), round(b, 4))\n\nerror = (w * x + b) - y\nprint(\"loss after  \", round(np.mean(error ** 2), 4))",
+          "caption": "one_step.py. The same four students and the same first step"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "errors       [-3. -5. -6. -8.]\nloss before  33.5\nslopes       -31.5 -11.0\nnew w and b  1.575 0.55\nloss after   1.0759",
+          "caption": "Real output, NumPy 2.5.5 on Python 3.13, 24 Dec 2026"
+        },
+        {
+          "t": "p",
+          "x": "Compare each line with your paper: -3, -5, -6, -8, then 33.5, then -31.5 and -11, then 1.575 and 0.55, then 1.0759. If your paper differs, find the first line where it does. That line is your topic to study."
+        },
+        {
+          "t": "p",
+          "x": "Now repeat the step, and compare with scikit-learn."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import numpy as np\nfrom sklearn.linear_model import LinearRegression\n\nx = np.array([1.0, 2.0, 3.0, 4.0])\ny = np.array([3.0, 5.0, 6.0, 8.0])\n\ndef train(rate, steps):\n    w = b = 0.0\n    for _ in range(steps):\n        error = (w * x + b) - y\n        w, b = w - rate * 2 * np.mean(error * x), b - rate * 2 * np.mean(error)\n    return w, b, np.mean(((w * x + b) - y) ** 2)\n\nfor steps in [1, 10, 100, 1000]:\n    w, b, loss = train(0.05, steps)\n    print(f\"{steps:>4} steps: w={w:.3f} b={b:.3f} loss={loss:.4f}\")\n\nfor rate in [0.001, 0.05, 0.2]:\n    print(f\"rate {rate}: loss after 20 steps = {train(rate, 20)[2]:.4g}\")\n\nmodel = LinearRegression().fit(x.reshape(-1, 1), y)\nprint(f\"scikit-learn: w={model.coef_[0]:.3f} b={model.intercept_:.3f}\")",
+          "caption": "many_steps.py. More steps, three learning rates, then scikit-learn"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "   1 steps: w=1.575 b=0.550 loss=1.0759\n  10 steps: w=1.851 b=0.763 loss=0.1407\n 100 steps: w=1.664 b=1.310 loss=0.0560\n1000 steps: w=1.600 b=1.500 loss=0.0500\nrate 0.001: loss after 20 steps = 17.16\nrate 0.05: loss after 20 steps = 0.117\nrate 0.2: loss after 20 steps = 1.96e+16\nscikit-learn: w=1.600 b=1.500",
+          "caption": "Real output, scikit-learn 1.10.0, 24 Dec 2026"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**The loss stops at 0.05, not 0.** The four points are not on one straight line, so even the best line, 1.6 × hours + 1.5, misses each one a little.",
+            "**The first step does most of the work.** The later steps are slow corrections.",
+            "**The learning rate matters.** At 0.001 the loss is still 17.16 after 20 steps. At 0.2, every step jumps too far, and the loss grows to a number with 17 digits."
+          ]
+        },
+        {
+          "t": "note",
+          "x": "scikit-learn's `LinearRegression` does not use gradient descent here. [Its page](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html) says it solves the least squares problem directly. For the gradient version, look at `SGDRegressor`. We learn the step because it is also the base idea behind training neural networks."
+        }
+      ]
+    },
+    {
+      "h": "Why scaling and the dot product matter",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Our hours were small numbers. Real columns are not. This script has three columns for four flats (Example figures) and trains twice with the same settings: once on the raw table and once after scaling. The line `table @ w` is the dot product for every row at once."
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "import numpy as np\n\n# Example flats: area in sq ft, bedrooms, age in years. Price in lakh rupees.\nX = np.array([[600, 1, 10], [800, 2, 5], [1000, 2, 8], [1200, 3, 2]], dtype=float)\nprice = np.array([30.0, 42.0, 48.0, 64.0])\n\ndef train(table, rate=0.1, steps=20):\n    w, b = np.zeros(table.shape[1]), 0.0\n    for _ in range(steps):\n        error = table @ w + b - price\n        w, b = w - rate * 2 * (error @ table) / len(price), b - rate * 2 * error.mean()\n    return np.mean((table @ w + b - price) ** 2)\n\nprint(\"loss before training:\", np.mean(price ** 2))\nprint(\"raw columns:    loss after 20 steps =\", f\"{train(X):.3g}\")\n\nmean, spread = X.mean(axis=0), X.std(axis=0)\nZ = (X - mean) / spread\nprint(\"scaled columns: loss after 20 steps =\", f\"{train(Z):.3g}\")\nprint(\"mean of area\", mean[0], \"spread of area\", round(spread[0], 1))\nprint(\"scaled areas\", Z[:, 0].round(2))\n\nweights = np.array([0.04, 5.0, -0.5])     # made-up weights, to show the dot product\nprint(\"dot product for flat 1:\", round(X[0] @ weights, 2))\nprint(\"all four at once:      \", (X @ weights).round(2), \"shape\", (X @ weights).shape)",
+          "caption": "scale_and_dot.py. Raw columns against scaled columns"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "loss before training: 2266.0\nraw columns:    loss after 20 steps = 5.97e+212\nscaled columns: loss after 20 steps = 1.89\nmean of area 900.0 spread of area 223.6\nscaled areas [-1.34 -0.45  0.45  1.34]\ndot product for flat 1: 24.0\nall four at once:       [24.  39.5 46.  62. ] shape (4,)",
+          "caption": "Real output, NumPy 2.5.5, 24 Dec 2026"
+        },
+        {
+          "t": "p",
+          "x": "The raw table does not just train badly. Its loss becomes a number with more than 200 digits, because an area of 1,200 makes the slope huge and each step far too long. After scaling, the loss falls from 2,266 to 1.89."
+        },
+        {
+          "t": "p",
+          "x": "Scaling is question 2 of the test: take away the average, then divide by the spread. For the first flat, (600 - 900) / 223.6 = -1.34. [`StandardScaler`](https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html) does the same, column by column. In a real project, learn the average and spread from the training rows only, then use them on the test rows."
+        },
+        {
+          "t": "p",
+          "x": "And the dot product for the first flat, by hand: 600 × 0.04 + 1 × 5 + 10 × (-0.5) = 24 + 5 - 5 = 24. The script says 24.0 too."
+        }
+      ]
+    },
+    {
+      "h": "What you can leave for later",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Topic",
+            "Leave it until"
+          ],
+          "rows": [
+            [
+              "Matrix inverse, determinant, eigenvalues",
+              "You study PCA, or you want to see how least squares is solved directly"
+            ],
+            [
+              "Chain rule",
+              "You start neural networks. Then learn it well, because training them depends on it"
+            ],
+            [
+              "Bayes' theorem",
+              "You use Naive Bayes, or you work with rare events such as fraud"
+            ],
+            [
+              "Logarithms and the sigmoid curve",
+              "You use logistic regression, which should be soon after your first model"
+            ],
+            [
+              "Hypothesis tests and p-values",
+              "You need to say if one result is really better than another"
+            ],
+            [
+              "Integration, long proofs",
+              "You choose research or a maths-heavy master's course"
+            ]
+          ],
+          "caption": "Our judgement for a first model, not a rule"
+        },
+        {
+          "t": "p",
+          "x": "This list is for a first model only. Interviews for data science jobs, and master's courses, go deeper."
+        }
+      ]
+    },
+    {
+      "h": "A two-week plan for the gaps",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Days",
+            "Do this",
+            "Done when"
+          ],
+          "rows": [
+            [
+              "1 to 2",
+              "Average, standard deviation, scaling",
+              "You find the spread of 8 numbers by hand and `np.std` agrees"
+            ],
+            [
+              "3 to 4",
+              "Straight line, error, squared error",
+              "You draw a line through 5 points and find its mean squared error"
+            ],
+            [
+              "5 to 6",
+              "Dot product, rows and columns",
+              "You predict 3 rows by hand and `X @ w` agrees"
+            ],
+            [
+              "7 to 9",
+              "Slope, and one gradient descent step",
+              "You repeat the step above from w = 1, b = 1 on paper, then check it with the script"
+            ],
+            [
+              "10 to 11",
+              "Precision, recall, accuracy",
+              "You fill the four counts for question 10 without looking"
+            ],
+            [
+              "12 to 14",
+              "Train one real model",
+              "You can point to each of the six topics in your own code"
+            ]
+          ],
+          "caption": "About 45 minutes a day. The times are our estimate"
+        },
+        {
+          "t": "p",
+          "x": "NumPy's `np.std` [divides by n](https://numpy.org/doc/stable/reference/generated/numpy.std.html) unless you tell it not to. Many calculators and pandas divide by n - 1. If your answer is a little different, check this first."
+        },
+        {
+          "t": "copy",
+          "label": "Check for days 7 to 9 (start from w = 1, b = 1, learning rate 0.05)",
+          "x": "Guesses: 2, 3, 4, 5\nErrors: -1, -2, -2, -3\nLoss before: 4.5\nSlope for w: -11.5   Slope for b: -4\nNew w: 1.575   New b: 1.2\nLoss after: 0.1822"
+        },
+        {
+          "t": "p",
+          "x": "If you have not trained any model yet, do that first with our [learning order for machine learning](/guides/learn-machine-learning-from-scratch/), even if the maths feels thin. The sums mean more once you have seen a model run. If the code is the hard part, use the [short Python list](/guides/python-for-machine-learning/)."
+        },
+        {
+          "t": "p",
+          "x": "You can learn all of this free, from your old school books and a notebook. Two NPTEL courses in our guide to [free government AI courses](/guides/free-government-ai-courses/) also teach the linear algebra and statistics. When you want to test yourself on the wider subject, try our [free practice questions](/practice/ai-machine-learning/). If you would rather learn with a teacher and a fixed timetable, look at the syllabus of [our AI and machine learning course](/courses/ai-machine-learning/), and check that it covers what you missed here."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Can I learn machine learning if I am weak in maths?",
+      "Yes, for a first model. The six topics here are small and mostly from school. To become a machine learning engineer you will need more statistics and linear algebra, but you can learn them as you build."
+    ],
+    [
+      "Which maths is most important for machine learning?",
+      "For a beginner, statistics. You use averages, spread and error in every project. Next comes the dot product. Calculus matters when you want to understand how training works."
+    ],
+    [
+      "Do I need calculus for machine learning?",
+      "Not to use scikit-learn. To understand training, you need the idea of slope, which you can get from one worked step. You need the chain rule when you start neural networks."
+    ],
+    [
+      "Should I learn maths first or Python first?",
+      "Python first, enough to load a file and write a function. Then learn maths next to the code, so you can check every hand sum."
+    ],
+    [
+      "Is Class 12 maths needed?",
+      "The ideas of matrices and derivatives are taught there, but you can learn the small part you need without it. College courses are different, because some ask for Class 12 maths at admission."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Mathematics (041), Classes XI and XII, 2026-27, CBSE (checked 24 Dec 2026)",
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf"
+    },
+    {
+      "title": "Mathematics, Class X, 2026-27, CBSE (checked 24 Dec 2026)",
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Maths_SecP1X_2026-27.pdf"
+    },
+    {
+      "title": "LinearRegression, scikit-learn 1.10.0 documentation (checked 24 Dec 2026)",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html"
+    },
+    {
+      "title": "SGDRegressor, scikit-learn 1.10.0 documentation (checked 24 Dec 2026)",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.SGDRegressor.html"
+    },
+    {
+      "title": "StandardScaler, scikit-learn 1.10.0 documentation (checked 24 Dec 2026)",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html"
+    },
+    {
+      "title": "precision_recall_fscore_support, scikit-learn documentation (checked 24 Dec 2026)",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_recall_fscore_support.html"
+    },
+    {
+      "title": "numpy.std, NumPy 2.5 manual (checked 24 Dec 2026)",
+      "url": "https://numpy.org/doc/stable/reference/generated/numpy.std.html"
+    }
+  ],
+  "related": [
+    "learn-machine-learning-from-scratch",
+    "python-for-machine-learning",
+    "free-government-ai-courses",
+    "ai-course-after-12th-without-maths"
+  ]
+}

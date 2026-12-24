@@ -1,0 +1,539 @@
+{
+  "slug": "python-vs-java-for-placements",
+  "audience": "student",
+  "cluster": "Coding skills for students",
+  "title": "Python or Java for placements: which should you learn first?",
+  "seo": "Python vs Java for Placements: Which First?",
+  "description": "Python or Java for placements: what company tests accept, two problems solved in both languages, and a decision table by role and semester.",
+  "query": "python vs java for placements",
+  "course": "aptitude-placement-prep",
+  "service": null,
+  "topic": null,
+  "hold": null,
+  "updated": "2026-12-24",
+  "intro": [
+    "Learn Python first if you are starting from zero, or if you want data, AI or automation work. Learn Java first if you want backend developer roles and you have at least two semesters left. If your first placement test is less than about 8 weeks away, choose neither: stay with the language you already write best, because the TCS and Infosys test documents we could open accept both.",
+    "Below you will find what each company says about languages, the same two problems solved and run in both, a decision table by role and semester, and a way to check fresher job listings yourself. Where a number of weeks or problems is our own judgement, we say so."
+  ],
+  "takeaways": [
+    "Official TCS and Infosys papers name both Python and Java. The language rarely decides whether you can sit the test.",
+    "The role decides more. Data and AI work leans to Python, and enterprise backend work leans to Java.",
+    "Your college may teach you both. At JNTU Hyderabad, CSE has a Python lab in first year and Java in second year.",
+    "Switching in the last 8 weeks before a test is usually a mistake. That limit is our judgement.",
+    "Do not trust the big number at the top of a job site. Read 20 listings and count for yourself."
+  ],
+  "sections": [
+    {
+      "h": "Which one first: a table by role and semester",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Find your semester, then your target. The advice is our judgement, built on the test rules, college syllabuses and job information further down this page."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Where you are now",
+            "Any developer job, mostly service companies",
+            "Java backend or enterprise software",
+            "Data, AI or automation",
+            "Not decided"
+          ],
+          "rows": [
+            [
+              "Semester 1 to 2",
+              "The language your college teaches this year",
+              "Basics in your college language, then Java",
+              "Python",
+              "Python"
+            ],
+            [
+              "Semester 3 to 4",
+              "Java, if you study object oriented programming in Java now. If not, keep your current language",
+              "Java and SQL",
+              "Python and SQL. Treat Java as a subject to pass",
+              "Keep the language you can already solve problems in"
+            ],
+            [
+              "Semester 5 to 6",
+              "Your stronger language. Stop comparing",
+              "Java, if the first test is at least 4 months away",
+              "Python and SQL, with one project",
+              "Your stronger language. Check 20 listings this week"
+            ],
+            [
+              "Semester 7 to 8, tests close",
+              "Your stronger language",
+              "Take tests in your stronger language. Move to Java after them",
+              "Python, if you already write it. If not, your stronger language",
+              "Your stronger language"
+            ]
+          ],
+          "caption": "Decision table. Our judgement, not a company rule"
+        },
+        {
+          "t": "p",
+          "x": "**Why the college row matters.** You may be taught both anyway. In JNTU Hyderabad's [R25 course structure for CSE](https://jntuh.ac.in/uploads/academics/R25B.TECH.CSECourseStructure.pdf), a Python lab comes in the second semester, and Object Oriented Programming through Java, with a lab, comes in the third. VTU's [2025 scheme syllabus](https://vtu.ac.in/pdf/2025syll3to8/34cscommsyll.pdf) has Object Oriented Programming with Java in semester 3. If you learn Java properly for that paper, you prepare for the exam and the placement test together."
+        },
+        {
+          "t": "p",
+          "x": "**Why the role matters.** Infosys lists the tools for its [Power Programmer roles](https://www.infosys.com/careers/power-programmers.html) by type of work. Java and Spring Boot are under microservices. Python is under data engineering. One old reason to pick Java has gone, though. For new Android apps, Google now says to [start with Kotlin](https://developer.android.com/kotlin/first), not Java."
+        }
+      ]
+    },
+    {
+      "h": "What company tests accept",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "We opened these pages on 24 December 2026. Many companies do not publish a language list, so the table says who does and who does not."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Company",
+            "What the page says about languages",
+            "How strong is it"
+          ],
+          "rows": [
+            [
+              "TCS",
+              "[Sample paper for B.Sc Ignite and Smart Hiring](https://www.tcs.com/content/dam/global-tcs/en/pdfs/who-we-are/careers/tcs-smarthiring-sample-question-paper.pdf): answer the coding question in any one of C, C++, Java, Python or Perl",
+              "Official, but undated, and not the NQT paper"
+            ],
+            [
+              "Infosys",
+              "[HackWithInfy 2024 guidance](https://www.infosys.com/careers/hackwithinfy/2024/images/preparatory-guidance-hwi.pdf): C, C++, Java, Python or JavaScript for each question",
+              "Official. We found no language list in the 2026 terms"
+            ],
+            [
+              "Infosys",
+              "[Certification guidelines](https://infytq.onwingspan.com/public-assets/InfosysCertificationExaminationGuidelines.pdf): you pick Java or Python when you book the slot, and the multiple choice questions are on that language too",
+              "Official, but undated. It may be an old test"
+            ],
+            [
+              "Accenture",
+              "[India hiring page](https://www.accenture.com/in-en/careers/explore-careers/area-of-interest/journey-to-accenture): names no language. It tells you to practise on HackerRank, and bans outside AI tools",
+              "Official, but written for all applicants, not only campus"
+            ],
+            [
+              "Cognizant",
+              "[GenC page](https://careers.cognizant.com/india-en/pathways-and-programs/genc-program-revamp/): names no language. GUVI's guide says Java, SQL and web basics was the [default skill cluster](https://www.guvi.in/blog/cognizant-genc-next-recruitment-process/) in 2026 campus material, and Python with SQL was another",
+              "Languages are second-hand (GUVI, 10 Sep 2026)"
+            ],
+            [
+              "Wipro",
+              "[Elite job page](https://careers.wipro.com/job/Elite/226657-en_US/): names no language. GUVI says sources most often report [C, C++, Java and Python](https://www.guvi.in/blog/wipro-elite-nth-coding-round/)",
+              "Languages are second-hand (GUVI, 7 Sep 2026)"
+            ]
+          ],
+          "caption": "Languages named by company pages, checked 24 Dec 2026"
+        },
+        {
+          "t": "p",
+          "x": "**What to take from this.** For open coding tests, both languages usually work. The exception is a test tied to one language, like the Infosys certification or a Java skill cluster. There, expect theory questions on that language as well. So read your own invitation and ask the placement cell one question: \"Which languages can we use, and are there questions about the language itself?\" Our [TCS NQT guide](/guides/tcs-nqt-preparation/) covers that test in detail."
+        }
+      ]
+    },
+    {
+      "h": "Two problems, solved in both languages",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "We wrote these two in the style of a placement test. They are not from any real paper. We ran everything on Python 3.13.18 and Java 21, reading input the way an online judge gives it."
+        },
+        {
+          "t": "h3",
+          "x": "Problem 1: best run of days"
+        },
+        {
+          "t": "p",
+          "x": "A shop has sales for n days. Find the highest total for k days in a row, and the day that run starts. If two runs tie, give the earlier one. The first input line is n and k. The second line is the sales."
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "7 3\n400 250 900 300 700 650 100",
+          "caption": "days1.txt: 7 days of Example sales, looking for the best 3 in a row"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "def best_stretch(sales, k):\n    window = sum(sales[:k])\n    best, start = window, 0\n    for i in range(k, len(sales)):\n        window += sales[i] - sales[i - k]\n        if window > best:\n            best, start = window, i - k + 1\n    return best, start + 1\n\nn, k = map(int, input().split())\nsales = list(map(int, input().split()))\ntotal, day = best_stretch(sales, k)\nprint(total, day)",
+          "caption": "best_days.py"
+        },
+        {
+          "t": "code",
+          "lang": "java",
+          "x": "import java.util.Scanner;\n\npublic class BestDays {\n    public static void main(String[] args) {\n        Scanner in = new Scanner(System.in);\n        int n = in.nextInt();\n        int k = in.nextInt();\n        int[] sales = new int[n];\n        for (int i = 0; i < n; i++) {\n            sales[i] = in.nextInt();\n        }\n\n        int window = 0;\n        for (int i = 0; i < k; i++) {\n            window += sales[i];\n        }\n        int best = window;\n        int start = 0;\n        for (int i = k; i < n; i++) {\n            window += sales[i] - sales[i - k];\n            if (window > best) {\n                best = window;\n                start = i - k + 1;\n            }\n        }\n        System.out.println(best + \" \" + (start + 1));\n    }\n}",
+          "caption": "BestDays.java"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "$ python3 best_days.py < days1.txt\n1900 3\n$ javac BestDays.java\n$ java BestDays < days1.txt\n1900 3",
+          "caption": "Real output, same answer in both"
+        },
+        {
+          "t": "p",
+          "x": "The idea is the same in both. Add the first k days. Then slide along: add the new day and take away the day that left. Days 3 to 5 give 900 + 300 + 700 = 1,900. Python needs 13 lines and Java needs 28. That is about reading input and declaring types, not about harder thinking."
+        },
+        {
+          "t": "h3",
+          "x": "The same Java program on bigger numbers"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "4 3\n900000000 800000000 700000000 100000000",
+          "caption": "days2.txt: larger Example sales"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "$ python3 best_days.py < days2.txt\n2400000000 1\n$ java BestDays < days2.txt\n1600000000 2",
+          "caption": "Real output. The Java answer is wrong"
+        },
+        {
+          "t": "p",
+          "x": "No error, no warning, just a wrong answer. A Java `int` stops at [2,147,483,647, and going past it gives no sign](https://docs.oracle.com/javase/specs/jls/se25/html/jls-4.html). Days 1 to 3 add up to 2,400,000,000, so the total wrapped round to a negative number and lost. Change `int window` and `int best` to `long`, and Java prints `2400000000 1` too. Python integers have [unlimited precision](https://docs.python.org/3/library/stdtypes.html), so this trap does not exist there. If you choose Java, read the limits in every question before you type `int`."
+        },
+        {
+          "t": "h3",
+          "x": "Problem 2: merit list"
+        },
+        {
+          "t": "p",
+          "x": "Students can take a test more than once. Keep each student's best marks. Print the list with the highest marks first. If marks are equal, the smaller roll number comes first."
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "6\nCS07 81\nCS02 74\nCS11 81\nCS02 88\nCS05 64\nCS07 79",
+          "caption": "merit.txt: Example roll numbers and marks"
+        },
+        {
+          "t": "code",
+          "lang": "python",
+          "x": "def merit_list(rows):\n    best = {}\n    for roll, marks in rows:\n        if roll not in best or marks > best[roll]:\n            best[roll] = marks\n    return sorted(best.items(), key=lambda r: (-r[1], r[0]))\n\nn = int(input())\nrows = []\nfor _ in range(n):\n    roll, marks = input().split()\n    rows.append((roll, int(marks)))\n\nfor roll, marks in merit_list(rows):\n    print(roll, marks)",
+          "caption": "merit_list.py"
+        },
+        {
+          "t": "code",
+          "lang": "java",
+          "x": "import java.util.*;\n\npublic class MeritList {\n    public static void main(String[] args) {\n        Scanner in = new Scanner(System.in);\n        int n = in.nextInt();\n        Map<String, Integer> best = new HashMap<>();\n        for (int i = 0; i < n; i++) {\n            String roll = in.next();\n            int marks = in.nextInt();\n            best.merge(roll, marks, Math::max);\n        }\n\n        List<Map.Entry<String, Integer>> rows = new ArrayList<>(best.entrySet());\n        rows.sort((a, b) -> {\n            if (!a.getValue().equals(b.getValue())) {\n                return Integer.compare(b.getValue(), a.getValue());\n            }\n            return a.getKey().compareTo(b.getKey());\n        });\n\n        for (Map.Entry<String, Integer> r : rows) {\n            System.out.println(r.getKey() + \" \" + r.getValue());\n        }\n    }\n}",
+          "caption": "MeritList.java"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "$ python3 merit_list.py < merit.txt\nCS02 88\nCS07 81\nCS11 81\nCS05 64\n$ javac MeritList.java\n$ java MeritList < merit.txt\nCS02 88\nCS07 81\nCS11 81\nCS05 64",
+          "caption": "Real output, same answer in both"
+        },
+        {
+          "t": "p",
+          "x": "In Python, the sorting rule is one line: `(-marks, roll)`. In Java, you write a comparator. Look at `.equals` in it. Marks inside a Java list are `Integer` objects, and `==` or `!=` on objects asks whether they are the same object, not the same number. The dangerous part is that `!=` can look right. We swapped it in and ran both cases. With marks out of 100, the list above still came out right. With three students on 481 marks, the order broke:"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "4\nCS07 481\nCS11 481\nCS02 300\nCS01 481",
+          "caption": "merit2.txt: Example total marks above 127"
+        },
+        {
+          "t": "code",
+          "lang": "text",
+          "x": "With .equals (correct)      With != (wrong)\nCS01 481                    CS07 481\nCS07 481                    CS01 481\nCS11 481                    CS11 481\nCS02 300                    CS02 300",
+          "caption": "Real output of the two versions, placed side by side"
+        },
+        {
+          "t": "p",
+          "x": "Java keeps one shared object for each [whole number from -128 to 127](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Integer.html), so the bug hides until the marks get bigger. It is a good example to have ready if an interviewer asks about `==` and `.equals`."
+        }
+      ]
+    },
+    {
+      "h": "Is Python too slow for coding tests?",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Not usually, but know the limits. Some test platforms give Python more time to make up for it."
+        },
+        {
+          "t": "table",
+          "head": [
+            "Platform page",
+            "C++",
+            "Java",
+            "Python 3"
+          ],
+          "rows": [
+            [
+              "[HackerRank execution environment](https://hackerrank-knowledge-base.help.usepylon.com/articles/6693750503)",
+              "2 seconds",
+              "4 seconds",
+              "10 seconds"
+            ],
+            [
+              "[HackerEarth judge](https://www.hackerearth.com/docs/wiki/developers/judge/)",
+              "The stated limit",
+              "2 times the limit",
+              "5 times the limit"
+            ]
+          ],
+          "caption": "Time limits listed for each language, checked 24 Dec 2026. Your own test may use others"
+        },
+        {
+          "t": "p",
+          "x": "We also timed both on our own Linux machine, three runs each, and took the middle one. For 36 million simple loop steps, Java took 0.10 seconds and Python took 2.76. For Problem 1 with 10 lakh numbers, Python was faster: 0.22 seconds against 0.53. The reason was `Scanner`, which is slow on large input. With `BufferedReader` and `StreamTokenizer` instead, the same Java program took 0.16 seconds."
+        },
+        {
+          "t": "p",
+          "x": "So the honest answer has two parts. A slow method fails in both languages, and a good method passes in both most of the time. If a question truly needs tens of millions of steps, Java has more room. Learning to spot a better method matters more than the language. Our guide to [DSA questions for placement](/guides/dsa-questions-for-placement/) is about that."
+        }
+      ]
+    },
+    {
+      "h": "When switching is a mistake",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "These limits are our judgement. Switching usually costs you more than it gives when:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "**Your first test is within 8 weeks.** You would spend that time learning to read input and fix type errors again, not solving problems.",
+            "**You are switching because of a ranking or a video.** A language chart does not know your college's companies.",
+            "**You are stuck on problems, not on syntax.** If you can't say your method in plain words, a new language will not fix it.",
+            "**Your projects are in the old language.** You will be asked about them. See [how to explain your project](/guides/explain-project-in-interview/).",
+            "**You have switched once already this year.** Two half-learned languages are weaker than one you can use without notes."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Switching makes sense when a role you really want names the other language in most listings, when your college is about to teach it for a full semester, or when your tests are over and you are waiting for a joining date."
+        },
+        {
+          "t": "note",
+          "x": "**A two-evening trial before you switch.** Write Problems 1 and 2 above in the new language, without looking at our code. If you finish both in under two hours in all, the move is small. If you can't, finish this placement season first."
+        }
+      ]
+    },
+    {
+      "h": "Check fresher listings yourself in 40 minutes",
+      "blocks": [
+        {
+          "t": "p",
+          "x": "Start with a warning about big numbers. We opened two Indeed India pages. The search `python developer fresher` [showed 300 jobs](https://in.indeed.com/q-python-developer-fresher-jobs.html) in a copy saved on 17 October 2026. The search `python developer, fresher`, with one comma added, [showed 55,000](https://in.indeed.com/q-python-developer,-fresher-jobs.html) on 24 December 2026. The dates differ, but two months cannot explain that gap. One result on the smaller page wanted 3 to 5 years of experience. So never compare languages by the headline count. Read the listings."
+        },
+        {
+          "t": "ol",
+          "items": [
+            "Pick one site and one role name, such as \"software developer\" or \"data analyst\". Do not put Python or Java in the search, or you will only find what you typed.",
+            "Set the experience to 0 years, choose your cities, and show only recent posts. On Naukri, experience is a search field, and [Freshness is a filter on the left](https://www.naukri.com/faq/job-seeker-search).",
+            "Open the first 20 different jobs. Skip repeats, and skip training institutes that ask you for money.",
+            "For each one, note the languages in the must-have part, the years asked for and the batch year.",
+            "Count: Java only, Python only, either one, neither. Do it again for your second role.",
+            "Repeat on the careers pages of five companies that visited your college last year. Your placement cell has that list."
+          ]
+        },
+        {
+          "t": "copy",
+          "label": "Listing check sheet",
+          "x": "Site:              Date:              Role searched:\nCity:              Experience filter: 0 years    Posted within: 15 days\n\nNo | Company | Real fresher role? (yes/no) | Batch year | Must-have languages | SQL asked? | Link\n1  |         |                             |            |                     |            |\n2  |         |                             |            |                     |            |\n(go on to 20)\n\nTotals, from the real fresher roles only\nJava only:        Python only:        Either one:        Neither named:\nSQL asked in:\n\nDecision rule (our suggestion)\n- One language is named in 12 or more of 20: learn that one for this role.\n- Most say either one, or name none: stay with the language you know.\n- Fewer than 10 real fresher roles found: widen the city, not the experience."
+        },
+        {
+          "t": "p",
+          "x": "Write down how many listings ask for SQL too. If it is most of them, SQL may be a better use of your next month than a second language. Start with [SQL interview questions for freshers](/guides/sql-interview-questions-freshers/). If a listing asks for a fee, read [how to check a company is real](/guides/how-to-check-company-is-real-india/) before you apply."
+        }
+      ]
+    },
+    {
+      "h": "What popularity surveys can and cannot tell you",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Survey",
+            "Python",
+            "Java",
+            "What it does not tell you"
+          ],
+          "rows": [
+            [
+              "[Stack Overflow 2026](https://survey.stackoverflow.co/2026/technology/data/languages)",
+              "58.0% used it",
+              "27.6% used it",
+              "Answers come from people worldwide who chose to reply. The page has no split by country"
+            ],
+            [
+              "TIOBE, December 2026, [reported by TechRepublic](https://www.techrepublic.com/article/news-tiobe-december-2026-rust-php/)",
+              "1st, 22.49%",
+              "3rd",
+              "It counts web search results, not jobs"
+            ],
+            [
+              "[GitHub Octoverse 2026](https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/)",
+              "2nd, after TypeScript",
+              "The text gives no rank",
+              "It counts activity on GitHub, including students and hobby projects"
+            ]
+          ],
+          "caption": "Python and Java in three rankings, checked 24 Dec 2026"
+        },
+        {
+          "t": "p",
+          "x": "All three put Python ahead. None of them counts fresher jobs in India. TIOBE itself says its index is [not about the best programming language](https://www.tiobe.com/tiobe-index/). Use surveys to see that both languages are safe to learn, and use your 20 listings to choose."
+        }
+      ]
+    },
+    {
+      "h": "What to do once you have chosen",
+      "blocks": [
+        {
+          "t": "ul",
+          "items": [
+            "**If you chose Python:** learn lists, dictionaries, sorting with a key and reading input. Then try our [25 Python output questions](/guides/python-interview-questions-freshers/). Add SQL next.",
+            "**If you chose Java:** learn arrays, `String`, `ArrayList`, `HashMap`, comparators, and `int` against `long`. Then classes and interfaces, because Java code is built from them.",
+            "**For either one:** solve in that language only until the season ends, and build one project you can explain. A small [REST API project](/guides/rest-api-projects-for-beginners/) is a good choice. The [6-week placement plan](/guides/campus-placement-preparation-plan/) shows how to fit coding beside aptitude."
+          ]
+        },
+        {
+          "t": "p",
+          "x": "You don't need a paid course to learn either language. Both are free to install and have free official documentation. Our [placement prep course](/courses/aptitude-placement-prep/) covers aptitude, reasoning and interviews, not Java or Python. No language and no course can promise you an offer."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Is Python allowed in TCS and Infosys coding tests?",
+      "Papers we opened say yes. A TCS sample paper for B.Sc Ignite and Smart Hiring lists C, C++, Java, Python and Perl. Infosys's HackWithInfy 2024 guidance lists C, C++, Java, Python and JavaScript. Test rules can change, so check your own invitation."
+    ],
+    [
+      "Can I learn Java and Python at the same time?",
+      "It is better to reach a working level in one first. A fair test is ten problems solved without looking up the syntax. After that, the second language is quicker, because loops, functions, lists and maps work in similar ways."
+    ],
+    [
+      "Is Java harder than Python for a beginner?",
+      "The start is slower, because you must declare types and write a class before anything runs. The Java compiler also catches some mistakes before the program starts, which helps later. The problem solving is equally hard in both."
+    ],
+    [
+      "Do I need Java for a full stack developer job?",
+      "Not always. Some teams use Java with Spring Boot, others use Node.js or Python. Our [full stack roadmap](/guides/full-stack-developer-roadmap/) explains how to pick one back-end language and learn it well."
+    ],
+    [
+      "I know C from college. Which one is closer?",
+      "Java's syntax looks more like C: braces, semicolons and declared types. Python looks different but is shorter to write. If you are comfortable in C and want backend roles, Java is a natural next step."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "B.Sc Ignite and Smart Hiring Sample Question Paper, Tata Consultancy Services, undated (checked 24 Dec 2026)",
+      "url": "https://www.tcs.com/content/dam/global-tcs/en/pdfs/who-we-are/careers/tcs-smarthiring-sample-question-paper.pdf"
+    },
+    {
+      "title": "HackWithInfy Preparatory Guidance 2024, Infosys (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.infosys.com/careers/hackwithinfy/2024/images/preparatory-guidance-hwi.pdf"
+    },
+    {
+      "title": "HackWithInfy 2026 Terms and Conditions, Infosys (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.infosys.com/careers/hackwithinfy/2026/hwi-terms-conditions.pdf"
+    },
+    {
+      "title": "Examination Guidelines for Infosys Certification, Infosys, undated (stored copy, checked 24 Dec 2026)",
+      "url": "https://infytq.onwingspan.com/public-assets/InfosysCertificationExaminationGuidelines.pdf"
+    },
+    {
+      "title": "Infosys Power Programmers, Infosys (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.infosys.com/careers/power-programmers.html"
+    },
+    {
+      "title": "Accenture Recruitment Process, India (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.accenture.com/in-en/careers/explore-careers/area-of-interest/journey-to-accenture"
+    },
+    {
+      "title": "GenC program, Cognizant Careers India (checked 24 Dec 2026)",
+      "url": "https://careers.cognizant.com/india-en/pathways-and-programs/genc-program-revamp/"
+    },
+    {
+      "title": "Cognizant GenC Next Recruitment Process, GUVI, 10 Sep 2026 (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.guvi.in/blog/cognizant-genc-next-recruitment-process/"
+    },
+    {
+      "title": "Elite job details, Wipro Careers, posted 21 Dec 2026 (checked 24 Dec 2026)",
+      "url": "https://careers.wipro.com/job/Elite/226657-en_US/"
+    },
+    {
+      "title": "Wipro Elite NTH Coding Round, GUVI, 7 Sep 2026 (checked 24 Dec 2026)",
+      "url": "https://www.guvi.in/blog/wipro-elite-nth-coding-round/"
+    },
+    {
+      "title": "Execution Environment, HackerRank Knowledge Base (stored copy, checked 24 Dec 2026)",
+      "url": "https://hackerrank-knowledge-base.help.usepylon.com/articles/6693750503"
+    },
+    {
+      "title": "Judge Environment, HackerEarth documentation (stored copy, date not shown, checked 24 Dec 2026)",
+      "url": "https://www.hackerearth.com/docs/wiki/developers/judge/"
+    },
+    {
+      "title": "B.Tech CSE Course Structure, R25 Regulations, JNTU Hyderabad (stored copy, checked 24 Dec 2026)",
+      "url": "https://jntuh.ac.in/uploads/academics/R25B.TECH.CSECourseStructure.pdf"
+    },
+    {
+      "title": "Third and fourth semester syllabus, 2025 scheme, VTU (checked 24 Dec 2026)",
+      "url": "https://vtu.ac.in/pdf/2025syll3to8/34cscommsyll.pdf"
+    },
+    {
+      "title": "Android's Kotlin-first approach, Android Developers (stored copy, checked 24 Dec 2026)",
+      "url": "https://developer.android.com/kotlin/first"
+    },
+    {
+      "title": "Types, Values, and Variables, Java Language Specification, Java SE 25 (stored copy, checked 24 Dec 2026)",
+      "url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-4.html"
+    },
+    {
+      "title": "Integer class, Java SE 21 API documentation, Oracle (stored copy, checked 24 Dec 2026)",
+      "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Integer.html"
+    },
+    {
+      "title": "Built-in Types, Python documentation (checked 24 Dec 2026)",
+      "url": "https://docs.python.org/3/library/stdtypes.html"
+    },
+    {
+      "title": "Languages, 2026 Developer Survey, Stack Overflow (stored copy, checked 24 Dec 2026)",
+      "url": "https://survey.stackoverflow.co/2026/technology/data/languages"
+    },
+    {
+      "title": "December TIOBE Index, TechRepublic, 7 Dec 2026 (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.techrepublic.com/article/news-tiobe-december-2026-rust-php/"
+    },
+    {
+      "title": "TIOBE Index, TIOBE (only a September 2024 copy opened, used for its description of the index, checked 24 Dec 2026)",
+      "url": "https://www.tiobe.com/tiobe-index/"
+    },
+    {
+      "title": "Octoverse 2026, GitHub Blog (stored copy from 1 Dec 2026, checked 24 Dec 2026)",
+      "url": "https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/"
+    },
+    {
+      "title": "Python Developer Fresher jobs, Indeed India (stored copy from 17 Oct 2026, checked 24 Dec 2026)",
+      "url": "https://in.indeed.com/q-python-developer-fresher-jobs.html"
+    },
+    {
+      "title": "Python Developer, Fresher jobs, Indeed India (checked 24 Dec 2026)",
+      "url": "https://in.indeed.com/q-python-developer,-fresher-jobs.html"
+    },
+    {
+      "title": "How do I search for jobs on Naukri, Naukri FAQ (stored copy, checked 24 Dec 2026)",
+      "url": "https://www.naukri.com/faq/job-seeker-search"
+    }
+  ],
+  "related": [
+    "dsa-questions-for-placement",
+    "python-interview-questions-freshers",
+    "campus-placement-preparation-plan",
+    "full-stack-developer-roadmap"
+  ]
+}
